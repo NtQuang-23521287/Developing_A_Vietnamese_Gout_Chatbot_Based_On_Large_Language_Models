@@ -1,0 +1,30 @@
+# Giao diện chatbot (src/gout_llmops/serving/streamlit_app.py): tông xanh ngọc, phông Be Vietnam Pro (thiết kế cho
+# tiếng Việt; không tải được thì dùng phông sans-serif của máy). Có bản sáng và bản tối, theo cài đặt máy người xem.
+# Streamlit đọc file này khi chạy từ thư mục gốc repo (scripts/run_chatbot.py và notebook 05 đều chạy từ đó).
+[theme]
+font = "Be Vietnam Pro:https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap, sans-serif"
+baseRadius = "0.75rem"
+buttonRadius = "full"
+showSidebarBorder = false
+
+[theme.light]
+primaryColor = "#0f766e"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f0f7f6"
+textColor = "#1b2b30"
+borderColor = "#d3e5e2"
+
+[theme.light.sidebar]
+backgroundColor = "#eaf5f3"
+secondaryBackgroundColor = "#ffffff"
+
+[theme.dark]
+primaryColor = "#0d9488"
+backgroundColor = "#0d1719"
+secondaryBackgroundColor = "#162428"
+textColor = "#e2eeec"
+borderColor = "#25393e"
+
+[theme.dark.sidebar]
+backgroundColor = "#111e21"
+secondaryBackgroundColor = "#1a2b2f"

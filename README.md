@@ -25,8 +25,8 @@ Hệ thống LLMOps cho khóa luận **Chatbot tư vấn bệnh Gout tiếng Vi�
 | Giai đoạn 5 – Safe Inference & triển khai | `src/gout_llmops/safety`, `serving` (chatbot có giao diện: `scripts/run_chatbot.py`, `notebooks/05_chatbot_ui_colab.ipynb`, `docs/chatbot_ui.md`) |
 
 **Chạy chatbot có giao diện:** trên Colab GPU dùng `notebooks/05_chatbot_ui_colab.ipynb` (có link công khai). Trên máy
-không có GPU, `python scripts/run_chatbot.py --mock` mở giao diện ở chế độ thử (không nạp mô hình) tại
-http://127.0.0.1:8501.
+không có GPU, `pip install -e ".[ui]"` rồi `python scripts/run_chatbot.py --mock` mở giao diện ở chế độ thử (không nạp
+mô hình) tại http://127.0.0.1:8501.
 
 ## 3. Cấu trúc
 

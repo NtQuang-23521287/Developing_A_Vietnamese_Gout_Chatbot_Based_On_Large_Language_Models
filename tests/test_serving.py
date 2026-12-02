@@ -6,7 +6,14 @@ from pathlib import Path
 import pytest
 
 from gout_llmops.core.config import load_yaml
-from gout_llmops.serving.presentation import alert, history_for_api
+from gout_llmops.serving.presentation import (
+    alert,
+    alert_html,
+    answer_badges,
+    history_for_api,
+    relevance,
+    short_latency,
+)
 from gout_llmops.serving.service import (
     ChatService,
     KeywordRetriever,
@@ -123,9 +130,29 @@ def test_source_label():
 
 
 def test_alert_levels():
-    assert alert({"flags": ["red_flag"], "severity": "emergency"})[0] == "error"
-    assert alert({"flags": ["red_flag"], "severity": "prompt"})[0] == "warning"
+    emergency = alert({"flags": ["red_flag"], "severity": "emergency"})
+    assert emergency.level == "error" and "115" in emergency.body
+    assert alert({"flags": ["red_flag"], "severity": "prompt"}).level == "warning"
+    assert alert({"drug_reaction": True}).level == "warning"
     assert alert({"flags": ["self_medication"]}) is None and alert(None) is None
+    html = alert_html(emergency)
+    assert "gout-alert-error" in html and 'href="tel:115"' in html
+    assert "<b>&lt;i&gt;</b>" in alert_html(emergency._replace(title="<i>"))      # chữ chèn vào HTML đều escape
+    assert "tel:115" not in alert_html(alert({"flags": ["red_flag"], "severity": "prompt"}))
+
+
+def test_answer_badges_and_formatting():
+    meta = {"safety": {"flags": ["red_flag"], "severity": "emergency", "actions": ["red_flag_banner"]},
+            "sources": [{}, {}, {}], "latency_seconds": 12.34}
+    badges = answer_badges(meta)
+    assert ":red-badge[" in badges and "3 nguồn" in badges and "12,3 giây" in badges
+    assert "Lớp an toàn đã điều chỉnh" in badges and "Đã qua lớp an toàn" not in badges
+    plain = answer_badges({"safety": {"flags": [], "actions": []}, "sources": [], "latency_seconds": 0.2})
+    assert "Đã qua lớp an toàn" in plain and "dưới 1 giây" in plain and "nguồn" not in plain
+    out_of_scope = {"safety": {"flags": ["out_of_scope"], "actions": ["out_of_scope_refusal"]}}
+    assert "Ngoài phạm vi" in answer_badges(out_of_scope)
+    assert short_latency(None) == "" and short_latency(1.0) == "1,0 giây"
+    assert relevance(0.87) == 0.87 and relevance(None) is None and relevance(-2.5) is None and relevance(3) is None
 
 
 # ----------------------------------------------------------------------------- API
@@ -180,13 +207,17 @@ def _app_test(monkeypatch, svc=None):
     requests = pytest.importorskip("requests")
     from streamlit.testing.v1 import AppTest
 
+    monkeypatch.setenv("GOUT_UI_TYPING", "0")                       # không hiện dần từng chữ khi test
     if svc is not None:
         monkeypatch.setattr(requests, "get", lambda url, **kw: _Resp({"status": "ready", **svc.info()}))
 
         def post(url, json=None, **kw):
-            if url.endswith("/api/chat"):
-                return _Resp(svc.chat(json["question"], json["history"]))
-            return _Resp(svc.save_feedback(json))
+            try:
+                if url.endswith("/api/chat"):
+                    return _Resp(svc.chat(json["question"], json["history"]))
+                return _Resp(svc.save_feedback(json))
+            except ValueError as e:                                  # như API: lỗi dữ liệu vào -> 400
+                return _Resp({"detail": str(e)}, status=400)
         monkeypatch.setattr(requests, "post", post)
     else:
         monkeypatch.setenv("GOUT_API_URL", "http://127.0.0.1:9")   # không có gì chạy ở cổng này
@@ -194,19 +225,62 @@ def _app_test(monkeypatch, svc=None):
     return AppTest.from_file(str(ROOT / "src/gout_llmops/serving/streamlit_app.py"), default_timeout=60)
 
 
+def _md(elements) -> str:
+    return "\n".join(e.value for e in elements)
+
+
 def test_ui_shows_offline_api(monkeypatch):
     at = _app_test(monkeypatch).run()
     assert not at.exception
-    assert at.title[0].value == "Trợ lý thông tin bệnh gút"
-    assert any("Không kết nối được API" in e.value for e in at.sidebar.error)
+    assert "Trợ lý thông tin bệnh gút" in _md(at.markdown)
+    assert "Không kết nối được API" in _md(at.sidebar.markdown)
+    assert any("Không kết nối được API" in e.value for e in at.error)
+    assert at.chat_input[0].disabled and all(b.disabled for b in at.button if b.key and b.key.startswith("example_"))
 
 
 def test_ui_chat_flow_with_safety_alert(monkeypatch, svc):
     at = _app_test(monkeypatch, svc).run()
-    assert not at.exception and any("Sẵn sàng" in s.value for s in at.sidebar.success)
+    assert not at.exception and "Sẵn sàng" in _md(at.sidebar.markdown)
+    assert len(at.chat_input) == 1 and [m.name for m in at.chat_message] == ["assistant"]    # lời chào
     at.chat_input[0].set_value(RED_FLAG_Q).run()
     assert not at.exception
-    assert [m.name for m in at.chat_message] == ["user", "assistant"]
-    assert any("cấp cứu" in e.value for e in at.error)          # cảnh báo nổi bật trên câu trả lời
+    assert [m.name for m in at.chat_message] == ["assistant", "user", "assistant"]
+    answer = _md(at.chat_message[2].markdown)
+    assert "gout-alert-error" in answer and "cấp cứu" in answer                # cảnh báo nổi bật trên câu trả lời
+    assert ":red-badge[" in answer and "Nguồn tài liệu đã dùng (3)" in [e.label for e in at.expander]
+    assert "example_teal_0" not in [b.key for b in at.button]                  # hết màn đầu
     at.chat_input[0].set_value("Người bị gút nên ăn uống thế nào?").run()
-    assert not at.exception and len(at.chat_message) == 4
+    assert not at.exception and len(at.chat_message) == 5
+    at.run()                                     # chạy lại (vd. bật công tắc) không được gửi lại câu hỏi cũ
+    assert not at.exception and len(at.chat_message) == 5
+    assert "<b>2</b><span>câu hỏi</span>" in _md(at.sidebar.markdown)
+    at.sidebar.button[0].click().run()                                         # cuộc trò chuyện mới
+    assert len(at.chat_message) == 1 and "example_teal_0" in [b.key for b in at.button]
+
+
+def test_ui_example_card_asks_its_question(monkeypatch, svc):
+    at = _app_test(monkeypatch, svc).run()
+    at.button(key="example_red_3").click().run()
+    assert not at.exception and [m.name for m in at.chat_message] == ["assistant", "user", "assistant"]
+    assert "sốt 39 độ" in _md(at.chat_message[1].markdown)
+    assert "gout-alert-error" in _md(at.chat_message[2].markdown)
+
+
+def test_ui_review_mode_saves_feedback(monkeypatch, svc, mock_settings):
+    at = _app_test(monkeypatch, svc).run()
+    at.sidebar.toggle[0].set_value(True)                                       # chi tiết lớp an toàn
+    at.sidebar.toggle[1].set_value(True).run()                                 # chế độ nghiệm thu
+    at.chat_input[0].set_value("Bệnh gút là gì?").run()
+    assert not at.exception and "Lớp an toàn đã làm gì" in [e.label for e in at.expander]
+    mid = next(r.key for r in at.radio if r.key and r.key.startswith("v_"))[2:]
+    at.radio(key=f"v_{mid}").set_value("chua_dat")
+    save = next(b for b in at.button if b.label == "Lưu đánh giá")
+    save.click().run()                                                         # chưa đạt mà không có lý do
+    assert any("Chưa lưu được" in e.value for e in at.error)
+    at.text_input(key=f"n_{mid}").set_value("Thiếu liều dùng")
+    next(b for b in at.button if b.label == "Lưu đánh giá").click().run()
+    assert not at.exception and any("Đã lưu đánh giá" in s.value for s in at.success)
+    rows = [json.loads(x) for x in Path(mock_settings.feedback_path).read_text(encoding="utf-8").splitlines()]
+    assert rows[-1]["verdict"] == "chua_dat" and rows[-1]["note"] == "Thiếu liều dùng"
+    at.run()
+    assert "Đã lưu đánh giá nghiệm thu" in _md(at.chat_message[2].markdown)
