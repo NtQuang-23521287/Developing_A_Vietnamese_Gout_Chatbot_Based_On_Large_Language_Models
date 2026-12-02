@@ -22,7 +22,11 @@ Hệ thống LLMOps cho khóa luận **Chatbot tư vấn bệnh Gout tiếng Vi�
 | Giai đoạn 2 – Tuyển chọn mô hình nền | `scripts/run_baseline.py`, `configs/models/*` |
 | Giai đoạn 3 – SFT | `src/gout_llmops/training/sft.py`, `configs/training/sft_v1.yaml` |
 | Giai đoạn 4 – DPO | `scripts/dpo_pipeline.py`, `src/gout_llmops/training/dpo.py`, `configs/training/dpo_v1.yaml` (Qwen3-8B), `configs/training/dpo_gemma3_4b_v1.yaml` (Gemma3-4B) |
-| Giai đoạn 5 – Safe Inference & triển khai | `src/gout_llmops/safety`, `serving` |
+| Giai đoạn 5 – Safe Inference & triển khai | `src/gout_llmops/safety`, `serving` (chatbot có giao diện: `scripts/run_chatbot.py`, `notebooks/05_chatbot_ui_colab.ipynb`, `docs/chatbot_ui.md`) |
+
+**Chạy chatbot có giao diện:** trên Colab GPU dùng `notebooks/05_chatbot_ui_colab.ipynb` (có link công khai). Trên máy
+không có GPU, `python scripts/run_chatbot.py --mock` mở giao diện ở chế độ thử (không nạp mô hình) tại
+http://127.0.0.1:8501.
 
 ## 3. Cấu trúc
 
