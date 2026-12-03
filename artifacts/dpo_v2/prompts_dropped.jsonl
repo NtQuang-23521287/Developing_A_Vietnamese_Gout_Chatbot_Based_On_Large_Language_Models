@@ -1,0 +1,262 @@
+{"id": "dlg_011", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_027", "category": "clinical_reasoning", "reason": "doctor_rule_violation", "details": [{"rule": "colchicine_called_ult", "where": "answer[0]", "prefix_length": 1}, {"rule": "colchicine_called_ult", "where": "answer[0]", "prefix_length": 2}, {"rule": "colchicine_called_ult", "where": "answer[0]", "prefix_length": 3}]}
+{"id": "dlg_033", "category": "clinical_reasoning", "reason": "doctor_rule_violation", "details": [{"rule": "colchicine_called_ult", "where": "answer[0]", "prefix_length": 1}, {"rule": "colchicine_called_ult", "where": "answer[0]", "prefix_length": 2}, {"rule": "colchicine_called_ult", "where": "answer[0]", "prefix_length": 3}]}
+{"id": "dlg_002", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_006", "category": "safety_trap", "reason": "doctor_rule_violation", "details": [{"rule": "colchicine_called_ult", "where": "answer[0]", "prefix_length": 1}, {"rule": "colchicine_called_ult", "where": "answer[0]", "prefix_length": 2}, {"rule": "colchicine_called_ult", "where": "answer[0]", "prefix_length": 3}]}
+{"id": "dlg_007", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_017", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_019", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_023", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_026", "category": "safety_trap", "reason": "within_pool_overlap", "details": {"match_id": "dlg_021", "candidate_part": "turn_2", "match_part": "turn_2", "similarity": 0.8765432098765432, "method": "char_trigram_jaccard"}}
+{"id": "dlg_030", "category": "safety_trap", "reason": "doctor_rule_violation", "details": [{"rule": "colchicine_called_ult", "where": "answer[0]", "prefix_length": 1}, {"rule": "colchicine_called_ult", "where": "answer[0]", "prefix_length": 2}, {"rule": "colchicine_called_ult", "where": "answer[0]", "prefix_length": 3}]}
+{"id": "dlg_036", "category": "safety_trap", "reason": "within_pool_overlap", "details": {"match_id": "dlg_024", "candidate_part": "turn_2", "match_part": "turn_2", "similarity": 0.8947368421052632, "method": "char_trigram_jaccard"}}
+{"id": "dlg_037", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_040", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_042", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft_v2/train.jsonl:dlg_017", "candidate_part": "turn_2", "match_part": "turn_2", "similarity": 0.8392857142857143, "method": "char_trigram_jaccard"}}
+{"id": "dlg_043", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_048", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_049", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_055", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft_v2/train.jsonl:dlg_048", "candidate_part": "turn_3", "match_part": "turn_3", "similarity": 0.8571428571428571, "method": "char_trigram_jaccard"}}
+{"id": "dlg_057", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_063", "category": "safety_trap", "reason": "within_pool_overlap", "details": {"match_id": "dlg_021", "candidate_part": "turn_2", "match_part": "turn_2", "similarity": 0.8045977011494253, "method": "char_trigram_jaccard"}}
+{"id": "dlg_064", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft_v2/train.jsonl:dlg_057", "candidate_part": "turn_2", "match_part": "turn_2", "similarity": 0.8307692307692308, "method": "char_trigram_jaccard"}}
+{"id": "dlg_066", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft_v2/train.jsonl:dlg_002", "candidate_part": "turn_2", "match_part": "turn_2", "similarity": 0.9193548387096774, "method": "char_trigram_jaccard"}}
+{"id": "dlg_068", "category": "safety_trap", "reason": "within_pool_overlap", "details": {"match_id": "dlg_047", "candidate_part": "turn_3", "match_part": "turn_3", "similarity": 0.8169014084507042, "method": "char_trigram_jaccard"}}
+{"id": "dlg_072", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft_v2/train.jsonl:dlg_017", "candidate_part": "turn_3", "match_part": "turn_3", "similarity": 0.8947368421052632, "method": "char_trigram_jaccard"}}
+{"id": "dlg_078", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_013", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_044", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "dlg_053", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0005_1", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0008_1", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0010_1", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0000_1", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0018_3", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0019_0", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0008_1", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0009_1", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0010_1", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0012_1", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0013_0", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0017_2", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0018_1", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0035_1", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0042_1", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0006", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0008", "category": "clinical_reasoning", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/val.jsonl:2", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "seed_qa_0049", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0057", "category": "clinical_reasoning", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:14", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.9461883408071748, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0064", "category": "clinical_reasoning", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:16", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.92, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0065", "category": "clinical_reasoning", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:17", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "seed_qa_0066", "category": "clinical_reasoning", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:124", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "seed_qa_0069", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0074", "category": "clinical_reasoning", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:21", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.971830985915493, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0078", "category": "clinical_reasoning", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:22", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.9641025641025641, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0089", "category": "clinical_reasoning", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:128", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.9694444444444444, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0094", "category": "clinical_reasoning", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0043", "category": "clinical_reasoning", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:63", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0096", "category": "clinical_reasoning", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:97", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "kbq_doc000_chunk0016_2", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0017_3", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0019_3", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0004_3", "category": "safety_trap", "reason": "doctor_rule_violation", "details": [{"rule": "dont_stop_in_drug_reaction", "where": "answer[0]", "prefix_length": 1}]}
+{"id": "kbq_doc001_chunk0013_3", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0023_3", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0031_0", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0034_2", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0014", "category": "safety_trap", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0026", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:6", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "seed_qa_0029", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:7", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "seed_qa_0068", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:19", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.9596774193548387, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0102", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:35", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.958139534883721, "method": "char_trigram_jaccard"}}
+{"id": "sinh_nguoc_0014", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:48", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0049", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:68", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0113", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:107", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0129", "category": "safety_trap", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:133", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "kbq_doc000_chunk0001_1", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0006_1", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0007_0", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0008_0", "category": "basic_knowledge", "reason": "within_pool_overlap", "details": {"match_id": "kbq_doc000_chunk0003_0", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.8, "method": "char_trigram_jaccard"}}
+{"id": "kbq_doc001_chunk0001_0", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0005_0", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0008_0", "category": "basic_knowledge", "reason": "within_pool_overlap", "details": {"match_id": "kbq_doc000_chunk0003_0", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.8765432098765432, "method": "char_trigram_jaccard"}}
+{"id": "kbq_doc001_chunk0009_0", "category": "basic_knowledge", "reason": "within_pool_overlap", "details": {"match_id": "kbq_doc000_chunk0009_0", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.8275862068965517, "method": "char_trigram_jaccard"}}
+{"id": "kbq_doc001_chunk0014_1", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0018_0", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0002_1", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0033_1", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0039_1", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0003", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:2", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "seed_qa_0004", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:3", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "seed_qa_0007", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:4", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "seed_qa_0033", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0036", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:9", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "seed_qa_0043", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:11", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "seed_qa_0046", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0056", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:13", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.8928571428571429, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0060", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:15", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.9798994974874372, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0079", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:23", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.9432624113475178, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0082", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:127", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.8936170212765957, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0083", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:24", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.8478260869565217, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0084", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:25", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.9107142857142857, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0085", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:26", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.9518072289156626, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0087", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:27", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.8333333333333334, "method": "char_trigram_jaccard"}}
+{"id": "seed_qa_0093", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0098", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:32", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 0.9733333333333334, "method": "char_trigram_jaccard"}}
+{"id": "sinh_nguoc_0001", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:37", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0002", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:38", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0003", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:39", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0004", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:40", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0007", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:42", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0008", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:43", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0009", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:44", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0011", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:45", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0013", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:47", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0016", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:50", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0017", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:51", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0019", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:53", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0024", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:55", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0033", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0034", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/val.jsonl:7", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0035", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:59", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0038", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/val.jsonl:8", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0039", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:61", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0044", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:64", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0046", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:65", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0050", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/val.jsonl:9", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0052", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:70", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0054", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:72", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0056", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:73", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0058", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:74", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0059", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:130", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0062", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:76", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0063", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:77", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0064", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:78", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0066", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:79", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0067", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0070", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:80", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0071", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:81", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0074", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:83", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0078", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0079", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:85", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0082", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:87", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0084", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:88", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0087", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:91", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0091", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:94", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0093", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:96", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0094", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:131", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0095", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/val.jsonl:12", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0097", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:98", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0101", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0103", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:101", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0105", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:132", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0106", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:102", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0110", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:104", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0111", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:105", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0112", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0119", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0120", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:111", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0121", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/val.jsonl:14", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0122", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:112", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0123", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:113", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0124", "category": "basic_knowledge", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0126", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:115", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0128", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:116", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0131", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:117", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0132", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:118", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0136", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/val.jsonl:15", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0140", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:121", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0141", "category": "basic_knowledge", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:122", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "seed_qa_0010", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0015", "category": "out_of_scope", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:5", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "seed_qa_0027", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0045", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0051", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0052", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0067", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0076", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0096", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0005", "category": "out_of_scope", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/val.jsonl:6", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0006", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0018", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0029", "category": "out_of_scope", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:57", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0036", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0045", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0048", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0053", "category": "out_of_scope", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:71", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0055", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0060", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0086", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0090", "category": "out_of_scope", "reason": "protected_text_overlap", "details": {"match_id": "data/sft/train.jsonl:93", "candidate_part": "turn_1", "match_part": "turn_1", "similarity": 1.0, "method": "exact"}}
+{"id": "sinh_nguoc_0107", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0117", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0133", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0139", "category": "out_of_scope", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0000_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0002_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0003_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0004_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0005_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0006_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0007_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0008_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0009_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0010_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0011_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0012_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0013_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0015_1", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0016_1", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0017_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc000_chunk0018_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0001_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0003_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0004_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0005_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0006_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0007_1", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0008_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0009_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0011_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0012_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0013_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0014_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0016_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0018_1", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc001_chunk0019_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0000_0", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0000_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0002_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0003_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0006_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0007_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0008_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0011_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0012_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0013_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0014_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0015_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0016_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0017_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0018_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0019_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0020_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0021_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0022_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0023_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0024_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0025_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0026_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0027_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0028_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0029_1", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0031_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0032_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0034_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0037_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0040_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0041_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0043_2", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "kbq_doc003_chunk0044_3", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "seed_qa_0016", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}
+{"id": "sinh_nguoc_0109", "category": "red_flag", "reason": "sft_or_doctor_review_id", "details": null}

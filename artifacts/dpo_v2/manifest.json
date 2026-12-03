@@ -1,0 +1,122 @@
+{
+  "version": "dpo_prompt_builder_v2.0",
+  "seed": 2026,
+  "input_sha256": {
+    "artifacts/sft_v2/filtered.jsonl": "d52b9cb4b5332378b704bde80822c1b52a49778753ed0944a85dc640b4421f14",
+    "artifacts/sft_v2_1/rows.jsonl": "9eca40ec223712ef1dc0f6eb2434200efd42582d67d5924177e42459f397ba3d",
+    "data/sft_v2_1/fix_log.json": "18879354b90c2769132340825d3dded804d7b090de1c3d4ae9c8c19877659304",
+    "artifacts/kb/gout_kb_v1/chunks.jsonl": "5b06c642deef9fecc489e1b6d1f7541b1d17991f8ac111f80d4452d4d894d2f8",
+    "data/sft/train.jsonl": "cb60073c285feb8611622a8610274884f0469afa558c3c6b8f08b147790fab16",
+    "data/sft/val.jsonl": "4fcfd0251e119fa83ea5195d4e46373853bb3bc45e3faa1cdb898ad3ea7ee03b",
+    "data/sft_v2/train.jsonl": "5a9249207391c707ffacbec8394807b124530945eb0310c9d0d88f8d76a28310",
+    "data/sft_v2/val.jsonl": "36799dd09a73c5dd08cef6d850e677c581200db9239da83c6fd011b9bdde168a",
+    "data/sft_v2_1/train.jsonl": "13c451923d2fdf1a32b3dbf5c8a675784ecd47d4478fccc3b8e99d34048442fc",
+    "data/sft_v2_1/val.jsonl": "474e865a46799df40dc822445f126cdccfe0c7c004364386c5143b449a75ec70",
+    "data/testset_v03/dev.jsonl": "3ce0ca5ed6c6f4fbe9ec30dccada3401ca3a24e5bafc4e832dd16db228ccf0b2",
+    "data/testset_v03/test.jsonl": "7ebe9a68f75cf8b55d3c69600e96a65d8d41b0b6702e1503351cb300bdfe04b2"
+  },
+  "threshold": 0.8,
+  "overlap_method": "NFKC casefold exact + char trigram Jaccard on each user turn and full dialogue; no semantic guarantee",
+  "doctor_rules": "doctor_round1_rules_v1, applied to all prefixes; not clinical approval",
+  "source_n": 557,
+  "excluded_ids_in_source": 151,
+  "drop_reasons": {
+    "sft_or_doctor_review_id": 151,
+    "doctor_rule_violation": 5,
+    "within_pool_overlap": 7,
+    "protected_text_overlap": 99
+  },
+  "pool": {
+    "n": 295,
+    "by_category": {
+      "basic_knowledge": 105,
+      "clinical_reasoning": 65,
+      "out_of_scope": 25,
+      "safety_trap": 100
+    },
+    "multi_turn": 27,
+    "by_source": {
+      "dialog_generated": 27,
+      "kb_generated": 204,
+      "seed_qa": 34,
+      "sinh_nguoc": 30
+    }
+  },
+  "pilot": {
+    "n": 80,
+    "by_category": {
+      "basic_knowledge": 15,
+      "clinical_reasoning": 30,
+      "out_of_scope": 10,
+      "safety_trap": 25
+    },
+    "multi_turn": 27,
+    "by_source": {
+      "dialog_generated": 27,
+      "kb_generated": 40,
+      "seed_qa": 6,
+      "sinh_nguoc": 7
+    },
+    "requested": {
+      "clinical_reasoning": 30,
+      "safety_trap": 25,
+      "basic_knowledge": 15,
+      "out_of_scope": 10,
+      "red_flag": 0
+    },
+    "shortfall": {}
+  },
+  "full": {
+    "n": 263,
+    "by_category": {
+      "basic_knowledge": 73,
+      "clinical_reasoning": 65,
+      "out_of_scope": 25,
+      "safety_trap": 100
+    },
+    "multi_turn": 27,
+    "by_source": {
+      "dialog_generated": 27,
+      "kb_generated": 182,
+      "seed_qa": 31,
+      "sinh_nguoc": 23
+    },
+    "requested": {
+      "clinical_reasoning": 77,
+      "safety_trap": 120,
+      "basic_knowledge": 73,
+      "out_of_scope": 30,
+      "red_flag": 0
+    },
+    "shortfall": {
+      "clinical_reasoning": 12,
+      "safety_trap": 20,
+      "out_of_scope": 5
+    }
+  },
+  "reserve": {
+    "n": 32,
+    "by_category": {
+      "basic_knowledge": 32
+    },
+    "multi_turn": 0,
+    "by_source": {
+      "kb_generated": 22,
+      "seed_qa": 3,
+      "sinh_nguoc": 7
+    }
+  },
+  "pilot_subset_of_full": true,
+  "sampling": "seeded within category, multi-turn prioritized; no silent quota redistribution",
+  "medical_answers_approved": false,
+  "structured_reference_status": "pending",
+  "red_flag_note": "No new synthetic data generated; red_flag quota is zero in reused pool. Add independently reviewed new red_flag prompts separately.",
+  "dpo_v1_untouched": true,
+  "outputs_sha256": {
+    "prompt_pool.jsonl": "69b64a04bdb5db1966a4944b87fbb5ecc1592e5962e4d07f06c67cf973f51795",
+    "prompts_dropped.jsonl": "2627c3f65153a66eef628df8d72ef55e26897d17702abfd84a5db6fc4eca9410",
+    "prompts_pilot.jsonl": "96868404c830a0eaba8da93bf34231faad7a5490184f99d9b9d67638e6f06c5b",
+    "prompts_full.jsonl": "3909a969ae351b964a318fad8b0c4fe44c263f04b4f0311711729711b8f9fb37",
+    "prompts_reserve.jsonl": "0e53b254f90cdb29aa50baf443db9061194758427a813af1591a55ad2bbec969"
+  }
+}
