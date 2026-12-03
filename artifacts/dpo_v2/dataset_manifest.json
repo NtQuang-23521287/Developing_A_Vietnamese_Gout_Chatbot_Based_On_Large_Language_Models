@@ -1,5 +1,5 @@
 {
-  "assembly_method": "byte concatenation of frozen base and fixed selected red flags in original order; no LLM calls",
+  "assembly_method": "byte concatenation of frozen base and fixed selected red flags after removing red_flag_topic from final output; no LLM calls",
   "assembly_script": "scripts/assemble_dpo_v2.py",
   "base": {
     "n": 263,
@@ -69,7 +69,7 @@
     "No exact regeneration of ChatGPT wording claimed"
   ],
   "medical_answers_approved": false,
-  "output_sha256": "df969009b042581df344d5e9ea054b61c4aa4604462b9cf8453328c75592ca02",
+  "output_sha256": "7b51707f77ca5b2f5efeb0f4aa53d8f595d184f9b611b757240af38ec08ad1f1",
   "red_flags": {
     "by_topic_and_turn_type": {
       "comorbidity": {

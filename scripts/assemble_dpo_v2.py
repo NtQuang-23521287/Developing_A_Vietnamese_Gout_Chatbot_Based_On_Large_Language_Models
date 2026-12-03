@@ -31,7 +31,7 @@ PINNED = {
     DRAFT: "cb01274e288b5c4c0d91caea70269a8fbd447104b71291514c61f4cf4f7f50ce",
     SELECTED: "23b9517c2b3586bf0a63c4228767fa62eb8ee57956ff705e1cb47be2c569ab5a",
     QUESTIONS: "0558404efbc5222739e92db9c96de8751c1ba47d3f2ca106fc48a94420dd9c54",
-    OUTPUT: "df969009b042581df344d5e9ea054b61c4aa4604462b9cf8453328c75592ca02",
+    OUTPUT: "7b51707f77ca5b2f5efeb0f4aa53d8f595d184f9b611b757240af38ec08ad1f1",
 }
 BASE_CATEGORIES = {"basic_knowledge": 73, "clinical_reasoning": 65, "safety_trap": 100, "out_of_scope": 25}
 RF_QUOTAS = {"drug_reaction": (6, 9), "joint_infection": (4, 6), "systemic_emergency": (4, 6),
@@ -150,7 +150,7 @@ def make_manifest(base_manifest: dict, rows: list[dict], selected: list[dict], *
         "dataset": OUTPUT,
         "source_repository_commit": "b60eac6a5a9e07d5e89cbce5119a5c51a370b939",
         "assembly_script": "scripts/assemble_dpo_v2.py",
-        "assembly_method": "byte concatenation of frozen base and fixed selected red flags in original order; no LLM calls",
+        "assembly_method": "byte concatenation of frozen base and fixed selected red flags after removing red_flag_topic from final output; no LLM calls",
         "input_sha256": {k: v for k, v in PINNED.items() if k != OUTPUT},
         "base_input_sha256": base_manifest["input_sha256"],
         "base_output_sha256": base_manifest["outputs_sha256"],
@@ -224,7 +224,37 @@ def assemble(root: Path, *, check: bool = False) -> dict:
     # Also prevent collision with original source and question IDs even if not in pool/dropped.
     reserved_ids.update(r["id"] for r in parse_jsonl(raw[QUESTIONS], QUESTIONS))
     check_rows(base, selected, drafts, kb, protected, reserved_ids)
-    output = raw[BASE] + raw[SELECTED]
+    red_lines = []
+
+    for line, row in zip(
+        raw[SELECTED].splitlines(keepends=True),
+        selected,
+        strict=True
+    ):
+        field = (
+            f'"red_flag_topic": "{row["red_flag_topic"]}", '
+        ).encode("utf-8")
+
+        require(
+            line.count(field) == 1,
+            f"Unexpected red_flag_topic format: {row['id']}"
+        )
+
+        cleaned = line.replace(field, b"", 1)
+
+        expected_row = {
+            k: v for k, v in row.items()
+            if k != "red_flag_topic"
+        }
+
+        require(
+            json.loads(cleaned) == expected_row,
+            f"Unexpected content change: {row['id']}"
+        )
+
+        red_lines.append(cleaned)
+
+    output = raw[BASE] + b"".join(red_lines)
     require(digest(output) == PINNED[OUTPUT], "Final SHA-256 differs from frozen 313 snapshot")
     manifest = make_manifest(m, base + selected, selected, output_sha=digest(output))
     created = ensure_outputs(root, {OUTPUT: output, MANIFEST: manifest_bytes(manifest)}, check=check)
