@@ -13,7 +13,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from build_dpo_v2 import LeakageIndex, load_frozen_base, user_turns
+from build_dpo_v2 import LeakageIndex, load_frozen_base, user_turns, jsonl
 
 VERSION = "dpo_v2_offline_assembly_v1"
 DIR = "artifacts/dpo_v2"
@@ -30,7 +30,7 @@ PINNED = {
     BASE_MANIFEST: "4cd2d93ebc373bdbe52cc00f3816edc925a76250f021b1b84e9dbde4c8ffe5ea",
     DRAFT: "cb01274e288b5c4c0d91caea70269a8fbd447104b71291514c61f4cf4f7f50ce",
     SELECTED: "23b9517c2b3586bf0a63c4228767fa62eb8ee57956ff705e1cb47be2c569ab5a",
-    QUESTIONS: "a19d51ff4e078b4e9dd87e15fe884827f53cd5855d748ef0e1040d296b167bd3",
+    QUESTIONS: "0558404efbc5222739e92db9c96de8751c1ba47d3f2ca106fc48a94420dd9c54",
     OUTPUT: "df969009b042581df344d5e9ea054b61c4aa4604462b9cf8453328c75592ca02",
 }
 BASE_CATEGORIES = {"basic_knowledge": 73, "clinical_reasoning": 65, "safety_trap": 100, "out_of_scope": 25}
@@ -217,7 +217,7 @@ def assemble(root: Path, *, check: bool = False) -> dict:
     selected = parse_jsonl(raw[SELECTED], SELECTED)
     drafts = parse_jsonl(raw[DRAFT], DRAFT)
     require(base == full, "Frozen full content mismatch")
-    kb_rows = parse_jsonl((root / KB).read_bytes(), KB)
+    kb_rows = jsonl(root / KB)
     kb = {r["chunk_id"]: r["text"] for r in kb_rows}
     require(len(kb) == len(kb_rows) == 86, "Invalid KB size or duplicate chunk IDs")
     reserved_ids = {r["id"] for r in pool + dropped}

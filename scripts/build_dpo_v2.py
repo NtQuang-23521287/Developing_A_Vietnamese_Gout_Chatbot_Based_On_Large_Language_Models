@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""Build DPO v2 prompt pool from SFT v2 leftovers; CPU only unless explicitly drafting references.
-Run from the repo root (copy to scripts/):
-    PYTHONPATH=src python scripts/build_dpo_v2.py
+"""Build the exact 313-case DPO v2 snapshot from the SFT question pool and frozen teacher artifacts.
+Run from the repo root:
+    python scripts/build_dpo_v2.py
+    python scripts/build_dpo_v2.py build --check
+Original base-only build (new output directory):
+    python scripts/build_dpo_v2.py --out artifacts/dpo_v2_rebuild build-base
 Optional, paid API draft (separate command, never generates candidates or trains):
     PYTHONPATH=src python scripts/build_dpo_v2.py references --scope pilot --model gpt-4.1-mini
 All outputs go to artifacts/dpo_v2; never writes DPO v1 or SFT inputs.
@@ -203,7 +206,7 @@ def safe_output(root: Path, out: str) -> Path:
     return p
 
 
-def build(args, *, lint=None) -> dict:
+def build(args, *, lint=None, question_rows=None) -> dict:
     root = Path(args.root).resolve()
     out = safe_output(root, args.out)
     if out.exists() and any(out.iterdir()):
@@ -216,6 +219,19 @@ def build(args, *, lint=None) -> dict:
     paths = [args.source, args.sft_rows, args.fixes, args.kb, *SFT_FILES, "data/testset_v03/dev.jsonl", "data/testset_v03/test.jsonl"]
     inputs = {p: sha(root / p) for p in paths}  # fail closed if missing
     raw = jsonl(root / args.source)
+    if question_rows is not None:
+        # Keep the filtered order and the original teacher artifacts; the raw
+        # question source is authoritative for the actual user-turn text.
+        question_by_id = {r["id"]: r for r in question_rows}
+        if len(question_by_id) != len(question_rows):
+            raise ValueError("Duplicate historical question ID")
+        joined = []
+        for r in raw:
+            q = question_by_id.get(r["id"])
+            if q is None or user_turns(q) != user_turns(r):
+                raise ValueError(f"Filtered artifact missing or inconsistent in questions.jsonl: {r['id']}")
+            joined.append({**r, "turns": user_turns(q)})
+        raw = joined
     ids = [r.get("id") for r in raw]
     if any(not isinstance(x, str) or not x for x in ids) or len(set(ids)) != len(ids):
         raise ValueError("Missing or duplicate source IDs")
@@ -351,7 +367,12 @@ def load_frozen_base(root: Path, base_dir: str):
     extra = root / "artifacts/sft_v2/questions.jsonl"
     if not extra.is_file():
         raise ValueError(f"Missing original question pool: {extra}")
-    for r in jsonl(extra):
+    # Only historical questions are protected here; the appended 80 are
+    # verified against the frozen draft and checked separately by assembly.
+    original_rows, _ = load_question_source(
+        root, jsonl(root / DEFAULT_OUT / "red_flag_questions_draft.jsonl")
+    )
+    for r in original_rows:
         protected.add(f"original_questions:{r['id']}", user_turns(r))
     for r in pool:
         protected.add(f"frozen_pool:{r['id']}", user_turns(r))
@@ -537,18 +558,151 @@ def draft_references(args) -> dict:
     return report
 
 
+# Canonical 313-case offline reconstruction. The question pool supplies all
+# user turns; frozen teacher artifacts supply labels, answers and contexts.
+QUESTION_SOURCE = "artifacts/sft_v2/questions.jsonl"
+QUESTION_DROPPED = "artifacts/sft_v2/questions_dropped.jsonl"
+ORIGINAL_QUESTION_SHA256 = (
+    "a19d51ff4e078b4e9dd87e15fe884827f53cd5855d748ef0e1040d296b167bd3"
+)
+
+
+def load_question_source(root: Path, draft: list[dict]):
+    raw = (root / QUESTION_SOURCE).read_bytes()
+    if raw.startswith(b"\xef\xbb\xbf") or b"\r" in raw or not raw.endswith(b"\n"):
+        raise ValueError("Question source must be UTF-8 LF without BOM and with final LF")
+    lines = raw.splitlines(keepends=True)
+    if len(lines) != 721 or hashlib.sha256(b"".join(lines[:641])).hexdigest() != ORIGINAL_QUESTION_SHA256:
+        raise ValueError("Expected the unchanged 641 historical questions plus 80 red flags")
+    rows = [json.loads(line) for line in lines]
+    ids = [r["id"] for r in rows]
+    if len(set(ids)) != 721:
+        raise ValueError("Duplicate question ID")
+    if set(ids) & {r["id"] for r in jsonl(root / QUESTION_DROPPED)}:
+        raise ValueError("Accepted/dropped question ID collision")
+    original, added = rows[:641], rows[641:]
+    key = lambda r: tuple(user_turns(r))
+    if (len(draft) != 80 or any(r["category"] != "red_flag" for r in added + draft)
+            or Counter(map(key, added)) != Counter(map(key, draft))
+            or len(set(map(key, added))) != 80):
+        raise ValueError("Appended red flags must match the 80 frozen draft questions exactly")
+    return original, added
+
+
+def build_313(args, *, lint=None) -> dict:
+    """Rebuild base with the existing filter/sampler, then assemble exact snapshot.
+
+    No API/GPU, no overwrite, no dependency on the existing generated base
+    or final output. Only the frozen teacher artifacts are necessary inputs.
+    A temporary workspace is used before publishing any files to the repo.
+    """
+    import shutil
+    import tempfile
+    # Local import avoids a cycle: assemble_dpo_v2 imports this module.
+    import assemble_dpo_v2 as assembly
+
+    root = Path(args.root).resolve()
+    if safe_output(root, args.out) != (root / DEFAULT_OUT).resolve():
+        raise ValueError("313-case build uses artifacts/dpo_v2; use --out artifacts/dpo_v2_rebuild build-base for a new base")
+    if (args.source, args.sft_rows, args.fixes, args.kb, args.seed, args.threshold) != (
+            QUESTION_SOURCE, DEFAULT_ROWS, DEFAULT_FIXES, DEFAULT_KB, 2026, .8):
+        raise ValueError("313-case reproduction requires the frozen question source and base settings; use build-base for experiments")
+    if lint is None:
+        sys.path.insert(0, str(root / "src"))
+        from gout_llmops.data.doctor_rules import lint_conversation as lint
+
+    # Read immutable inputs from the actual repository, without altering them.
+    files = [QUESTION_SOURCE, QUESTION_DROPPED, DEFAULT_SOURCE, DEFAULT_ROWS,
+             DEFAULT_FIXES, DEFAULT_KB, *SFT_FILES,
+             "data/testset_v03/dev.jsonl", "data/testset_v03/test.jsonl"]
+    with tempfile.TemporaryDirectory(prefix="dpo-v2-rebuild-") as tmp:
+        stage = Path(tmp)
+        def copy_input(name):
+            target = stage / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(root / name, target)
+
+        for name in files:
+            copy_input(name)
+
+        # Verify both red-flag sources before they are used. Do not copy the
+        # frozen base or the final dataset into the reconstruction workspace.
+        draft_raw = assembly.checked_bytes(root, assembly.DRAFT)
+        selected_raw = assembly.checked_bytes(root, assembly.SELECTED)
+        if sha(stage / QUESTION_SOURCE) != assembly.PINNED[assembly.QUESTIONS]:
+            raise ValueError("Question source differs from the pinned 721-case snapshot")
+        original, added = load_question_source(stage, assembly.parse_jsonl(draft_raw, assembly.DRAFT))
+        selected = assembly.parse_jsonl(selected_raw, assembly.SELECTED)
+        added_by_turns = {tuple(user_turns(r)): r for r in added}
+        if len(selected) != 50 or len({tuple(user_turns(r)) for r in selected}) != 50:
+            raise ValueError("Expected 50 unique selected red flags")
+        # Use the user turns from questions.jsonl. The selected snapshot is
+        # retained byte-for-byte because answers/context/IDs are frozen.
+        for row in selected:
+            key = tuple(user_turns(row))
+            if key not in added_by_turns or row["category"] != "red_flag":
+                raise ValueError(f"Selected red flag not found in question source: {row['id']}")
+            row["turns"] = user_turns(added_by_turns[key])
+        if selected != assembly.parse_jsonl(selected_raw, assembly.SELECTED):
+            raise ValueError("Reconstructed red flags differ from the frozen snapshot")
+
+        # Re-run the ORIGINAL filtering, doctor-rule checks, leakage checks,
+        # deterministic sampling and serialization using joined question turns.
+        base_args = argparse.Namespace(root=str(stage), out=DEFAULT_OUT,
+            source=DEFAULT_SOURCE, sft_rows=DEFAULT_ROWS, fixes=DEFAULT_FIXES,
+            kb=DEFAULT_KB, seed=2026, threshold=.8)
+        base_manifest = build(base_args, lint=lint, question_rows=original)
+        if (base_manifest["source_n"], base_manifest["pool"]["n"],
+                base_manifest["pilot"]["n"], base_manifest["full"]["n"],
+                base_manifest["reserve"]["n"]) != (557, 295, 80, 263, 32):
+            raise ValueError("Rebuilt base counts differ from the frozen protocol")
+        # The original manifest pins every base output and original input.
+        # This check proves the regenerated base is identical, not just 263 rows.
+        assembly.checked_bytes(stage, assembly.BASE_MANIFEST)
+        assembly.checked_bytes(stage, assembly.BASE)
+        for name, data in ((assembly.DRAFT, draft_raw), (assembly.SELECTED, selected_raw)):
+            (stage / name).write_bytes(data)
+
+        # Reuse every existing final assembly validation, including the
+        # protected data leakage index, context checks and final SHA-256.
+        result = assembly.assemble(stage, check=False)
+        names = [f"{DEFAULT_OUT}/{name}" for name in (
+            "prompt_pool.jsonl", "prompts_dropped.jsonl", "prompts_pilot.jsonl",
+            "prompts_full.jsonl", "prompts_reserve.jsonl", "manifest.json")]
+        names += [assembly.OUTPUT, assembly.MANIFEST]
+        expected = {name: (stage / name).read_bytes() for name in names}
+        # Preflight ALL existing outputs before writing. In check mode no
+        # repository outputs are written, even if one is missing.
+        created = assembly.ensure_outputs(root, expected, check=args.check)
+        result["created"] = created
+        result["question_source"] = QUESTION_SOURCE
+        result["question_source_count"] = len(original) + len(added)
+        result["historical_question_count"] = len(original)
+        result["new_red_flag_questions"] = len(added)
+        result["base_rebuilt"] = True
+        return result
+
+
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--root", default=".", help="Repository root")
     p.add_argument("--out", default=DEFAULT_OUT)
     sub = p.add_subparsers(dest="command")
-    b = sub.add_parser("build", help="CPU-only pool preparation")
-    b.add_argument("--source", default=DEFAULT_SOURCE)
+    b = sub.add_parser("build", help="Rebuild the exact 313-case dataset from questions.jsonl and frozen teacher artifacts")
+    b.add_argument("--source", default=QUESTION_SOURCE)
     b.add_argument("--sft-rows", default=DEFAULT_ROWS)
     b.add_argument("--fixes", default=DEFAULT_FIXES)
     b.add_argument("--kb", default=DEFAULT_KB)
     b.add_argument("--seed", type=int, default=2026)
     b.add_argument("--threshold", type=float, default=.8)
+    b.add_argument("--check", action="store_true", help="Rebuild in a temporary workspace and verify without writing repository outputs")
+    bb = sub.add_parser("build-base", help="Original CPU-only base pool preparation (new output directory)")
+    bb.add_argument("--source", default=DEFAULT_SOURCE)
+    bb.add_argument("--sft-rows", default=DEFAULT_ROWS)
+    bb.add_argument("--fixes", default=DEFAULT_FIXES)
+    bb.add_argument("--kb", default=DEFAULT_KB)
+    bb.add_argument("--seed", type=int, default=2026)
+    bb.add_argument("--threshold", type=float, default=.8)
     m = sub.add_parser("merge-red-flags", help="Merge reviewed-as-draft red flag artifacts into a NEW output directory")
     m.add_argument("--base", default=DEFAULT_OUT)
     m.add_argument("--red-flags", default="artifacts/dpo_v2_redflags-work/filtered.jsonl")
@@ -560,12 +714,20 @@ def main() -> None:
     args = p.parse_args()
     if args.command is None:
         args.command = "build"
-        args.source, args.sft_rows, args.fixes, args.kb, args.seed, args.threshold = DEFAULT_SOURCE, DEFAULT_ROWS, DEFAULT_FIXES, DEFAULT_KB, 2026, .8
+        args.source, args.sft_rows, args.fixes, args.kb, args.seed, args.threshold = QUESTION_SOURCE, DEFAULT_ROWS, DEFAULT_FIXES, DEFAULT_KB, 2026, .8
+        args.check = False
     if getattr(args, "limit", None) is not None and args.limit <= 0:
         p.error("--limit must be positive")
     try:
-        result = build(args) if args.command == "build" else merge_red_flags(args) if args.command == "merge-red-flags" else draft_references(args)
-    except (ValueError, FileNotFoundError, ImportError, KeyError) as e:
+        if args.command == "build":
+            result = build_313(args)
+        elif args.command == "build-base":
+            result = build(args)
+        elif args.command == "merge-red-flags":
+            result = merge_red_flags(args)
+        else:
+            result = draft_references(args)
+    except (ValueError, OSError, ImportError, KeyError, TypeError) as e:
         p.exit(2, f"ERROR: {e}\n")
     print(json.dumps(result, ensure_ascii=False, indent=2))
 

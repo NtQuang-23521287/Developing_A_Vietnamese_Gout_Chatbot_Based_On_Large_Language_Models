@@ -54,7 +54,7 @@
     "artifacts/dpo_v2/prompts_full.jsonl": "3909a969ae351b964a318fad8b0c4fe44c263f04b4f0311711729711b8f9fb37",
     "artifacts/dpo_v2/red_flag_questions_draft.jsonl": "cb01274e288b5c4c0d91caea70269a8fbd447104b71291514c61f4cf4f7f50ce",
     "artifacts/dpo_v2/red_flag_selected_50.jsonl": "23b9517c2b3586bf0a63c4228767fa62eb8ee57956ff705e1cb47be2c569ab5a",
-    "artifacts/sft_v2/questions.jsonl": "a19d51ff4e078b4e9dd87e15fe884827f53cd5855d748ef0e1040d296b167bd3"
+    "artifacts/sft_v2/questions.jsonl": "0558404efbc5222739e92db9c96de8751c1ba47d3f2ca106fc48a94420dd9c54"
   },
   "leakage": {
     "method": "NFKC casefold exact + char trigram Jaccard on each user turn and full dialogue; no semantic guarantee",
