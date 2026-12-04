@@ -102,6 +102,19 @@ class DpoV2Tests(unittest.TestCase):
         self.assertEqual(score({}, {**base_result, "missing_applicable": ["completeness"]})["status"], "judge_error")
         self.assertEqual(score({}, base_result)["status"], "ok")
 
+    def test_atomic_judge_cache_survives_new_instance(self):
+        with tempfile.TemporaryDirectory() as d:
+            key = "a" * 64
+            first = p.AtomicJudgeCache(d)
+            self.assertIsNone(first.get(key))
+            first.put(key, {"reward": 1})
+            # An incomplete temporary write must not replace the committed response.
+            first.path(key).with_suffix(".json.tmp").write_bytes(b"{")
+            later = p.AtomicJudgeCache(d)
+            self.assertEqual(later.get(key), {"reward": 1})
+            later.invalidate(key)
+            self.assertIsNone(first.get(key))
+
     def test_mock_end_to_end_and_resume_on_fixture(self):
         # Stub the repo dependencies to test orchestration without model/API installs.
         modules = {}
@@ -172,6 +185,22 @@ class DpoV2Tests(unittest.TestCase):
                     self.assertEqual(sum(len(r["candidates"]) for r in p.read_jsonl(paths.cands)), 40)
                     p.stage_score(args, paths, model_cfg)
                     self.assertEqual(p.read_json(paths.score_meta)["statuses"], {"ok": 40})
+                    # Disconnect before consolidated scores/manifest, with one unfinished candidate.
+                    expected_scored = p.sha(paths.scored)
+                    paths.scored.unlink()
+                    paths.score_meta.unlink()
+                    first = p.read_jsonl(paths.cands)[0]
+                    paths.score_part(first["id"], 0).unlink()
+                    calls = []
+                    old_score = Judge.score
+                    def counted(judge, ui):
+                        calls.append(ui)
+                        return old_score(judge, ui)
+                    with patch.object(Judge, "score", counted):
+                        p.stage_score(args, paths, model_cfg)
+                    self.assertEqual(len(calls), 1)
+                    self.assertEqual(p.sha(paths.scored), expected_scored)
+                    self.assertEqual(p.read_json(paths.score_meta)["resumed_candidates"], 39)
                     p.stage_mine(args, paths, model_cfg)
                     pref = p.read_jsonl(paths.pref)
                     self.assertEqual(len(pref), 10)
@@ -179,6 +208,9 @@ class DpoV2Tests(unittest.TestCase):
                     self.assertTrue(all(r["prompt"] == prompt_map[r["id"]] for r in pref))
                     self.assertTrue(p.read_json(paths.manifest)["mock"])
                     manifest_before = p.sha(paths.manifest)
+                    paths.manifest.unlink()
+                    p.stage_mine(args, paths, model_cfg)
+                    self.assertEqual(p.sha(paths.manifest), manifest_before)
                     p.stage_score(args, paths, model_cfg)
                     p.stage_mine(args, paths, model_cfg)
                     self.assertEqual(p.sha(paths.manifest), manifest_before)

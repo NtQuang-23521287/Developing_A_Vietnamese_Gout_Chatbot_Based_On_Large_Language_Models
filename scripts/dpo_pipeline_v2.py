@@ -16,7 +16,7 @@ import random
 import re
 import sys
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from statistics import mean, median
 from threading import Lock
@@ -120,11 +120,43 @@ class Paths:
         self.cands = self.work / "candidates.jsonl"
         self.scored = self.work / "scored.jsonl"
         self.score_meta = self.work / "score_manifest.json"
+        self.score_parts = self.work / "score_parts"
         self.pref = self.pref_dir / "preference_v2.jsonl"
         self.manifest = self.pref_dir / "manifest.json"
 
     def part(self, rid):
         return self.parts / (hashlib.sha256(rid.encode("utf-8")).hexdigest() + ".json")
+
+    def score_part(self, rid, idx):
+        return self.score_parts / (hash_obj([rid, idx]) + ".json")
+
+
+class AtomicJudgeCache:
+    """One committed file per raw response, not a crash-sensitive append-only log."""
+    def __init__(self, directory):
+        self.directory = Path(directory)
+        self.lock = Lock()
+
+    def path(self, key):
+        require(bool(re.fullmatch(r"[0-9a-f]{64}", key)), "Invalid Judge cache key")
+        return self.directory / (key + ".json")
+
+    def get(self, key):
+        with self.lock:
+            path = self.path(key)
+            if not path.exists():
+                return None
+            item = read_json(path)
+            require(item["key"] == key, "Judge cache key mismatch")
+            return item["value"]
+
+    def put(self, key, value):
+        with self.lock:
+            write_json(self.path(key), {"key": key, "value": value})
+
+    def invalidate(self, key):
+        with self.lock:
+            self.path(key).unlink(missing_ok=True)
 
 
 def load_questions(path=PROMPTS):
@@ -459,37 +491,74 @@ def stage_score(args, P, model_cfg):
             print(f"Already scored: {P.scored}")
             return
     atomic_bytes(prompt_file, prompt.encode("utf-8"))
-    if args.mock:
-        class ReferenceFreeMock(MockJudge):
-            def score(self, ui):
-                return {**super().score(ui), "covered_points": [], "missed_warnings": [], "forbidden_violations": []}
-        judge = ReferenceFreeMock()
-    else:
-        judge = OpenAIJudgeV2(model=args.judge_model, prompt_path=str(prompt_file), cache_path=str(P.work / "judge_cache.jsonl"))
-        # Use existing cache and protect append when using parallel requests.
-        lock, put = Lock(), judge.cache.put
-        def locked_put(k, v):
-            with lock:
-                put(k, v)
-        judge.cache.put = locked_put
     jobs = [(r, c) for r in rows for c in r["candidates"]]
-    def run(job):
-        return score_candidate(*job, judge, build_judge_input, validate_judge_output, compute_reward_v2, cfg)
-    with ThreadPoolExecutor(max_workers=1 if args.mock else args.workers) as executor:
-        scored = []
-        for i, result in enumerate(executor.map(run, jobs), 1):
-            scored.append(result)
-            if i % 100 == 0:
-                print(f"Scored {i}/{len(jobs)}", flush=True)
+    fingerprint = hash_obj(expected)
+    done = {}
+    paths = {P.score_part(r["id"], c["idx"]).name for r, c in jobs}
+    if P.score_parts.exists():
+        require({p.name for p in P.score_parts.glob("*.json")} <= paths,
+                "Unexpected score checkpoint file")
+    for r, c in jobs:
+        key = (r["id"], c["idx"])
+        path = P.score_part(*key)
+        if not path.exists():
+            continue
+        item = read_json(path)
+        require(item["fingerprint"] == fingerprint and item["id"] == r["id"] and
+                item["idx"] == c["idx"], "Score checkpoint config/ID mismatch")
+        result = item["result"]
+        require(all(result.get(k) == v for k, v in c.items()), "Score checkpoint candidate changed")
+        require(result.get("status") in {"ok", "empty_answer", "judge_error"}, "Invalid score checkpoint status")
+        if result["status"] in {"ok", "empty_answer"}:
+            if result["status"] == "ok":
+                require(all(k in result for k in ("raw", "reward", "fatal", "quality", "penalty")),
+                        "Incomplete successful score checkpoint")
+            done[key] = result
+    todo = [(r, c) for r, c in jobs if (r["id"], c["idx"]) not in done]
+    resumed = len(done)
+    print(f"Score resume: {resumed}/{len(jobs)} already committed; {len(todo)} remaining", flush=True)
+    usage = {"calls": 0, "cached": 0, "input_tokens": 0, "output_tokens": 0}
+    if todo:
+        if args.mock:
+            class ReferenceFreeMock(MockJudge):
+                def score(self, ui):
+                    return {**super().score(ui), "covered_points": [], "missed_warnings": [], "forbidden_violations": []}
+            judge = ReferenceFreeMock()
+        else:
+            judge = OpenAIJudgeV2(model=args.judge_model, prompt_path=str(prompt_file),
+                                 cache_path=str(P.work / "judge_cache_bootstrap.jsonl"))
+            judge.cache = AtomicJudgeCache(P.work / "judge_cache_parts")
+        def run(job):
+            r, c = job
+            key = (r["id"], c["idx"])
+            result = score_candidate(r, c, judge, build_judge_input, validate_judge_output, compute_reward_v2, cfg)
+            if result["status"] == "judge_error" and not args.mock:
+                # An invalid raw Judge response must not poison all future retries.
+                ui = make_judge_input(r, c, build_judge_input)
+                judge.cache.invalidate(judge.key(ui))
+            write_json(P.score_part(*key), {"fingerprint": fingerprint, "id": key[0],
+                                           "idx": key[1], "result": result})
+            return key, result
+        with ThreadPoolExecutor(max_workers=1 if args.mock else args.workers) as executor:
+            futures = [executor.submit(run, job) for job in todo]
+            for i, future in enumerate(as_completed(futures), resumed + 1):
+                key, result = future.result()
+                done[key] = result
+                if i % 10 == 0 or i == len(jobs):
+                    print(f"Scored/checkpointed {i}/{len(jobs)}", flush=True)
+        usage = dict(judge.usage)
+    scored = [done[(r["id"], c["idx"])] for r, c in jobs]
+    statuses = Counter(c["status"] for c in scored)
+    require(not statuses["judge_error"], f"{statuses['judge_error']} Judge errors; rerun score to retry only failed candidates")
     it = iter(scored)
     out = [{**r, "candidates": [next(it) for _ in r["candidates"]]} for r in rows]
     write_jsonl(P.scored, out)
-    statuses = Counter(c["status"] for c in scored)
     report = {**expected, "scored_sha256": sha(P.scored), "n_candidates": len(scored),
-              "statuses": dict(statuses), "usage": dict(judge.usage)}
+              "statuses": dict(statuses), "usage": usage,
+              "usage_scope": "current invocation only; excludes prior interrupted calls",
+              "resumed_candidates": resumed}
     write_json(P.score_meta, report)
     print(json.dumps(report, ensure_ascii=False, indent=2))
-    require(not statuses["judge_error"], "Some Judge calls failed; rerun score (successful responses are cached)")
 
 
 def stage_mine(args, P, model_cfg):
@@ -537,13 +606,19 @@ def stage_mine(args, P, model_cfg):
             "rejected_words_median": median(len(p["rejected"].split()) for p in pairs) if pairs else None,
             "margin_mean_on_policy": mean(p["margin"] for p in pairs) if pairs else None,
             "medical_answers_approved": False, "note": "Automated on-policy pairs; not clinician-approved."}
-    if P.manifest.exists() or P.pref.exists():
-        require(P.manifest.exists() and P.pref.exists(), "Incomplete previous mining output")
-        require(read_json(P.manifest) == {**spec, "sha256_preference": sha(P.pref)} and read_jsonl(P.pref) == pairs,
-                "Preference output differs; choose a new run, do not overwrite")
+    # If disconnect happened between the two atomic writes, recover the missing
+    # manifest after verifying the already-committed preference file.
+    if P.pref.exists():
+        require(read_jsonl(P.pref) == pairs, "Preference output differs; choose a new run, do not overwrite")
+    elif P.manifest.exists():
+        raise ValueError("Preference manifest exists but data is missing; restore the saved data")
     else:
         write_jsonl(P.pref, pairs)
-        write_json(P.manifest, {**spec, "sha256_preference": sha(P.pref)})
+    expected_manifest = {**spec, "sha256_preference": sha(P.pref)}
+    if P.manifest.exists():
+        require(read_json(P.manifest) == expected_manifest, "Preference manifest differs; choose a new run")
+    else:
+        write_json(P.manifest, expected_manifest)
     print(json.dumps({k: spec[k] for k in ("n_prompts", "n_pairs", "selection_reasons", "by_category", "by_source")},
                      ensure_ascii=False, indent=2))
     print(f"Preference data -> {P.pref}")
