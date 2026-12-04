@@ -178,7 +178,7 @@ def make_manifest(base_manifest: dict, rows: list[dict], selected: list[dict], *
         "leakage": {"threshold": base_manifest["threshold"], "method": base_manifest["overlap_method"],
                     "scope": "all frozen SFT variants, SFT rows and filtered source, Dev/Test, original question pool, original DPO pool, earlier selected red flags",
                     "note": "run assembly --check for exact Python validation; no semantic guarantee"},
-        "structured_reference_status": "pending", "medical_answers_approved": False,
+        "medical_answers_approved": False,
         "research_status": "candidate_generation_draft_not_approved_for_preference_training",
         "limitations": ["No medical review or independent Judge for the 50 additions", "Manual context is not equivalent to deployed retriever",
                         "External safety sources are metadata only, not in the RAG prompt", "No exact regeneration of ChatGPT wording claimed"],
@@ -260,7 +260,7 @@ def assemble(root: Path, *, check: bool = False) -> dict:
     created = ensure_outputs(root, {OUTPUT: output, MANIFEST: manifest_bytes(manifest)}, check=check)
     return {"status": "technical_assembly_passed", "created": created, "counts": manifest["counts"],
             "output_sha256": digest(output), "medical_answers_approved": False,
-            "independent_llm_checker_run": False, "structured_reference_status": "pending"}
+            "independent_llm_checker_run": False}
 
 
 def main() -> None:
