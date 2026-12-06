@@ -23,6 +23,9 @@ Create/version SFT dataset, QLoRA train Best Model, re-run the same Evaluation H
 
 Generate K candidates, score with heuristic reward, mine Chosen/Rejected, DPO train, re-run harness. Version preference data and adapter.
 
+DPO v2 dùng bộ câu hỏi riêng (168 câu) không trùng SFT và bộ đánh giá: `docs/dpo_v2_pool.md`,
+`scripts/build_dpo_pool.py`, `dpo_pipeline.py --run dpo_v2`, `configs/training/dpo_v2.yaml`, `dpo_gemma3_4b_v2.yaml`.
+
 ## Phase 5 — Safety & Release
 
 Calibrate uncertainty threshold on development data, enable safe refusal, run final acceptance on a separately managed final test set, then package API/UI.
