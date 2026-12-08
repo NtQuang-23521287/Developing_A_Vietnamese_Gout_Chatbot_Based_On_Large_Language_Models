@@ -99,19 +99,11 @@ def test_load_exclusions_requires_unique_id_matches_and_reason(tmp_path):
     assert list(m.load_exclusions(str(p))) == ["a"] and m.load_exclusions("") == {}
 
 
-def test_validate_authored_and_check_rows_report_problems():
+def test_validate_authored_reports_problems():
     m = _pool()
     errs = m.validate_authored([{"id": "a", "category": "red_flag", "turns": ["q"]},
                                 {"id": "a", "category": "lạ", "turns": [""]}])
     assert len(errs) == 3
-    ctx = [{"chunk_id": "c", "text": "t", "rerank_score": 0.9}]
-    good = {"id": "g", "category": "red_flag", "turns": ["q"], "answers": ["a"], "contexts": [ctx]}
-    no_rerank = {**good, "id": "n", "contexts": [[{"chunk_id": "c", "text": "t", "rerank_score": None}]]}
-    short = {**good, "id": "s", "answers": []}
-    assert m.check_rows([good], mock=False) == []
-    errs = m.check_rows([good, no_rerank, short], mock=False)
-    assert any("rerank_score" in e for e in errs) and any("không khớp" in e for e in errs)
-    assert m.check_rows([no_rerank], mock=True) == []          # mock retrieve không có reranker
 
 
 def test_authored_questions_are_valid():
@@ -157,3 +149,35 @@ def test_committed_exclusions_point_to_real_candidates():
     candidates = {r["id"] for r in read_jsonl(ROOT / "artifacts/sft_v2/questions.jsonl")}
     candidates |= {r["id"] for r in read_jsonl(ROOT / "data/dpo_pool_v1/authored.jsonl")}
     assert excluded and set(excluded) <= candidates
+
+
+def _pipeline_v2():
+    spec = importlib.util.spec_from_file_location("dpo_pipeline_v2", ROOT / "scripts/dpo_pipeline_v2.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def test_pipeline_v2_registers_the_committed_pool():
+    # notebook 06 chạy bộ này qua --dataset dpo_pool_v1; sửa questions.jsonl thì phải cập nhật SHA/phân bố đăng ký
+    p = _pipeline_v2()
+    spec = p.dataset_spec("dpo_pool_v1")
+    rep = json.loads((ROOT / "artifacts/dpo_pool_v1/overlap_report.json").read_text(encoding="utf-8"))
+    assert spec["sha256"] == rep["questions_sha256"]
+    rows = p.load_questions(spec)
+    assert len(rows) == p.dataset_size(spec) == rep["kept"]["n"]
+    assert spec["counts"] == rep["kept"]["by_category"]
+    assert p.dataset_for_sha(spec["sha256"])["name"] == "dpo_pool_v1"
+    assert p.dataset_for_sha(p.PROMPTS_SHA)["name"] == p.DEFAULT_DATASET
+    pilot = p.select_cases(rows, 10, 2026, categories=spec["counts"])
+    assert len(pilot) == 10 and {r["category"] for r in pilot} == set(spec["counts"])
+    with pytest.raises(ValueError):
+        p.dataset_for_sha("0" * 64)
+
+
+def test_notebook_06_pins_the_current_pipeline_and_pool():
+    # ô 2 của notebook 06 dừng nếu SHA pipeline khác bản ghim: sửa dpo_pipeline_v2.py thì cập nhật PIPELINE_SHA
+    nb = json.loads((ROOT / "notebooks/06_dpo_v2_colab.ipynb").read_text(encoding="utf-8"))
+    code = "\n".join("".join(c["source"]) for c in nb["cells"] if c["cell_type"] == "code")
+    assert f'PIPELINE_SHA = "{sha256_file(ROOT / "scripts/dpo_pipeline_v2.py")}"' in code
+    assert 'DATASET = "dpo_pool_v1"' in code and '"--dataset", DATASET' in code

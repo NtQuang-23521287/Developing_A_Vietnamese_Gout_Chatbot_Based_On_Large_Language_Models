@@ -106,27 +106,28 @@ Nhiều lượt: 17 câu. Mức giống lớn nhất còn lại:
 
 Các cặp giáp ngưỡng với bộ đánh giá (`review_pairs` trong `overlap_report.json`) đã được đọc hết.
 
-## Các bước còn lại
+## Chạy DPO v2 trên bộ này
 
-Câu trả lời mẫu của bộ này do gpt-4.1-mini viết từ context KB rồi lọc tự động (giống SFT v2), **không qua bác sĩ duyệt**.
-DPO dùng chúng làm reference cho judge và làm chosen dự phòng (teacher fallback) cho câu high/critical.
+Bộ này chỉ có câu hỏi, không có câu trả lời mẫu, và không cần: `scripts/dpo_pipeline_v2.py` chỉ đọc `id`, `category`,
+`turns`. Với mỗi case, pipeline truy xuất RAG cho từng lượt, cho policy SFT sinh các lượt trước (greedy) và K ứng viên ở
+lượt cuối, chấm bằng judge không dùng reference rồi Heuristic Reward v2, và chọn cặp chosen/rejected trong chính các
+ứng viên đó.
+
+Trên Colab dùng `notebooks/06_dpo_v2_colab.ipynb`. Ô cấu hình đã đặt `DATASET = "dpo_pool_v1"` và
+`EXPERIMENT = "dpo_pool168_v1"`. Chạy theo thứ tự trong notebook: pilot 10 case, review, full 168 case, smoke train,
+train. Bước chấm gọi OpenAI (gpt-4.1-mini, 168 × K lượt; 672 lượt với K = 4).
+
+Chạy tay:
 
 ```bash
-# trên máy có faiss + reranker (BAAI/bge-reranker-v2-m3): Colab/Kaggle
-python scripts/build_sft_v2.py retrieve --work artifacts/dpo_pool_v1
-python scripts/build_sft_v2.py answer   --work artifacts/dpo_pool_v1        # OpenAI, có cache
-python scripts/build_sft_v2.py filter   --work artifacts/dpo_pool_v1 --min-words-out-of-scope 15
-python scripts/build_dpo_pool.py check                                       # -> pool_manifest.json
-python scripts/dpo_pipeline.py generate --run dpo_v2 ...                    # từ chối chạy nếu thiếu check
-python scripts/dpo_pipeline.py score    --run dpo_v2 ...
-python scripts/dpo_pipeline.py mine     --run dpo_v2 ...
-# train: configs/training/dpo_v2.yaml (Qwen3-8B) hoặc dpo_gemma3_4b_v2.yaml (Gemma3-4B), policy = SFT v3.1
+python scripts/dpo_pipeline_v2.py generate --dataset dpo_pool_v1 --run-name pool168 --policy-adapter <adapter SFT> ...
+python scripts/dpo_pipeline_v2.py score --run-name pool168 ...   # đọc lại bộ câu hỏi từ candidates_meta.json
+python scripts/dpo_pipeline_v2.py mine  --run-name pool168 ...
 ```
 
-Câu ngoài phạm vi được phép trả lời ngắn (từ chối và chuyển đúng chỗ), nên bước lọc dùng ngưỡng 15 từ cho loại này thay
-vì 40. Bước `check` kiểm lại toàn bộ trên `filtered.jsonl`: định dạng, có `rerank_score`, không trùng SFT hay bộ đánh
-giá, không có mã nào trong danh sách rà tay. Nó cũng ghi mã băm của file để `dpo_pipeline.py --run dpo_v2` biết bộ câu
-hỏi không bị sửa sau khi kiểm.
+`--dataset` mặc định là bộ 313 case trước đó (`dpo_v2_313`), nên run cũ vẫn tái lập được. Output nằm ở
+`artifacts/dpo_v2/runs/<model>/<run-name>` và `data/dpo_v2/<model>/<run-name>`. Notebook 06 tách theo `EXPERIMENT`
+trên Drive nên hai bộ không ghi đè nhau; chạy tay thì đặt `--run-name` riêng cho mỗi bộ.
 
 ## Sửa hoặc thêm câu hỏi
 
@@ -135,7 +136,10 @@ hỏi không bị sửa sau khi kiểm.
 2. Chạy lại `PYTHONPATH=src python scripts/build_dpo_pool.py questions` (cần `pip install -e ".[rag]"` để có lớp so nghĩa).
 3. Đọc `review_pairs` trong `overlap_report.json` và đối chiếu câu mới với các case `new_*` của testset theo tiêu chí ở
    trên.
+4. Cập nhật `sha256`, `counts`, `turns` của `dpo_pool_v1` trong `OTHER_DATASETS` (`scripts/dpo_pipeline_v2.py`), rồi
+   `PIPELINE_SHA` trong notebook 06 (sha256 của file pipeline). Run đã chạy với bộ cũ không resume được: dùng
+   `EXPERIMENT` mới.
 
 `tests/test_dpo_pool.py` báo lỗi nếu `questions.jsonl`, `authored.jsonl` hoặc `manual_exclusions.jsonl` bị sửa mà chưa
-chạy lại bước 2. Test này cũng chạy lại lớp so chữ với mọi dữ liệu SFT và bộ đánh giá, nên thêm dữ liệu SFT hay case
+chạy lại bước 2, hoặc chưa làm bước 4. Test này cũng chạy lại lớp so chữ với mọi dữ liệu SFT và bộ đánh giá, nên thêm dữ liệu SFT hay case
 đánh giá mới trùng bộ câu hỏi DPO thì test sẽ đỏ.

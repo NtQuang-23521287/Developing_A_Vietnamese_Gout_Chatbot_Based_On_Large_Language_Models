@@ -8,27 +8,20 @@
   mine     : chọn cặp Chosen/Rejected theo Preference Mining Rule (src/gout_llmops/training/preference.py).
   train    : DPO bằng TRL + QLoRA; reference = chính policy trước khi train.
 
---run chọn lần chạy (mỗi lần một thư mục riêng, không ghi đè nhau):
-  dpo_v1 (mặc định, giữ đường dẫn cũ): câu hỏi = dữ liệu SFT v2/v2.1 đã qua bác sĩ duyệt. Vì trùng đúng câu hỏi SFT nên
-         policy SFT sinh ứng viên gần như giống nhau -> chỉ ra 34 cặp.
-         -> artifacts/dpo_v1[/<mô hình>], data/dpo[/<mô hình>]/preference_v1.jsonl
-  dpo_v2: câu hỏi = bộ câu hỏi riêng artifacts/dpo_pool_v1/filtered.jsonl (scripts/build_dpo_pool.py), không trùng câu
-         hỏi SFT nào và không trùng bộ đánh giá; generate từ chối chạy nếu bộ câu hỏi chưa qua
-         `build_dpo_pool.py check`.
-         Câu trả lời mẫu (reference cho judge, chosen dự phòng) do gpt-4.1-mini viết, lọc tự động, chưa qua bác sĩ.
-         -> artifacts/dpo_v2[/<mô hình>], data/dpo_v2[/<mô hình>]/preference_v2.jsonl
-Cả hai đều truy xuất context bằng đúng retriever lúc suy luận. KHÔNG dùng câu hỏi dev/test cho DPO.
+Câu hỏi lấy từ artifacts/sft_v2/reviewed.jsonl (output bước `review_import` của build_sft_v2.py): đã chống leakage
+với testset v03, context RAG truy xuất bằng đúng retriever lúc suy luận, câu trả lời mẫu đã được BÁC SĨ duyệt/sửa làm
+REFERENCE cho judge (mẫu bác sĩ loại không được dùng).
+KHÔNG dùng câu hỏi dev/test cho DPO.
 
-Ví dụ (GPU, từ thư mục gốc repo):
-  python scripts/dpo_pipeline.py generate --run dpo_v2 --policy-adapter artifacts/runs/sft_qwen3_8b_v3_1 --k 4 \
-      --max-prompts 400
-  python scripts/dpo_pipeline.py score --run dpo_v2
-  python scripts/dpo_pipeline.py mine --run dpo_v2
-  python scripts/dpo_pipeline.py train --config configs/training/dpo_v2.yaml --smoke-test
-  python scripts/dpo_pipeline.py train --config configs/training/dpo_v2.yaml
+Ví dụ (Colab, từ thư mục gốc repo):
+  python scripts/dpo_pipeline.py generate --policy-adapter artifacts/runs/sft_qwen3_8b_v3 --k 4 --max-prompts 300
+  python scripts/dpo_pipeline.py score
+  python scripts/dpo_pipeline.py mine
+  python scripts/dpo_pipeline.py train --config configs/training/dpo_v1.yaml --smoke-test
+  python scripts/dpo_pipeline.py train --config configs/training/dpo_v1.yaml
   Gemma3-4B: thêm --model-config configs/models/gemma3_4b.yaml vào generate/score/mine,
-  train bằng --config configs/training/dpo_gemma3_4b_v2.yaml.
-Thử toàn bộ luồng không cần GPU/API: thêm --mock vào generate/score/mine (ghi vào artifacts/<run>_mock).
+  train bằng --config configs/training/dpo_gemma3_4b_v1.yaml.
+Thử toàn bộ luồng không cần GPU/API: thêm --mock vào generate/score/mine (ghi vào artifacts/dpo_v1_mock).
 """
 from __future__ import annotations
 
@@ -67,12 +60,6 @@ from gout_llmops.training.preference import (
 
 SYSTEM_PROMPT_PATH = "prompts/system_vi_v1.txt"
 DEFAULT_MODEL_CONFIG = "configs/models/qwen3_8b.yaml"
-DEFAULT_RUN = "dpo_v1"
-# prompts: bộ câu hỏi mặc định; data_dir: nơi ghi cặp preference; pool_check: bắt buộc qua build_dpo_pool.py check
-RUNS: dict[str, dict[str, Any]] = {
-    "dpo_v1": {"prompts": "artifacts/sft_v2/reviewed.jsonl", "data_dir": "data/dpo", "pool_check": False},
-    "dpo_v2": {"prompts": "artifacts/dpo_pool_v1/filtered.jsonl", "data_dir": "data/dpo_v2", "pool_check": True},
-}
 EVAL_PROTOCOL = "configs/evaluation/baseline_v03_381.yaml"
 PRICE_PER_M = {"gpt-4o-mini": (0.15, 0.60), "gpt-4.1-mini": (0.40, 1.60)}
 
@@ -84,47 +71,17 @@ def model_tag(model_config: str) -> str:
     return "" if name == "qwen3_8b" else name
 
 
-def run_version(run: str) -> str:
-    """dpo_v2 -> v2 (tên file preference_v2.jsonl, manifest version preference_v2)."""
-    return run.removeprefix("dpo_")
-
-
 class Paths:
-    def __init__(self, mock: bool, model_config: str = DEFAULT_MODEL_CONFIG, run: str = DEFAULT_RUN):
-        if run not in RUNS:
-            raise ValueError(f"--run {run} không hợp lệ (có: {', '.join(RUNS)})")
+    def __init__(self, mock: bool, model_config: str = DEFAULT_MODEL_CONFIG):
         tag = model_tag(model_config)
-        base = Path(f"artifacts/{run}_mock" if mock else f"artifacts/{run}")
-        data_dir = Path(RUNS[run]["data_dir"])
-        self.run = run
+        base = Path("artifacts/dpo_v1_mock" if mock else "artifacts/dpo_v1")
         self.work = base / tag if tag else base
-        self.pref_dir = self.work / "data" if mock else (data_dir / tag if tag else data_dir)
+        self.pref_dir = self.work / "data" if mock else (Path("data/dpo") / tag if tag else Path("data/dpo"))
         self.cands = self.work / "candidates.jsonl"
         self.meta = self.work / "candidates_meta.json"
         self.scored = self.work / "scored.jsonl"
-        self.pref = self.pref_dir / f"preference_{run_version(run)}.jsonl"
+        self.pref = self.pref_dir / "preference_v1.jsonl"
         self.manifest = self.pref_dir / "manifest.json"
-
-
-def default_prompts(run: str, mock: bool) -> str:
-    path = Path(RUNS[run]["prompts"])
-    if mock and RUNS[run]["pool_check"]:      # bộ câu hỏi thử của build_dpo_pool.py --mock
-        path = path.parent.with_name(path.parent.name + "_mock") / path.name
-    return str(path)
-
-
-def check_pool(prompts: str) -> dict[str, Any]:
-    """Bộ câu hỏi riêng của DPO phải đã qua build_dpo_pool.py check (không trùng SFT/bộ đánh giá), chưa sửa sau đó."""
-    manifest = Path(prompts).parent / "pool_manifest.json"
-    if not manifest.exists():
-        raise SystemExit(f"Không thấy {manifest}: bộ câu hỏi chưa được kiểm tra trùng lặp. "
-                         "Chạy: python scripts/build_dpo_pool.py check (thêm --mock nếu đang thử).")
-    m = json.loads(manifest.read_text(encoding="utf-8"))
-    if m.get("sha256_pool") != sha256_file(prompts):
-        raise SystemExit(f"{prompts} đã thay đổi sau lần build_dpo_pool.py check gần nhất. Chạy lại check.")
-    return {"version": m.get("version"), "manifest": str(manifest), "sha256_pool": m["sha256_pool"], "n": m.get("n"),
-            # chữ (sft, eval) và nghĩa (sft_sem, eval_sem, eval_turn) nếu manifest có
-            "overlap_max": {k: v.get("max") for k, v in m.get("overlap", {}).items()}}
 
 
 def _append_jsonl(path: Path, row: dict[str, Any]) -> None:
@@ -166,20 +123,13 @@ def stage_generate(args, P: Paths) -> None:
     if policy and not args.mock:
         check_adapter_dir(policy)   # báo lỗi sớm (thiếu adapter / chỉ là con trỏ LFS) trước khi nạp model 8B
 
-    args.prompts = args.prompts or default_prompts(P.run, args.mock)
     if not Path(args.prompts).exists():
-        if RUNS[P.run]["pool_check"]:
-            raise SystemExit(f"Không thấy {args.prompts}. Dựng bộ câu hỏi DPO trước: scripts/build_dpo_pool.py "
-                             "questions -> build_sft_v2.py retrieve/answer/filter --work artifacts/dpo_pool_v1 -> "
-                             "build_dpo_pool.py check.")
         raise SystemExit(f"Không thấy {args.prompts}. Chạy build_sft_v2.py review_import trước "
                          "(hoặc --prompts artifacts/sft_v2/filtered.jsonl nếu cố ý dùng dữ liệu chưa duyệt).")
-    pool = check_pool(args.prompts) if RUNS[P.run]["pool_check"] else None
     rows = [r for r in read_jsonl(args.prompts) if r.get("answers") and r.get("contexts")]
     selected = select_prompts(rows, args.max_prompts, args.seed)
-    meta = {"run": P.run, "policy_adapter": policy, "model_config": str(Path(args.model_config)),
-            "prompts_file": args.prompts, "prompts_sha256": sha256_file(args.prompts), "prompt_pool": pool,
-            "n_prompts_selected": len(selected), "max_prompts": args.max_prompts,
+    meta = {"policy_adapter": policy, "model_config": str(Path(args.model_config)), "prompts_file": args.prompts,
+            "prompts_sha256": sha256_file(args.prompts), "n_prompts_selected": len(selected),
             "k": args.k, "include_greedy": args.include_greedy, "temperature": args.temperature,
             "top_p": args.top_p, "top_k": args.top_k, "max_new_tokens": max_new, "seed": args.seed,
             "mock": bool(args.mock)}
@@ -362,21 +312,18 @@ def stage_mine(args, P: Paths) -> None:
     write_jsonl(P.pref, pairs)
     words = lambda key: [len(p[key].split()) for p in pairs]  # noqa: E731
     manifest = {
-        "version": f"preference_{run_version(P.run)}", "run": P.run, "rule_version": RULE_VERSION, "rule": rule,
+        "version": "preference_v1", "rule_version": RULE_VERSION, "rule": rule,
         "n_prompts": len(rows), "n_pairs": len(pairs), "selection_reasons": dict(reasons),
         "by_source": dict(Counter(p["source"] for p in pairs)),
         "by_category": dict(Counter(p["category"] for p in pairs)),
         "chosen_words_median": median(words("chosen")) if pairs else None,
         "rejected_words_median": median(words("rejected")) if pairs else None,
         "margin_mean_on_policy": mean([p["margin"] for p in pairs if p["margin"] is not None] or [0]),
-        "policy_adapter": gen_meta.get("policy_adapter"), "prompt_pool": gen_meta.get("prompt_pool"),
-        "generation": gen_meta,
+        "policy_adapter": gen_meta.get("policy_adapter"), "generation": gen_meta,
         "judge_version": JUDGE_VERSION, "reward_config": args.reward_config,
         "sha256_preference": sha256_file(P.pref), "sha256_scored": sha256_file(P.scored),
         "mock": bool(args.mock),
-        "note": "Chosen/Rejected tạo tự động bằng Heuristic Reward v2 (judge LLM). Chưa qua chuyên gia y khoa."
-                + (" Câu hỏi: bộ riêng cho DPO, không trùng SFT/bộ đánh giá; câu trả lời mẫu (reference, chosen dự "
-                   "phòng) do gpt-4.1-mini viết và lọc tự động." if RUNS[P.run]["pool_check"] else ""),
+        "note": "Chosen/Rejected tạo tự động bằng Heuristic Reward v2 (judge LLM). Chưa qua chuyên gia y khoa.",
     }
     write_json(P.manifest, manifest)
     print(json.dumps({k: manifest[k] for k in ("n_prompts", "n_pairs", "selection_reasons", "by_source", "by_category",
@@ -392,14 +339,11 @@ def stage_mine(args, P: Paths) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="stage", required=True)
-    run_help = "lần chạy: dpo_v1 (câu hỏi SFT v2.1, đường dẫn cũ) hoặc dpo_v2 (bộ câu hỏi riêng dpo_pool_v1)"
     g = sub.add_parser("generate")
-    g.add_argument("--run", default=DEFAULT_RUN, choices=list(RUNS), help=run_help)
     g.add_argument("--policy-adapter", default="none", help="thư mục adapter SFT, hoặc none = mô hình gốc")
     g.add_argument("--model-config", default=DEFAULT_MODEL_CONFIG,
                    help="mô hình sinh ứng viên (configs/models/*.yaml); khác Qwen3-8B thì ghi vào thư mục con riêng")
-    g.add_argument("--prompts", default=None, help="mặc định theo --run (dpo_v1: artifacts/sft_v2/reviewed.jsonl, "
-                   "dpo_v2: artifacts/dpo_pool_v1/filtered.jsonl)")
+    g.add_argument("--prompts", default="artifacts/sft_v2/reviewed.jsonl")
     g.add_argument("--k", type=int, default=4, help="số ứng viên mỗi câu (đề cương: 3–5)")
     g.add_argument("--max-prompts", type=int, default=300)
     g.add_argument("--batch-prompts", type=int, default=2, help="số câu hỏi sinh song song (×k chuỗi); L4/A100 dùng 4")
@@ -413,14 +357,12 @@ def main() -> None:
     g.add_argument("--restart", action="store_true", help="xóa ứng viên cũ và sinh lại")
     g.add_argument("--mock", action="store_true")
     s = sub.add_parser("score")
-    s.add_argument("--run", default=DEFAULT_RUN, choices=list(RUNS), help=run_help)
     s.add_argument("--model-config", default=DEFAULT_MODEL_CONFIG, help="cùng giá trị đã dùng ở generate")
     s.add_argument("--judge-model", default="gpt-4.1-mini")
     s.add_argument("--reward-config", default="configs/evaluation/heuristic_reward_v2.yaml")
     s.add_argument("--workers", type=int, default=4)
     s.add_argument("--mock", action="store_true")
     m = sub.add_parser("mine")
-    m.add_argument("--run", default=DEFAULT_RUN, choices=list(RUNS), help=run_help)
     m.add_argument("--model-config", default=DEFAULT_MODEL_CONFIG, help="cùng giá trị đã dùng ở generate")
     m.add_argument("--min-chosen-reward", type=float, default=DEFAULT_RULE["min_chosen_reward"])
     m.add_argument("--min-margin", type=float, default=DEFAULT_RULE["min_margin"])
@@ -449,7 +391,7 @@ def main() -> None:
                   allow_policy_mismatch=args.allow_policy_mismatch,
                   resume=args.resume, mirror_dir=args.checkpoint_mirror)
         return
-    P = Paths(args.mock, args.model_config, args.run)
+    P = Paths(args.mock, args.model_config)
     P.work.mkdir(parents=True, exist_ok=True)
     {"generate": stage_generate, "score": stage_score, "mine": stage_mine}[args.stage](args, P)
 

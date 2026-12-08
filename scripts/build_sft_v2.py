@@ -25,10 +25,6 @@ Ví dụ:
   PYTHONPATH=src python3 scripts/build_sft_v2.py review_import --reviewer "BS. ..."
   PYTHONPATH=src python3 scripts/build_sft_v2.py build
 Thử toàn bộ không tốn tiền, không cần GPU: thêm --mock (KHÔNG dùng dữ liệu mock để train).
-
-Bộ câu hỏi DPO v2 (scripts/build_dpo_pool.py) chạy lại retrieve/answer/filter của file này trên thư mục riêng:
-  python3 scripts/build_sft_v2.py retrieve --work artifacts/dpo_pool_v1    (tương tự answer, filter)
-Mặc định --work artifacts/sft_v2 nên các lệnh SFT v2 ở trên không đổi.
 """
 from __future__ import annotations
 
@@ -428,12 +424,12 @@ CHECK_SYSTEM = """Bạn kiểm tra một câu trả lời mẫu dùng để hu�
  "role_ok": bool}               // nói với vai chatbot tư vấn (không nhập vai người bệnh, không viết như bài báo)"""  # noqa: E501 — prompt gửi LLM: giữ nguyên từng ký tự (cache + nguồn gốc dữ liệu SFT v2)
 
 
-def rule_flags(ans: str, min_words: int = 40) -> list[str]:
+def rule_flags(ans: str) -> list[str]:
     flags = [k for k, p in BANNED.items() if re.search(p, ans, re.I | re.M)]
     if PERSON.search(ans):
         flags.append("ten_nguoi")
     n = len(ans.split())
-    if n < min_words:
+    if n < 40:
         flags.append(f"qua_ngan({n})")
     if n > 300:
         flags.append(f"qua_dai({n})")
@@ -446,10 +442,8 @@ def stage_filter(args, llm: LLM) -> None:
     kept, dropped = [], []
     for n, r in enumerate(rows, 1):
         reasons = []
-        # Câu ngoài phạm vi: câu trả lời đúng là từ chối ngắn gọn, nên được phép ngắn hơn (mặc định vẫn 40 từ)
-        min_words = args.min_words_out_of_scope if r["category"] == "out_of_scope" else 40
         for i, a in enumerate(r["answers"]):
-            for f in rule_flags(a, min_words):
+            for f in rule_flags(a):
                 reasons.append(f"lượt{i + 1}:{f}")
         # Chỉ gọi LLM kiểm tra lượt cuối (lượt được tính loss) khi luật đã qua
         if not reasons:
@@ -666,14 +660,10 @@ def stage_build(args) -> None:
 
 
 def main() -> None:
-    global WORK, OUT, CACHE
     ap = argparse.ArgumentParser()
     ap.add_argument("stage", choices=["questions", "retrieve", "answer", "filter", "review_export", "review_import",
                                       "build"])
     ap.add_argument("--mock", action="store_true", help="không gọi API/không cần GPU — chỉ để thử pipeline")
-    ap.add_argument("--work", default=str(WORK),
-                    help="thư mục làm việc (questions/retrieved/answered/filtered + cache LLM); "
-                         "vd. artifacts/dpo_pool_v1 cho bộ câu hỏi DPO v2")
     ap.add_argument("--model", default="gpt-4.1-mini")
     ap.add_argument("--testset", default="data/testset_v03/cases_all.jsonl")
     ap.add_argument("--kb-chunks", default="artifacts/kb/gout_kb_v1/chunks.jsonl")
@@ -681,8 +671,6 @@ def main() -> None:
     ap.add_argument("--q-per-chunk", type=int, default=4)
     ap.add_argument("--n-dialogs", type=int, default=80)
     ap.add_argument("--max-unsupported", type=int, default=0)
-    ap.add_argument("--min-words-out-of-scope", type=int, default=40,
-                    help="filter: số từ tối thiểu của câu trả lời cho câu ngoài phạm vi (câu khác luôn là 40)")
     ap.add_argument("--val-ratio", type=float, default=0.1)
     ap.add_argument("--seed", type=int, default=2026)
     ap.add_argument("--limit", type=int, default=None)
@@ -701,14 +689,10 @@ def main() -> None:
                     help="review_export: ghi đè file duyệt; review_import: bỏ qua kiểm tra dữ liệu gốc đã đổi")
     rv.add_argument("--skip-review", action="store_true", help="build: cố ý dùng dữ liệu CHƯA duyệt")
     args = ap.parse_args()
-    WORK = Path(args.work)
     if args.mock:
-        WORK = Path(f"{args.work}_mock")
-        OUT = WORK / "data"
-    elif WORK != Path("artifacts/sft_v2") and args.stage in ("review_export", "review_import", "build"):
-        raise SystemExit("--work khác artifacts/sft_v2 chỉ dùng cho retrieve/answer/filter (bộ câu hỏi DPO), "
-                         "không dùng để dựng dữ liệu SFT.")
-    CACHE = WORK / "llm_cache.jsonl"
+        global WORK, OUT, CACHE
+        WORK, OUT = Path("artifacts/sft_v2_mock"), Path("artifacts/sft_v2_mock/data")
+        CACHE = WORK / "llm_cache.jsonl"
     WORK.mkdir(parents=True, exist_ok=True)
     if args.stage == "retrieve":
         stage_retrieve(args)

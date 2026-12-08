@@ -5,12 +5,13 @@ Giải nén vào thư mục gốc repository (có thư mục `scripts/`, `notebo
 1. Local PowerShell:
    ```powershell
    python -m unittest discover -s scripts -p "test_dpo_pipeline_v2.py" -v
+   python -m pytest -q tests/test_dpo_pool.py
    python scripts/build_dpo_v2.py build --check
    git status --short
    git diff --check
    ```
 2. Commit/push các thay đổi đã kiểm tra (bao gồm `scripts/build_dpo_v2.py`, `scripts/assemble_dpo_v2.py`, `artifacts/sft_v2/questions.jsonl`, `artifacts/dpo_v2/data_dpo_v2_313.jsonl`, `artifacts/dpo_v2/dataset_manifest.json`, hai script pipeline v2 và notebook; nếu repo đã cập nhật một số file thì git bỏ qua phần không đổi). Kiểm tra staged diff, không thêm cache, weights, secret hoặc mock output. Notebook clone commit từ GitHub, không đọc máy Windows.
-3. Mở `notebooks/06_dpo_v2_colab.ipynb` bằng Colab. Sửa cell 0: `DRIVE_WORK_DIR`, `MODEL_CHOICE`, `SFT_ADAPTER_DIR` (đúng checkpoint SFT đã chọn), và `REPO_REF` nếu dùng nhánh khác. Tạo Secrets `OPENAI_API_KEY`, `HF_TOKEN` (nếu cần). Chạy Setup 0–5, pilot, review, full, smoke train, train. Bật các cờ RUN_FULL/RUN_TRAIN có chủ đích.
+3. Mở `notebooks/06_dpo_v2_colab.ipynb` bằng Colab. Sửa cell 0: `DRIVE_WORK_DIR`, `MODEL_CHOICE`, `SFT_ADAPTER_DIR` (đúng checkpoint SFT đã chọn), `REPO_REF` nếu dùng nhánh khác, `DATASET` (`dpo_pool_v1`: 168 câu không trùng SFT/bộ đánh giá, xem `docs/dpo_v2_pool.md`; `dpo_v2_313`: bộ cũ) và một `EXPERIMENT` riêng cho mỗi bộ. Tạo Secrets `OPENAI_API_KEY`, `HF_TOKEN` (nếu cần). Chạy Setup 0–5, pilot, review, full, smoke train, train. Bật các cờ RUN_FULL/RUN_TRAIN có chủ đích.
 4. Khi ngắt: mở lại notebook, giữ nguyên EXPERIMENT/cấu hình, chạy Setup 0–5 và ô đang dở. Nếu đang chạy full/mine/train, chạy lại ô review pilot để định nghĩa hàm audit; nếu train, chạy lại ô tạo config, bật RUN_FULL/RUN_TRAIN. Không chạy hai writer cùng một run.
 
 ## Cơ chế lưu

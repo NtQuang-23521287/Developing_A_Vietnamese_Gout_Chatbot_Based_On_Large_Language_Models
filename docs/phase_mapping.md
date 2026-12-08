@@ -24,7 +24,8 @@ Create/version SFT dataset, QLoRA train Best Model, re-run the same Evaluation H
 Generate K candidates, score with heuristic reward, mine Chosen/Rejected, DPO train, re-run harness. Version preference data and adapter.
 
 DPO v2 dùng bộ câu hỏi riêng (168 câu) không trùng SFT và bộ đánh giá: `docs/dpo_v2_pool.md`,
-`scripts/build_dpo_pool.py`, `dpo_pipeline.py --run dpo_v2`, `configs/training/dpo_v2.yaml`, `dpo_gemma3_4b_v2.yaml`.
+`scripts/build_dpo_pool.py`. Sinh ứng viên, chấm, chọn cặp và train bằng `scripts/dpo_pipeline_v2.py --dataset dpo_pool_v1`
+(`notebooks/06_dpo_v2_colab.ipynb`).
 
 ## Phase 5 — Safety & Release
 

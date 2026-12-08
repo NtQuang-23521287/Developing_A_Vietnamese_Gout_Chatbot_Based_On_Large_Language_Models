@@ -20,31 +20,22 @@ Kiểm tra trùng tự động với MỌI dữ liệu SFT (v1, v2, v2.1) và M�
     Đo trên bộ này: câu hỏi cùng chủ đề gút đã có cosine 0.85–0.92 dù hỏi khác nhau, nên không đặt ngưỡng thấp hơn.
 Vì không ngưỡng nào tách hẳn được "cùng chủ đề" với "cùng câu hỏi", còn một lớp rà tay: người đọc vùng giáp ngưỡng trong
 overlap_report.json, câu nào hỏi cùng ý một case đánh giá thì ghi vào data/dpo_pool_v1/manual_exclusions.jsonl
-(id, case trùng, lý do); lần chạy sau loại luôn, bước check cũng từ chối các mã này.
+(id, case trùng, lý do); lần chạy sau loại luôn.
 Câu gần trùng (ngưỡng trong pool) với một câu đã bị loại vì bộ đánh giá cũng bị loại (near_excluded).
 Trong chính bộ câu hỏi cũng loại câu trùng (giữ câu đứng trước; câu soạn tay đứng trước câu sinh tự động).
 
-Các bước:
-  questions : gom câu hỏi + kiểm tra trùng -> artifacts/dpo_pool_v1/questions.jsonl + overlap_report.json
-  (retrieve / answer / filter: dùng lại đúng pipeline SFT v2, chỉ đổi thư mục làm việc)
-              python scripts/build_sft_v2.py retrieve --work artifacts/dpo_pool_v1          # cần faiss + reranker
-              python scripts/build_sft_v2.py answer   --work artifacts/dpo_pool_v1          # OpenAI, có cache
-              python scripts/build_sft_v2.py filter   --work artifacts/dpo_pool_v1 --min-words-out-of-scope 15
-  check     : kiểm tra lại filtered.jsonl (định dạng, reranker đã chạy, vẫn không trùng SFT/đánh giá) và ghi
-              pool_manifest.json. dpo_pipeline.py generate --run dpo_v2 từ chối chạy nếu thiếu bước này.
-
-Câu trả lời mẫu của bộ này do gpt-4.1-mini viết từ context KB và lọc tự động, KHÔNG qua bác sĩ duyệt. DPO dùng nó làm
-reference cho judge và làm chosen dự phòng (teacher fallback) cho câu high/critical; manifest ghi rõ điều này.
+Kết quả: artifacts/dpo_pool_v1/questions.jsonl (+ questions_dropped.jsonl, overlap_report.json). Bộ câu hỏi chỉ có
+câu hỏi, không có câu trả lời mẫu: scripts/dpo_pipeline_v2.py --dataset dpo_pool_v1 (notebook 06) tự truy xuất RAG,
+cho policy SFT sinh K ứng viên và chấm bằng judge không cần reference. Sửa file này thì phải cập nhật mã băm của bộ
+dpo_pool_v1 trong dpo_pipeline_v2.py (pipeline từ chối bộ câu hỏi không khớp mã băm).
 
 Ví dụ:
-  PYTHONPATH=src python3 scripts/build_dpo_pool.py questions
-  PYTHONPATH=src python3 scripts/build_dpo_pool.py check
-Thử không tốn tiền, không cần GPU: thêm --mock vào cả 5 lệnh (ghi vào artifacts/dpo_pool_v1_mock).
+  PYTHONPATH=src python3 scripts/build_dpo_pool.py questions          # cần extra [rag] cho lớp so nghĩa
+  PYTHONPATH=src python3 scripts/build_dpo_pool.py questions --mock   # chỉ so chữ, ghi vào artifacts/dpo_pool_v1_mock
 """
 from __future__ import annotations
 
 import argparse
-import json
 import re
 import sys
 import time
@@ -408,82 +399,9 @@ def stage_questions(args, work: Path) -> None:
     print(f"-> {work / 'questions.jsonl'}")
 
 
-# ---------------------------------------------------------------------------
-# check
-# ---------------------------------------------------------------------------
-def check_rows(rows: list[dict[str, Any]], mock: bool) -> list[str]:
-    errors, seen = [], set()
-    for r in rows:
-        rid = r.get("id")
-        if rid in seen:
-            errors.append(f"{rid}: id trùng")
-        seen.add(rid)
-        n = len(r.get("turns") or [])
-        if not n or len(r.get("answers") or []) != n or len(r.get("contexts") or []) != n:
-            errors.append(f"{rid}: số lượt / câu trả lời / context không khớp")
-            continue
-        if r.get("category") not in CATEGORIES:
-            errors.append(f"{rid}: category '{r.get('category')}' không hợp lệ")
-        if not all(str(a).strip() for a in r["answers"]):
-            errors.append(f"{rid}: có câu trả lời mẫu rỗng")
-        if not mock and any(h.get("rerank_score") is None for ctx in r["contexts"] for h in ctx):
-            errors.append(f"{rid}: context không có rerank_score (retrieve chạy thiếu reranker?)")
-    return errors
-
-
-def stage_check(args, work: Path) -> None:
-    src = work / "filtered.jsonl"
-    if not src.exists():
-        raise SystemExit(f"Không thấy {src}. Chạy build_sft_v2.py retrieve/answer/filter --work {work} trước.")
-    rows = read_jsonl(src)
-    errors = check_rows(rows, args.mock)
-    excluded = load_exclusions(args.exclusions)
-    guard, guard_meta = make_guard(args)
-    used = sft_ids()
-    for r, ov in zip(rows, guard.score(rows), strict=True):
-        r["overlap"] = ov
-        if r["id"] in used:
-            errors.append(f"{r['id']}: đã dùng cho SFT")
-        if r["id"] in excluded:
-            errors.append(f"{r['id']}: nằm trong danh sách loại khi rà tay (cùng ý {excluded[r['id']]['matches']})")
-        errors += [f"{r['id']}: {msg}" for _, msg in guard.violations(ov)]
-    if errors:
-        print(f"{len(errors)} lỗi:")
-        for e in errors[:50]:
-            print("  -", e)
-        raise SystemExit(1)
-
-    dropped_path = work / "filtered_dropped.jsonl"
-    dropped = read_jsonl(dropped_path) if dropped_path.exists() else []
-    reasons = Counter(re.sub(r"^lượt\d:", "", x).split("(")[0] for d in dropped for x in d.get("drop_reasons", []))
-    questions = work / "questions.jsonl"
-    summary = overlap_summary(rows, guard)
-    manifest = {
-        "version": VERSION, "checked_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
-        "pool_file": str(src), "sha256_pool": sha256_file(src),
-        "sha256_questions": sha256_file(questions) if questions.exists() else None,
-        **_counts(rows),
-        "filter": {"n_dropped": len(dropped), "drop_reasons": dict(reasons.most_common()),
-                   "dropped_by_category": dict(Counter(d.get("category") for d in dropped))},
-        "overlap": summary, "guard": guard_meta,
-        "manual_exclusions": _exclusions_meta(args.exclusions, excluded),
-        "reranker_checked": not args.mock,
-        "teacher_answers": "gpt-4.1-mini viết từ context KB (giống SFT v2), lọc tự động bằng luật + LLM; "
-                           "KHÔNG qua bác sĩ duyệt. DPO dùng làm reference cho judge và chosen dự phòng (teacher "
-                           "fallback) cho câu high/critical.",
-        "mock": bool(args.mock),
-    }
-    write_json(work / "pool_manifest.json", manifest)
-    print(json.dumps({k: manifest[k] for k in ("n", "by_category", "by_source", "multi_turn")},
-                     ensure_ascii=False, indent=1))
-    print("Không câu nào trùng SFT hay bộ đánh giá. Mức giống lớn nhất còn lại:")
-    _print_overlap(summary)
-    print(f"-> {work / 'pool_manifest.json'}")
-
-
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("stage", choices=["questions", "check"])
+    ap.add_argument("stage", choices=["questions"])
     ap.add_argument("--work", default="artifacts/dpo_pool_v1")
     ap.add_argument("--authored", default="data/dpo_pool_v1/authored.jsonl")
     ap.add_argument("--source-questions", default="artifacts/sft_v2/questions.jsonl")
@@ -498,13 +416,13 @@ def main(argv: list[str] | None = None) -> None:
                     help="câu loại khi rà tay (id, matches, reason); chuỗi rỗng để không dùng")
     ap.add_argument("--allow-missing-refs", action="store_true",
                     help="bỏ qua file tham chiếu không có trên máy (manifest ghi rõ file nào thiếu)")
-    ap.add_argument("--mock", action="store_true", help="đi cùng --mock của build_sft_v2.py (thư mục *_mock)")
+    ap.add_argument("--mock", action="store_true", help="thử nhanh: tắt lớp so nghĩa, ghi vào thư mục *_mock")
     args = ap.parse_args(argv)
     if args.semantic is None:
         args.semantic = "off" if args.mock else "on"
     work = Path(f"{args.work}_mock" if args.mock else args.work)
     work.mkdir(parents=True, exist_ok=True)
-    {"questions": stage_questions, "check": stage_check}[args.stage](args, work)
+    stage_questions(args, work)
 
 
 if __name__ == "__main__":

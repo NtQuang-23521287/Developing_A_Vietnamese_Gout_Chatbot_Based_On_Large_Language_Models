@@ -33,54 +33,14 @@ def test_paths_keep_qwen_layout_and_separate_gemma():
     assert P(True, GEMMA).pref == Path("artifacts/dpo_v1_mock/gemma3_4b/data/preference_v1.jsonl")
 
 
-def test_dpo_v2_has_its_own_folders_and_pool_default():
-    m = _pipeline()
-    assert m.Paths(False, QWEN, "dpo_v2").cands == Path("artifacts/dpo_v2/candidates.jsonl")
-    assert m.Paths(False, QWEN, "dpo_v2").pref == Path("data/dpo_v2/preference_v2.jsonl")
-    assert m.Paths(False, GEMMA, "dpo_v2").pref == Path("data/dpo_v2/gemma3_4b/preference_v2.jsonl")
-    assert m.Paths(True, QWEN, "dpo_v2").pref == Path("artifacts/dpo_v2_mock/data/preference_v2.jsonl")
-    assert m.default_prompts("dpo_v2", False) == "artifacts/dpo_pool_v1/filtered.jsonl"
-    assert m.default_prompts("dpo_v2", True) == "artifacts/dpo_pool_v1_mock/filtered.jsonl"
-    assert m.default_prompts("dpo_v1", True) == "artifacts/sft_v2/reviewed.jsonl"
-    with pytest.raises(ValueError):
-        m.Paths(False, QWEN, "dpo_v9")
-
-
-def test_check_pool_requires_matching_manifest(tmp_path):
-    m = _pipeline()
-    pool = tmp_path / "filtered.jsonl"
-    pool.write_text('{"id": "a"}\n', encoding="utf-8")
-    with pytest.raises(SystemExit, match="build_dpo_pool.py check"):
-        m.check_pool(str(pool))
-    manifest = {"version": "dpo_pool_v1", "sha256_pool": m.sha256_file(pool), "n": 1,
-                "overlap": {"sft": {"max": 0.3}, "eval": {"max": 0.2}}}
-    (tmp_path / "pool_manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
-    assert m.check_pool(str(pool))["overlap_max"] == {"sft": 0.3, "eval": 0.2}
-    pool.write_text('{"id": "b"}\n', encoding="utf-8")            # sửa bộ câu hỏi sau khi check
-    with pytest.raises(SystemExit, match="thay đổi"):
-        m.check_pool(str(pool))
-
-
-@pytest.mark.parametrize("dpo_config, model_config, run", [
-    ("configs/training/dpo_v1.yaml", QWEN, "dpo_v1"),
-    ("configs/training/dpo_gemma3_4b_v1.yaml", GEMMA, "dpo_v1"),
-    ("configs/training/dpo_v2.yaml", QWEN, "dpo_v2"),
-    ("configs/training/dpo_gemma3_4b_v2.yaml", GEMMA, "dpo_v2"),
-])
-def test_dpo_config_reads_what_mine_writes(dpo_config, model_config, run):
+@pytest.mark.parametrize("dpo_config, model_config", [("configs/training/dpo_v1.yaml", QWEN),
+                                                      ("configs/training/dpo_gemma3_4b_v1.yaml", GEMMA)])
+def test_dpo_config_reads_what_mine_writes(dpo_config, model_config):
     cfg = load_yaml(dpo_config)
     assert cfg["base_model_config"] == model_config
-    assert Path(cfg["preference_data"]) == _pipeline().Paths(False, model_config, run).pref
+    assert Path(cfg["preference_data"]) == _pipeline().Paths(False, model_config).pref
     assert Path(cfg["output_dir"]).name == cfg["name"]   # --checkpoint-mirror phải trùng tên output_dir
     assert int(cfg["trainer"]["save_steps"]) > 0
-
-
-def test_dpo_v2_configs_only_change_data_policy_and_names():
-    # So v1 với v2 phải chỉ khác ở dữ liệu: siêu tham số giữ nguyên
-    for v1, v2 in (("dpo_v1", "dpo_v2"), ("dpo_gemma3_4b_v1", "dpo_gemma3_4b_v2")):
-        a, b = (load_yaml(f"configs/training/{n}.yaml") for n in (v1, v2))
-        changed = {k for k in a.keys() | b.keys() if a.get(k) != b.get(k)}
-        assert changed <= {"name", "policy_adapter", "preference_data", "output_dir"}
 
 
 def test_generation_meta_diff_detects_model_change():

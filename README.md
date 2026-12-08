@@ -21,7 +21,7 @@ Hệ thống LLMOps cho khóa luận **Chatbot tư vấn bệnh Gout tiếng Vi�
 | Giai đoạn 1 – Hạ tầng dữ liệu & khung đánh giá | `src/gout_llmops/data`, `rag`, `evaluation`, DVC, MLflow |
 | Giai đoạn 2 – Tuyển chọn mô hình nền | `scripts/run_baseline.py`, `configs/models/*` |
 | Giai đoạn 3 – SFT | `src/gout_llmops/training/sft.py`, `configs/training/sft_v1.yaml` |
-| Giai đoạn 4 – DPO | `scripts/dpo_pipeline.py`, `src/gout_llmops/training/dpo.py`, `configs/training/dpo_v1.yaml` (Qwen3-8B), `configs/training/dpo_gemma3_4b_v1.yaml` (Gemma3-4B); DPO v2 với bộ câu hỏi riêng không trùng SFT/bộ đánh giá: `scripts/build_dpo_pool.py`, `configs/training/dpo_v2.yaml`, `dpo_gemma3_4b_v2.yaml`, `docs/dpo_v2_pool.md` |
+| Giai đoạn 4 – DPO | `scripts/dpo_pipeline.py`, `src/gout_llmops/training/dpo.py`, `configs/training/dpo_v1.yaml` (Qwen3-8B), `configs/training/dpo_gemma3_4b_v1.yaml` (Gemma3-4B); DPO v2 với bộ câu hỏi riêng không trùng SFT/bộ đánh giá: `scripts/build_dpo_pool.py`, `docs/dpo_v2_pool.md`, chạy bằng `scripts/dpo_pipeline_v2.py --dataset dpo_pool_v1` (`notebooks/06_dpo_v2_colab.ipynb`) |
 | Giai đoạn 5 – Safe Inference & triển khai | `src/gout_llmops/safety`, `serving` (chatbot có giao diện: `scripts/run_chatbot.py`, `notebooks/05_chatbot_ui_colab.ipynb`, `docs/chatbot_ui.md`) |
 
 **Chạy chatbot có giao diện:** trên Colab GPU dùng `notebooks/05_chatbot_ui_colab.ipynb` (có link công khai). Trên máy
