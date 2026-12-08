@@ -10,12 +10,13 @@ from gout_llmops.chat.engine import ChatEngine
 from gout_llmops.core.config import load_yaml
 from gout_llmops.core.hashing import sha256_file
 from gout_llmops.core.io import write_json, write_jsonl
-from gout_llmops.core.run_context import RunContext, git_commit
+from gout_llmops.core.run_context import RunContext, git_commit, gpu_name
 from gout_llmops.data.testset import load_cases, summarize_cases
 from gout_llmops.evaluation import metrics as metric_lib
 from gout_llmops.evaluation.heuristic_reward import compute_reward
 from gout_llmops.evaluation.judge import OpenAIJudge
 from gout_llmops.models.registry import build_backend
+from gout_llmops.rag.modes import apply_rag_mode
 from gout_llmops.rag.retriever import FaissRetriever
 from gout_llmops.tracking.mlflow_tracker import mlflow_run
 
@@ -324,7 +325,8 @@ def run_baseline(
 ) -> Path:
     model_cfg = load_yaml(model_config_path)
     eval_cfg = load_yaml(eval_config_path)
-    rag_cfg = load_yaml(eval_cfg["rag"]["config"])
+    rag_mode = eval_cfg["rag"].get("mode", "full")
+    rag_cfg = apply_rag_mode(load_yaml(eval_cfg["rag"]["config"]), rag_mode)
 
     reward_config_path = (
         eval_cfg.get("reward", {}).get(
@@ -362,6 +364,8 @@ def run_baseline(
 
     if judge_enabled:
         _check_metric_module()
+        if rag_mode == "none":
+            raise ValueError("judge v1 cần retriever (embedding); run không RAG hãy chấm bằng score_run_v2")
 
     # RAGAS chưa được dùng để thay thế công thức 9 tiêu chí trong runner này.
     # Giữ flag để tương thích CLI và log protocol.
@@ -426,6 +430,8 @@ def run_baseline(
         "judge_enabled": judge_enabled,
         "ragas_enabled": ragas_enabled,
         "seed": seed,
+        "gpu": gpu_name(),
+        "rag_mode": rag_mode,
         "case_summary": summarize_cases(cases),
     }
 
@@ -444,7 +450,7 @@ def run_baseline(
     )
 
     backend = build_backend(model_cfg)
-    retriever = FaissRetriever(
+    retriever = None if rag_mode == "none" else FaissRetriever(
         eval_cfg["rag"]["index_dir"],
         rag_cfg,
     )

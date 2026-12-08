@@ -76,6 +76,7 @@ def generate(args) -> None:
         if not (Path(rag_dir) / "index.faiss").exists():
             raise SystemExit(f"Chưa có index {rag_dir}: python scripts/build_kb.py --config {args.rag_config}")
         eval_cfg["rag"]["config"], eval_cfg["rag"]["index_dir"] = args.rag_config, rag_dir
+    eval_cfg["rag"]["mode"] = args.rag_mode
     cfg_dir = Path("artifacts/reports/eval_configs")
     cfg_dir.mkdir(parents=True, exist_ok=True)
     model_yaml, eval_yaml = cfg_dir / f"{args.name}_model.yaml", cfg_dir / f"{args.name}_{args.split}_eval.yaml"
@@ -99,7 +100,7 @@ def generate(args) -> None:
         "name": args.name, "split": args.split, "adapter": adapter_info,
         "testset_sha256": sha256_file(split_files[args.split]), "n_cases": len(cases),
         "n_turns_expected": len(expected), "n_turns_ok": len(got & expected), "n_errors": len(errors),
-        "retrieval": retrieval_profile(run)})
+        "rag_mode": args.rag_mode, "retrieval": retrieval_profile(run)})
     Path(f"artifacts/runs/LATEST_{args.name}.txt").write_text(str(run), encoding="utf-8")
     print(f"RUN_DIR={run}")
     if errors or expected - got:
@@ -199,6 +200,8 @@ def main() -> None:
     g.add_argument("--rag-config", default=None,
                    help="config RAG thay rag_v1, chỉ để ablation retriever (cổng từ chối so với run rag_v1)")
     g.add_argument("--split", choices=[*SPLIT_FILES, *GENERATE_ONLY_SPLITS], default="dev")
+    g.add_argument("--rag-mode", choices=["full", "no_rerank", "none"], default="full",
+                   help="ablation truy xuất: full (FAISS+rerank), no_rerank (chỉ FAISS), none (không RAG)")
     g.add_argument("--limit", type=int, default=None, help="chỉ N case đầu (smoke test)")
     g.add_argument("--final-test", action="store_true")
     g.add_argument("--dry-run", action="store_true")

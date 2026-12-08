@@ -11,6 +11,10 @@ Definition of done:
 - MLflow tracking works;
 - smoke run passes.
 
+Bảng model registry (độ trễ P50/P95, token, VRAM đỉnh, lỗi timeout/OOM, chi phí bộ chấm, GPU-giờ train, chất lượng
+trên dev; mỗi run một dòng): `scripts/model_registry.py`, `docs/model_registry.md`. Ablation có/không RAG, có/không
+reranker: `eval_adapter.py generate --rag-mode`, `docs/evaluation_protocol.md`.
+
 ## Phase 2 — Baseline Model Selection
 
 Run SeaLLMs-v3-7B-Chat, Qwen3-8B, Gemma-3-4B-it on the same frozen protocol. Select Best Model only after quantitative results + error analysis.

@@ -68,6 +68,25 @@ Ablation đầu-cuối (notebook 04, bước 0R): `eval_adapter.py generate --ra
 sinh với bkai (index dựng sẵn ở `artifacts/kb/gout_kb_v1_bkai`), rồi `compare_runs_v2.py` so với run `rag_v1` cùng
 model. Kết quả chỉ dùng để báo cáo, không đưa vào cổng.
 
+## Ablation có/không RAG, có/không reranker (`--rag-mode`, đề cương Giai đoạn 1.1)
+
+`eval_adapter.py generate --rag-mode {full,no_rerank,none}` (mặc định `full`) đổi riêng phần truy xuất. Model,
+adapter, prompt và testset giữ nguyên:
+
+| Chế độ | Truy xuất | Context đưa vào prompt |
+|---|---|---|
+| `full` | FAISS lấy `retrieve_k`, reranker xếp lại, giữ `top_k` | như config |
+| `no_rerank` | FAISS lấy `retrieve_k`, giữ `top_k` đầu, không rerank | cùng số đoạn |
+| `none` | không truy xuất | phần NGỮ CẢNH RAG ghi "(Không có context RAG phù hợp.)" |
+
+Chế độ được ghi vào `run_manifest.json` (`rag_mode`) và `adapter_eval_metadata.json`. `protocol_check` giờ so cả tỉ lệ
+lượt có context. Trước đây một run không có context bị bỏ qua khi so, nên run không RAG có thể lọt qua cổng như thể
+cùng protocol. Hiện `gate` từ chối và `compare_runs_v2.py` cảnh báo.
+
+Khi chấm run `none`, bộ chấm chỉ còn đáp án chuẩn để đối chiếu. Tiêu chí context_recall không áp dụng cho câu một lượt,
+và reward chia lại trọng số. Vì vậy nên so các tỉ lệ bịa / thiếu ý / không an toàn trước, rồi mới so reward.
+Notebook 05, bước 5b chạy hai chế độ `no_rerank` và `none` trên model cuối (dev).
+
 ## Chốt chặn tập test (từ 19/11/2026)
 
 - `eval_adapter.py generate/score/gate` và `score_run_v2.py` từ chối split `test` hoặc `all` (gồm test) nếu không có

@@ -18,7 +18,7 @@ Hệ thống LLMOps cho khóa luận **Chatbot tư vấn bệnh Gout tiếng Vi�
 
 | Đề cương | Trong repository |
 |---|---|
-| Giai đoạn 1 – Hạ tầng dữ liệu & khung đánh giá | `src/gout_llmops/data`, `rag`, `evaluation`, DVC, MLflow |
+| Giai đoạn 1 – Hạ tầng dữ liệu & khung đánh giá | `src/gout_llmops/data`, `rag`, `evaluation`, DVC, MLflow; bảng model registry chất lượng + chi phí (`scripts/model_registry.py`, `docs/model_registry.md`); ablation có/không RAG, có/không reranker (`eval_adapter.py generate --rag-mode`) |
 | Giai đoạn 2 – Tuyển chọn mô hình nền | `scripts/run_baseline.py`, `configs/models/*` |
 | Giai đoạn 3 – SFT | `src/gout_llmops/training/sft.py`, `configs/training/sft_v1.yaml` |
 | Giai đoạn 4 – DPO | `scripts/dpo_pipeline.py`, `src/gout_llmops/training/dpo.py`, `configs/training/dpo_v1.yaml` (Qwen3-8B), `configs/training/dpo_gemma3_4b_v1.yaml` (Gemma3-4B); DPO v2 với bộ câu hỏi riêng không trùng SFT/bộ đánh giá: `scripts/build_dpo_pool.py`, `docs/dpo_v2_pool.md`, chạy bằng `scripts/dpo_pipeline_v2.py --dataset dpo_pool_v1` (`notebooks/06_dpo_v2_colab.ipynb`) |
