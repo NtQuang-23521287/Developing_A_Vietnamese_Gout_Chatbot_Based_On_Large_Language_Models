@@ -34,3 +34,4 @@ Calibrate uncertainty threshold on development data, enable safe refusal, run fi
 Safe Inference v1 (guard theo luật + MC Dropout trên LoRA + hiệu chỉnh ngưỡng trên dev): `docs/safe_inference.md`,
 `scripts/safe_inference.py`, `notebooks/05_safe_inference_colab.ipynb`. Phạm vi và từ chối nhầm (bộ `data/scope_v1`,
 guard_rules_v3): `docs/scope_overrefusal.md`, `scripts/build_scope_set.py`, `scripts/eval_scope.py`.
+Nghiệm thu bởi bác sĩ (bước 3: tỉ lệ Đạt, độ khớp bác sĩ – bộ chấm, giờ nghiệm thu) và vòng cập nhật DPO (câu trả lời chuẩn -> dữ liệu sở thích phiên bản 1.2, 1.3…, chỉ train lại khi phiên bản đổi): `scripts/acceptance.py`, `docs/acceptance.md`.
