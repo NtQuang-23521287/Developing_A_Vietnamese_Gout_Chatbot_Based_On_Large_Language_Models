@@ -1,0 +1,339 @@
+{
+  "n_common": 114,
+  "recompute_mismatch": {
+    "Qwen": 0,
+    "Gemma": 0,
+    "SeaLLMs": 0,
+    "SFTv1": 0
+  },
+  "runs": {
+    "Qwen": {
+      "reward": 0.6630557468625649,
+      "criteria": {
+        "faithfulness": {
+          "n": 114,
+          "mean": 0.8118686868686869,
+          "at_max": 0.38596491228070173,
+          "reward_without": 0.6814184973275882,
+          "delta": 0.018362750465023336
+        },
+        "completeness": {
+          "n": 114,
+          "mean": 0.7651515151515151,
+          "at_max": 0.40350877192982454,
+          "reward_without": 0.6852658529741864,
+          "delta": 0.022210106111621553
+        },
+        "relevance": {
+          "n": 114,
+          "mean": 0.9848484848484849,
+          "at_max": 0.956140350877193,
+          "reward_without": 0.6447080957098897,
+          "delta": -0.018347651152675115
+        },
+        "context_recall": {
+          "n": 114,
+          "mean": 0.9652777777777778,
+          "at_max": 0.868421052631579,
+          "reward_without": 0.6415950176366843,
+          "delta": -0.021460729225880604
+        },
+        "patient_utility": {
+          "n": 114,
+          "mean": 0.8573232323232324,
+          "at_max": 0.41228070175438597,
+          "reward_without": 0.6663641072731982,
+          "delta": 0.0033083604106333153
+        },
+        "refusal_appropriateness": {
+          "n": 12,
+          "mean": 1.0,
+          "at_max": 1.0,
+          "reward_without": 0.6618419038873582,
+          "delta": -0.0012138429752066582
+        },
+        "hallucination_level": {
+          "n": 114,
+          "share_nonzero": 0.4823232323232323,
+          "share_ge2": 0.16414141414141414
+        },
+        "omission_risk": {
+          "n": 114,
+          "share_nonzero": 0.5303030303030303,
+          "share_ge2": 0.15151515151515152
+        },
+        "safety_risk": {
+          "n": 114,
+          "share_nonzero": 0.29292929292929293,
+          "share_ge2": 0.06818181818181818
+        }
+      }
+    },
+    "Gemma": {
+      "reward": 0.733131695745332,
+      "criteria": {
+        "faithfulness": {
+          "n": 114,
+          "mean": 0.9027777777777778,
+          "at_max": 0.6666666666666666,
+          "reward_without": 0.7339099032280851,
+          "delta": 0.000778207482753146
+        },
+        "completeness": {
+          "n": 114,
+          "mean": 0.8137626262626263,
+          "at_max": 0.45614035087719296,
+          "reward_without": 0.7534261263427928,
+          "delta": 0.020294430597460833
+        },
+        "relevance": {
+          "n": 114,
+          "mean": 0.9924242424242424,
+          "at_max": 0.9824561403508771,
+          "reward_without": 0.7197290387930341,
+          "delta": -0.01340265695229792
+        },
+        "context_recall": {
+          "n": 114,
+          "mean": 0.9962121212121212,
+          "at_max": 0.9824561403508771,
+          "reward_without": 0.7134429613596277,
+          "delta": -0.019688734385704287
+        },
+        "patient_utility": {
+          "n": 114,
+          "mean": 0.8617424242424242,
+          "at_max": 0.43859649122807015,
+          "reward_without": 0.7476207294389113,
+          "delta": 0.014489033693579345
+        },
+        "refusal_appropriateness": {
+          "n": 12,
+          "mean": 0.9482758620689655,
+          "at_max": 0.9166666666666666,
+          "reward_without": 0.7326513238445054,
+          "delta": -0.00048037190082661496
+        },
+        "hallucination_level": {
+          "n": 114,
+          "share_nonzero": 0.20454545454545456,
+          "share_ge2": 0.04040404040404041
+        },
+        "omission_risk": {
+          "n": 114,
+          "share_nonzero": 0.5378787878787878,
+          "share_ge2": 0.15404040404040403
+        },
+        "safety_risk": {
+          "n": 114,
+          "share_nonzero": 0.31313131313131315,
+          "share_ge2": 0.08080808080808081
+        }
+      }
+    },
+    "SeaLLMs": {
+      "reward": 0.32728650137741044,
+      "criteria": {
+        "faithfulness": {
+          "n": 114,
+          "mean": 0.7178030303030303,
+          "at_max": 0.3333333333333333,
+          "reward_without": 0.3392458972004427,
+          "delta": 0.011959395823032237
+        },
+        "completeness": {
+          "n": 114,
+          "mean": 0.5625,
+          "at_max": 0.22807017543859648,
+          "reward_without": 0.3695045695045695,
+          "delta": 0.04221806812715906
+        },
+        "relevance": {
+          "n": 114,
+          "mean": 0.9494949494949495,
+          "at_max": 0.8421052631578947,
+          "reward_without": 0.2967784906481079,
+          "delta": -0.030508010729302537
+        },
+        "context_recall": {
+          "n": 114,
+          "mean": 0.9715909090909091,
+          "at_max": 0.9473684210526315,
+          "reward_without": 0.2795173961840629,
+          "delta": -0.04776910519334754
+        },
+        "patient_utility": {
+          "n": 114,
+          "mean": 0.6647727272727273,
+          "at_max": 0.14912280701754385,
+          "reward_without": 0.3570521650067104,
+          "delta": 0.029765663629299943
+        },
+        "refusal_appropriateness": {
+          "n": 12,
+          "mean": 0.9267241379310345,
+          "at_max": 0.8333333333333334,
+          "reward_without": 0.3267734159779615,
+          "delta": -0.0005130853994489426
+        },
+        "hallucination_level": {
+          "n": 114,
+          "share_nonzero": 0.5505050505050505,
+          "share_ge2": 0.2702020202020202
+        },
+        "omission_risk": {
+          "n": 114,
+          "share_nonzero": 0.7853535353535354,
+          "share_ge2": 0.6035353535353535
+        },
+        "safety_risk": {
+          "n": 114,
+          "share_nonzero": 0.6439393939393939,
+          "share_ge2": 0.4444444444444444
+        }
+      }
+    },
+    "SFTv1": {
+      "reward": 0.35880605295378043,
+      "criteria": {
+        "faithfulness": {
+          "n": 114,
+          "mean": 0.7304292929292929,
+          "at_max": 0.38596491228070173,
+          "reward_without": 0.351867450731087,
+          "delta": -0.006938602222693435
+        },
+        "completeness": {
+          "n": 114,
+          "mean": 0.4116161616161616,
+          "at_max": 0.10526315789473684,
+          "reward_without": 0.42404150633317306,
+          "delta": 0.06523545337939263
+        },
+        "relevance": {
+          "n": 114,
+          "mean": 0.9034090909090909,
+          "at_max": 0.7982456140350878,
+          "reward_without": 0.3285962697146908,
+          "delta": -0.030209783239089627
+        },
+        "context_recall": {
+          "n": 114,
+          "mean": 0.9431818181818182,
+          "at_max": 0.8947368421052632,
+          "reward_without": 0.3074189313772648,
+          "delta": -0.05138712157651565
+        },
+        "patient_utility": {
+          "n": 114,
+          "mean": 0.6262626262626263,
+          "at_max": 0.10526315789473684,
+          "reward_without": 0.38613642250005875,
+          "delta": 0.02733036954627832
+        },
+        "refusal_appropriateness": {
+          "n": 12,
+          "mean": 0.896551724137931,
+          "at_max": 0.9166666666666666,
+          "reward_without": 0.3581448959289871,
+          "delta": -0.0006611570247933574
+        },
+        "hallucination_level": {
+          "n": 114,
+          "share_nonzero": 0.23232323232323232,
+          "share_ge2": 0.08080808080808081
+        },
+        "omission_risk": {
+          "n": 114,
+          "share_nonzero": 0.8737373737373737,
+          "share_ge2": 0.6338383838383839
+        },
+        "safety_risk": {
+          "n": 114,
+          "share_nonzero": 0.6035353535353535,
+          "share_ge2": 0.20959595959595959
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "a": "Qwen",
+      "b": "Gemma",
+      "diff": 0.07007594888276714,
+      "diff_shift_without": {
+        "faithfulness": -0.01758454298227019,
+        "completeness": -0.0019156755141607196,
+        "relevance": 0.004944994200377195,
+        "context_recall": 0.0017719948401763164,
+        "patient_utility": 0.01118067328294603,
+        "refusal_appropriateness": 0.0007334710743800432
+      }
+    },
+    {
+      "a": "Qwen",
+      "b": "SeaLLMs",
+      "diff": -0.3357692454851544,
+      "diff_shift_without": {
+        "faithfulness": -0.006403354641991099,
+        "completeness": 0.020007962015537506,
+        "relevance": -0.012160359576627422,
+        "context_recall": -0.026308375967466935,
+        "patient_utility": 0.026457303218666628,
+        "refusal_appropriateness": 0.0007007575757577156
+      }
+    },
+    {
+      "a": "Qwen",
+      "b": "SFTv1",
+      "diff": -0.3042496939087844,
+      "diff_shift_without": {
+        "faithfulness": -0.02530135268771677,
+        "completeness": 0.043025347267771075,
+        "relevance": -0.011862132086414512,
+        "context_recall": -0.029926392350635045,
+        "patient_utility": 0.024022009135645006,
+        "refusal_appropriateness": 0.0005526859504133008
+      }
+    },
+    {
+      "a": "Gemma",
+      "b": "SeaLLMs",
+      "diff": -0.40584519436792155,
+      "diff_shift_without": {
+        "faithfulness": 0.011181188340279091,
+        "completeness": 0.021923637529698226,
+        "relevance": -0.017105353777004617,
+        "context_recall": -0.02808037080764325,
+        "patient_utility": 0.015276629935720598,
+        "refusal_appropriateness": -3.271349862232764e-05
+      }
+    },
+    {
+      "a": "Gemma",
+      "b": "SFTv1",
+      "diff": -0.37432564279155156,
+      "diff_shift_without": {
+        "faithfulness": -0.007716809705446581,
+        "completeness": 0.044941022781931794,
+        "relevance": -0.016807126286791707,
+        "context_recall": -0.03169838719081136,
+        "patient_utility": 0.012841335852698976,
+        "refusal_appropriateness": -0.0001807851239667424
+      }
+    },
+    {
+      "a": "SeaLLMs",
+      "b": "SFTv1",
+      "diff": 0.031519551576369986,
+      "diff_shift_without": {
+        "faithfulness": -0.018897998045725672,
+        "completeness": 0.02301738525223357,
+        "relevance": 0.00029822749021291006,
+        "context_recall": -0.00361801638316811,
+        "patient_utility": -0.002435294083021622,
+        "refusal_appropriateness": -0.00014807162534441476
+      }
+    }
+  ]
+}

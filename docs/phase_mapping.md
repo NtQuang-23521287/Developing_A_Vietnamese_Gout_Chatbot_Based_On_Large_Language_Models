@@ -14,6 +14,7 @@ Definition of done:
 Bảng model registry (độ trễ P50/P95, token, VRAM đỉnh, lỗi timeout/OOM, chi phí bộ chấm, GPU-giờ train, chất lượng
 trên dev; mỗi run một dòng): `scripts/model_registry.py`, `docs/model_registry.md`. Ablation có/không RAG, có/không
 reranker: `eval_adapter.py generate --rag-mode`, `docs/evaluation_protocol.md`.
+Phân tích theo nhóm (Base so với SFT/DPO) và ảnh hưởng của từng tiêu chí lên reward, trả lời góp ý 2 và 4 của giảng viên: `scripts/analyze_runs.py`, `docs/run_analysis.md`.
 
 ## Phase 2 — Baseline Model Selection
 
