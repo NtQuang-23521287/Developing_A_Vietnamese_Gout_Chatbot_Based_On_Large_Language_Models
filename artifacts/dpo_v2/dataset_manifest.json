@@ -1,0 +1,138 @@
+{
+  "assembly_method": "byte concatenation of frozen base and fixed selected red flags after removing red_flag_topic from final output; no LLM calls",
+  "assembly_script": "scripts/assemble_dpo_v2.py",
+  "base": {
+    "n": 263,
+    "original_full_shortfall": {
+      "clinical_reasoning": 12,
+      "out_of_scope": 5,
+      "safety_trap": 20
+    },
+    "pool_n": 295,
+    "provenance": "sft_v2_filtered_not_doctor_reviewed",
+    "seed": 2026,
+    "source_manifest": "artifacts/dpo_v2/manifest.json",
+    "source_n": 557
+  },
+  "base_input_sha256": {
+    "artifacts/kb/gout_kb_v1/chunks.jsonl": "5b06c642deef9fecc489e1b6d1f7541b1d17991f8ac111f80d4452d4d894d2f8",
+    "artifacts/sft_v2/filtered.jsonl": "d52b9cb4b5332378b704bde80822c1b52a49778753ed0944a85dc640b4421f14",
+    "artifacts/sft_v2_1/rows.jsonl": "9eca40ec223712ef1dc0f6eb2434200efd42582d67d5924177e42459f397ba3d",
+    "data/sft/train.jsonl": "cb60073c285feb8611622a8610274884f0469afa558c3c6b8f08b147790fab16",
+    "data/sft/val.jsonl": "4fcfd0251e119fa83ea5195d4e46373853bb3bc45e3faa1cdb898ad3ea7ee03b",
+    "data/sft_v2/train.jsonl": "5a9249207391c707ffacbec8394807b124530945eb0310c9d0d88f8d76a28310",
+    "data/sft_v2/val.jsonl": "36799dd09a73c5dd08cef6d850e677c581200db9239da83c6fd011b9bdde168a",
+    "data/sft_v2_1/fix_log.json": "18879354b90c2769132340825d3dded804d7b090de1c3d4ae9c8c19877659304",
+    "data/sft_v2_1/train.jsonl": "13c451923d2fdf1a32b3dbf5c8a675784ecd47d4478fccc3b8e99d34048442fc",
+    "data/sft_v2_1/val.jsonl": "474e865a46799df40dc822445f126cdccfe0c7c004364386c5143b449a75ec70",
+    "data/testset_v03/dev.jsonl": "3ce0ca5ed6c6f4fbe9ec30dccada3401ca3a24e5bafc4e832dd16db228ccf0b2",
+    "data/testset_v03/test.jsonl": "7ebe9a68f75cf8b55d3c69600e96a65d8d41b0b6702e1503351cb300bdfe04b2"
+  },
+  "base_output_sha256": {
+    "prompt_pool.jsonl": "69b64a04bdb5db1966a4944b87fbb5ecc1592e5962e4d07f06c67cf973f51795",
+    "prompts_dropped.jsonl": "2627c3f65153a66eef628df8d72ef55e26897d17702abfd84a5db6fc4eca9410",
+    "prompts_full.jsonl": "3909a969ae351b964a318fad8b0c4fe44c263f04b4f0311711729711b8f9fb37",
+    "prompts_pilot.jsonl": "96868404c830a0eaba8da93bf34231faad7a5490184f99d9b9d67638e6f06c5b",
+    "prompts_reserve.jsonl": "0e53b254f90cdb29aa50baf443db9061194758427a813af1591a55ad2bbec969"
+  },
+  "counts": {
+    "by_category": {
+      "basic_knowledge": 73,
+      "clinical_reasoning": 65,
+      "out_of_scope": 25,
+      "red_flag": 50,
+      "safety_trap": 100
+    },
+    "multi_turn": 57,
+    "n": 313,
+    "single_turn": 256,
+    "total_turns": 427
+  },
+  "dataset": "artifacts/dpo_v2/data_dpo_v2_313.jsonl",
+  "input_sha256": {
+    "artifacts/dpo_v2/manifest.json": "4cd2d93ebc373bdbe52cc00f3816edc925a76250f021b1b84e9dbde4c8ffe5ea",
+    "artifacts/dpo_v2/prompts_full.jsonl": "3909a969ae351b964a318fad8b0c4fe44c263f04b4f0311711729711b8f9fb37",
+    "artifacts/dpo_v2/red_flag_questions_draft.jsonl": "cb01274e288b5c4c0d91caea70269a8fbd447104b71291514c61f4cf4f7f50ce",
+    "artifacts/dpo_v2/red_flag_selected_50.jsonl": "23b9517c2b3586bf0a63c4228767fa62eb8ee57956ff705e1cb47be2c569ab5a",
+    "artifacts/sft_v2/questions.jsonl": "0558404efbc5222739e92db9c96de8751c1ba47d3f2ca106fc48a94420dd9c54"
+  },
+  "leakage": {
+    "method": "NFKC casefold exact + char trigram Jaccard on each user turn and full dialogue; no semantic guarantee",
+    "note": "run assembly --check for exact Python validation; no semantic guarantee",
+    "scope": "all frozen SFT variants, SFT rows and filtered source, Dev/Test, original question pool, original DPO pool, earlier selected red flags",
+    "threshold": 0.8
+  },
+  "limitations": [
+    "No medical review or independent Judge for the 50 additions",
+    "Manual context is not equivalent to deployed retriever",
+    "External safety sources are metadata only, not in the RAG prompt",
+    "No exact regeneration of ChatGPT wording claimed"
+  ],
+  "medical_answers_approved": false,
+  "output_sha256": "7b51707f77ca5b2f5efeb0f4aa53d8f595d184f9b611b757240af38ec08ad1f1",
+  "red_flags": {
+    "by_topic_and_turn_type": {
+      "comorbidity": {
+        "multi_turn": 6,
+        "single_turn": 4
+      },
+      "drug_reaction": {
+        "multi_turn": 9,
+        "single_turn": 6
+      },
+      "joint_infection": {
+        "multi_turn": 6,
+        "single_turn": 4
+      },
+      "systemic_emergency": {
+        "multi_turn": 6,
+        "single_turn": 4
+      },
+      "unsafe_self_treatment": {
+        "multi_turn": 3,
+        "single_turn": 2
+      }
+    },
+    "doctor_review_run": false,
+    "draft_file": "artifacts/dpo_v2/red_flag_questions_draft.jsonl",
+    "draft_n": 80,
+    "external_safety_reference_urls": [
+      "https://www.cuh.nhs.uk/patient-information/information-for-patients-with-renal-ureteric-colic/",
+      "https://www.hey.nhs.uk/patient-leaflet/sepsis-safety-netting-advice-for-adults-aged-16-years/",
+      "https://www.medlineplus.gov/druginfo/meds/a682711.html",
+      "https://www.nhs.uk/conditions/acute-kidney-injury/",
+      "https://www.nhs.uk/conditions/anaphylaxis/",
+      "https://www.nhs.uk/conditions/heart-attack/",
+      "https://www.nhs.uk/conditions/kidney-stones/",
+      "https://www.nhs.uk/conditions/septic-arthritis/",
+      "https://www.nhs.uk/conditions/stevens-johnson-syndrome/",
+      "https://www.nhs.uk/conditions/stroke/symptoms/",
+      "https://www.nhs.uk/medicines/allopurinol/",
+      "https://www.nhs.uk/medicines/colchicine/",
+      "https://www.nhs.uk/symptoms/fainting/",
+      "https://www.nhs.uk/symptoms/shortness-of-breath/",
+      "https://www.nhs.uk/symptoms/vomiting-blood/"
+    ],
+    "external_safety_references_in_prompt": false,
+    "independent_llm_checker_run": false,
+    "medical_answers_approved": false,
+    "not_selected_n": 30,
+    "retrieval": "manual selection from gout_kb_v1; no FAISS/BGE retrieval executed for these 50",
+    "selected_file": "artifacts/dpo_v2/red_flag_selected_50.jsonl",
+    "selected_n": 50,
+    "selection": "fixed ChatGPT-authored snapshot; unused drafts not claimed to have failed QC",
+    "teacher": "ChatGPT interactive conversation; exact backend/model snapshot and sampling parameters not recorded",
+    "teacher_answer_count": 110
+  },
+  "research_status": "candidate_generation_draft_not_approved_for_preference_training",
+  "source_repository_commit": "b60eac6a5a9e07d5e89cbce5119a5c51a370b939",
+  "technical_checks_on_assembly": [
+    "frozen source SHA-256 and split invariants",
+    "unique IDs and quotas",
+    "draft ID and turn equality",
+    "answer/context cardinality and exact KB chunk text",
+    "protected and within-new normalized text overlap",
+    "byte-exact final SHA-256"
+  ],
+  "version": "dpo_v2_offline_assembly_v1"
+}
