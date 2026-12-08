@@ -399,6 +399,9 @@ def train_sft(config: dict[str, Any], *, preflight_only: bool = False,
     print(f"GPU: {torch.cuda.get_device_name(0)}, bf16={use_bf16}, "
           f"steps={'2 (SMOKE)' if smoke_test else 'full'}, "
           f"effective train samples={len(train_rows)}, val={len(val_rows)}")
+    # cùng cách đếm với dpo.py (trọng số 4-bit đóng gói nên tổng là số phần tử lưu trữ, không phải số tham số gốc)
+    trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
+    total = sum(p.numel() for p in model.parameters())
     torch.cuda.reset_peak_memory_stats()
     t0 = time.time()
     result = trainer.train(resume_from_checkpoint=str(resume_from) if resume_from else None)
@@ -425,6 +428,7 @@ def train_sft(config: dict[str, Any], *, preflight_only: bool = False,
         "gpu": torch.cuda.get_device_name(0), "precision": "bf16" if use_bf16 else "fp16",
         "train_runtime_seconds": runtime, "gpu_hours": runtime / 3600, "peak_vram_mb": peak_mb,
         "train_metrics": result.metrics,
+        "trainable_params": trainable, "trainable_ratio": trainable / total if total else None,
         "config": config,
     }
     (output_dir / "sft_run_metadata.json").write_text(json.dumps(runmeta, ensure_ascii=False, indent=2),

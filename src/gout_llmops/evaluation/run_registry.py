@@ -169,6 +169,7 @@ def adapter_info(run: Path, root: Path, data_registry: dict[str, Any] | None) ->
 
 def _train_cost(meta: dict[str, Any]) -> dict[str, Any]:
     return {"gpu": meta.get("gpu"), "gpu_hours": meta.get("gpu_hours"), "peak_vram_mb": meta.get("peak_vram_mb"),
+            "trainable_params": meta.get("trainable_params"), "trainable_ratio": meta.get("trainable_ratio"),
             "resumed_from_checkpoint": meta.get("resumed_from_checkpoint")}
 
 

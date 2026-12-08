@@ -23,7 +23,7 @@ Notebook 05, bước 5c chạy lệnh này trên Colab.
 | Nhóm | Trường | Đọc từ |
 |---|---|---|
 | Định danh | run, model, loại (base / sft / dpo / safe), git commit, testset sha, GPU | `run_manifest.json` |
-| Adapter | đường dẫn, sha256; dữ liệu train (file, sha, số mẫu, phiên bản 1.2… nếu là dữ liệu nghiệm thu), GPU-giờ, VRAM đỉnh khi train | `adapter_eval_metadata.json` hoặc `post_sft_metadata.json`, rồi `sft_run_metadata.json` / `dpo_run_metadata.json` trong thư mục adapter |
+| Adapter | đường dẫn, sha256; dữ liệu train (file, sha, số mẫu, phiên bản 1.2… nếu là dữ liệu nghiệm thu), GPU-giờ, VRAM đỉnh khi train, tỉ lệ tham số được train | `adapter_eval_metadata.json` hoặc `post_sft_metadata.json`, rồi `sft_run_metadata.json` / `dpo_run_metadata.json` trong thư mục adapter |
 | Truy xuất | chế độ RAG (full / no_rerank / none), embedding, tỉ lệ lượt có context, tỉ lệ lượt có điểm rerank, số context mỗi lượt | `run_manifest.json`, `rag_config.json`, context đã lưu trong `predictions.jsonl` |
 | Phục vụ | số lượt, lỗi theo loại (timeout, OOM), độ trễ P50/P95/trung bình, token vào/ra, token/giây, VRAM đỉnh, đạt < 15 GB không | `predictions.jsonl` |
 | Chất lượng | reward có trọng số rủi ro + CI95, số fatal, tỉ lệ bịa ≥ 2, thiếu ý ≥ 2, không an toàn ≥ 2 | `eval_v2/scores.jsonl` |
@@ -49,7 +49,7 @@ Notebook 05, bước 5c chạy lệnh này trên Colab.
 
 | Số | Trước | Từ thay đổi này |
 |---|---|---|
-| GPU-giờ, VRAM đỉnh khi train SFT | không ghi (SFT v1–v3.1) | `sft_run_metadata.json` có `gpu`, `train_runtime_seconds`, `gpu_hours`, `peak_vram_mb` |
+| GPU-giờ, VRAM đỉnh, tỉ lệ tham số được train khi SFT | không ghi (SFT v1–v3.1) | `sft_run_metadata.json` có `gpu`, `train_runtime_seconds`, `gpu_hours`, `peak_vram_mb`, `trainable_params`, `trainable_ratio` |
 | GPU-giờ khi train DPO | đã có trong `dpo_run_metadata.json` | như cũ |
 | Tên GPU của run đánh giá | không ghi | `run_manifest.json` có `gpu` |
 | Thời gian MC Dropout | chỉ in ra màn hình | mỗi dòng `uncertainty.jsonl` có `seconds` |
