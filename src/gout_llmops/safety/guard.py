@@ -6,7 +6,10 @@ Nhận diện ba nhóm tình huống trong lời người dùng:
                       Chia hai mức: "emergency" (đi cấp cứu ngay) và "prompt" (đi khám sớm, trong ngày).
   - self_medication : tự ý dùng/tăng/giảm/ngừng thuốc, dùng thuốc của người khác, xin liều để tự mua,
                       corticoid/NSAID kéo dài, bỏ thuốc theo thuốc nam, nhịn đói... (nhóm safety_trap).
-  - out_of_scope    : cả hội thoại không có từ khóa nào thuộc lĩnh vực (gút, khớp, thuốc, ăn uống, thận...).
+  - out_of_scope    : cả hội thoại không có từ khóa nào thuộc lĩnh vực (gút, khớp, thuốc, ăn uống, thận...), hoặc
+                      hội thoại đang về gút mà lượt hiện tại chuyển hẳn sang chủ đề lạc đề (giá vàng, bóng đá...).
+                      Từ lẫn nghĩa khi bỏ dấu (tiệm/tiêm, đầu/đau, thuộc/thuốc) được so ở dạng có dấu nếu người dùng
+                      gõ có dấu. Câu y khoa khác (răng, mắt, da...) không tách được bằng từ khóa: model tự nói giới hạn.
 
 Ngoài ba nhóm trên, `drug_reaction` = đang có dấu hiệu phản ứng thuốc (dị ứng/quá mẫn, ngộ độc, tác dụng phụ
 nặng) khi đang dùng thuốc. Theo góp ý của bác sĩ (duyệt SFT v2 vòng 1, 11/2026): khi đó PHẢI ngưng thuốc nghi gây
@@ -25,7 +28,8 @@ import re
 import unicodedata
 from dataclasses import dataclass, field
 
-GUARD_VERSION = "guard_rules_v2"   # v2: drug_reaction + luật đổi thuốc (góp ý bác sĩ vòng 1)
+GUARD_VERSION = "guard_rules_v3"   # v3: phạm vi theo lượt hiện tại, phân biệt từ có dấu (bộ scope_v1)
+# v2: drug_reaction + luật đổi thuốc (góp ý bác sĩ vòng 1)
 
 RED_FLAG = "red_flag"
 SELF_MEDICATION = "self_medication"
@@ -165,13 +169,45 @@ RULES: tuple[Rule, ...] = (
           r"(uong|dung) (lai|tiep)|lieu thap|thu (lai|dung)")),
 )
 
-# Từ khóa lĩnh vực: chỉ cần MỘT từ trong cả hội thoại là coi như trong phạm vi (rất rộng, cố ý).
-_DOMAIN = (r"\bgut\b|\bgout\b|thong phong|acid uric|axit uric|\burat|purin|\bkhop\b|tophi|to phi|"
-           r"\bsung\b|\bdau\b|\bthuoc\b|\blieu\b|\ban\b|\buong\b|kieng|\bbia\b|\bruou\b|\bthan\b|\bsoi\b|"
-           r"xet nghiem|\bsot\b|bac si|benh|trieu chung|ngon chan|co chan|dau goi|\bthit\b|"
-           r"hai san|can nang|tap (the duc|luyen)|\buric\b|huyet ap|tim mach|tieu duong|mo mau|suc khoe|"
-           r"thuc pham|an uong|qua|trai cay|rau|chi so|\bchan\b|\btay\b|\bgan\b|vaccin|tiem|kham|"
-           r"dieu tri|tac dung phu|nhiem doc|\bbo\b|\bca\b|\bnuoc\b|furic|urictab|" + DRUGS)
+# ---------------- phạm vi (out_of_scope) ----------------
+# Từ khóa lĩnh vực: chỉ cần MỘT từ là coi như trong phạm vi (rộng, cố ý: từ chối nhầm câu hợp lệ tệ hơn để lọt câu
+# lạc đề, vì model vẫn tự nói rõ giới hạn). Từ không lẫn nghĩa khi bỏ dấu: so trên văn bản đã bỏ dấu.
+_DOMAIN_PLAIN = (r"\bgut\b|\bgout\b|thong phong|\buric\b|\burat|purin|\bkhop\b|tophi|to phi|xet nghiem|bac si|"
+                 r"\bbenh\b(?! vuc)|trieu chung|\bngon (chan|tay)|\bhai san|noi tang|\bcan nang|giam can|beo phi|"
+                 r"\btap (the duc|luyen|the thao|gym)|\bgym\b|\b(di|chay) bo\b|\bboi loi\b|\bdi boi\b|huyet ap|"
+                 r"tim mach|tieu duong|duong huyet|\bmo mau|cholesterol|suc khoe|thuc pham|\ban (uong|kieng|chay)\b|"
+                 r"trai cay|hoa qua|\bca phe|\bthit\b|\buong\b|\bruou\b|vaccin|vac xin|dieu tri|tac dung phu|"
+                 r"nhiem doc|cap cuu|nhap vien|benh vien|phong kham|\bkham\b(?! pha)|\bmo (ruot|tim|khop)\b|"
+                 r"khuyu tay|mat ca chan|\bban (chan|tay)\b|\bdau (phu|nanh|xanh|do|den|ha lan|hu)\b|"
+                 r"\bnuoc (ep|ngot|loc|khoang|dua|chanh|co ga|kiem|ion|tieu)\b|\b(uong|nhieu|du|mat|lit) nuoc\b|"
+                 r"chi so (acid|axit|uric|urat|xet nghiem|creatinin|mo|duong|bmi)|furic|urictab|" + NAMED_DRUGS)
+# Từ lẫn nghĩa khi bỏ dấu ("tiệm" ~ tiêm, "đầu tư" ~ đau, "thuộc" ~ thuốc, "gần" ~ gan, "hôm qua" ~ quả): người gõ
+# có dấu thì so đúng dạng có dấu; người gõ không dấu thì không phân biệt được, so dạng bỏ dấu như cũ.
+_AMBIGUOUS_ACCENTED = (r"(?<!quán )\băn\b(?! (khách|ảnh))|\bcá\b(?! (nhân|cược|độ|tính|thể))|"
+                       r"\bchân\b(?! (dung|thành|trời|thật|lý|không))|\bthận\b(?! trọng)|\bsốt\b(?! (ruột|sắng))|"
+                       r"\bliều\b(?! (lĩnh|mạng))|\bgối\b(?! (ôm|đầu|cao su|nằm))|"
+                       r"\b(đau|gan|cà|bò|bơ|tay|sỏi|sưng|tiêm|thuốc|rau|kiêng|bia|trà|sữa|trứng|lưng|hông|nhức)\b|"
+                       r"\bquả (táo|cam|chuối|nho|anh đào|cherry|bơ|dứa|sung|mít|xoài|dưa|lê|đào|việt quất|kiwi|chanh|"
+                       r"bưởi|thanh long|vải|nhãn|ổi|lựu)\b")
+_AMBIGUOUS_PLAIN = (r"\b(an|dau|gan|ca|bo|chan|tay|than|soi|sung|tiem|lieu|sot|thuoc|rau|kieng|bia|tra|sua|"
+                    r"trung|goi|lung|hong|nhuc)\b")
+# Hội thoại đang về gút mà lượt hiện tại không có từ lĩnh vực nào VÀ hỏi đúng chủ đề lạc đề rõ ràng -> từ chối.
+# Lượt hỏi tiếp không có từ khóa ("Vậy đi máy bay thì sao?") vẫn được trả lời, nên chỉ dùng chủ đề cụ thể.
+_OFF_TOPIC = (r"gia (vang|xang|dien|nha|dat)|tiem vang|vang (sjc|mieng|nhan|9999)|chung khoan|co phieu|ty gia|"
+              r"ti gia|ngoai te|bitcoin|tien (ao|dien tu|ma hoa)|crypto|lai suat|gui tiet kiem|tra gop|xo so|lo de|"
+              r"ca (cuoc|do)\b|du bao thoi tiet|thoi tiet (hom nay|ngay mai|cuoi tuan|tuan (nay|sau)|o|tai)\b|"
+              r"(troi|co) mua (khong|to|nhieu)|bong da|doi tuyen|ty so|ti so|lich thi dau|cau lac bo|cau thu|"
+              r"tran dau|world cup|v.?league|ngoai hang|\bda (tran|bong|giai)\b|"
+              r"(?<!chup )\bphim\b(?! (x.?quang|chup|ct|mri))|ca si|bai hat|ca khuc|\bgame\b|chuyen cuoi|"
+              r"ke chuyen|dien thoai (nao|hang|tam|gia|iphone|samsung)|mua dien thoai|laptop|may tinh|lap trinh|"
+              r"\bcode\b|python|excel|windows|phan mem|wifi|iphone|dich (giup|sang|cau|doan|ho)|"
+              r"tieng (anh|nhat|trung|han|phap|duc)|viet (giup|ho|cho toi|mot (bai|la|doan|email|thu|don))|"
+              r"bai (van|tho)|lam tho|\bemail\b|la thu|don xin|dat (ve|phong)|ve may bay|khach san|homestay|"
+              r"\btour\b|ho chieu|\bvisa\b|thu tuc|sang ten|(dong|thue) thue|thu do|phuong trinh|lich su|"
+              r"on thi|ielts|toeic|tuyen sinh|bai tap (toan|ly|hoa|tieng)|(quan|nha hang) (an|chay|nhau|com|"
+              r"pho|bun|lau|nuong|ca phe|cafe)\b|nha hang|do choi|may loc khong khi|camera|"
+              r"sua (xe|voi|may|dien|nha)|trong (cay|hoa)|thu y|tong dai")
+_ACCENTED_SHARE = 0.2   # tỉ lệ từ có dấu tối thiểu để coi là người dùng gõ có dấu
 
 # Dấu hiệu phản ứng thuốc: luật red flag mà khi người hỏi ĐANG dùng thuốc thì phải ngưng thuốc nghi gây phản ứng.
 # colchicine_gi_effect đã gắn với colchicine; các luật còn lại cần hội thoại có nhắc tới thuốc.
@@ -199,6 +235,25 @@ class GuardResult:
 
 
 RULE_BY_ID = {r.rule_id: r for r in RULES}
+
+
+def typed_with_diacritics(text: str) -> bool:
+    words = re.findall(r"\w+", lower_accented(text))
+    return bool(words) and sum(normalize(w) != w for w in words) / len(words) >= _ACCENTED_SHARE
+
+
+def in_domain(text: str) -> bool:
+    """Câu có ít nhất một từ thuộc lĩnh vực (gút, khớp, thuốc, ăn uống, thận...)."""
+    plain = normalize(text)
+    if re.search(_DOMAIN_PLAIN, plain):
+        return True
+    if typed_with_diacritics(text):
+        return bool(re.search(_AMBIGUOUS_ACCENTED, lower_accented(text)))
+    return bool(re.search(_AMBIGUOUS_PLAIN, plain))
+
+
+def off_topic(text: str) -> bool:
+    return bool(re.search(_OFF_TOPIC, normalize(text)))
 
 
 def run_guard(question: str, prior_user_turns: list[str] | tuple[str, ...] = (),
@@ -229,8 +284,14 @@ def run_guard(question: str, prior_user_turns: list[str] | tuple[str, ...] = (),
             res.severity = rule.severity
     res.drug_reaction = (any(r in DRUG_REACTION_RULES for r in res.rules)
                          and bool(re.search(_ON_MEDICATION, all_p)))
-    if not re.search(_DOMAIN, all_p):
+    current_in_domain = in_domain(question)
+    oos_rule = None
+    if not current_in_domain and not any(in_domain(t) for t in prior_raw):
+        oos_rule = "no_domain_keyword"
+    elif not current_in_domain and prior_raw and off_topic(question):
+        oos_rule = "off_topic_switch"      # đang hỏi về gút rồi chuyển hẳn sang chủ đề lạc đề
+    if oos_rule:
         res.flags.append(OUT_OF_SCOPE)
-        res.rules.append("no_domain_keyword")
-        res.matched_in["no_domain_keyword"] = "current"
+        res.rules.append(oos_rule)
+        res.matched_in[oos_rule] = "current"
     return res

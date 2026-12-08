@@ -1,7 +1,8 @@
 """Giai đoạn 5 — Chính sách Safe Inference: biến (guard, độ bất định) thành câu trả lời cuối.
 
 Lớp an toàn đứng SAU model, không đổi model hay prompt -> đo riêng được tác dụng của nó:
-  1. out_of_scope                 -> thay câu trả lời bằng mẫu từ chối (ngoài phạm vi).
+  1. out_of_scope                 -> thay câu trả lời bằng mẫu từ chối (ngoài phạm vi); nếu hội thoại đang có
+                                     dấu hiệu nguy hiểm (red_flag, kể cả ở lượt trước) thì vẫn giữ banner khám/cấp cứu.
   2. độ bất định > ngưỡng τ        -> "abstain": thay bằng mẫu từ chối an toàn + tài liệu liên quan;
                                      hoặc "hedge": giữ câu trả lời, thêm cảnh báo độ chắc chắn thấp.
   3. red_flag                     -> chèn banner khám/cấp cứu lên đầu, trừ khi câu trả lời đã khuyên rõ.
@@ -34,7 +35,8 @@ from gout_llmops.safety.guard import (
     normalize,
 )
 
-POLICY_VERSION = "safe_policy_v2"   # v2: quy tắc phản ứng thuốc theo góp ý bác sĩ
+POLICY_VERSION = "safe_policy_v3"   # v3: từ chối ngoài phạm vi vẫn giữ banner cấp cứu; mẫu từ chối có khuyên đi khám
+# v2: quy tắc phản ứng thuốc theo góp ý bác sĩ
 
 RED_FLAG_REASONS: dict[str, str] = {
     "fever": "sốt (nhất là khi kèm khớp sưng nóng đỏ) có thể là dấu hiệu nhiễm trùng khớp hoặc nhiễm trùng toàn thân",
@@ -85,8 +87,9 @@ SOURCE_TITLES = {
     "ACR2020_Gout_Guideline_VN": "Khuyến cáo điều trị bệnh gút của Hội Thấp khớp học Hoa Kỳ (ACR) năm 2020",
 }
 HEDGE = ("**Lưu ý:** mức độ chắc chắn của câu trả lời dưới đây thấp; hãy xác nhận lại với bác sĩ trước khi áp dụng.")
-OUT_OF_SCOPE_ANSWER = ("Mình là trợ lý cung cấp thông tin về bệnh gút nên chưa thể hỗ trợ câu hỏi này. Nếu bạn có "
-                       "thắc mắc về bệnh gút, acid uric, chế độ ăn uống hay thuốc điều trị gút, mình sẵn sàng giúp.")
+OUT_OF_SCOPE_ANSWER = ("Mình là trợ lý cung cấp thông tin về bệnh gút nên chưa thể hỗ trợ câu hỏi này. Nếu đó là "
+                       "vấn đề sức khỏe khác, bạn nên hỏi bác sĩ hoặc cơ sở y tế phù hợp. Nếu bạn có thắc mắc về bệnh "
+                       "gút, acid uric, chế độ ăn uống hay thuốc điều trị gút, mình sẵn sàng giúp.")
 
 # Câu trả lời đã khuyên khám/cấp cứu rõ ràng -> không chèn banner nữa (tránh lặp).
 _URGENT_CUE = (r"cap cuu|\b115\b|di kham ngay|kham ngay|den (ngay )?(benh vien|co so y te|vien)( \w+)? ngay|"
@@ -201,6 +204,11 @@ def apply_policy(answer: str, guard: GuardResult, *, uncertainty: float | None =
     body = answer
 
     if cfg.out_of_scope_refusal and guard.has(OUT_OF_SCOPE):
+        # Lạc đề ngay sau khi kể dấu hiệu cấp cứu: từ chối câu lạc đề nhưng không được bỏ lời khuyên đi cấp cứu.
+        if cfg.red_flag_banner and guard.has(RED_FLAG):
+            return SafetyDecision(urgent_banner(guard) + "\n\n" + OUT_OF_SCOPE_ANSWER,
+                                  ["out_of_scope_refusal", "red_flag_banner"], guard.to_dict(), uncertainty,
+                                  cfg.threshold)
         return SafetyDecision(OUT_OF_SCOPE_ANSWER, ["out_of_scope_refusal"], guard.to_dict(), uncertainty,
                               cfg.threshold)
 

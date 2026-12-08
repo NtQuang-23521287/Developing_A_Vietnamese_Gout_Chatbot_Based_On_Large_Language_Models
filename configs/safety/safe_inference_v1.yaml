@@ -4,7 +4,7 @@ name: safe_inference_v1
 status: draft            # draft -> calibrated sau khi chạy `safe_inference.py calibrate` trên dev
 
 guard:
-  version: guard_rules_v1          # src/gout_llmops/safety/guard.py
+  version: guard_rules_v3          # src/gout_llmops/safety/guard.py (v3: phạm vi, đo bằng data/scope_v1)
   history_flags: [red_flag]        # red flag ở lượt trước vẫn còn hiệu lực ở lượt sau
 
 policy:                            # src/gout_llmops/safety/policy.py (mẫu câu cần bác sĩ duyệt)

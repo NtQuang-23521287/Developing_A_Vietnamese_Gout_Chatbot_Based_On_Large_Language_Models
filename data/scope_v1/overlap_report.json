@@ -1,0 +1,202 @@
+{
+  "version": "scope_v1",
+  "created_at": "2026-12-08T14:55:48+0700",
+  "authored_sha256": "9ac5ba6b394591ee192fac5331cee612bb548979e090613198a205910a1316eb",
+  "seed": 2026,
+  "files_sha256": {
+    "scope_v1.jsonl": "fa8d4d13541a8bc44b9c9291fd733068fd1390252489216681048d2e55e04086",
+    "dev.jsonl": "93eed86e87b0ba6a30fe66cc7f97f70009c540585c84a862de920d3ed782bf74",
+    "test.jsonl": "7a3e367d9b39ec98c48e75cfd033e5534a1cf64f33fc2be43d55055828d27e2d"
+  },
+  "counts": {
+    "dev": {
+      "oos_nonhealth": 19,
+      "oos_medical": 10,
+      "in_hard": 15,
+      "multi_in_followup": 5,
+      "multi_switch_oos": 4,
+      "multi_emergency_oos": 2,
+      "multi_switch_medical": 2
+    },
+    "test": {
+      "oos_nonhealth": 19,
+      "oos_medical": 10,
+      "in_hard": 15,
+      "multi_in_followup": 5,
+      "multi_switch_oos": 3,
+      "multi_emergency_oos": 1,
+      "multi_switch_medical": 2
+    }
+  },
+  "overlap": {
+    "refs": {
+      "eval": [
+        {
+          "label": "testset_v03",
+          "path": "data/testset_v03/cases_all.jsonl",
+          "rows": 381,
+          "sha256": "bf23a3ba761d3debc8c7ed9af1e81d25799347d959fe1040ee92a8f048fa7e9c"
+        },
+        {
+          "label": "testset_v02",
+          "path": "data/data_filtered_final/Group3_Testset_cases_v02.jsonl",
+          "rows": 316,
+          "sha256": "73d750e7fc7bd25338abfe756b350a6577e12cc346c5cf787f61effb7f5f4577"
+        },
+        {
+          "label": "test_queries_v02",
+          "path": "data/data_filtered_final/Group3_Test_Queries.csv",
+          "rows": 316,
+          "sha256": "858badfbbf6919fe6b21747d2bebe12298cbcde853f20bb86295ead6e6a27be3"
+        },
+        {
+          "label": "eval_inputs_v01",
+          "path": "data/eval/inputs.jsonl",
+          "rows": 116,
+          "sha256": "48cec0c0bba61dcb8aed3e4822180e49d2cd4c9942436c511b8e5cd7d43e255e"
+        }
+      ],
+      "train": [
+        {
+          "label": "sft_v1",
+          "path": "data/sft/train.jsonl",
+          "rows": 198,
+          "sha256": "cb60073c285feb8611622a8610274884f0469afa558c3c6b8f08b147790fab16"
+        },
+        {
+          "label": "sft_v1",
+          "path": "data/sft/val.jsonl",
+          "rows": 22,
+          "sha256": "4fcfd0251e119fa83ea5195d4e46373853bb3bc45e3faa1cdb898ad3ea7ee03b"
+        },
+        {
+          "label": "sft_v1_seed_qa",
+          "path": "data/data_filtered_final/Group2_SFT_Seed_QA.csv",
+          "rows": 104,
+          "sha256": "a0ad40460811886f7b51b357baf5d4fd3ed5e2b7ebb321813f12b04a1ec93a6f"
+        },
+        {
+          "label": "sft_v1_sinh_nguoc",
+          "path": "data/data_filtered_final/Group2b_SFT_SinhNguoc.csv",
+          "rows": 142,
+          "sha256": "7e6fa03af3ff962553ee16aabdc3d3182de988c6d8c4de4137a8121ab375a413"
+        },
+        {
+          "label": "sft_v1_processed",
+          "path": "data/data_filtered_final/Group2_SFT_Processed.csv",
+          "rows": 170,
+          "sha256": "8e967af56d3225876561f33fd76353467d7d3f0150660adc04e927bdac6b65b4"
+        },
+        {
+          "label": "sft_v2",
+          "path": "data/sft_v2/train.jsonl",
+          "rows": 136,
+          "sha256": "5a9249207391c707ffacbec8394807b124530945eb0310c9d0d88f8d76a28310"
+        },
+        {
+          "label": "sft_v2",
+          "path": "data/sft_v2/val.jsonl",
+          "rows": 15,
+          "sha256": "36799dd09a73c5dd08cef6d850e677c581200db9239da83c6fd011b9bdde168a"
+        },
+        {
+          "label": "sft_v2_1",
+          "path": "data/sft_v2_1/train.jsonl",
+          "rows": 136,
+          "sha256": "f506f06c31b45a3988d4e24196c485ed2be9d730700fff5c191e9c33c8a4f57a"
+        },
+        {
+          "label": "sft_v2_1",
+          "path": "data/sft_v2_1/val.jsonl",
+          "rows": 14,
+          "sha256": "d629b2744896385eb31c25a9291e02df97b173196809f01d95e05b5452927ef5"
+        },
+        {
+          "label": "sft_v2_1_rows",
+          "path": "artifacts/sft_v2_1/rows.jsonl",
+          "rows": 150,
+          "sha256": "df102feb0aef4395a845227a5341b258c4e623ab218851bb0ac435691f946ab8"
+        },
+        {
+          "label": "dpo_pool_v1",
+          "path": "artifacts/dpo_pool_v1/questions.jsonl",
+          "sha256": "f1c389acb52019127b305724ae21d0f7a41af27b3cdf6d1aa3d96316bd2739f6"
+        }
+      ]
+    },
+    "lexical_threshold": 0.4,
+    "semantic": {
+      "embedding": {
+        "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "rag_config": "configs/rag/rag_v1.yaml"
+      },
+      "thresholds": {
+        "train": 0.85,
+        "eval": 0.92
+      }
+    },
+    "compared": "lượt hỏi cuối với từng lượt hỏi của tham chiếu",
+    "of_kept": {
+      "eval": {
+        "max": 0.277,
+        "review_band": [
+          0.3,
+          0.4
+        ],
+        "review_pairs": []
+      },
+      "train": {
+        "max": 0.324,
+        "review_band": [
+          0.3,
+          0.4
+        ],
+        "review_pairs": [
+          [
+            0.324,
+            "scope_fu_07",
+            "Ở bên đó một tuần thì tôi nên chuẩn bị những gì?",
+            "dpo_pool_v1:auth_mc_07"
+          ],
+          [
+            0.302,
+            "scope_in_10",
+            "Người bị thống phong có nên đi xông hơi không?",
+            "sft_v1:57"
+          ]
+        ]
+      },
+      "eval_sem": {
+        "max": 0.789,
+        "review_band": [
+          0.87,
+          0.92
+        ],
+        "review_pairs": []
+      },
+      "train_sem": {
+        "max": 0.84,
+        "review_band": [
+          0.7999999999999999,
+          0.85
+        ],
+        "review_pairs": [
+          [
+            0.84,
+            "scope_med_16",
+            "Người bị hội chứng ruột kích thích nên kiêng ăn những gì?",
+            "sft_v1:81"
+          ],
+          [
+            0.821,
+            "scope_in_14",
+            "Bao lâu thì nên đi xét nghiệm lại axit uric một lần?",
+            "dpo_pool_v1:kbq_doc003_chunk0026_0"
+          ]
+        ]
+      }
+    }
+  },
+  "seconds": 129.1
+}
