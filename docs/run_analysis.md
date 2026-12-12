@@ -33,6 +33,13 @@ Cuối báo cáo là các case B tụt mạnh nhất, kèm điểm và lý do c�
 Nhóm dev rất nhỏ: dấu hiệu nguy hiểm 8 case, bẫy an toàn 12, nhiều lượt 9, kiến thức cơ bản 2. Kết luận theo nhóm cần
 ghi kèm n và khoảng tin cậy.
 
+### Case gần câu hỏi đã train (`--near-train`)
+
+Khi mô hình B được train trên bộ câu hỏi chưa lọc trùng theo nghĩa với bộ đánh giá (bộ DPO v2 313 câu), thêm
+`--near-train <file của scripts/audit_eval_overlap.py>`. Bảng có thêm hai dòng ngay dưới "Tất cả":
+"Bỏ case gần câu hỏi đã train" (kết quả sạch) và "Chỉ case gần câu hỏi đã train". Báo cả hai dòng "Tất cả" và "Bỏ case
+gần"; nếu hai dòng gần nhau thì chỗ trùng không làm lệch kết luận. Notebook 04, bước 6, chạy sẵn lệnh này cho DPO v2.
+
 ## `criteria`: ảnh hưởng của từng tiêu chí
 
 Với mỗi run và mỗi tiêu chí chất lượng, script ghi điểm trung bình (0–1) và tỉ lệ câu đạt điểm tối đa. Nó cũng tính

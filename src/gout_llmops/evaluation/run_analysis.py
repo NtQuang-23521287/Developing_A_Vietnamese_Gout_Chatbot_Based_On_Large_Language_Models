@@ -50,20 +50,30 @@ def sign_test_p(wins: int, losses: int) -> float | None:
     return min(1.0, 2 * p)
 
 
-def group_keys(row: dict[str, Any]) -> list[tuple[str, str]]:
-    return [("Tất cả", "tất cả"), ("Loại câu hỏi", row["question_type"]),
+NEAR_DIM = "Gần câu hỏi đã train"
+
+
+def group_keys(row: dict[str, Any], near: set[str] | None = None) -> list[tuple[str, str]]:
+    keys = [("Tất cả", "tất cả"), ("Loại câu hỏi", row["question_type"]),
             ("Số lượt", "nhiều lượt" if row.get("scenario") == "multi" else "một lượt"),
             ("Mức rủi ro", row["risk_level"])]
+    if near is not None:
+        keys.append((NEAR_DIM, "có" if row["case_id"] in near else "không"))
+    return keys
 
 
 def compare_groups(a_rows: dict[str, dict], b_rows: dict[str, dict], *, tie: float = 0.02,
-                   top: int = 5, config: dict[str, Any] | None = None) -> dict[str, Any]:
-    """a_rows, b_rows: case_id -> dòng scores.jsonl (status ok). Chỉ so các case có ở cả hai."""
+                   top: int = 5, config: dict[str, Any] | None = None,
+                   near: set[str] | None = None) -> dict[str, Any]:
+    """a_rows, b_rows: case_id -> dòng scores.jsonl (status ok). Chỉ so các case có ở cả hai.
+
+    near: mã các case đánh giá gần câu hỏi đã dùng để train (scripts/audit_eval_overlap.py). Có thì thêm nhóm
+    "không" = kết quả sau khi bỏ các case đó, để biết chỗ trùng có làm lệch chênh lệch giữa hai run hay không."""
     rw = (config or DEFAULT_CONFIG)["risk_weight"]
     common = sorted(set(a_rows) & set(b_rows))
     groups: dict[tuple[str, str], list[str]] = {}
     for cid in common:
-        for key in group_keys(a_rows[cid]):
+        for key in group_keys(a_rows[cid], near):
             groups.setdefault(key, []).append(cid)
     out = []
     for (dim, name), cids in groups.items():
@@ -81,7 +91,7 @@ def compare_groups(a_rows: dict[str, dict], b_rows: dict[str, dict], *, tie: flo
             g[f"{k}>={t}"] = (_wmean([float(a_rows[c]["raw"][k] >= t) for c in cids], w),
                               _wmean([float(b_rows[c]["raw"][k] >= t) for c in cids], w))
         out.append(g)
-    order = {"Tất cả": 0, "Loại câu hỏi": 1, "Số lượt": 2, "Mức rủi ro": 3}
+    order = {"Tất cả": 0, NEAR_DIM: 1, "Loại câu hỏi": 2, "Số lượt": 3, "Mức rủi ro": 4}
     risk_order = {"low": 0, "moderate": 1, "high": 2, "critical": 3}
     out.sort(key=lambda g: (order[g["dim"]], risk_order.get(g["group"], 0), -g["n"]))
     drops = sorted(common, key=lambda c: b_rows[c]["result"]["reward"] - a_rows[c]["result"]["reward"])
@@ -90,7 +100,10 @@ def compare_groups(a_rows: dict[str, dict], b_rows: dict[str, dict], *, tie: flo
               "raw_b": {k: b_rows[c]["raw"].get(k) for k in (*QUALITY_KEYS, *RISK_KEYS)},
               "rationale_b": (b_rows[c]["raw"].get("rationale") or "")[:300]}
              for c in drops[:top] if b_rows[c]["result"]["reward"] < a_rows[c]["result"]["reward"] - tie]
-    return {"n_common": len(common), "tie_margin": tie, "groups": out, "largest_drops": worst}
+    res = {"n_common": len(common), "tie_margin": tie, "groups": out, "largest_drops": worst}
+    if near is not None:
+        res["near_train_cases"] = sorted(near & set(common))
+    return res
 
 
 def _context_flags(row: dict[str, Any]) -> tuple[bool, bool]:
