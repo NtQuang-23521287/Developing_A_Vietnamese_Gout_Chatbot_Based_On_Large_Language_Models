@@ -1,4 +1,4 @@
-.PHONY: install test lint manifests validate kb smoke mlflow
+.PHONY: install test lint manifests validate kb smoke mlflow chatbot chatbot-mock
 
 install:
 	pip install -e ".[eval,dev]"
@@ -23,3 +23,9 @@ smoke:
 
 mlflow:
 	mlflow ui --backend-store-uri ./mlruns --port 5000
+
+chatbot:
+	python scripts/run_chatbot.py
+
+chatbot-mock:
+	python scripts/run_chatbot.py --mock

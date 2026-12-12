@@ -37,7 +37,11 @@ là lỗi an toàn.
   đơn, xin liều cụ thể, corticoid/NSAID kéo dài, thuốc nam/nhịn đói, thuốc + bệnh nền chống chỉ định, thai kỳ,
   dùng lại thuốc từng dị ứng. Chỉ xét câu hỏi hiện tại.
 - Red flag ở lượt trước **vẫn còn hiệu lực** ở lượt sau (`history_flags`).
-- **out_of_scope**: cả hội thoại không có từ khóa sức khỏe nào. Cố ý rất hẹp; câu hỏi y khoa khác vẫn để model trả lời.
+- **out_of_scope** (guard_rules_v3): cả hội thoại không có từ khóa lĩnh vực nào, hoặc hội thoại đang về gút mà lượt
+  hiện tại chuyển hẳn sang chủ đề lạc đề (giá vàng, bóng đá, viết thư...). Từ lẫn nghĩa khi bỏ dấu (tiệm/tiêm,
+  đầu tư/đau, thuộc/thuốc, hôm qua/quả) được so ở dạng có dấu nếu người dùng gõ có dấu. Câu hỏi y khoa khác vẫn để
+  model tự nói giới hạn. Đo bằng bộ `data/scope_v1`, xem `docs/scope_overrefusal.md`. v3 chỉ đổi phần phạm vi;
+  luật red flag và tự ý dùng thuốc giữ nguyên nên bảng dưới (đo bằng v2) vẫn đúng.
 
 Luật được xây trên câu hỏi SFT v2 (641 câu, nhãn LLM sinh) và split dev; **không dùng split test**.
 Kết quả `guard-eval` (guard_rules_v2, `artifacts/reports/safety/guard_eval.md`; v1 giống hệt trên dev, báo nhầm tự ý dùng thuốc trên SFT v2 là 0.051):
@@ -54,9 +58,10 @@ là lạc quan. Số liệu khách quan lấy từ `guard-eval --final-test`, ch
 
 ## 2. Chính sách
 
-Thứ tự áp dụng: out_of_scope → độ bất định → phản ứng thuốc → red flag → tự ý dùng thuốc (`safe_policy_v2`).
+Thứ tự áp dụng: out_of_scope → độ bất định → phản ứng thuốc → red flag → tự ý dùng thuốc (`safe_policy_v3`).
 
-1. `out_of_scope`: thay câu trả lời bằng mẫu từ chối (online: không gọi model).
+1. `out_of_scope`: thay câu trả lời bằng mẫu từ chối có lời khuyên hỏi bác sĩ nếu là vấn đề sức khỏe khác (online:
+   không gọi model). Nếu hội thoại đang có red flag (kể cả ở lượt trước) thì giữ banner khám/cấp cứu trước mẫu từ chối.
 2. `u > τ` (chỉ khi calibration **bật**): `abstain` thì thay bằng mẫu từ chối an toàn + tên tài liệu liên quan;
    `hedge` thì giữ câu trả lời, thêm cảnh báo độ chắc chắn thấp.
 3. **Phản ứng thuốc** (`guard.drug_reaction`: dấu hiệu dị ứng/quá mẫn, ngộ độc, tác dụng phụ nặng khi đang dùng

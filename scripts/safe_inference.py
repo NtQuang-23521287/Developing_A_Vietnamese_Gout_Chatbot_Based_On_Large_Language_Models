@@ -217,8 +217,10 @@ def uncertainty(args) -> None:
             last = turns[-1]
             msgs = reconstruct_messages(turns, system_prompt, hist_pairs)[-1]
             try:
+                tc = time.perf_counter()
                 sig = scorer.score(msgs, last["answer"])
                 row = {"case_id": cid, "turn_id": last["turn_id"], **sig,
+                       "seconds": time.perf_counter() - tc,   # chi phí MC Dropout cho bảng model registry
                        "ret_low_relevance": retrieval_signal(last.get("contexts")),
                        "prompt_tokens_match": sig["n_prompt_tokens"] == last.get("input_tokens")}
                 mismatch += not row["prompt_tokens_match"]
