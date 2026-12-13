@@ -10,6 +10,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import time
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
@@ -398,7 +399,14 @@ def train_sft(config: dict[str, Any], *, preflight_only: bool = False,
     print(f"GPU: {torch.cuda.get_device_name(0)}, bf16={use_bf16}, "
           f"steps={'2 (SMOKE)' if smoke_test else 'full'}, "
           f"effective train samples={len(train_rows)}, val={len(val_rows)}")
+    # cùng cách đếm với dpo.py (trọng số 4-bit đóng gói nên tổng là số phần tử lưu trữ, không phải số tham số gốc)
+    trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
+    total = sum(p.numel() for p in model.parameters())
+    torch.cuda.reset_peak_memory_stats()
+    t0 = time.time()
     result = trainer.train(resume_from_checkpoint=str(resume_from) if resume_from else None)
+    runtime = time.time() - t0   # train tiếp sau khi ngắt: chỉ tính phần chạy lần này (xem resumed_from_checkpoint)
+    peak_mb = torch.cuda.max_memory_allocated() / 1024 ** 2
     if not bool(torch.isfinite(torch.tensor(float(result.training_loss)))):
         raise RuntimeError("Non-finite training_loss! Stop; Gemma3/T4 precision combination might be unstable")
     if smoke_test:
@@ -417,6 +425,10 @@ def train_sft(config: dict[str, Any], *, preflight_only: bool = False,
         "medical_answers_approved": medical_reviewed,
         "research_only_draft": not medical_reviewed,
         "resumed_from_checkpoint": resume_from.name if resume_from else None,
+        "gpu": torch.cuda.get_device_name(0), "precision": "bf16" if use_bf16 else "fp16",
+        "train_runtime_seconds": runtime, "gpu_hours": runtime / 3600, "peak_vram_mb": peak_mb,
+        "train_metrics": result.metrics,
+        "trainable_params": trainable, "trainable_ratio": trainable / total if total else None,
         "config": config,
     }
     (output_dir / "sft_run_metadata.json").write_text(json.dumps(runmeta, ensure_ascii=False, indent=2),

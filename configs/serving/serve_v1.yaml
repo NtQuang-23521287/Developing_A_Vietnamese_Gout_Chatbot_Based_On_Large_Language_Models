@@ -1,0 +1,21 @@
+# Giai đoạn 5 — chatbot có giao diện (FastAPI + Streamlit). Thiết kế: docs/chatbot_ui.md
+# Dùng đúng giao thức đánh giá (prompt, RAG, số cặp lịch sử, giới hạn token) và đúng lớp an toàn,
+# nên câu trả lời trên giao diện giống câu trả lời đã chấm trên dev với cùng mô hình.
+name: serve_v1
+
+model_config: configs/models/qwen3_8b.yaml
+# Mô hình tốt nhất hiện có: Qwen3-8B SFT v3.1 (qua cổng quyết định, mục 4.6 báo cáo). Đổi sang adapter DPO khi có.
+# Ghi đè bằng biến môi trường GOUT_ADAPTER (đặt "none" để chạy mô hình gốc).
+adapter_path: artifacts/runs/sft_qwen3_8b_v3_1
+
+# Lấy prompt hệ thống, cấu hình RAG, max_history_pairs, max_input_tokens từ cấu hình đánh giá dev/test.
+eval_config: configs/evaluation/baseline_v03_381.yaml
+# Guard + policy của lớp an toàn. Nhánh từ chối theo độ bất định đang tắt (threshold null, mục 6.3 báo cáo).
+safety_config: configs/safety/safe_inference_v1.yaml
+
+# Đánh giá Đạt/Chưa đạt và câu trả lời sửa lại (chế độ nghiệm thu trên giao diện) ghi vào đây.
+feedback_path: artifacts/feedback/feedback.jsonl
+
+limits:
+  max_question_chars: 2000
+  max_history_messages: 20      # lịch sử gửi lên mỗi lượt; guard xét mọi lượt người dùng trong đó

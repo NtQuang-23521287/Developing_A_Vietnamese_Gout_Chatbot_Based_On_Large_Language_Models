@@ -16,6 +16,15 @@ def git_commit() -> str | None:
         return None
 
 
+def gpu_name() -> str | None:
+    """Tên GPU của run (ghi vào run_manifest cho bảng model registry); None nếu không có CUDA."""
+    try:
+        import torch
+        return torch.cuda.get_device_name(0) if torch.cuda.is_available() else None
+    except Exception:
+        return None
+
+
 @dataclass(frozen=True)
 class RunContext:
     run_id: str

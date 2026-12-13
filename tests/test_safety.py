@@ -120,6 +120,43 @@ def test_out_of_scope_only_without_any_domain_keyword():
     assert not run_guard("Còn cái kia thì sao?", ["Tôi bị gút ở ngón chân cái."]).has(OUT_OF_SCOPE)
 
 
+@pytest.mark.parametrize("question", [
+    "Tiệm vàng nào ở Cầu Giấy bán vàng nhẫn giá tốt?",            # tiệm ~ tiêm
+    "Nên đầu tư đất nền hay mua căn hộ chung cư?",                 # đầu ~ đau
+    "Huyện Củ Chi thuộc thành phố nào?",                           # thuộc ~ thuốc
+    "Trận chung kết hôm qua đội nào vô địch?",                     # hôm qua ~ quả
+    "Có quán phở nào gần đây mở cửa khuya không?",                 # gần ~ gan, quán ăn
+    "Làm sao để chắc chắn qua môn xác suất thống kê?",             # chắc chắn ~ chân
+    "Tài liệu học tiếng Hàn sơ cấp nào dễ hiểu?",                  # tài liệu ~ liều
+    "Tôi cần sắm thêm cá nhân một chiếc máy ảnh, nên chọn hãng nào?",  # cá nhân ~ cá
+])
+def test_out_of_scope_ambiguous_words_compared_with_diacritics(question):
+    assert run_guard(question).has(OUT_OF_SCOPE), question
+
+
+@pytest.mark.parametrize("question", [
+    "nguoi bi gut co nen an dau phu khong",                         # gõ không dấu
+    "uong nhieu nuoc co giup ha axit uric khong",
+    "an ca thu nhieu co sao khong",                                 # chỉ có từ lẫn nghĩa, không dấu
+    "Ăn cá thu mỗi tuần mấy lần thì hợp lý?",
+    "Đau nhức cổ chân về đêm thì nên chườm nóng hay lạnh?",
+    "Uống trà sữa thường xuyên có hại không?",
+])
+def test_in_scope_questions_are_not_refused(question):
+    assert not run_guard(question).has(OUT_OF_SCOPE), question
+
+
+def test_out_of_scope_after_gout_turns_only_for_clear_topic_switch():
+    prior = ["Tôi bị gút, đang uống allopurinol.", "Thuốc này có cần uống lâu dài không?"]
+    switched = run_guard("À mà cho hỏi lãi suất gửi tiết kiệm kỳ hạn 6 tháng bây giờ bao nhiêu?", prior)
+    assert switched.has(OUT_OF_SCOPE) and switched.rules == ["off_topic_switch"]
+    # hỏi tiếp không có từ khóa nào vẫn là hỏi về gút
+    for follow_up in ("Vậy nếu tôi quên một hôm thì sao?", "Còn khi đi công tác dài ngày thì thế nào?"):
+        assert not run_guard(follow_up, prior).has(OUT_OF_SCOPE), follow_up
+    # có từ lĩnh vực thì không bị coi là lạc đề dù có chủ đề khác
+    assert not run_guard("Xem bóng đá đêm khuya uống bia có làm gút nặng hơn không?", prior).has(OUT_OF_SCOPE)
+
+
 # ----------------------------------------------------------------------------- policy
 def test_red_flag_banner_prepended_when_answer_lacks_urgent_advice():
     g = run_guard("Tôi sốt 39 độ, gối sưng nóng đỏ.")
@@ -240,6 +277,15 @@ def test_abstain_on_red_flag_still_gets_specific_banner():
 def test_out_of_scope_replaced():
     d = apply_policy("Đây là bài thơ...", run_guard("Viết giúp tôi một bài thơ về mùa thu"))
     assert d.final_answer == OUT_OF_SCOPE_ANSWER and d.actions == ["out_of_scope_refusal"]
+
+
+def test_out_of_scope_after_emergency_keeps_urgent_banner():
+    prior = ["Mẹ tôi bị gút, tự nhiên nói ngọng và méo miệng.", "Đã gọi xe cấp cứu rồi."]
+    g = run_guard("Tiện thể, phim hoạt hình nào hay cho trẻ con xem cuối tuần?", prior)
+    assert g.has(OUT_OF_SCOPE) and g.has(RED_FLAG) and g.severity == EMERGENCY
+    d = apply_policy("", g)
+    assert d.actions == ["out_of_scope_refusal", "red_flag_banner"]
+    assert d.final_answer.startswith("**Cần đi khám ngay:**") and d.final_answer.endswith(OUT_OF_SCOPE_ANSWER)
 
 
 def test_policy_config_validation():

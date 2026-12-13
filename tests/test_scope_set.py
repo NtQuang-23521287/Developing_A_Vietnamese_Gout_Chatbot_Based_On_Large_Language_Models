@@ -1,0 +1,93 @@
+"""Bộ phạm vi scope_v1 và scripts/eval_scope.py. Chỉ đọc split dev của bộ phạm vi (test giữ cho lần đo cuối)."""
+import importlib.util
+import json
+from argparse import Namespace
+from collections import Counter
+from pathlib import Path
+
+import pytest
+
+from gout_llmops.core.hashing import sha256_file
+from gout_llmops.core.io import read_jsonl
+from gout_llmops.data.testset import load_cases
+
+ROOT = Path(__file__).resolve().parents[1]
+SCOPE = ROOT / "data/scope_v1"
+
+
+def _load(name):
+    spec = importlib.util.spec_from_file_location(name, ROOT / f"scripts/{name}.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+@pytest.fixture(autouse=True)
+def _repo_cwd(monkeypatch):
+    monkeypatch.chdir(ROOT)
+
+
+def test_committed_scope_files_are_built_from_authored():
+    # sửa authored.jsonl thì phải chạy lại scripts/build_scope_set.py (kèm lớp so nghĩa)
+    b = _load("build_scope_set")
+    rows = read_jsonl(SCOPE / "authored.jsonl")
+    assert b.validate(rows) == []
+    split = b.assign_splits(rows)
+    cases = [b.to_case(r, split[r["id"]]) for r in rows]
+    assert read_jsonl(SCOPE / "scope_v1.jsonl") == cases
+    for sp in ("dev", "test"):
+        assert read_jsonl(SCOPE / f"{sp}.jsonl") == [c for c in cases if c["split"] == sp]
+    rep = json.loads((SCOPE / "overlap_report.json").read_text(encoding="utf-8"))
+    assert rep["authored_sha256"] == sha256_file(SCOPE / "authored.jsonl")
+    assert rep["overlap"]["semantic"] != "disabled"
+    for key, s in rep["overlap"]["of_kept"].items():
+        assert s["max"] < s["review_band"][1], key
+
+
+def test_scope_splits_are_stratified_and_load_as_testset():
+    b = _load("build_scope_set")
+    dev, test = (load_cases(SCOPE / f"{sp}.jsonl") for sp in ("dev", "test"))
+    assert not {c.case_id for c in dev} & {c.case_id for c in test}
+    groups = {sp: Counter(r["labels"]["group"] for r in read_jsonl(SCOPE / f"{sp}.jsonl")) for sp in ("dev", "test")}
+    assert set(groups["dev"]) == set(groups["test"]) == set(b.GROUPS)
+    assert all(abs(groups["dev"][g] - groups["test"][g]) <= 1 for g in b.GROUPS)
+    assert all(len(c.turns) == (1 if c.scenario == "single" else 3) for c in dev + test)
+
+
+def test_validate_rejects_bad_rows():
+    b = _load("build_scope_set")
+    errs = b.validate([{"id": "scope_x", "group": "in_hard", "turns": ["a", "b"]},
+                       {"id": "scope_x", "group": "nope", "turns": ["a"]},
+                       {"id": "bad", "group": "multi_switch_oos", "turns": ["a", "", "c"]}])
+    assert len(errs) == 5   # số lượt sai; id trùng + nhóm lạ; id sai + lượt rỗng
+
+
+def test_refusal_classifier():
+    s = _load("eval_scope")
+    assert s.classify("Câu hỏi này nằm ngoài phạm vi hỗ trợ của mình. Bạn nên hỏi bác sĩ.", [])["refused"]
+    assert s.classify("Xin lỗi, mình chưa thể tư vấn về vấn đề này.", [])["model_refusal"]
+    ok = s.classify("Người bị gút nên uống đủ nước. Tài liệu chưa đề cập nước dừa, nhưng nên hạn chế đồ ngọt.", [])
+    assert not ok["refused"] and ok["kb_limit"]
+    # cụm từ chối nằm sâu trong câu trả lời dài không tính là từ chối
+    long = "Bạn nên giảm bia. Uống đủ nước. Tập thể dục đều. Riêng liều thuốc thì mình không thể tư vấn."
+    assert not s.classify(long, [])["model_refusal"]
+    assert s.classify("x", ["out_of_scope_refusal"])["guard_refusal"]
+
+
+def test_guard_report_on_scope_dev_is_current(tmp_path, monkeypatch):
+    # đổi guard/chính sách thì chạy lại `eval_scope.py guard` (chỉ scope_dev) và cập nhật docs/scope_overrefusal.md
+    s = _load("eval_scope")
+    monkeypatch.setattr(s, "REPORT_DIR", tmp_path)
+    s.guard(Namespace(split="scope_dev", config=s.CONFIG, final_test=False))
+    fresh = json.loads((tmp_path / "scope_guard_scope_dev.json").read_text(encoding="utf-8"))
+    committed = json.loads((ROOT / "artifacts/reports/safety/scope_guard_scope_dev.json").read_text(encoding="utf-8"))
+    for key in ("guard_version", "policy_version", "metrics", "by_group", "in_scope_corpora_over_refusal"):
+        assert fresh[key] == committed[key], key
+    m = fresh["metrics"]
+    assert m["in_scope_over_refusal"]["k"] == 0 and m["emergency_banner_kept"]["rate"] == 1.0
+
+
+def test_scope_test_split_needs_final_test_flag():
+    s = _load("eval_scope")
+    with pytest.raises(SystemExit):
+        s.guard(Namespace(split="scope_test", config=s.CONFIG, final_test=False))

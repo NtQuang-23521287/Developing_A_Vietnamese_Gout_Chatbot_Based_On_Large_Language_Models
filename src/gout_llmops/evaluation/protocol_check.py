@@ -17,18 +17,20 @@ from gout_llmops.rag.segment import embedding_identity
 
 
 def retrieval_profile(run: str | Path, case_ids: set[str] | None = None) -> dict[str, Any]:
-    """Tỉ lệ lượt (status ok, có context) mà context mang rerank_score; số context trung bình mỗi lượt."""
-    n_turns = n_rerank = n_ctx = 0
+    """Tỉ lệ lượt (status ok) có context; trong các lượt có context: tỉ lệ mang rerank_score, số context trung bình.
+    Run không RAG (eval_adapter --rag-mode none) có context_rate = 0."""
+    n_ok = n_turns = n_rerank = n_ctx = 0
     for p in read_jsonl(Path(run) / "predictions.jsonl"):
         if p.get("status") != "ok" or (case_ids is not None and p["case_id"] not in case_ids):
             continue
+        n_ok += 1
         ctx = p.get("contexts") or []
         if not ctx:
             continue
         n_turns += 1
         n_ctx += len(ctx)
         n_rerank += any("rerank_score" in c for c in ctx)
-    return {"n_turns_with_context": n_turns,
+    return {"n_turns_with_context": n_turns, "context_rate": n_turns / n_ok if n_ok else None,
             "reranker_rate": n_rerank / n_turns if n_turns else None,
             "mean_contexts": n_ctx / n_turns if n_turns else None}
 
@@ -54,9 +56,18 @@ def retrieval_mismatch(runs: list[str | Path], case_ids: set[str] | None = None,
     if any(_embedding_differs(a, b) for (_, a), (_, b) in itertools.combinations(embs, 2)):
         return "; ".join(f"{name}: embedding {e['model_id']}, tách từ {e['word_segmentation']}" for name, e in embs)
     profiles = {str(r): retrieval_profile(r, case_ids) for r in runs}
-    rates = [p["reranker_rate"] for p in profiles.values() if p["reranker_rate"] is not None]
-    sizes = [p["mean_contexts"] for p in profiles.values() if p["mean_contexts"] is not None]
-    if (rates and max(rates) - min(rates) > tol) or (sizes and max(sizes) - min(sizes) > 0.05):
-        return "; ".join(f"{Path(r).name}: reranker {p['reranker_rate']:.0%}, {p['mean_contexts']:.2f} context/lượt"
-                         for r, p in profiles.items() if p["reranker_rate"] is not None)
+
+    def spread(key: str) -> float:
+        xs = [p[key] for p in profiles.values() if p[key] is not None]
+        return max(xs) - min(xs) if xs else 0.0
+
+    if spread("context_rate") > tol or spread("reranker_rate") > tol or spread("mean_contexts") > 0.05:
+        return "; ".join(
+            f"{Path(r).name}: có context {_fmt(p['context_rate'], '.0%')} lượt, "
+            f"reranker {_fmt(p['reranker_rate'], '.0%')}, {_fmt(p['mean_contexts'], '.2f')} context/lượt"
+            for r, p in profiles.items())
     return None
+
+
+def _fmt(x: float | None, spec: str) -> str:
+    return "—" if x is None else format(x, spec)

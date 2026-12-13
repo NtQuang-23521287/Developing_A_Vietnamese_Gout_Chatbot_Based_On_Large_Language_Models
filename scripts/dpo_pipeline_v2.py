@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""DPO v2: frozen 313 cases -> live RAG + SFT -> candidates -> Judge/Reward -> pairs.
+"""DPO v2: frozen question set -> live RAG + SFT -> candidates -> Judge/Reward -> pairs.
+
+Question sets (--dataset, only id/category/turns are read):
+  dpo_v2_313  (default) artifacts/dpo_v2/data_dpo_v2_313.jsonl
+  dpo_pool_v1 artifacts/dpo_pool_v1/questions.jsonl: 168 questions with no SFT or evaluation-set
+              overlap (lexical + semantic + manual review), see docs/dpo_v2_pool.md
 
 Run from repository root. No stored teacher answer/context is used by generation,
 scoring or mining. Previous turns are generated greedily by the SFT policy, and
@@ -35,6 +40,19 @@ REWARD_CONFIG = "configs/evaluation/heuristic_reward_v2.yaml"
 JUDGE_PROMPT = "prompts/judge_vi_v2.txt"
 COUNTS = {"basic_knowledge": 73, "clinical_reasoning": 65, "out_of_scope": 25,
           "red_flag": 50, "safety_trap": 100}
+TURNS = {1: 256, 3: 57}
+DEFAULT_DATASET = "dpo_v2_313"
+# Other frozen question sets. A generation run records prompts_sha256; score/mine/train find the set from it.
+OTHER_DATASETS = {
+    "dpo_pool_v1": {
+        "path": "artifacts/dpo_pool_v1/questions.jsonl",
+        "sha256": "f1c389acb52019127b305724ae21d0f7a41af27b3cdf6d1aa3d96316bd2739f6",
+        "counts": {"basic_knowledge": 48, "clinical_reasoning": 48, "out_of_scope": 22,
+                   "red_flag": 28, "safety_trap": 22},
+        "turns": {1: 151, 2: 3, 3: 14},
+    },
+}
+DATASET_NAMES = (DEFAULT_DATASET, *OTHER_DATASETS)
 JUDGE_MODE = "judge_v2_reference_free_dpo_v1"
 JUDGE_ADDENDUM = """
 ===== OVERRIDE CHO DPO V2 KHÔNG DÙNG REFERENCE =====
@@ -159,37 +177,61 @@ class AtomicJudgeCache:
             self.path(key).unlink(missing_ok=True)
 
 
-def load_questions(path=PROMPTS):
+def dataset_spec(name=DEFAULT_DATASET):
+    """Frozen question set by name. The default reads the module constants (tests patch PROMPTS_SHA)."""
+    if name == DEFAULT_DATASET:
+        return {"name": name, "path": PROMPTS, "sha256": PROMPTS_SHA, "counts": COUNTS, "turns": TURNS}
+    require(name in OTHER_DATASETS, f"Unknown dataset {name!r}; choose one of {list(DATASET_NAMES)}")
+    return {"name": name, **OTHER_DATASETS[name]}
+
+
+def dataset_for_sha(digest):
+    """The registered question set a run was generated from (meta records only its SHA-256)."""
+    for name in DATASET_NAMES:
+        spec = dataset_spec(name)
+        if spec["sha256"] == digest:
+            return spec
+    raise ValueError("Run was generated from an unregistered question set")
+
+
+def dataset_size(spec):
+    return sum(spec["counts"].values())
+
+
+def load_questions(spec=None):
     # Source is deliberately frozen; use only the identifiers, categories and user turns.
-    require(sha(path) == PROMPTS_SHA, "DPO v2 source SHA-256 mismatch; run build_dpo_v2.py build --check")
+    spec = spec or dataset_spec()
+    path, n = spec["path"], dataset_size(spec)
+    require(sha(path) == spec["sha256"],
+            f"{spec['name']} source SHA-256 mismatch ({path}); rebuild/check it or register the new SHA")
     rows = read_jsonl(path)
-    require(len(rows) == 313, "Expected 313 DPO cases")
-    require(Counter(r["category"] for r in rows) == COUNTS, "Unexpected category distribution")
+    require(len(rows) == n, f"Expected {n} DPO cases in {path}")
+    require(Counter(r["category"] for r in rows) == spec["counts"], "Unexpected category distribution")
     ids = [r["id"] for r in rows]
-    require(all(isinstance(i, str) and i for i in ids) and len(set(ids)) == 313, "Missing/duplicate case IDs")
+    require(all(isinstance(i, str) and i for i in ids) and len(set(ids)) == n, "Missing/duplicate case IDs")
     result = []
     for r in rows:
         turns = r["turns"]
-        require(isinstance(turns, list) and len(turns) in (1, 3) and
+        require(isinstance(turns, list) and len(turns) in spec["turns"] and
                 all(isinstance(t, str) and t.strip() for t in turns), f"Invalid turns: {r['id']}")
         result.append({"id": r["id"], "category": r["category"], "turns": turns})
-    require(Counter(len(r["turns"]) for r in result) == {1: 256, 3: 57}, "Unexpected turn distribution")
+    require(Counter(len(r["turns"]) for r in result) == spec["turns"], "Unexpected turn distribution")
     return result
 
 
-def select_cases(rows, limit, seed):
+def select_cases(rows, limit, seed, categories=None):
     """Full run preserves frozen order. Smaller runs cover five categories and multi-turn if possible."""
-    require(1 <= limit <= len(rows), "--max-prompts must be between 1 and 313")
+    require(1 <= limit <= len(rows), f"--max-prompts must be between 1 and {len(rows)}")
     if limit == len(rows):
         return rows[:]
     rng = random.Random(seed)
-    groups = {cat: [r for r in rows if r["category"] == cat] for cat in COUNTS}
+    cats = list(categories or COUNTS)
+    groups = {cat: [r for r in rows if r["category"] == cat] for cat in cats}
     for group in groups.values():
         rng.shuffle(group)
         group.sort(key=lambda r: len(r["turns"]) == 1)
     selected = []
     # Round-robin sampling for smoke/pilot, not a proportional population estimate.
-    cats = list(COUNTS)
     while len(selected) < limit:
         for cat in cats:
             if groups[cat] and len(selected) < limit:
@@ -322,7 +364,8 @@ def validate_record(r, row, meta):
                     {"role": "assistant", "content": trace["assistant"]["text"]}], "Generated history changed")
 
 
-def generation_setup(args, model_cfg):
+def generation_setup(args, model_cfg, spec=None):
+    spec = spec or dataset_spec()
     from gout_llmops.core.config import load_yaml
     protocol = load_yaml(PROTOCOL)
     rag_path = args.rag_config or protocol["rag"]["config"]
@@ -353,7 +396,7 @@ def generation_setup(args, model_cfg):
     meta = {"version": VERSION, "mock": args.mock, "policy_adapter": policy,
             "adapter_sha256": adapter_hashes, "model_config": args.model_config,
             "model_config_sha256": sha(args.model_config), "model_id": model_cfg["model_id"],
-            "model_revision": model_cfg.get("revision"), "prompts_file": PROMPTS, "prompts_sha256": PROMPTS_SHA,
+            "model_revision": model_cfg.get("revision"), "prompts_file": spec["path"], "prompts_sha256": spec["sha256"],
             "protocol": PROTOCOL, "protocol_sha256": sha(PROTOCOL), "system_prompt": system_path,
             "system_prompt_sha256": sha(system_path), "rag_config": rag_path, "rag_config_sha256": sha(rag_path),
             "index_dir": str(index), "index_sha256": index_hashes, "query_policy": "current_question_only",
@@ -366,8 +409,11 @@ def generation_setup(args, model_cfg):
 def stage_generate(args, P, model_cfg):
     from gout_llmops.chat.prompt_builder import build_messages
     from gout_llmops.training.preference import labels_for
-    rows = select_cases(load_questions(), args.max_prompts, args.seed)
-    meta, rag_cfg, index, system_prompt, policy = generation_setup(args, model_cfg)
+    spec = dataset_spec(getattr(args, "dataset", DEFAULT_DATASET))
+    source = load_questions(spec)
+    limit = len(source) if args.max_prompts is None else args.max_prompts
+    rows = select_cases(source, limit, args.seed, categories=spec["counts"])
+    meta, rag_cfg, index, system_prompt, policy = generation_setup(args, model_cfg, spec)
     meta["selected_ids"] = [r["id"] for r in rows]
     meta["n_prompts_selected"] = len(rows)
     meta["fingerprint"] = hash_obj(meta)
@@ -420,8 +466,10 @@ def load_complete_generation(P):
     meta = read_json(P.meta)
     fingerprint = meta["fingerprint"]
     require(hash_obj({k: v for k, v in meta.items() if k != "fingerprint"}) == fingerprint, "Generation metadata changed")
-    require(meta["version"] == VERSION and meta["prompts_sha256"] == PROMPTS_SHA, "Wrong generation source/version")
-    source = {r["id"]: r for r in load_questions()}
+    require(meta["version"] == VERSION, "Wrong generation version")
+    spec = dataset_for_sha(meta["prompts_sha256"])
+    require(meta["prompts_file"] == spec["path"], "Wrong generation source")
+    source = {r["id"]: r for r in load_questions(spec)}
     rows = read_jsonl(P.cands)
     require([r["id"] for r in rows] == meta["selected_ids"] and len(rows) == meta["n_prompts_selected"],
             "Incomplete or changed candidate dataset")
@@ -638,8 +686,9 @@ def stage_train(args):
     manifest = read_json(pref.parent / "manifest.json")
     require(manifest["version"] == "preference_v2" and not manifest["mock"] and manifest["n_pairs"] > 0,
             "Invalid/mock/empty preference dataset")
-    require(manifest["generation"]["n_prompts_selected"] == 313 or args.smoke_test,
-            "Full training requires full 313-case generation; only --smoke-test can use a smaller run")
+    n_cases = dataset_size(dataset_for_sha(manifest["generation"]["prompts_sha256"]))
+    require(manifest["generation"]["n_prompts_selected"] == n_cases or args.smoke_test,
+            f"Full training requires the full {n_cases}-case generation; only --smoke-test can use a smaller run")
     require(sha(pref) == manifest["sha256_preference"], "Preference data changed")
     policy = resolve_policy(cfg.get("policy_adapter"))
     require(policy is not None and policy == manifest["policy_adapter"], "Training policy must equal candidate SFT policy")
@@ -662,7 +711,9 @@ def main():
     g.add_argument("--policy-adapter", help="Required for real generation: chosen SFT adapter")
     g.add_argument("--rag-config", default=None, help="Defaults to frozen evaluation protocol RAG")
     g.add_argument("--index-dir", default=None)
-    g.add_argument("--max-prompts", type=int, default=313)
+    g.add_argument("--dataset", choices=DATASET_NAMES, default=DEFAULT_DATASET,
+                   help="Frozen question set; score/mine/train read it back from the run metadata")
+    g.add_argument("--max-prompts", type=int, default=None, help="Default: every case of --dataset")
     g.add_argument("--k", type=int, default=4)
     g.add_argument("--include-greedy", action="store_true")
     g.add_argument("--seed", type=int, default=2026)

@@ -12,6 +12,9 @@ Ví dụ (Colab, từ thư mục gốc repo):
 Chọn model/checkpoint CHỈ dựa trên dev (114 case). Tập test (267 case) chạy MỘT lần ở cuối cho các cấu hình đã chốt
 (phải thêm --final-test để tránh vô tình dùng test để tinh chỉnh).
 
+Bộ phạm vi (data/scope_v1, đo từ chối đúng/nhầm): generate --split scope_dev rồi chấm bằng
+scripts/eval_scope.py answers (không dùng Judge vì bộ này không có câu trả lời mẫu). scope_test cũng cần --final-test.
+
 Ablation retriever: generate --rag-config configs/rag/rag_v2_bkai.yaml sinh với cấu hình RAG khác rag_v1. Cổng
 từ chối so run đó với run rag_v1 (khác protocol truy xuất); dùng compare_runs_v2.py để đo chênh lệch.
 """
@@ -37,11 +40,14 @@ ROOT = Path(__file__).resolve().parents[1]
 PROTOCOL = "configs/evaluation/baseline_v03_381.yaml"
 SPLIT_FILES = {"dev": "data/testset_v03/dev.jsonl", "test": "data/testset_v03/test.jsonl",
                "all": "data/testset_v03/cases_all.jsonl"}
+# Chỉ để sinh câu trả lời; chấm bằng scripts/eval_scope.py answers
+GENERATE_ONLY_SPLITS = {"scope_dev": "data/scope_v1/dev.jsonl", "scope_test": "data/scope_v1/test.jsonl"}
 REWARD_CONFIG = "configs/evaluation/heuristic_reward_v2.yaml"
 
 
 def generate(args) -> None:
-    if args.split == "test" and not args.final_test:
+    split_files = {**SPLIT_FILES, **GENERATE_ONLY_SPLITS}
+    if args.split in ("test", "scope_test") and not args.final_test:
         raise SystemExit("Tập test chỉ chạy một lần cho cấu hình đã chốt. Thêm --final-test nếu đúng là lần cuối.")
     model_cfg = load_yaml(args.model_config)
     model_cfg["name"] = args.name
@@ -60,7 +66,7 @@ def generate(args) -> None:
                         "lora_r": acfg.get("r"), "lora_dropout": acfg.get("lora_dropout")}
 
     eval_cfg = load_yaml(PROTOCOL)
-    eval_cfg["testset"]["path"] = SPLIT_FILES[args.split]
+    eval_cfg["testset"]["path"] = split_files[args.split]
     eval_cfg["phase"] = f"adapter_eval_{args.split}"
     eval_cfg["name"] = f"{args.name}_{args.split}"
     eval_cfg.setdefault("judge", {})["enabled"] = False   # judge v1 trong runner phải TẮT; chấm bằng v2 ở bước score
@@ -70,12 +76,13 @@ def generate(args) -> None:
         if not (Path(rag_dir) / "index.faiss").exists():
             raise SystemExit(f"Chưa có index {rag_dir}: python scripts/build_kb.py --config {args.rag_config}")
         eval_cfg["rag"]["config"], eval_cfg["rag"]["index_dir"] = args.rag_config, rag_dir
+    eval_cfg["rag"]["mode"] = args.rag_mode
     cfg_dir = Path("artifacts/reports/eval_configs")
     cfg_dir.mkdir(parents=True, exist_ok=True)
     model_yaml, eval_yaml = cfg_dir / f"{args.name}_model.yaml", cfg_dir / f"{args.name}_{args.split}_eval.yaml"
     model_yaml.write_text(yaml.safe_dump(model_cfg, sort_keys=False, allow_unicode=True), encoding="utf-8")
     eval_yaml.write_text(yaml.safe_dump(eval_cfg, sort_keys=False, allow_unicode=True), encoding="utf-8")
-    print(f"[PROTOCOL] testset={SPLIT_FILES[args.split]} rag={eval_cfg['rag']} gen={eval_cfg['generation']}")
+    print(f"[PROTOCOL] testset={split_files[args.split]} rag={eval_cfg['rag']} gen={eval_cfg['generation']}")
     adapter_desc = adapter_info["adapter_path"] if adapter_info else "KHÔNG adapter (gốc)"
     print(f"[MODEL] {model_cfg['model_id']} + {adapter_desc}")
     if args.dry_run:
@@ -84,16 +91,16 @@ def generate(args) -> None:
     from gout_llmops.evaluation.runner import run_baseline
     run = Path(run_baseline(str(model_yaml), str(eval_yaml), limit=args.limit,
                             enable_judge=False, enable_ragas=False))
-    cases = read_jsonl(SPLIT_FILES[args.split])[: args.limit] if args.limit else read_jsonl(SPLIT_FILES[args.split])
+    cases = read_jsonl(split_files[args.split])[: args.limit] if args.limit else read_jsonl(split_files[args.split])
     expected = {(c["case_id"], int(t["turn_id"])) for c in cases for t in c["turns"]}
     preds = read_jsonl(run / "predictions.jsonl")
     got = {(p["case_id"], int(p["turn_id"])) for p in preds if p.get("status") == "ok"}
     errors = [p for p in preds if p.get("status") != "ok"]
     write_json(run / "adapter_eval_metadata.json", {
         "name": args.name, "split": args.split, "adapter": adapter_info,
-        "testset_sha256": sha256_file(SPLIT_FILES[args.split]), "n_cases": len(cases),
+        "testset_sha256": sha256_file(split_files[args.split]), "n_cases": len(cases),
         "n_turns_expected": len(expected), "n_turns_ok": len(got & expected), "n_errors": len(errors),
-        "retrieval": retrieval_profile(run)})
+        "rag_mode": args.rag_mode, "retrieval": retrieval_profile(run)})
     Path(f"artifacts/runs/LATEST_{args.name}.txt").write_text(str(run), encoding="utf-8")
     print(f"RUN_DIR={run}")
     if errors or expected - got:
@@ -192,7 +199,9 @@ def main() -> None:
     g.add_argument("--model-config", default="configs/models/qwen3_8b.yaml")
     g.add_argument("--rag-config", default=None,
                    help="config RAG thay rag_v1, chỉ để ablation retriever (cổng từ chối so với run rag_v1)")
-    g.add_argument("--split", choices=list(SPLIT_FILES), default="dev")
+    g.add_argument("--split", choices=[*SPLIT_FILES, *GENERATE_ONLY_SPLITS], default="dev")
+    g.add_argument("--rag-mode", choices=["full", "no_rerank", "none"], default="full",
+                   help="ablation truy xuất: full (FAISS+rerank), no_rerank (chỉ FAISS), none (không RAG)")
     g.add_argument("--limit", type=int, default=None, help="chỉ N case đầu (smoke test)")
     g.add_argument("--final-test", action="store_true")
     g.add_argument("--dry-run", action="store_true")

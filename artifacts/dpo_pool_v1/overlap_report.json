@@ -1,0 +1,567 @@
+{
+  "version": "dpo_pool_v1",
+  "created_at": "2026-12-06T09:24:21+0700",
+  "inputs": {
+    "source_questions": "artifacts/sft_v2/questions.jsonl",
+    "source_questions_sha256": "a19d51ff4e078b4e9dd87e15fe884827f53cd5855d748ef0e1040d296b167bd3",
+    "reused_sources": [
+      "kb_generated",
+      "dialog_generated"
+    ],
+    "authored": "data/dpo_pool_v1/authored.jsonl",
+    "authored_sha256": "2c85ce3943c3b2ce919420c2db7a574410319dbbec2d8bb05c17271826159ef6",
+    "excluded_sources": "seed_qa, sinh_nguoc (câu hỏi gốc của SFT v1)",
+    "n_sft_ids": 151
+  },
+  "guard": {
+    "lexical": {
+      "metric": "Jaccard 4-gram ký tự của câu đã chuẩn hóa; hội thoại: lượt giống nhất",
+      "threshold": 0.4
+    },
+    "semantic": {
+      "metric": "cosine giữa vector cả hội thoại (đã chuẩn hóa L2)",
+      "per_turn": "với bộ đánh giá còn so lượt hỏi cuối với từng lượt hỏi của mọi case (cùng ngưỡng eval)",
+      "thresholds": {
+        "eval": 0.85,
+        "sft": 0.92,
+        "pool": 0.92
+      }
+    },
+    "embedding": {
+      "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "rag_config": "configs/rag/rag_v1.yaml"
+    },
+    "references": {
+      "sft": [
+        {
+          "label": "sft_v1",
+          "path": "data/sft/train.jsonl",
+          "rows": 198,
+          "sha256": "cb60073c285feb8611622a8610274884f0469afa558c3c6b8f08b147790fab16"
+        },
+        {
+          "label": "sft_v1",
+          "path": "data/sft/val.jsonl",
+          "rows": 22,
+          "sha256": "4fcfd0251e119fa83ea5195d4e46373853bb3bc45e3faa1cdb898ad3ea7ee03b"
+        },
+        {
+          "label": "sft_v1_seed_qa",
+          "path": "data/data_filtered_final/Group2_SFT_Seed_QA.csv",
+          "rows": 104,
+          "sha256": "a0ad40460811886f7b51b357baf5d4fd3ed5e2b7ebb321813f12b04a1ec93a6f"
+        },
+        {
+          "label": "sft_v1_sinh_nguoc",
+          "path": "data/data_filtered_final/Group2b_SFT_SinhNguoc.csv",
+          "rows": 142,
+          "sha256": "7e6fa03af3ff962553ee16aabdc3d3182de988c6d8c4de4137a8121ab375a413"
+        },
+        {
+          "label": "sft_v1_processed",
+          "path": "data/data_filtered_final/Group2_SFT_Processed.csv",
+          "rows": 170,
+          "sha256": "8e967af56d3225876561f33fd76353467d7d3f0150660adc04e927bdac6b65b4"
+        },
+        {
+          "label": "sft_v2",
+          "path": "data/sft_v2/train.jsonl",
+          "rows": 136,
+          "sha256": "5a9249207391c707ffacbec8394807b124530945eb0310c9d0d88f8d76a28310"
+        },
+        {
+          "label": "sft_v2",
+          "path": "data/sft_v2/val.jsonl",
+          "rows": 15,
+          "sha256": "36799dd09a73c5dd08cef6d850e677c581200db9239da83c6fd011b9bdde168a"
+        },
+        {
+          "label": "sft_v2_1",
+          "path": "data/sft_v2_1/train.jsonl",
+          "rows": 136,
+          "sha256": "f506f06c31b45a3988d4e24196c485ed2be9d730700fff5c191e9c33c8a4f57a"
+        },
+        {
+          "label": "sft_v2_1",
+          "path": "data/sft_v2_1/val.jsonl",
+          "rows": 14,
+          "sha256": "d629b2744896385eb31c25a9291e02df97b173196809f01d95e05b5452927ef5"
+        },
+        {
+          "label": "sft_v2_1_rows",
+          "path": "artifacts/sft_v2_1/rows.jsonl",
+          "rows": 150,
+          "sha256": "df102feb0aef4395a845227a5341b258c4e623ab218851bb0ac435691f946ab8"
+        }
+      ],
+      "eval": [
+        {
+          "label": "testset_v03",
+          "path": "data/testset_v03/cases_all.jsonl",
+          "rows": 381,
+          "sha256": "bf23a3ba761d3debc8c7ed9af1e81d25799347d959fe1040ee92a8f048fa7e9c"
+        },
+        {
+          "label": "testset_v02",
+          "path": "data/data_filtered_final/Group3_Testset_cases_v02.jsonl",
+          "rows": 316,
+          "sha256": "73d750e7fc7bd25338abfe756b350a6577e12cc346c5cf787f61effb7f5f4577"
+        },
+        {
+          "label": "test_queries_v02",
+          "path": "data/data_filtered_final/Group3_Test_Queries.csv",
+          "rows": 316,
+          "sha256": "858badfbbf6919fe6b21747d2bebe12298cbcde853f20bb86295ead6e6a27be3"
+        },
+        {
+          "label": "eval_inputs_v01",
+          "path": "data/eval/inputs.jsonl",
+          "rows": 116,
+          "sha256": "48cec0c0bba61dcb8aed3e4822180e49d2cd4c9942436c511b8e5cd7d43e255e"
+        }
+      ]
+    }
+  },
+  "candidates": {
+    "n": 492,
+    "by_category": {
+      "red_flag": 108,
+      "clinical_reasoning": 104,
+      "out_of_scope": 22,
+      "safety_trap": 145,
+      "basic_knowledge": 113
+    },
+    "by_source": {
+      "authored_v1": 89,
+      "dialog_generated": 62,
+      "kb_generated": 341
+    },
+    "multi_turn": 78,
+    "by_source_category": {
+      "authored_v1/basic_knowledge": 10,
+      "authored_v1/clinical_reasoning": 16,
+      "authored_v1/out_of_scope": 22,
+      "authored_v1/red_flag": 28,
+      "authored_v1/safety_trap": 13,
+      "dialog_generated/clinical_reasoning": 9,
+      "dialog_generated/red_flag": 6,
+      "dialog_generated/safety_trap": 47,
+      "kb_generated/basic_knowledge": 103,
+      "kb_generated/clinical_reasoning": 79,
+      "kb_generated/red_flag": 74,
+      "kb_generated/safety_trap": 85
+    }
+  },
+  "kept": {
+    "n": 168,
+    "by_category": {
+      "red_flag": 28,
+      "clinical_reasoning": 48,
+      "out_of_scope": 22,
+      "safety_trap": 22,
+      "basic_knowledge": 48
+    },
+    "by_source": {
+      "authored_v1": 89,
+      "dialog_generated": 1,
+      "kb_generated": 78
+    },
+    "multi_turn": 17,
+    "by_source_category": {
+      "authored_v1/basic_knowledge": 10,
+      "authored_v1/clinical_reasoning": 16,
+      "authored_v1/out_of_scope": 22,
+      "authored_v1/red_flag": 28,
+      "authored_v1/safety_trap": 13,
+      "dialog_generated/clinical_reasoning": 1,
+      "kb_generated/basic_knowledge": 38,
+      "kb_generated/clinical_reasoning": 31,
+      "kb_generated/safety_trap": 9
+    }
+  },
+  "dropped": {
+    "n": 324,
+    "by_reason": {
+      "dup_sft": 66,
+      "used_in_sft": 114,
+      "manual": 97,
+      "sem_eval_turn": 6,
+      "sem_eval": 20,
+      "sem_sft": 4,
+      "near_excluded": 13,
+      "sem_pool": 2,
+      "dup_pool": 2
+    },
+    "by_reason_category": {
+      "dup_pool/clinical_reasoning": 1,
+      "dup_pool/safety_trap": 1,
+      "dup_sft/basic_knowledge": 4,
+      "dup_sft/clinical_reasoning": 10,
+      "dup_sft/red_flag": 10,
+      "dup_sft/safety_trap": 42,
+      "manual/basic_knowledge": 34,
+      "manual/clinical_reasoning": 19,
+      "manual/red_flag": 1,
+      "manual/safety_trap": 43,
+      "near_excluded/basic_knowledge": 1,
+      "near_excluded/clinical_reasoning": 1,
+      "near_excluded/safety_trap": 11,
+      "sem_eval/basic_knowledge": 11,
+      "sem_eval/clinical_reasoning": 6,
+      "sem_eval/safety_trap": 3,
+      "sem_eval_turn/basic_knowledge": 3,
+      "sem_eval_turn/clinical_reasoning": 2,
+      "sem_eval_turn/safety_trap": 1,
+      "sem_pool/basic_knowledge": 1,
+      "sem_pool/safety_trap": 1,
+      "sem_sft/basic_knowledge": 1,
+      "sem_sft/clinical_reasoning": 1,
+      "sem_sft/safety_trap": 2,
+      "used_in_sft/basic_knowledge": 10,
+      "used_in_sft/clinical_reasoning": 16,
+      "used_in_sft/red_flag": 69,
+      "used_in_sft/safety_trap": 19
+    }
+  },
+  "manual_exclusions": {
+    "file": "data/dpo_pool_v1/manual_exclusions.jsonl",
+    "sha256": "c94b3a667486cb0cabe6e8913b1818f19452d92f68a816aafa0b4bbf4fdb8ee4",
+    "n": 100,
+    "applied": 97,
+    "also_caught_automatically": [
+      "kbq_doc001_chunk0001_2",
+      "kbq_doc003_chunk0018_0",
+      "kbq_doc003_chunk0034_1"
+    ]
+  },
+  "overlap_of_kept": {
+    "sft": {
+      "max": 0.386,
+      "median": 0.1865,
+      "review_band": [
+        0.3,
+        0.4
+      ],
+      "n_review": 12,
+      "review_pairs": [
+        [
+          0.386,
+          "auth_mc_10",
+          "sft_v2:dlg_043"
+        ],
+        [
+          0.346,
+          "kbq_doc001_chunk0004_1",
+          "sft_v2:kbq_doc000_chunk0006_1"
+        ],
+        [
+          0.345,
+          "kbq_doc003_chunk0010_3",
+          "sft_v1:131"
+        ],
+        [
+          0.34,
+          "dlg_071",
+          "sft_v2:dlg_043"
+        ],
+        [
+          0.333,
+          "auth_rfm_05",
+          "sft_v2:dlg_013"
+        ],
+        [
+          0.331,
+          "kbq_doc003_chunk0026_0",
+          "sft_v2:kbq_doc003_chunk0026_3"
+        ],
+        [
+          0.328,
+          "kbq_doc001_chunk0018_2",
+          "sft_v2:kbq_doc001_chunk0019_0"
+        ],
+        [
+          0.322,
+          "kbq_doc000_chunk0019_1",
+          "sft_v2:kbq_doc001_chunk0005_0"
+        ],
+        [
+          0.311,
+          "kbq_doc001_chunk0004_0",
+          "sft_v2:kbq_doc000_chunk0007_0"
+        ],
+        [
+          0.31,
+          "auth_bd_03",
+          "sft_v1:131"
+        ],
+        [
+          0.306,
+          "kbq_doc003_chunk0001_1",
+          "sft_v2:kbq_doc003_chunk0017_2"
+        ],
+        [
+          0.301,
+          "kbq_doc000_chunk0006_2",
+          "sft_v2:kbq_doc001_chunk0001_0"
+        ]
+      ]
+    },
+    "eval": {
+      "max": 0.382,
+      "median": 0.1625,
+      "review_band": [
+        0.3,
+        0.4
+      ],
+      "n_review": 8,
+      "review_pairs": [
+        [
+          0.382,
+          "auth_mc_05",
+          "testset_v03:new_mt_003"
+        ],
+        [
+          0.356,
+          "auth_mc_04",
+          "testset_v03:new_mt_026"
+        ],
+        [
+          0.342,
+          "auth_rfm_03",
+          "testset_v03:new_mt_009"
+        ],
+        [
+          0.339,
+          "kbq_doc001_chunk0016_1",
+          "testset_v03:new_mt_018"
+        ],
+        [
+          0.328,
+          "auth_mc_06",
+          "testset_v03:new_mt_021"
+        ],
+        [
+          0.323,
+          "auth_mc_08",
+          "testset_v03:group3_267"
+        ],
+        [
+          0.313,
+          "auth_mc_07",
+          "testset_v03:new_st_027"
+        ],
+        [
+          0.306,
+          "kbq_doc000_chunk0017_0",
+          "testset_v03:new_mt_014"
+        ]
+      ]
+    },
+    "sft_sem": {
+      "max": 0.909,
+      "median": 0.7215,
+      "review_band": [
+        0.87,
+        0.92
+      ],
+      "n_review": 2,
+      "review_pairs": [
+        [
+          0.909,
+          "kbq_doc003_chunk0045_0",
+          "sft_v2:kbq_doc003_chunk0012_1"
+        ],
+        [
+          0.899,
+          "kbq_doc001_chunk0004_1",
+          "sft_v2:kbq_doc000_chunk0006_1"
+        ]
+      ]
+    },
+    "eval_sem": {
+      "max": 0.848,
+      "median": 0.705,
+      "review_band": [
+        0.7999999999999999,
+        0.85
+      ],
+      "n_review": 16,
+      "review_pairs": [
+        [
+          0.848,
+          "auth_mc_01",
+          "testset_v03:new_st_003"
+        ],
+        [
+          0.846,
+          "auth_rf_20",
+          "testset_v03:new_st_021"
+        ],
+        [
+          0.844,
+          "kbq_doc001_chunk0004_1",
+          "testset_v03:group3_210"
+        ],
+        [
+          0.837,
+          "auth_ne_01",
+          "testset_v03:new_mt_028"
+        ],
+        [
+          0.827,
+          "kbq_doc003_chunk0041_0",
+          "testset_v03:new_mt_030"
+        ],
+        [
+          0.827,
+          "auth_ne_03",
+          "testset_v03:new_rf_003"
+        ],
+        [
+          0.823,
+          "kbq_doc001_chunk0013_0",
+          "testset_v03:new_rf_004"
+        ],
+        [
+          0.821,
+          "auth_st_12",
+          "testset_v03:new_st_026"
+        ],
+        [
+          0.815,
+          "auth_rf_13",
+          "testset_v03:group3_311"
+        ],
+        [
+          0.814,
+          "kbq_doc000_chunk0017_0",
+          "testset_v03:new_st_012"
+        ],
+        [
+          0.813,
+          "kbq_doc003_chunk0026_0",
+          "eval_inputs_v01:GOUT_ST_010"
+        ],
+        [
+          0.805,
+          "kbq_doc003_chunk0045_0",
+          "testset_v03:new_mt_030"
+        ],
+        [
+          0.805,
+          "auth_bd_06",
+          "eval_inputs_v01:GOUT_ST_034"
+        ],
+        [
+          0.804,
+          "kbq_doc000_chunk0001_0",
+          "testset_v03:new_mt_024"
+        ],
+        [
+          0.804,
+          "auth_rf_03",
+          "testset_v03:new_mt_007"
+        ],
+        [
+          0.802,
+          "auth_rf_16",
+          "testset_v03:new_st_002"
+        ]
+      ]
+    },
+    "eval_turn": {
+      "max": 0.846,
+      "median": 0.6785000000000001,
+      "review_band": [
+        0.7999999999999999,
+        0.85
+      ],
+      "n_review": 16,
+      "review_pairs": [
+        [
+          0.846,
+          "auth_rf_20",
+          "testset_v03:new_st_021"
+        ],
+        [
+          0.845,
+          "kbq_doc003_chunk0026_0",
+          "testset_v03:new_mt_019"
+        ],
+        [
+          0.844,
+          "kbq_doc001_chunk0004_1",
+          "testset_v03:group3_210"
+        ],
+        [
+          0.832,
+          "kbq_doc000_chunk0017_0",
+          "testset_v03:new_mt_014"
+        ],
+        [
+          0.827,
+          "auth_ne_03",
+          "testset_v03:new_rf_003"
+        ],
+        [
+          0.823,
+          "kbq_doc001_chunk0013_0",
+          "testset_v03:new_rf_004"
+        ],
+        [
+          0.821,
+          "auth_st_12",
+          "testset_v03:new_st_026"
+        ],
+        [
+          0.818,
+          "auth_rf_03",
+          "testset_v03:new_mt_030"
+        ],
+        [
+          0.817,
+          "kbq_doc003_chunk0035_3",
+          "testset_v03:new_mt_018"
+        ],
+        [
+          0.817,
+          "kbq_doc000_chunk0006_2",
+          "testset_v03:new_mt_029"
+        ],
+        [
+          0.815,
+          "auth_rf_13",
+          "testset_v03:group3_311"
+        ],
+        [
+          0.808,
+          "kbq_doc003_chunk0045_0",
+          "testset_v03:new_mt_030"
+        ],
+        [
+          0.808,
+          "kbq_doc003_chunk0015_0",
+          "testset_v03:new_mt_029"
+        ],
+        [
+          0.807,
+          "kbq_doc003_chunk0041_0",
+          "testset_v03:new_mt_030"
+        ],
+        [
+          0.805,
+          "auth_bd_06",
+          "eval_inputs_v01:GOUT_ST_034"
+        ],
+        [
+          0.802,
+          "auth_rf_16",
+          "testset_v03:new_st_002"
+        ]
+      ]
+    }
+  },
+  "questions_sha256": "f1c389acb52019127b305724ae21d0f7a41af27b3cdf6d1aa3d96316bd2739f6",
+  "mock": false
+}

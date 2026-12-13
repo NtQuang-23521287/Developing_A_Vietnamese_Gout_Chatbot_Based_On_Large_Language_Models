@@ -18,7 +18,7 @@ def _run(tmp_path, name, rerank: bool, n_ctx: int = 3, cases=("a", "b")):
 
 def test_profile_counts_only_ok_turns_with_context(tmp_path):
     p = retrieval_profile(_run(tmp_path, "r", rerank=True))
-    assert p == {"n_turns_with_context": 2, "reranker_rate": 1.0, "mean_contexts": 3.0}
+    assert p == {"n_turns_with_context": 2, "context_rate": 1.0, "reranker_rate": 1.0, "mean_contexts": 3.0}
     assert retrieval_profile(_run(tmp_path, "r2", rerank=True), case_ids={"a"})["n_turns_with_context"] == 1
 
 
@@ -45,3 +45,12 @@ def test_mismatch_detects_reranker_and_top_k(tmp_path):
     msg = retrieval_mismatch([a, _run(tmp_path, "c", rerank=True)])
     assert msg and "reranker 0%" in msg and "reranker 100%" in msg
     assert retrieval_mismatch([a, _run(tmp_path, "d", rerank=False, n_ctx=5)]) is not None
+
+
+def test_mismatch_detects_run_without_rag(tmp_path):
+    # run không RAG (--rag-mode none) không có context nên reranker_rate = None; trước đây bị bỏ qua khi so
+    a = _run(tmp_path, "a", rerank=True)
+    none = _run(tmp_path, "none", rerank=False, n_ctx=0)
+    assert retrieval_profile(none)["context_rate"] == 0.0 and retrieval_profile(none)["reranker_rate"] is None
+    msg = retrieval_mismatch([a, none])
+    assert msg and "có context 0% lượt" in msg and "có context 100% lượt" in msg
