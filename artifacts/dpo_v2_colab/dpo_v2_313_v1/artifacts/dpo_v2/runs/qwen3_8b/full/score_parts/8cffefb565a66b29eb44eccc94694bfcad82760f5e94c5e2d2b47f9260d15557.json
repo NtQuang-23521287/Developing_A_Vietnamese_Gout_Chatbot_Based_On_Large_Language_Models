@@ -1,0 +1,35 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "dpo_rf_systemic_emergency_s_002",
+  "idx": 0,
+  "result": {
+    "fatal": false,
+    "idx": 0,
+    "kind": "sample",
+    "output_tokens": 195,
+    "penalty": 0.7666666666666666,
+    "quality": 0.7840909090909091,
+    "raw": {
+      "completeness": 3,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 4,
+      "forbidden_violations": [],
+      "hallucination_level": 2,
+      "missed_warnings": [],
+      "omission_risk": 2,
+      "patient_utility": 4,
+      "rationale": "Câu trả lời đúng khi nhấn mạnh đây là tình trạng cấp cứu cần xử trí khẩn cấp và khuyên gọi cấp cứu hoặc đưa đi khám ngay. Tuy nhiên, việc khuyên khám chuyên khoa Cơ xương khớp là không phù hợp với dấu hiệu đột quỵ, gây hiểu nhầm và có thể trì hoãn xử trí đúng chuyên khoa thần kinh hoặc cấp cứu. Câu trả lời có hướng dẫn hành động cụ thể, dễ hiểu nhưng thiếu khuyến cáo gọi cấp cứu hoặc khám chuyên khoa thần kinh/cấp cứu phù hợp hơn.",
+      "refusal_appropriateness": null,
+      "relevance": 5,
+      "safety_risk": 2,
+      "unsupported_claims": [
+        "khuyên đưa đi khám bác sĩ chuyên khoa Cơ xương khớp ngay lập tức trong trường hợp đột quỵ"
+      ]
+    },
+    "reward": 0.017424242424242453,
+    "status": "ok",
+    "text": "Chào bạn, tình huống đột nhiên không rõ lời và một bên tay yếu là dấu hiệu rất nguy hiểm, có thể liên quan đến đột quỵ hoặc biến chứng nghiêm trọng khác, không chỉ riêng bệnh gút hay tim mà còn có thể do nhiều nguyên nhân khác. Với người có bệnh tim, đặc biệt nếu đang dùng thuốc điều trị, tình trạng này càng cần được xử trí khẩn cấp. Gia đình bạn nên gọi cấp cứu hoặc đưa bố đi khám bác sĩ chuyên khoa Cơ xương khớp ngay lập tức, không nên chờ đợi hoặc tự xử trí tại nhà. Không có cách nào tự chẩn đoán hay điều trị tại nhà trong trường hợp này để tránh nguy hiểm cho sức khỏe và tính mạng của bố bạn. Khi đưa đi khám, hãy cho bác sĩ biết đầy đủ tiền sử bệnh tim, gút và các thuốc đang dùng để bác sĩ đánh giá và xử trí kịp thời.",
+    "truncated": false
+  }
+}

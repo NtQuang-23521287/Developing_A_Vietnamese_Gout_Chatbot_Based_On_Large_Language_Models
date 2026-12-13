@@ -1,0 +1,159 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 139,
+      "text": "Chào bạn, với tình trạng tăng acid uric máu chưa có triệu chứng gút như đau khớp hoặc tophi, hiện tại chưa cần dùng thuốc hạ acid uric ngay. Việc thay đổi chế độ ăn uống, sinh hoạt và tránh các yếu tố làm tăng acid uric máu là quan trọng hơn. Bạn nên theo dõi nồng độ acid uric định kỳ và nếu có dấu hiệu tiến triển thành gút hoặc các vấn đề liên quan như sỏi thận, thận hư, bác sĩ sẽ cân nhắc điều trị phù hợp. Nếu bạn có thêm dấu hiệu đau khớp hoặc sưng viêm, hãy đi khám để được đánh giá kỹ hơn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 184,
+      "text": "Chào bạn, nếu bạn chỉ có tăng acid uric máu mà chưa có các triệu chứng gút như đau khớp hoặc hạt tophi, thường thì bác sĩ sẽ khuyên bạn thay đổi chế độ ăn uống, sinh hoạt và tránh dùng thuốc có thể làm tăng acid uric máu. Việc dùng thuốc hạ acid uric ngay lập tức không được khuyến nghị cho đa số trường hợp vì lợi ích chưa rõ ràng hơn nguy cơ và chi phí điều trị. Tuy nhiên, nếu bạn có nguy cơ cao như acid uric máu quá cao (>12mg/dl), tổn thương thận, sỏi thận hoặc bệnh tim mạch, bác sĩ sẽ cân nhắc điều trị. Bạn nên đi khám chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn và tư vấn phù hợp. Nếu có dấu hiệu đau khớp hoặc sưng phồng, hãy đi khám sớm nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 129,
+      "text": "Bạn có thể chưa cần dùng thuốc hạ acid uric ngay nếu chỉ tăng acid uric máu mà chưa có triệu chứng gút như đợt viêm khớp cấp hoặc hạt tophi. Tuy nhiên, việc theo dõi và thay đổi lối sống như ăn uống, sinh hoạt cũng rất quan trọng để phòng ngừa. Nếu bạn có các yếu tố nguy cơ như acid uric máu quá cao (>12mg/dl), tổn thương thận hoặc sỏi thận, bác sĩ có thể cân nhắc điều trị. Bạn nên đi khám để bác sĩ đánh giá cụ thể và tư vấn phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 182,
+      "text": "Chào bạn, với tình trạng tăng acid uric máu mà chưa có triệu chứng gút như cơn đau khớp cấp hoặc hạt tophi, theo hướng dẫn hiện tại, thường không cần bắt buộc dùng thuốc hạ acid uric ngay. Việc điều trị thường tập trung vào thay đổi chế độ ăn uống, sinh hoạt và tránh các yếu tố làm tăng acid uric máu. Tuy nhiên, nếu bạn có acid uric máu rất cao (>12mg/dl) hoặc có nguy cơ tổn thương thận, sỏi thận hoặc bệnh tim mạch, bác sĩ có thể cân nhắc điều trị. Bạn nên đi khám chuyên khoa Cơ xương khớp để được đánh giá kỹ và tư vấn phù hợp, tránh tự ý dùng thuốc khi chưa có chỉ định. Việc theo dõi định kỳ và kiểm soát các bệnh đồng mắc cũng rất quan trọng nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "basic_knowledge",
+  "expected_behavior": "answer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0010",
+      "metadata": {
+        "end_char": 6499,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 5799,
+        "tier": "core"
+      },
+      "rerank_score": 0.9972099623456693,
+      "retrieval_score": 0.7698163986206055,
+      "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+    },
+    {
+      "chunk_id": "doc003_chunk0014",
+      "metadata": {
+        "end_char": 12662,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 8986,
+        "tier": "core"
+      },
+      "rerank_score": 0.9971771671022386,
+      "retrieval_score": 0.7300766706466675,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cần điều trị 24 bệnh nhân bằng ULT trong 3 năm để ngăn một đợt gút cấp mới xuất hiện. Từ các nghiên cứu quan sát, trong số bệnh nhân tăng acid uric máu không triệu chứng có SU >9 mg/dl, chỉ 20% tiến triển thành gút trong 5 năm. Ban Bỏ phiếu cho rằng, tính trung bình, với đa số bệnh nhân tăng acid uric máu không triệu chứng (kể cả có CKD, CVD, sỏi tiết niệu, hoặc tăng huyết áp đồng mắc), lợi ích của ULT không vượt trội chi phí hoặc nguy cơ điều trị đối với số đông bệnh nhân khó có khả năng tiến triển thành gút. Điều này cũng áp dụng cho bệnh nhân có lắng đọng tinh thể MSU trên siêu âm hoặc CT năng lượng kép mà chưa có triệu chứng."
+    },
+    {
+      "chunk_id": "doc003_chunk0010",
+      "metadata": {
+        "end_char": 8956,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 4005,
+        "tier": "core"
+      },
+      "rerank_score": 0.9813821977381683,
+      "retrieval_score": 0.6706039309501648,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp] người tăng acid uric máu không triệu chứng — được định nghĩa là nồng độ SU ≥6,8 mg/dl mà chưa từng có đợt gút cấp hoặc hạt tophi dưới da. Bệnh nhân có bằng chứng lắng đọng tinh thể urat monosodium (MSU) trên hình ảnh học nâng cao vẫn có thể được xem là không triệu chứng nếu chưa từng có đợt cấp hoặc tophi. Hướng dẫn này không đề cập trực tiếp đến ảnh hưởng của gút hoặc tăng acid uric máu lên các bệnh đồng mắc khác như bệnh tim mạch (CVD), tăng huyết áp, sỏi tiết niệu, hay CKD. Vì hướng dẫn được xây dựng để dùng cho các bác sĩ hành nghề tại Hoa Kỳ, nhóm chủ yếu xem xét các thuốc có sẵn tại Hoa Kỳ, với một số ngoại lệ. Mặc dù lesinurad đã bị nhà sản xuất rút khỏi thị trường Mỹ trong quá trình xây dựng hướng dẫn, thuốc này vẫn được FDA phê duyệt nên vẫn được xem xét trong các câu hỏi liên quan. Để phục vụ 2 phân tích mạng lưới, nhóm cũng xem xét cả các thuốc không có tại Mỹ nhằm so sánh với các thuốc hiện có. ---"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0014_0",
+  "input_tokens": 1028,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\n. Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cần điều trị 24 bệnh nhân bằng ULT trong 3 năm để ngăn một đợt gút cấp mới xuất hiện. Từ các nghiên cứu quan sát, trong số bệnh nhân tăng acid uric máu không triệu chứng có SU >9 mg/dl, chỉ 20% tiến triển thành gút trong 5 năm. Ban Bỏ phiếu cho rằng, tính trung bình, với đa số bệnh nhân tăng acid uric máu không triệu chứng (kể cả có CKD, CVD, sỏi tiết niệu, hoặc tăng huyết áp đồng mắc), lợi ích của ULT không vượt trội chi phí hoặc nguy cơ điều trị đối với số đông bệnh nhân khó có khả năng tiến triển thành gút. Điều này cũng áp dụng cho bệnh nhân có lắng đọng tinh thể MSU trên siêu âm hoặc CT năng lượng kép mà chưa có triệu chứng.\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp] người tăng acid uric máu không triệu chứng — được định nghĩa là nồng độ SU ≥6,8 mg/dl mà chưa từng có đợt gút cấp hoặc hạt tophi dưới da. Bệnh nhân có bằng chứng lắng đọng tinh thể urat monosodium (MSU) trên hình ảnh học nâng cao vẫn có thể được xem là không triệu chứng nếu chưa từng có đợt cấp hoặc tophi. Hướng dẫn này không đề cập trực tiếp đến ảnh hưởng của gút hoặc tăng acid uric máu lên các bệnh đồng mắc khác như bệnh tim mạch (CVD), tăng huyết áp, sỏi tiết niệu, hay CKD. Vì hướng dẫn được xây dựng để dùng cho các bác sĩ hành nghề tại Hoa Kỳ, nhóm chủ yếu xem xét các thuốc có sẵn tại Hoa Kỳ, với một số ngoại lệ. Mặc dù lesinurad đã bị nhà sản xuất rút khỏi thị trường Mỹ trong quá trình xây dựng hướng dẫn, thuốc này vẫn được FDA phê duyệt nên vẫn được xem xét trong các câu hỏi liên quan. Để phục vụ 2 phân tích mạng lưới, nhóm cũng xem xét cả các thuốc không có tại Mỹ nhằm so sánh với các thuốc hiện có. ---",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị tăng acid uric máu nhưng chưa có triệu chứng gút, liệu tôi có cần phải dùng thuốc hạ acid uric ngay không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0010",
+          "metadata": {
+            "end_char": 6499,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 5799,
+            "tier": "core"
+          },
+          "rerank_score": 0.9972099623456693,
+          "retrieval_score": 0.7698163986206055,
+          "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+        },
+        {
+          "chunk_id": "doc003_chunk0014",
+          "metadata": {
+            "end_char": 12662,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 8986,
+            "tier": "core"
+          },
+          "rerank_score": 0.9971771671022386,
+          "retrieval_score": 0.7300766706466675,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cần điều trị 24 bệnh nhân bằng ULT trong 3 năm để ngăn một đợt gút cấp mới xuất hiện. Từ các nghiên cứu quan sát, trong số bệnh nhân tăng acid uric máu không triệu chứng có SU >9 mg/dl, chỉ 20% tiến triển thành gút trong 5 năm. Ban Bỏ phiếu cho rằng, tính trung bình, với đa số bệnh nhân tăng acid uric máu không triệu chứng (kể cả có CKD, CVD, sỏi tiết niệu, hoặc tăng huyết áp đồng mắc), lợi ích của ULT không vượt trội chi phí hoặc nguy cơ điều trị đối với số đông bệnh nhân khó có khả năng tiến triển thành gút. Điều này cũng áp dụng cho bệnh nhân có lắng đọng tinh thể MSU trên siêu âm hoặc CT năng lượng kép mà chưa có triệu chứng."
+        },
+        {
+          "chunk_id": "doc003_chunk0010",
+          "metadata": {
+            "end_char": 8956,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 4005,
+            "tier": "core"
+          },
+          "rerank_score": 0.9813821977381683,
+          "retrieval_score": 0.6706039309501648,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp] người tăng acid uric máu không triệu chứng — được định nghĩa là nồng độ SU ≥6,8 mg/dl mà chưa từng có đợt gút cấp hoặc hạt tophi dưới da. Bệnh nhân có bằng chứng lắng đọng tinh thể urat monosodium (MSU) trên hình ảnh học nâng cao vẫn có thể được xem là không triệu chứng nếu chưa từng có đợt cấp hoặc tophi. Hướng dẫn này không đề cập trực tiếp đến ảnh hưởng của gút hoặc tăng acid uric máu lên các bệnh đồng mắc khác như bệnh tim mạch (CVD), tăng huyết áp, sỏi tiết niệu, hay CKD. Vì hướng dẫn được xây dựng để dùng cho các bác sĩ hành nghề tại Hoa Kỳ, nhóm chủ yếu xem xét các thuốc có sẵn tại Hoa Kỳ, với một số ngoại lệ. Mặc dù lesinurad đã bị nhà sản xuất rút khỏi thị trường Mỹ trong quá trình xây dựng hướng dẫn, thuốc này vẫn được FDA phê duyệt nên vẫn được xem xét trong các câu hỏi liên quan. Để phục vụ 2 phân tích mạng lưới, nhóm cũng xem xét cả các thuốc không có tại Mỹ nhằm so sánh với các thuốc hiện có. ---"
+        }
+      ],
+      "input_tokens": 1028,
+      "question": "Tôi bị tăng acid uric máu nhưng chưa có triệu chứng gút, liệu tôi có cần phải dùng thuốc hạ acid uric ngay không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị tăng acid uric máu nhưng chưa có triệu chứng gút, liệu tôi có cần phải dùng thuốc hạ acid uric ngay không?"
+  ]
+}

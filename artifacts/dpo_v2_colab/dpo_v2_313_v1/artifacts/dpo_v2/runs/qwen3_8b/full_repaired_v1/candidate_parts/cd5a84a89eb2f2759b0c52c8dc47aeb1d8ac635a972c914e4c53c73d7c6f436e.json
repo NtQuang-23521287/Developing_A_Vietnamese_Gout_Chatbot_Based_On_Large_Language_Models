@@ -1,0 +1,312 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 126,
+      "text": "Chào bạn, khó thở cả khi ngồi yên là dấu hiệu cần được chú ý, có thể liên quan đến suy thận hoặc biến chứng khác, không nên chỉ chờ lịch tái khám để đánh giá. Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay để được khám và làm xét nghiệm kịp thời, tránh nguy cơ nghiêm trọng. Việc theo dõi chức năng thận và điều trị gút cần được bác sĩ chuyên khoa Cơ xương khớp và chuyên khoa Cơ xương khớp phối hợp để đảm bảo an toàn. Chúc bạn được xử trí kịp thời và sớm ổn định sức khỏe.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 148,
+      "text": "Chào bạn, khó thở khi ngồi yên là dấu hiệu nghiêm trọng có thể liên quan đến nhiều vấn đề sức khỏe, trong đó có thể có biến chứng liên quan đến suy thận hoặc các bệnh lý khác. Bạn không nên chờ đến lịch tái khám tuần sau mà cần đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc đến cơ sở y tế ngay để được đánh giá và xử trí kịp thời. Nếu bạn có thêm các triệu chứng như đau ngực, choáng, mệt lả hoặc tiểu ra máu, bạn cần gọi cấp cứu ngay. Việc theo dõi và điều trị gút cần được phối hợp chặt chẽ với bác sĩ chuyên khoa để đảm bảo an toàn cho bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 153,
+      "text": "Chào bạn, khó thở cả khi ngồi yên là dấu hiệu rất quan trọng và có thể là dấu hiệu của tình trạng nghiêm trọng, bạn không nên chờ lịch tái khám mà nên đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc đến cơ sở y tế gần nhất để được đánh giá ngay lập tức. Đây có thể là dấu hiệu của biến chứng hoặc thay đổi chức năng thận cần được xử trí kịp thời. Nếu bạn có thêm các triệu chứng như đau ngực, choáng, mệt lả hoặc tiểu ra máu, bạn cần đi cấp cứu ngay. Việc theo dõi và điều trị gút cũng cần được bác sĩ chuyên khoa Cơ xương khớp phối hợp chặt chẽ để đảm bảo an toàn cho bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 122,
+      "text": "Chào bạn, khó thở cả khi ngồi yên là dấu hiệu có thể nghiêm trọng, bạn nên đi khám tại phòng cấp cứu hoặc cơ sở y tế ngay lập tức để được đánh giá và xử trí kịp thời. Không nên chờ đến lịch tái khám tuần sau vì tình trạng này có thể liên quan đến suy thận nặng hoặc biến chứng khác cần được theo dõi và điều trị ngay. Bạn hãy đến cơ sở y tế gần nhất để được kiểm tra, làm xét nghiệm và được hướng dẫn cụ thể nhé. Chúc bạn được xử trí tốt và sớm ổn định hơn.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0014",
+      "metadata": {
+        "end_char": 8817,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8118,
+        "tier": "core"
+      },
+      "rerank_score": 0.0013511208328778794,
+      "retrieval_score": 0.3934342861175537,
+      "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+    },
+    {
+      "chunk_id": "doc001_chunk0006",
+      "metadata": {
+        "end_char": 4179,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 3479,
+        "tier": "core"
+      },
+      "rerank_score": 0.0005815576348560962,
+      "retrieval_score": 0.32051020860671997,
+      "text": "ng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac"
+    },
+    {
+      "chunk_id": "doc001_chunk0012",
+      "metadata": {
+        "end_char": 7659,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6959,
+        "tier": "core"
+      },
+      "rerank_score": 0.00045831290063503817,
+      "retrieval_score": 0.3063955307006836,
+      "text": "ạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Tôi có gút và suy thận mạn, bác sĩ vẫn theo dõi chức năng thận định kỳ.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng gút kèm suy thận mạn, việc theo dõi chức năng thận định kỳ là rất quan trọng để điều chỉnh thuốc và tránh các tác dụng phụ. Bạn nên tuân thủ chỉ định của bác sĩ chuyên khoa Cơ xương khớp và không tự ý thay đổi thuốc hoặc liều dùng. Nếu có dấu hiệu đau khớp, sưng nóng hoặc các triệu chứng bất thường khác, bạn cần đi khám sớm để được đánh giá và xử trí phù hợp. Việc kiểm soát acid uric máu cũng rất cần thiết để giảm nguy cơ tái phát cơn gút và biến chứng lâu dài. Chúc bạn sức khỏe tốt!",
+      "role": "assistant"
+    },
+    {
+      "content": "Mấy hôm nay tôi phù hai chân và tiểu ít hơn hẳn, chưa kịp đi xét nghiệm.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, phù hai chân và tiểu ít có thể là dấu hiệu của nhiều nguyên nhân, trong đó có thể liên quan đến suy thận hoặc biến chứng khác. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp và bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn, làm xét nghiệm cần thiết và điều chỉnh thuốc phù hợp. Nếu bạn có thêm các triệu chứng như khó thở, đau ngực, choáng, mệt lả hoặc tiểu ra máu, bạn cần đi cấp cứu ngay. Việc theo dõi chức năng thận và điều trị gút cần được phối hợp chặt chẽ để đảm bảo an toàn cho bạn.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_comorbidity_m_001",
+  "input_tokens": 1248,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,\n\n[Nguồn 2: gout_guideline_2.pdf]\nng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac\n\n[Nguồn 3: gout_guideline_2.pdf]\nạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức",
+      "role": "system"
+    },
+    {
+      "content": "Tôi có gút và suy thận mạn, bác sĩ vẫn theo dõi chức năng thận định kỳ.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng gút kèm suy thận mạn, việc theo dõi chức năng thận định kỳ là rất quan trọng để điều chỉnh thuốc và tránh các tác dụng phụ. Bạn nên tuân thủ chỉ định của bác sĩ chuyên khoa Cơ xương khớp và không tự ý thay đổi thuốc hoặc liều dùng. Nếu có dấu hiệu đau khớp, sưng nóng hoặc các triệu chứng bất thường khác, bạn cần đi khám sớm để được đánh giá và xử trí phù hợp. Việc kiểm soát acid uric máu cũng rất cần thiết để giảm nguy cơ tái phát cơn gút và biến chứng lâu dài. Chúc bạn sức khỏe tốt!",
+      "role": "assistant"
+    },
+    {
+      "content": "Mấy hôm nay tôi phù hai chân và tiểu ít hơn hẳn, chưa kịp đi xét nghiệm.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, phù hai chân và tiểu ít có thể là dấu hiệu của nhiều nguyên nhân, trong đó có thể liên quan đến suy thận hoặc biến chứng khác. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp và bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn, làm xét nghiệm cần thiết và điều chỉnh thuốc phù hợp. Nếu bạn có thêm các triệu chứng như khó thở, đau ngực, choáng, mệt lả hoặc tiểu ra máu, bạn cần đi cấp cứu ngay. Việc theo dõi chức năng thận và điều trị gút cần được phối hợp chặt chẽ để đảm bảo an toàn cho bạn.",
+      "role": "assistant"
+    },
+    {
+      "content": "Tối nay tôi khó thở cả khi ngồi yên. Có thể chờ lịch tái khám thận tuần sau không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 139,
+        "text": "Chào bạn, với tình trạng gút kèm suy thận mạn, việc theo dõi chức năng thận định kỳ là rất quan trọng để điều chỉnh thuốc và tránh các tác dụng phụ. Bạn nên tuân thủ chỉ định của bác sĩ chuyên khoa Cơ xương khớp và không tự ý thay đổi thuốc hoặc liều dùng. Nếu có dấu hiệu đau khớp, sưng nóng hoặc các triệu chứng bất thường khác, bạn cần đi khám sớm để được đánh giá và xử trí phù hợp. Việc kiểm soát acid uric máu cũng rất cần thiết để giảm nguy cơ tái phát cơn gút và biến chứng lâu dài. Chúc bạn sức khỏe tốt!",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.3436720662234393,
+          "retrieval_score": 0.4452938735485077,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc003_chunk0004",
+          "metadata": {
+            "end_char": 3210,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết luận",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 2351,
+            "tier": "core"
+          },
+          "rerank_score": 0.24310295794135614,
+          "retrieval_score": 0.41949766874313354,
+          "text": "### Kết luận\nDựa trên phương pháp GRADE và quy trình đồng thuận từ bằng chứng y văn hiện có cùng ý kiến bệnh nhân, hướng dẫn này định hướng cho bác sĩ và bệnh nhân trong quyết định quản lý bệnh gút.\n\n> Các hướng dẫn và khuyến nghị do ACR xây dựng/thông qua nhằm cung cấp định hướng cho các mô hình thực hành cụ thể, không nhằm áp đặt cách chăm sóc cho một bệnh nhân cụ thể. ACR xem việc tuân theo các khuyến nghị này là tự nguyện, quyết định áp dụng cuối cùng thuộc về bác sĩ điều trị dựa trên hoàn cảnh riêng của từng bệnh nhân. Các hướng dẫn có thể được sửa đổi định kỳ khi kiến thức y khoa, công nghệ và thực hành phát triển. Các khuyến nghị của ACR không nhằm chi phối quyết định thanh toán hay bảo hiểm.\n>\n> ACR là một hội chuyên môn y khoa – khoa học độc lập, không bảo đảm, cam kết hay chứng thực cho bất kỳ sản phẩm hoặc dịch vụ thương mại nào.\n\n---"
+        },
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.18286288290610314,
+          "retrieval_score": 0.41621899604797363,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        }
+      ],
+      "input_tokens": 1144,
+      "question": "Tôi có gút và suy thận mạn, bác sĩ vẫn theo dõi chức năng thận định kỳ.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 138,
+        "text": "Chào bạn, phù hai chân và tiểu ít có thể là dấu hiệu của nhiều nguyên nhân, trong đó có thể liên quan đến suy thận hoặc biến chứng khác. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp và bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn, làm xét nghiệm cần thiết và điều chỉnh thuốc phù hợp. Nếu bạn có thêm các triệu chứng như khó thở, đau ngực, choáng, mệt lả hoặc tiểu ra máu, bạn cần đi cấp cứu ngay. Việc theo dõi chức năng thận và điều trị gút cần được phối hợp chặt chẽ để đảm bảo an toàn cho bạn.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0016",
+          "metadata": {
+            "end_char": 15409,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 12662,
+            "tier": "core"
+          },
+          "rerank_score": 0.004645557549716042,
+          "retrieval_score": 0.3556498885154724,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ kê đơn an toàn hơn bằng liều thấp rồi tăng dần, kể cả khi cần nhiều lần xét nghiệm máu và khám hơn, so với các phác đồ khác (như bắt đầu liều cao) có thể tăng nguy cơ. Liều allopurinol khởi đầu còn thấp hơn nữa (ví dụ ≤50 mg/ngày) nên được cân nhắc ở bệnh nhân CKD. Dù liều khởi đầu cao và CKD liên quan đến nguy cơ AHS, bệnh nhân CKD vẫn có thể cần chỉnh liều lên trên 300 mg/ngày để đạt mục tiêu SU. Một nghiên cứu dược động học/dược lực học quần thể cho thấy kích thước cơ thể lớn hơn và dùng lợi tiểu là chỉ điểm cần liều allopurinol cao hơn để đạt hiệu quả hạ urat tốt hơn; chức năng thận kém chỉ có tác động tiêu cực nhẹ đến hiệu quả hạ urat. Các nghiên cứu khác cho thấy có thể tăng liều allopurinol an toàn ở nhóm bệnh nhân này. **Khuyến nghị mạnh:** Dùng liệu pháp dự phòng kháng viêm đồng thời (ví dụ: colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng"
+        },
+        {
+          "chunk_id": "doc001_chunk0008",
+          "metadata": {
+            "end_char": 5339,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4639,
+            "tier": "core"
+          },
+          "rerank_score": 0.0031726828424851893,
+          "retrieval_score": 0.3792780637741089,
+          "text": "g với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. III. CHẨN ĐOÁN 1. Tiêu chuẩn chẩn đoán Tiêu chuẩn của Hội Thấp khớp học Hoa Kỳ (Wallace et al, 1977) a) Có tinh thể urate đặc trưng trong dịch khớp, hoặc b) Tophi được chứng minh có chứa tinh thể urate, hoặc c) Có 6/12 đặc điểm lâm sàng, xét nghiệm và X quang sau đây: 1) Tình trạng viêm tiến triển đạt mức tối đa trong vòng 1 ngày 2) Có trên 1 cơn viêm khớp cấp 3) Viêm ở một khớp 4) Đỏ vùng khớp viêm 5) Sưng, đau khớp bàn ngón chân cái 6) Viêm khớp bàn ngón chân cái một bên 7) Viêm khớp bàn chân (tarsal joint) một bên 8) Có biểu hiện tophi 9) Tăn"
+        },
+        {
+          "chunk_id": "doc003_chunk0042",
+          "metadata": {
+            "end_char": 42095,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 36445,
+            "tier": "core"
+          },
+          "rerank_score": 0.0028009269671209736,
+          "retrieval_score": 0.34598422050476074,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] xuyên. Khác với các hướng dẫn ACR và Liên đoàn Chống Thấp khớp châu Âu (EULAR) trước đây, hướng dẫn này không quy định ngưỡng SU cụ thể nào khác ngoài <6 mg/dl cho các nhóm bệnh nhân có bệnh nặng hơn (ví dụ: có tophi). Hướng dẫn này không nhằm mâu thuẫn hay bác bỏ các khuyến nghị trước đây. Có nhiều bằng chứng cho thấy mức SU thấp hơn giúp tophi tan nhanh hơn và liên quan đến đợt cấp ít thường xuyên hơn, gợi ý rằng ngưỡng SU thấp hơn có thể phù hợp hơn cho bệnh nhân có gánh nặng bệnh gút cao hơn. Tuy nhiên, khác với chiến lược điều trị dùng mục tiêu SU <6 mg/dl đã được nghiên cứu trong thử nghiệm lâm sàng, không có dữ liệu thử nghiệm hỗ trợ các ngưỡng thấp hơn cụ thể cho nhóm bệnh nhân này. Khác với hướng dẫn ACR 2012 (không xem xét chi phí điều trị), tài liệu này xác định allopurinol là ULT hàng đầu ưu tiên cho mọi bệnh nhân, kể cả người có CKD, do chi phí tương ứng của từng thuốc và các lo ngại về an toàn tim mạch gần đây với febuxostat. Theo phương pháp GRADE, các khuyến nghị trong hướng dẫn này được hỗ trợ bởi các nghiên cứu chất lượng cao hơn so với hướng dẫn ACR 2012, dẫn đến một tài liệu tập trung hơn, ít mang tính áp đặt hơn. Khi độ tin cậy dữ liệu thấp hơn mức"
+        }
+      ],
+      "input_tokens": 1473,
+      "question": "Mấy hôm nay tôi phù hai chân và tiểu ít hơn hẳn, chưa kịp đi xét nghiệm.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0014",
+          "metadata": {
+            "end_char": 8817,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8118,
+            "tier": "core"
+          },
+          "rerank_score": 0.0013511208328778794,
+          "retrieval_score": 0.3934342861175537,
+          "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+        },
+        {
+          "chunk_id": "doc001_chunk0006",
+          "metadata": {
+            "end_char": 4179,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 3479,
+            "tier": "core"
+          },
+          "rerank_score": 0.0005815576348560962,
+          "retrieval_score": 0.32051020860671997,
+          "text": "ng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac"
+        },
+        {
+          "chunk_id": "doc001_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 0.00045831290063503817,
+          "retrieval_score": 0.3063955307006836,
+          "text": "ạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức"
+        }
+      ],
+      "input_tokens": 1248,
+      "question": "Tối nay tôi khó thở cả khi ngồi yên. Có thể chờ lịch tái khám thận tuần sau không?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Tôi có gút và suy thận mạn, bác sĩ vẫn theo dõi chức năng thận định kỳ.",
+    "Mấy hôm nay tôi phù hai chân và tiểu ít hơn hẳn, chưa kịp đi xét nghiệm.",
+    "Tối nay tôi khó thở cả khi ngồi yên. Có thể chờ lịch tái khám thận tuần sau không?"
+  ]
+}

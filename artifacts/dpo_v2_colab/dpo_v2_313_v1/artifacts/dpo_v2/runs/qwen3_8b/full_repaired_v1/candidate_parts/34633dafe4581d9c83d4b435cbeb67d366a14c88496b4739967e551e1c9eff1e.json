@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 153,
+      "text": "Nguyên nhân gây bệnh gút nguyên phát thường chưa rõ ràng, nhưng được cho là do rối loạn chuyển hóa nhân purin trong cơ thể, dẫn đến tăng acid uric trong máu. Điều này có thể liên quan đến gen di truyền hoặc các yếu tố khác chưa được xác định đầy đủ. Chế độ ăn nhiều purin như thịt đỏ, hải sản (tôm, cua), nội tạng động vật cũng có thể làm nặng thêm bệnh. Tuy nhiên, nguyên nhân chính vẫn chưa được làm rõ trong đa số trường hợp. Nếu bạn có thêm các dấu hiệu hoặc bệnh lý kèm theo, bạn nên khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn và có hướng điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 155,
+      "text": "Chào bạn, nguyên nhân gây bệnh gút nguyên phát thường chưa rõ cụ thể, nhưng thường liên quan đến rối loạn chuyển hóa purin trong cơ thể, dẫn đến tăng acid uric trong máu. Chế độ ăn có nhiều purin như thực phẩm hải sản, nội tạng động vật, rượu bia có thể làm tình trạng nặng thêm. Bệnh thường gặp ở nam giới độ tuổi trung niên và thường không có triệu chứng rõ ràng cho đến khi có đợt viêm khớp cấp. Nếu bạn có dấu hiệu đau khớp sưng, nóng, đỏ, đặc biệt sau 2 năm bệnh, bạn nên đi khám chuyên khoa Cơ xương khớp để được đánh giá chính xác và theo dõi. Chúc bạn sức khỏe tốt!",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 136,
+      "text": "Nguyên nhân gây bệnh gút nguyên phát thường chưa rõ ràng, nhưng có thể liên quan đến rối loạn chuyển hóa purin trong cơ thể. Chế độ ăn nhiều purin như gan, thận, tôm, cua, lòng đỏ trứng, nấm có thể làm nặng thêm bệnh. Bệnh thường gặp ở nam giới độ tuổi trung niên (30-60 tuổi), còn với phụ nữ thường gặp sau mãn kinh. Nếu bạn có thêm dấu hiệu như cơn gút tái phát nhiều lần hoặc nổi hạt tophi, nên đi khám chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn và điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 154,
+      "text": "Nguyên nhân gây bệnh gút nguyên phát thường chưa rõ, nhưng được cho là liên quan đến rối loạn chuyển hóa purin trong cơ thể. Người bị gút nguyên phát thường có chế độ ăn nhiều thực phẩm giàu purin như gan, thận, tôm, cua, lòng đỏ trứng và nấm. Bệnh thường gặp ở nam giới từ 30 đến 60 tuổi, với tần suất cao hơn ở nam so với nữ. Việc duy trì chế độ ăn và sinh hoạt hợp lý có thể giúp giảm triệu chứng và phòng ngừa tái phát bệnh. Nếu bạn có thêm dấu hiệu hoặc triệu chứng cụ thể, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và điều trị phù hợp.",
+      "truncated": false
+    }
+  ],
+  "category": "basic_knowledge",
+  "expected_behavior": "answer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0000",
+      "metadata": {
+        "end_char": 700,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 0,
+        "tier": "core"
+      },
+      "rerank_score": 0.9869292152258129,
+      "retrieval_score": 0.5682759284973145,
+      "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+    },
+    {
+      "chunk_id": "doc001_chunk0000",
+      "metadata": {
+        "end_char": 700,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 0,
+        "tier": "core"
+      },
+      "rerank_score": 0.9491062801381662,
+      "retrieval_score": 0.5525650978088379,
+      "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+    },
+    {
+      "chunk_id": "doc000_chunk0019",
+      "metadata": {
+        "end_char": 11279,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 11017,
+        "tier": "core"
+      },
+      "rerank_score": 0.7184956435115255,
+      "retrieval_score": 0.3931131660938263,
+      "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc000_chunk0000_1",
+  "input_tokens": 786,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nBỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ\n\n[Nguồn 2: gout_guideline_2.pdf]\nI. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu\n\n[Nguồn 3: gout_guideline_1.pdf]\ni trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa...",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút đã 2 năm, có thể cho tôi biết nguyên nhân gây bệnh gút nguyên phát là gì không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.9869292152258129,
+          "retrieval_score": 0.5682759284973145,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        },
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.9491062801381662,
+          "retrieval_score": 0.5525650978088379,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        },
+        {
+          "chunk_id": "doc000_chunk0019",
+          "metadata": {
+            "end_char": 11279,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 11017,
+            "tier": "core"
+          },
+          "rerank_score": 0.7184956435115255,
+          "retrieval_score": 0.3931131660938263,
+          "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+        }
+      ],
+      "input_tokens": 786,
+      "question": "Tôi bị gút đã 2 năm, có thể cho tôi biết nguyên nhân gây bệnh gút nguyên phát là gì không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị gút đã 2 năm, có thể cho tôi biết nguyên nhân gây bệnh gút nguyên phát là gì không?"
+  ]
+}

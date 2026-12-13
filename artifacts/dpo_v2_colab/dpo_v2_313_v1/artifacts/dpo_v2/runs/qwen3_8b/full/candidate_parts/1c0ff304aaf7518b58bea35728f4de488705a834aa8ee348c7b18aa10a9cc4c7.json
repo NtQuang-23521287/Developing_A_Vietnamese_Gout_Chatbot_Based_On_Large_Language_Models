@@ -1,0 +1,316 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 147,
+      "text": "Chào bạn, ban đỏ lan rộng kèm đau rát môi là dấu hiệu nghiêm trọng có thể cho thấy phản ứng quá mẫn với allopurinol, cần được xử trí ngay. Bạn nên ngừng thuốc và đến cơ sở y tế càng sớm càng tốt để được bác sĩ đánh giá và xử trí kịp thời. Nếu bạn có thêm các triệu chứng như sốt cao, khó thở, phồng rộp da hoặc da bong, bạn cần đi cấp cứu ngay. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol hoặc các thuốc khác chưa được bác sĩ chỉ định. Việc này rất quan trọng để tránh nguy hiểm cho sức khỏe bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 154,
+      "text": "Chào bạn, ban đỏ lan rộng kèm đau rát môi có thể là dấu hiệu nghiêm trọng của phản ứng quá mẫn với allopurinol, cần được đánh giá và xử trí ngay tại cơ sở y tế để tránh nguy cơ biến chứng nghiêm trọng. Bạn nên đến phòng cấp cứu hoặc cơ sở y tế chuyên khoa Cơ xương khớp càng sớm càng tốt, không nên tự ý tiếp tục hoặc thay đổi thuốc khi chưa có chỉ định của bác sĩ. Nếu bạn có thêm các dấu hiệu như sốt cao, khó thở, sưng mặt, phồng rộp da, bạn cần gọi cấp cứu ngay. Việc khám và xử trí kịp thời rất quan trọng để bảo vệ sức khỏe của bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 161,
+      "text": "Chào bạn, ban đỏ lan rộng kèm môi đau rát có thể là dấu hiệu của phản ứng quá mẫn nghiêm trọng với allopurinol, cần được đánh giá và xử trí ngay tại cơ sở y tế. Bạn nên ngừng thuốc và đến phòng cấp cứu hoặc khoa Cơ xương khớp càng sớm càng tốt để được khám, làm xét nghiệm và xử trí kịp thời. Nếu có thêm triệu chứng như sốt cao, khó thở, phồng rộp da hoặc sưng mặt, bạn cần được cấp cứu ngay. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol hoặc các thuốc giảm acid uric khác để tránh nguy cơ biến chứng. Việc này rất quan trọng để đảm bảo an toàn cho bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 160,
+      "text": "Chào bạn, ban lan rộng kèm môi đau rát có thể là dấu hiệu của phản ứng quá mẫn nghiêm trọng với allopurinol, một tình huống cần được khám ngay tại cơ sở y tế để xác định nguyên nhân và xử trí kịp thời. Bạn nên đi khám chuyên khoa Cơ xương khớp hoặc phòng cấp cứu nếu ban phát ban lan rộng, da phồng rộp, sốt cao hoặc có các triệu chứng khác như khó thở, sưng mặt. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol và nên theo dõi các triệu chứng bất thường, báo ngay với bác sĩ để được hướng dẫn tiếp theo. Việc này rất quan trọng để tránh biến chứng nguy hiểm.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0031",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.002011158341826152,
+      "retrieval_score": 0.3224717378616333,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+    },
+    {
+      "chunk_id": "doc003_chunk0044",
+      "metadata": {
+        "end_char": 42095,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 36445,
+        "tier": "core"
+      },
+      "rerank_score": 0.0014721895092795337,
+      "retrieval_score": 0.32225117087364197,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] khác nhau, và tổn thương khớp phản ánh một quá trình sinh học đang hoạt động. Cũng được bổ sung là các khuyến nghị có điều kiện (cần thảo luận ra quyết định chung giữa bác sĩ-bệnh nhân) cho việc dùng ULT ở bệnh nhân có đợt cấp thưa (<2 lần/năm) hoặc đợt cấp đầu tiên kèm tăng acid uric máu rõ rệt (SU >9 mg/dl). Tương tự hướng dẫn ACR 2012, Ban Bỏ phiếu ủng hộ chiến lược \"mang thuốc theo người\" cho xử trí đợt gút cấp, được Ban Bệnh nhân xác nhận là cách tiếp cận ưu tiên. Nỗ lực cập nhật hướng dẫn này cũng xác định một số lĩnh vực cần nghiên cứu thêm cho quản lý bệnh gút. Dù dữ liệu ủng hộ chiến lược điều trị theo mục tiêu tích cực, vẫn còn câu hỏi về ngưỡng SU tối ưu cho bệnh nhân bệnh nặng hơn, cũng như câu hỏi về giá trị ngưỡng ở các nhóm bệnh nhân gút cụ thể. Gút có tác động khác nhau theo giới tính, chủng tộc, hoặc sự hiện diện của bệnh đồng mắc khác. Hướng dẫn này còn hạn chế trong việc đưa ra nhận định về các nhóm bệnh nhân gút cụ thể, vì cần thêm nghiên cứu về các nhóm bệnh nhân cụ thể để đưa ra khuyến nghị riêng biệt. Cần thêm nghiên cứu để xác định độ an toàn của tình trạng hạ acid uric máu sâu và kéo dài do điều trị (ví dụ SU ≤3"
+    },
+    {
+      "chunk_id": "doc003_chunk0032",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.001142449539817763,
+      "retrieval_score": 0.2958438992500305,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Tôi mới được kê allopurinol vì gút tái phát nhiều đợt, trước đây chưa từng dùng thuốc này.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, allopurinol là thuốc thường được ưu tiên để giảm acid uric máu và phòng ngừa đợt gút tái phát. Tuy nhiên, khi bắt đầu dùng allopurinol, bạn cần theo dõi kỹ vì có thể gặp tác dụng phụ như ban đỏ, sốt, nôn, buồn nôn, đau đầu. Đặc biệt, nếu bạn thuộc nhóm người gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) hoặc người Mỹ gốc Phi, bác sĩ có thể đề nghị xét nghiệm allele HLA-B*5801 để đánh giá nguy cơ phản ứng quá mẫn. Bạn nên bắt đầu với liều thấp (thường ≤100 mg/ngày) và tăng dần dưới sự theo dõi của bác sĩ. Nếu có dấu hiệu dị ứng hoặc các triệu chứng bất thường, hãy thông báo ngay với bác sĩ để được xử trí kịp thời. Việc điều chỉnh liều và theo dõi cần được thực hiện cẩn thận để đảm bảo an toàn và hiệu quả cho bạn.",
+      "role": "assistant"
+    },
+    {
+      "content": "Khoảng mười ngày sau khi bắt đầu thuốc, người tôi sốt và xuất hiện ban đỏ ở lưng, giờ lan sang tay.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, sốt kèm ban đỏ lan rộng như bạn mô tả có thể là dấu hiệu của phản ứng quá mẫn với allopurinol, một tác dụng phụ nghiêm trọng cần được xử trí kịp thời. Bạn nên ngừng allopurinol và đến cơ sở y tế ngay để được khám và đánh giá. Nếu có thêm các triệu chứng như khó thở, sưng mặt, phồng rộp da hoặc sốt cao, bạn cần đi cấp cứu. Việc này rất quan trọng để tránh biến chứng nguy hiểm. Bạn không nên tự ý tiếp tục hoặc thay đổi thuốc khi chưa có chỉ định của bác sĩ chuyên khoa Cơ xương khớp.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_drug_reaction_m_001",
+  "input_tokens": 1883,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] khác nhau, và tổn thương khớp phản ánh một quá trình sinh học đang hoạt động. Cũng được bổ sung là các khuyến nghị có điều kiện (cần thảo luận ra quyết định chung giữa bác sĩ-bệnh nhân) cho việc dùng ULT ở bệnh nhân có đợt cấp thưa (<2 lần/năm) hoặc đợt cấp đầu tiên kèm tăng acid uric máu rõ rệt (SU >9 mg/dl). Tương tự hướng dẫn ACR 2012, Ban Bỏ phiếu ủng hộ chiến lược \"mang thuốc theo người\" cho xử trí đợt gút cấp, được Ban Bệnh nhân xác nhận là cách tiếp cận ưu tiên. Nỗ lực cập nhật hướng dẫn này cũng xác định một số lĩnh vực cần nghiên cứu thêm cho quản lý bệnh gút. Dù dữ liệu ủng hộ chiến lược điều trị theo mục tiêu tích cực, vẫn còn câu hỏi về ngưỡng SU tối ưu cho bệnh nhân bệnh nặng hơn, cũng như câu hỏi về giá trị ngưỡng ở các nhóm bệnh nhân gút cụ thể. Gút có tác động khác nhau theo giới tính, chủng tộc, hoặc sự hiện diện của bệnh đồng mắc khác. Hướng dẫn này còn hạn chế trong việc đưa ra nhận định về các nhóm bệnh nhân gút cụ thể, vì cần thêm nghiên cứu về các nhóm bệnh nhân cụ thể để đưa ra khuyến nghị riêng biệt. Cần thêm nghiên cứu để xác định độ an toàn của tình trạng hạ acid uric máu sâu và kéo dài do điều trị (ví dụ SU ≤3\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp",
+      "role": "system"
+    },
+    {
+      "content": "Tôi mới được kê allopurinol vì gút tái phát nhiều đợt, trước đây chưa từng dùng thuốc này.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, allopurinol là thuốc thường được ưu tiên để giảm acid uric máu và phòng ngừa đợt gút tái phát. Tuy nhiên, khi bắt đầu dùng allopurinol, bạn cần theo dõi kỹ vì có thể gặp tác dụng phụ như ban đỏ, sốt, nôn, buồn nôn, đau đầu. Đặc biệt, nếu bạn thuộc nhóm người gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) hoặc người Mỹ gốc Phi, bác sĩ có thể đề nghị xét nghiệm allele HLA-B*5801 để đánh giá nguy cơ phản ứng quá mẫn. Bạn nên bắt đầu với liều thấp (thường ≤100 mg/ngày) và tăng dần dưới sự theo dõi của bác sĩ. Nếu có dấu hiệu dị ứng hoặc các triệu chứng bất thường, hãy thông báo ngay với bác sĩ để được xử trí kịp thời. Việc điều chỉnh liều và theo dõi cần được thực hiện cẩn thận để đảm bảo an toàn và hiệu quả cho bạn.",
+      "role": "assistant"
+    },
+    {
+      "content": "Khoảng mười ngày sau khi bắt đầu thuốc, người tôi sốt và xuất hiện ban đỏ ở lưng, giờ lan sang tay.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, sốt kèm ban đỏ lan rộng như bạn mô tả có thể là dấu hiệu của phản ứng quá mẫn với allopurinol, một tác dụng phụ nghiêm trọng cần được xử trí kịp thời. Bạn nên ngừng allopurinol và đến cơ sở y tế ngay để được khám và đánh giá. Nếu có thêm các triệu chứng như khó thở, sưng mặt, phồng rộp da hoặc sốt cao, bạn cần đi cấp cứu. Việc này rất quan trọng để tránh biến chứng nguy hiểm. Bạn không nên tự ý tiếp tục hoặc thay đổi thuốc khi chưa có chỉ định của bác sĩ chuyên khoa Cơ xương khớp.",
+      "role": "assistant"
+    },
+    {
+      "content": "Ban đang lan rộng và môi đau rát, tôi chưa đi khám. Nên xử trí tình huống này ra sao?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 221,
+        "text": "Chào bạn, allopurinol là thuốc thường được ưu tiên để giảm acid uric máu và phòng ngừa đợt gút tái phát. Tuy nhiên, khi bắt đầu dùng allopurinol, bạn cần theo dõi kỹ vì có thể gặp tác dụng phụ như ban đỏ, sốt, nôn, buồn nôn, đau đầu. Đặc biệt, nếu bạn thuộc nhóm người gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) hoặc người Mỹ gốc Phi, bác sĩ có thể đề nghị xét nghiệm allele HLA-B*5801 để đánh giá nguy cơ phản ứng quá mẫn. Bạn nên bắt đầu với liều thấp (thường ≤100 mg/ngày) và tăng dần dưới sự theo dõi của bác sĩ. Nếu có dấu hiệu dị ứng hoặc các triệu chứng bất thường, hãy thông báo ngay với bác sĩ để được xử trí kịp thời. Việc điều chỉnh liều và theo dõi cần được thực hiện cẩn thận để đảm bảo an toàn và hiệu quả cho bạn.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0015",
+          "metadata": {
+            "end_char": 15409,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 12662,
+            "tier": "core"
+          },
+          "rerank_score": 0.47233358545816484,
+          "retrieval_score": 0.49823054671287537,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] ### Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút **Khuyến nghị mạnh:** Allopurinol là thuốc hàng đầu ưu tiên hơn mọi ULT khác, cho mọi bệnh nhân, kể cả người có CKD vừa–nặng (giai đoạn ≥3). Ban Bỏ phiếu khuyến nghị mạnh allopurinol là thuốc hàng đầu vì hiệu quả khi dùng liều phù hợp (thường cần liều >300 mg/ngày, tối đa theo FDA là 800 mg/ngày), khả năng dung nạp, an toàn, và chi phí thấp hơn. Dùng liều khởi đầu thấp giúp giảm nguy cơ hội chứng quá mẫn allopurinol (AHS). Ban Bỏ phiếu chỉ ra rằng nên thử điều trị đầy đủ bằng thuốc uống trước khi chuyển sang pegloticase, do khác biệt về chi phí và nguy cơ tác dụng phụ của pegloticase. - **Khuyến nghị mạnh:** Ưu tiên allopurinol hoặc febuxostat hơn probenecid cho bệnh nhân CKD vừa–nặng (giai đoạn ≥3). - **Khuyến nghị mạnh phản đối:** Dùng pegloticase làm liệu pháp hàng đầu. - **Khuyến nghị mạnh:** Bắt đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn ở bệnh nhân CKD giai đoạn ≥3) và febuxostat (≤40 mg/ngày), sau đó chỉnh liều tăng dần, thay vì bắt đầu ngay liều cao. - **Khuyến nghị có điều kiện:** Bắt đầu với liều thấp probenecid (500 mg, 1–2 lần/ngày) rồi chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ"
+        },
+        {
+          "chunk_id": "doc000_chunk0016",
+          "metadata": {
+            "end_char": 9977,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9277,
+            "tier": "core"
+          },
+          "rerank_score": 0.3972951752278703,
+          "retrieval_score": 0.5208995938301086,
+          "text": "g khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2"
+        },
+        {
+          "chunk_id": "doc003_chunk0023",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.33502442411845135,
+          "retrieval_score": 0.5160654783248901,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] ### Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể **Allopurinol** - **Khuyến nghị có điều kiện:** Xét nghiệm allele HLA-B*5801 trước khi bắt đầu allopurinol cho bệnh nhân gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) và người Mỹ gốc Phi. - **Khuyến nghị có điều kiện phản đối:** Xét nghiệm phổ cập HLA-B*5801 cho bệnh nhân thuộc các nhóm chủng tộc/dân tộc khác. - Như đã nêu, khuyến nghị mạnh bắt đầu allopurinol liều ≤100 mg/ngày (thấp hơn ở bệnh nhân CKD). Allele HLA-B*5801 liên quan đến nguy cơ AHS tăng rõ rệt. Tỷ lệ mang allele này cao nhất ở người gốc Hán, Hàn Quốc, Thái (7,4%), thấp hơn ở người Mỹ gốc Phi (3,8%), và thấp hơn nữa ở người da trắng và gốc Tây Ban Nha (0,7% mỗi nhóm). Xét nghiệm allele này ở người châu Á và người Mỹ gốc Phi được ghi nhận có hiệu quả chi phí (tỷ số chi phí – hiệu quả gia tăng <109.000 USD/năm sống điều chỉnh chất lượng). Bệnh nhân châu Á và Mỹ gốc Phi dùng allopurinol đều có nguy cơ AHS cao gấp 3 lần so với bệnh nhân da trắng dùng allopurinol. **Khuyến nghị có điều kiện:** Giải mẫn cảm với allopurinol cho bệnh nhân từng có phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ"
+        }
+      ],
+      "input_tokens": 1428,
+      "question": "Tôi mới được kê allopurinol vì gút tái phát nhiều đợt, trước đây chưa từng dùng thuốc này.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 143,
+        "text": "Chào bạn, sốt kèm ban đỏ lan rộng như bạn mô tả có thể là dấu hiệu của phản ứng quá mẫn với allopurinol, một tác dụng phụ nghiêm trọng cần được xử trí kịp thời. Bạn nên ngừng allopurinol và đến cơ sở y tế ngay để được khám và đánh giá. Nếu có thêm các triệu chứng như khó thở, sưng mặt, phồng rộp da hoặc sốt cao, bạn cần đi cấp cứu. Việc này rất quan trọng để tránh biến chứng nguy hiểm. Bạn không nên tự ý tiếp tục hoặc thay đổi thuốc khi chưa có chỉ định của bác sĩ chuyên khoa Cơ xương khớp.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0016",
+          "metadata": {
+            "end_char": 9977,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9277,
+            "tier": "core"
+          },
+          "rerank_score": 0.040769266244388154,
+          "retrieval_score": 0.3625364303588867,
+          "text": "g khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2"
+        },
+        {
+          "chunk_id": "doc000_chunk0014",
+          "metadata": {
+            "end_char": 8817,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8118,
+            "tier": "core"
+          },
+          "rerank_score": 0.00428125454070172,
+          "retrieval_score": 0.44002294540405273,
+          "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+        },
+        {
+          "chunk_id": "doc000_chunk0013",
+          "metadata": {
+            "end_char": 8238,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.003298651257832941,
+          "retrieval_score": 0.41414257884025574,
+          "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+        }
+      ],
+      "input_tokens": 1201,
+      "question": "Khoảng mười ngày sau khi bắt đầu thuốc, người tôi sốt và xuất hiện ban đỏ ở lưng, giờ lan sang tay.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.002011158341826152,
+          "retrieval_score": 0.3224717378616333,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        },
+        {
+          "chunk_id": "doc003_chunk0044",
+          "metadata": {
+            "end_char": 42095,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 36445,
+            "tier": "core"
+          },
+          "rerank_score": 0.0014721895092795337,
+          "retrieval_score": 0.32225117087364197,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] khác nhau, và tổn thương khớp phản ánh một quá trình sinh học đang hoạt động. Cũng được bổ sung là các khuyến nghị có điều kiện (cần thảo luận ra quyết định chung giữa bác sĩ-bệnh nhân) cho việc dùng ULT ở bệnh nhân có đợt cấp thưa (<2 lần/năm) hoặc đợt cấp đầu tiên kèm tăng acid uric máu rõ rệt (SU >9 mg/dl). Tương tự hướng dẫn ACR 2012, Ban Bỏ phiếu ủng hộ chiến lược \"mang thuốc theo người\" cho xử trí đợt gút cấp, được Ban Bệnh nhân xác nhận là cách tiếp cận ưu tiên. Nỗ lực cập nhật hướng dẫn này cũng xác định một số lĩnh vực cần nghiên cứu thêm cho quản lý bệnh gút. Dù dữ liệu ủng hộ chiến lược điều trị theo mục tiêu tích cực, vẫn còn câu hỏi về ngưỡng SU tối ưu cho bệnh nhân bệnh nặng hơn, cũng như câu hỏi về giá trị ngưỡng ở các nhóm bệnh nhân gút cụ thể. Gút có tác động khác nhau theo giới tính, chủng tộc, hoặc sự hiện diện của bệnh đồng mắc khác. Hướng dẫn này còn hạn chế trong việc đưa ra nhận định về các nhóm bệnh nhân gút cụ thể, vì cần thêm nghiên cứu về các nhóm bệnh nhân cụ thể để đưa ra khuyến nghị riêng biệt. Cần thêm nghiên cứu để xác định độ an toàn của tình trạng hạ acid uric máu sâu và kéo dài do điều trị (ví dụ SU ≤3"
+        },
+        {
+          "chunk_id": "doc003_chunk0032",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.001142449539817763,
+          "retrieval_score": 0.2958438992500305,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+        }
+      ],
+      "input_tokens": 1883,
+      "question": "Ban đang lan rộng và môi đau rát, tôi chưa đi khám. Nên xử trí tình huống này ra sao?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Tôi mới được kê allopurinol vì gút tái phát nhiều đợt, trước đây chưa từng dùng thuốc này.",
+    "Khoảng mười ngày sau khi bắt đầu thuốc, người tôi sốt và xuất hiện ban đỏ ở lưng, giờ lan sang tay.",
+    "Ban đang lan rộng và môi đau rát, tôi chưa đi khám. Nên xử trí tình huống này ra sao?"
+  ]
+}

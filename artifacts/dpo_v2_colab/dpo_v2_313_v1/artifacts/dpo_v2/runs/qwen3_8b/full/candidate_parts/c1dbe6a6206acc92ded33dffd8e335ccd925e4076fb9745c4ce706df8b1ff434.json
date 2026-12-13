@@ -1,0 +1,159 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 174,
+      "text": "Chào bạn, với bệnh gút nhẹ, theo hướng dẫn hiện tại, thuốc pegloticase thường không được khuyến nghị vì chi phí cao và nguy cơ tiềm năng không rõ ràng vượt trội so với lợi ích, đặc biệt khi chưa có triệu chứng nặng hoặc đợt cấp thường xuyên. Việc quyết định dùng thuốc này cần dựa trên đánh giá toàn diện của bác sĩ chuyên khoa Cơ xương khớp, cân nhắc mức độ bệnh, tác dụng phụ có thể xảy ra và các lựa chọn điều trị phù hợp hơn. Bạn nên trao đổi kỹ với bác sĩ để có phác đồ điều trị an toàn và hiệu quả cho tình trạng của mình nhé. Nếu có dấu hiệu đau khớp dữ dội, sưng nóng hoặc các triệu chứng khác bất thường, bạn cần đi khám sớm để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 147,
+      "text": "Chào bạn, với bệnh gút nhẹ, thuốc pegloticase thường không được khuyến nghị vì chi phí cao và nguy cơ tiềm ẩn không nhỏ so với lợi ích mang lại. Theo hướng dẫn, các trường hợp bệnh nhẹ thường ưu tiên điều trị khác như colchicine, NSAID hoặc glucocorticoid để kiểm soát cơn gút cấp và giảm triệu chứng. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng và lựa chọn phương pháp điều trị phù hợp nhất với tình trạng của bạn. Việc điều trị gút cần cân nhắc cả hiệu quả, chi phí và nguy cơ để đạt kết quả tốt nhất nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 132,
+      "text": "Chào bạn, với bệnh gút nhẹ, thuốc pegloticase không được khuyến nghị vì chi phí cao và nguy cơ tiềm ẩn không cân đối với lợi ích, theo hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR). Bạn nên trao đổi với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn phương pháp điều trị phù hợp, an toàn và hiệu quả nhất cho tình trạng của bạn. Nếu có dấu hiệu đau khớp, sưng hoặc các triệu chứng nặng, bạn nên đi khám sớm để được đánh giá và xử trí kịp thời nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 178,
+      "text": "Chào bạn, với bệnh gút nhẹ, theo khuyến nghị của hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR), thuốc pegloticase thường không được ưu tiên vì chi phí cao và nguy cơ tác dụng phụ nhiều hơn lợi ích, đặc biệt khi bệnh nhẹ. Các thuốc điều trị khác như colchicine, NSAID hoặc glucocorticoid thường được ưu tiên hơn do hiệu quả và an toàn hơn. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá mức độ bệnh và lựa chọn phương pháp điều trị phù hợp nhất, vừa an toàn lại hiệu quả cho bạn. Nếu có dấu hiệu đau khớp dữ dội, sưng nóng hoặc các triệu chứng nặng khác, bạn nên đi khám sớm để được xử trí kịp thời nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0030",
+      "metadata": {
+        "end_char": 27428,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 24220,
+        "tier": "core"
+      },
+      "rerank_score": 0.9961755163553627,
+      "retrieval_score": 0.6473929286003113,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] chi phí khi dùng pegloticase có thể tương tự nhau dù bệnh nhẹ hay nặng, dẫn đến lợi ích hạn chế và nguy cơ đáng kể cùng chi phí rất cao, khiến Ban Bỏ phiếu kết luận rằng chi phí và nguy cơ rõ ràng vượt trội lợi ích. Kết luận này, cùng với ý kiến mạnh mẽ từ Ban Bệnh nhân về việc không muốn truyền thuốc hai lần mỗi tháng để phòng ngừa các đợt cấp thưa, dẫn đến khuyến nghị mạnh phản đối dùng pegloticase cho bệnh nhân bệnh nhẹ. Hai kịch bản trên đại diện cho các thái cực về mức độ nặng lâm sàng của gút, dẫn đến khuyến nghị mạnh \"ủng hộ\" và \"phản đối\". Ban Bỏ phiếu cũng xem xét các kịch bản trung gian, nhưng do tính biến thiên tiềm ẩn, Ban quyết định để cho phán đoán của bác sĩ, cân nhắc cùng ưu tiên bệnh nhân, quyết định chiến lược điều trị tối ưu cho các trường hợp không nằm trong hai thái cực trên. Cần làm rõ: dù có khuyến nghị mạnh áp dụng chiến lược điều trị theo mục tiêu cho mọi bệnh nhân dùng ULT, khuyến nghị này không tuyệt đối và không nhằm áp dụng \"bằng mọi giá\". Ngay cả các khuyến nghị mạnh cũng cần phán đoán lâm sàng hợp lý để cân bằng lợi ích và nguy cơ tiềm năng (kể cả chi phí) của các quyết định y khoa."
+    },
+    {
+      "chunk_id": "doc003_chunk0031",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.6306849203709737,
+      "retrieval_score": 0.49192485213279724,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+    },
+    {
+      "chunk_id": "doc000_chunk0013",
+      "metadata": {
+        "end_char": 8238,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 7539,
+        "tier": "core"
+      },
+      "rerank_score": 0.5872923353229543,
+      "retrieval_score": 0.5251814126968384,
+      "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0030_0",
+  "input_tokens": 1291,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] chi phí khi dùng pegloticase có thể tương tự nhau dù bệnh nhẹ hay nặng, dẫn đến lợi ích hạn chế và nguy cơ đáng kể cùng chi phí rất cao, khiến Ban Bỏ phiếu kết luận rằng chi phí và nguy cơ rõ ràng vượt trội lợi ích. Kết luận này, cùng với ý kiến mạnh mẽ từ Ban Bệnh nhân về việc không muốn truyền thuốc hai lần mỗi tháng để phòng ngừa các đợt cấp thưa, dẫn đến khuyến nghị mạnh phản đối dùng pegloticase cho bệnh nhân bệnh nhẹ. Hai kịch bản trên đại diện cho các thái cực về mức độ nặng lâm sàng của gút, dẫn đến khuyến nghị mạnh \"ủng hộ\" và \"phản đối\". Ban Bỏ phiếu cũng xem xét các kịch bản trung gian, nhưng do tính biến thiên tiềm ẩn, Ban quyết định để cho phán đoán của bác sĩ, cân nhắc cùng ưu tiên bệnh nhân, quyết định chiến lược điều trị tối ưu cho các trường hợp không nằm trong hai thái cực trên. Cần làm rõ: dù có khuyến nghị mạnh áp dụng chiến lược điều trị theo mục tiêu cho mọi bệnh nhân dùng ULT, khuyến nghị này không tuyệt đối và không nhằm áp dụng \"bằng mọi giá\". Ngay cả các khuyến nghị mạnh cũng cần phán đoán lâm sàng hợp lý để cân bằng lợi ích và nguy cơ tiềm năng (kể cả chi phí) của các quyết định y khoa.\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức\n\n[Nguồn 3: gout_guideline_1.pdf]\nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút nhẹ, nghe nói thuốc pegloticase có thể không phù hợp vì chi phí cao và nguy cơ nhiều, vậy tôi có nên dùng thuốc này không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0030",
+          "metadata": {
+            "end_char": 27428,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 24220,
+            "tier": "core"
+          },
+          "rerank_score": 0.9961755163553627,
+          "retrieval_score": 0.6473929286003113,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] chi phí khi dùng pegloticase có thể tương tự nhau dù bệnh nhẹ hay nặng, dẫn đến lợi ích hạn chế và nguy cơ đáng kể cùng chi phí rất cao, khiến Ban Bỏ phiếu kết luận rằng chi phí và nguy cơ rõ ràng vượt trội lợi ích. Kết luận này, cùng với ý kiến mạnh mẽ từ Ban Bệnh nhân về việc không muốn truyền thuốc hai lần mỗi tháng để phòng ngừa các đợt cấp thưa, dẫn đến khuyến nghị mạnh phản đối dùng pegloticase cho bệnh nhân bệnh nhẹ. Hai kịch bản trên đại diện cho các thái cực về mức độ nặng lâm sàng của gút, dẫn đến khuyến nghị mạnh \"ủng hộ\" và \"phản đối\". Ban Bỏ phiếu cũng xem xét các kịch bản trung gian, nhưng do tính biến thiên tiềm ẩn, Ban quyết định để cho phán đoán của bác sĩ, cân nhắc cùng ưu tiên bệnh nhân, quyết định chiến lược điều trị tối ưu cho các trường hợp không nằm trong hai thái cực trên. Cần làm rõ: dù có khuyến nghị mạnh áp dụng chiến lược điều trị theo mục tiêu cho mọi bệnh nhân dùng ULT, khuyến nghị này không tuyệt đối và không nhằm áp dụng \"bằng mọi giá\". Ngay cả các khuyến nghị mạnh cũng cần phán đoán lâm sàng hợp lý để cân bằng lợi ích và nguy cơ tiềm năng (kể cả chi phí) của các quyết định y khoa."
+        },
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.6306849203709737,
+          "retrieval_score": 0.49192485213279724,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        },
+        {
+          "chunk_id": "doc000_chunk0013",
+          "metadata": {
+            "end_char": 8238,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.5872923353229543,
+          "retrieval_score": 0.5251814126968384,
+          "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+        }
+      ],
+      "input_tokens": 1291,
+      "question": "Tôi bị gút nhẹ, nghe nói thuốc pegloticase có thể không phù hợp vì chi phí cao và nguy cơ nhiều, vậy tôi có nên dùng thuốc này không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị gút nhẹ, nghe nói thuốc pegloticase có thể không phù hợp vì chi phí cao và nguy cơ nhiều, vậy tôi có nên dùng thuốc này không?"
+  ]
+}

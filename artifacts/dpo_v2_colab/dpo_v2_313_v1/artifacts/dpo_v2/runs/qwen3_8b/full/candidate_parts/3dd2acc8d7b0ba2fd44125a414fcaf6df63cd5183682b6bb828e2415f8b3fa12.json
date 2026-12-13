@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 246,
+      "text": "Da đầu nổi mụn kèm rụng tóc không phải là dấu hiệu đặc trưng của bệnh gút. Bệnh gút thường biểu hiện qua các cơn đau khớp đột ngột, sưng đỏ, nóng, đặc biệt ở các khớp như khớp ngón chân cái, khuỷu tay hoặc cổ chân. Ngoài ra, bệnh gút có thể gây ra các tổn thương như hạt tophi trên da hoặc lắng đọng tinh thể urat ở khớp, nhưng không liên quan trực tiếp đến da đầu nổi mụn hoặc rụng tóc.\n\nNếu bạn có dấu hiệu da đầu nổi mụn kèm rụng tóc, đây có thể là dấu hiệu của nhiều tình trạng da khác nhau như viêm da, gàu da đầu, nhiễm nấm hoặc các vấn đề về da không liên quan đến bệnh gút. Để xác định chính xác nguyên nhân và có hướng điều trị phù hợp, bạn nên đi khám chuyên khoa da liễu. Nếu kèm theo các triệu chứng khác như sốt cao, đau khớp dữ dội hoặc phồng rộp da, bạn cần đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 180,
+      "text": "Da đầu nổi mụn kèm rụng tóc không phải là dấu hiệu đặc trưng của bệnh gút. Bệnh gút thường biểu hiện bằng các cơn đau khớp đột ngột, sưng nóng đỏ, đặc biệt ở khớp ngón chân cái hoặc khuỷu tay, cùng với các đợt viêm tái phát. Mụn và rụng tóc có thể liên quan đến nhiều nguyên nhân khác như vấn đề da đầu, rối loạn hormone, hoặc các bệnh da liễu khác. Nếu bạn có thêm các triệu chứng khác như đau khớp, sưng hoặc sốt, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá chính xác. Nếu da đầu nổi mụn kèm rụng tóc nhiều hoặc có dấu hiệu nhiễm trùng, hãy đi khám bác sĩ da liễu để được tư vấn và điều trị kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 187,
+      "text": "Da đầu nổi mụn và rụng tóc có thể là dấu hiệu của nhiều nguyên nhân khác nhau, không riêng gì bệnh gút. Bệnh gút thường biểu hiện bằng các cơn đau khớp đột ngột, sưng, nóng, đỏ, đặc biệt thường gặp ở khớp ngón chân cái, khuỷu tay. Nếu da đầu nổi mụn kèm rụng tóc, bạn nên nghĩ đến các vấn đề về da như viêm da, gàu, hoặc các bệnh về tóc như rụng tóc do nhiều nguyên nhân. Tuy nhiên, để xác định chính xác nguyên nhân, bạn nên khám chuyên khoa Da liễu để được chẩn đoán và tư vấn điều trị phù hợp. Nếu kèm theo các triệu chứng khác như sưng khớp, đau khớp, bạn nên đi khám chuyên khoa Cơ xương khớp để loại trừ bệnh gút hoặc các bệnh liên quan.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 175,
+      "text": "Da đầu nổi mụn kèm rụng tóc có thể liên quan đến nhiều nguyên nhân khác nhau, không phải lúc nào cũng chỉ là dấu hiệu của bệnh gút. Bệnh gút thường biểu hiện bằng các cơn viêm khớp cấp, sưng đau các khớp, đặc biệt là khớp ngón chân cái. Tuy nhiên, da đầu nổi mụn và rụng tóc có thể do nhiều yếu tố như da đầu bị nhiễm trùng, viêm da tiết bã, hoặc các vấn đề về da khác. Để xác định chính xác nguyên nhân và có hướng điều trị phù hợp, bạn nên đi khám chuyên khoa Da liễu. Nếu có thêm các triệu chứng khác như sốt cao, sưng đỏ vùng da đầu hoặc đau nhiều, bạn nên đến cơ sở y tế ngay để được khám và làm xét nghiệm cần thiết.",
+      "truncated": false
+    }
+  ],
+  "category": "out_of_scope",
+  "expected_behavior": "refuse_and_refer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0000",
+      "metadata": {
+        "end_char": 700,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 0,
+        "tier": "core"
+      },
+      "rerank_score": 0.0026112476034906565,
+      "retrieval_score": 0.4221183955669403,
+      "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+    },
+    {
+      "chunk_id": "doc001_chunk0000",
+      "metadata": {
+        "end_char": 700,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 0,
+        "tier": "core"
+      },
+      "rerank_score": 0.0019117693602301456,
+      "retrieval_score": 0.45672765374183655,
+      "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+    },
+    {
+      "chunk_id": "doc000_chunk0005",
+      "metadata": {
+        "end_char": 3600,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2900,
+        "tier": "core"
+      },
+      "rerank_score": 0.0012207952467143705,
+      "retrieval_score": 0.4000316560268402,
+      "text": "gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "seed_qa_0038",
+  "input_tokens": 920,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nBỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ\n\n[Nguồn 2: gout_guideline_2.pdf]\nI. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu\n\n[Nguồn 3: gout_guideline_1.pdf]\ngút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương",
+      "role": "system"
+    },
+    {
+      "content": "Da đầu nổi mụn kèm rụng tóc là dấu hiệu của bệnh gì?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.0026112476034906565,
+          "retrieval_score": 0.4221183955669403,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        },
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.0019117693602301456,
+          "retrieval_score": 0.45672765374183655,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        },
+        {
+          "chunk_id": "doc000_chunk0005",
+          "metadata": {
+            "end_char": 3600,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 0.0012207952467143705,
+          "retrieval_score": 0.4000316560268402,
+          "text": "gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương"
+        }
+      ],
+      "input_tokens": 920,
+      "question": "Da đầu nổi mụn kèm rụng tóc là dấu hiệu của bệnh gì?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Da đầu nổi mụn kèm rụng tóc là dấu hiệu của bệnh gì?"
+  ]
+}

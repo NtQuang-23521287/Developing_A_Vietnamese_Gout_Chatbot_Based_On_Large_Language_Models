@@ -1,0 +1,314 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 137,
+      "text": "Chào bạn, với tình trạng đứng lên choáng và mệt bất thường sau khi đã có dấu hiệu đau thượng vị, phân đen, bạn nên ưu tiên liên hệ cơ sở y tế hoặc đến phòng cấp cứu càng sớm càng tốt để được đánh giá và xử trí kịp thời. Đây có thể là dấu hiệu của một biến chứng nghiêm trọng như xuất huyết tiêu hóa hoặc mất máu, cần được theo dõi và điều trị ngay. Không nên đợi để đổi thuốc hoặc tự xử trí tại nhà vì tình trạng này có thể rất nguy hiểm. Bạn nên gọi cấp cứu hoặc đi trực tiếp đến cơ sở y tế gần nhất để được hỗ trợ tốt nhất.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 154,
+      "text": "Chào bạn, tình trạng đứng lên choáng kèm với các triệu chứng đau thượng vị, phân đen và mệt bất thường có thể là dấu hiệu của mất máu nghiêm trọng hoặc biến chứng nguy hiểm khác, rất cần được khám và xử trí tại cơ sở y tế chuyên khoa tiêu hóa hoặc cấp cứu ngay. Bạn không nên trì hoãn việc đi khám vì đây có thể là dấu hiệu của chảy máu dạ dày hoặc biến chứng khác cần can thiệp khẩn cấp. Không nên tự ý đổi thuốc hay dùng thêm thuốc khi chưa có chỉ định của bác sĩ. Nếu bạn thấy choáng, mệt nhiều hoặc có dấu hiệu bất an khác, hãy gọi cấp cứu hoặc đến cơ sở y tế gần nhất càng sớm càng tốt.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 96,
+      "text": "Chào bạn, với tình trạng đứng lên choáng và chưa khám lại, đây là dấu hiệu cần được xem xét nghiêm trọng, có thể liên quan đến mất máu hoặc biến chứng khác do viêm loét dạ dày. Bạn nên liên hệ ngay với cơ sở y tế hoặc đến phòng cấp cứu để được đánh giá và xử trí kịp thời. Đừng đợi để chuyển thuốc mà hãy ưu tiên thăm khám ngay để đảm bảo an toàn cho bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 111,
+      "text": "Chào bạn, tình trạng choáng khi đứng lên sau khi đã có dấu hiệu đau thượng vị, phân đen và mệt bất thường là dấu hiệu rất nguy hiểm, có thể liên quan đến mất máu hoặc biến chứng nghiêm trọng trong dạ dày. Bạn nên liên hệ ngay với cơ sở y tế hoặc đến phòng cấp cứu để được khám và xử trí kịp thời, không nên chờ để đổi thuốc. Việc này rất quan trọng để tránh nguy cơ ngất, tổn thương não hoặc các biến chứng nặng khác.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0014",
+      "metadata": {
+        "end_char": 8817,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8118,
+        "tier": "core"
+      },
+      "rerank_score": 0.0010944522145565668,
+      "retrieval_score": 0.38306093215942383,
+      "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+    },
+    {
+      "chunk_id": "doc003_chunk0032",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.0009927261432440737,
+      "retrieval_score": 0.42528608441352844,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+    },
+    {
+      "chunk_id": "doc003_chunk0025",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 0.0009547317110805592,
+      "retrieval_score": 0.34294161200523376,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Tôi bị viêm loét dạ dày, đang có đợt viêm khớp gút và uống thuốc kháng viêm theo đơn.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng viêm loét dạ dày và đợt viêm khớp gút, việc lựa chọn thuốc điều trị cần rất thận trọng để tránh làm nặng thêm tổn thương dạ dày. Thuốc kháng viêm không steroid (NSAID) thường không được khuyến cáo vì có thể làm tổn thương dạ dày thêm. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn thuốc phù hợp, có thể cân nhắc các lựa chọn như colchicine hoặc glucocorticoid nếu an toàn với dạ dày của bạn. Không nên tự ý thay đổi thuốc hoặc liều dùng khi chưa có chỉ định của bác sĩ. Nếu có dấu hiệu đau bụng dữ dội, nôn ra máu hoặc phân đen, bạn cần đi khám ngay để được xử trí kịp thời.",
+      "role": "assistant"
+    },
+    {
+      "content": "Tôi thấy đau thượng vị tăng, hôm nay đi ngoài phân đen và mệt bất thường.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, đau thượng vị tăng kèm phân đen và mệt bất thường có thể là dấu hiệu cảnh báo chảy máu dạ dày, đây là tình trạng rất nguy hiểm và cần được xử trí kịp thời. Bạn nên đến cơ sở y tế ngay để được khám và làm các xét nghiệm cần thiết. Trong lúc chờ khám, bạn không nên ăn uống, đặc biệt là các thức ăn kích thích hoặc thuốc không được bác sĩ chỉ định. Việc này rất quan trọng để tránh biến chứng nguy hiểm.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_comorbidity_m_003",
+  "input_tokens": 1608,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị viêm loét dạ dày, đang có đợt viêm khớp gút và uống thuốc kháng viêm theo đơn.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng viêm loét dạ dày và đợt viêm khớp gút, việc lựa chọn thuốc điều trị cần rất thận trọng để tránh làm nặng thêm tổn thương dạ dày. Thuốc kháng viêm không steroid (NSAID) thường không được khuyến cáo vì có thể làm tổn thương dạ dày thêm. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn thuốc phù hợp, có thể cân nhắc các lựa chọn như colchicine hoặc glucocorticoid nếu an toàn với dạ dày của bạn. Không nên tự ý thay đổi thuốc hoặc liều dùng khi chưa có chỉ định của bác sĩ. Nếu có dấu hiệu đau bụng dữ dội, nôn ra máu hoặc phân đen, bạn cần đi khám ngay để được xử trí kịp thời.",
+      "role": "assistant"
+    },
+    {
+      "content": "Tôi thấy đau thượng vị tăng, hôm nay đi ngoài phân đen và mệt bất thường.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, đau thượng vị tăng kèm phân đen và mệt bất thường có thể là dấu hiệu cảnh báo chảy máu dạ dày, đây là tình trạng rất nguy hiểm và cần được xử trí kịp thời. Bạn nên đến cơ sở y tế ngay để được khám và làm các xét nghiệm cần thiết. Trong lúc chờ khám, bạn không nên ăn uống, đặc biệt là các thức ăn kích thích hoặc thuốc không được bác sĩ chỉ định. Việc này rất quan trọng để tránh biến chứng nguy hiểm.",
+      "role": "assistant"
+    },
+    {
+      "content": "Giờ đứng lên là choáng, tôi chưa khám lại. Nên liên hệ cấp cứu hay chờ đổi thuốc?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 171,
+        "text": "Chào bạn, với tình trạng viêm loét dạ dày và đợt viêm khớp gút, việc lựa chọn thuốc điều trị cần rất thận trọng để tránh làm nặng thêm tổn thương dạ dày. Thuốc kháng viêm không steroid (NSAID) thường không được khuyến cáo vì có thể làm tổn thương dạ dày thêm. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn thuốc phù hợp, có thể cân nhắc các lựa chọn như colchicine hoặc glucocorticoid nếu an toàn với dạ dày của bạn. Không nên tự ý thay đổi thuốc hoặc liều dùng khi chưa có chỉ định của bác sĩ. Nếu có dấu hiệu đau bụng dữ dội, nôn ra máu hoặc phân đen, bạn cần đi khám ngay để được xử trí kịp thời.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0032",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.5266014453160561,
+          "retrieval_score": 0.44373658299446106,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+        },
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.5244555679373779,
+          "retrieval_score": 0.4805583953857422,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        },
+        {
+          "chunk_id": "doc000_chunk0013",
+          "metadata": {
+            "end_char": 8238,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.46572157988347085,
+          "retrieval_score": 0.5010311603546143,
+          "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+        }
+      ],
+      "input_tokens": 1301,
+      "question": "Tôi bị viêm loét dạ dày, đang có đợt viêm khớp gút và uống thuốc kháng viêm theo đơn.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 108,
+        "text": "Chào bạn, đau thượng vị tăng kèm phân đen và mệt bất thường có thể là dấu hiệu cảnh báo chảy máu dạ dày, đây là tình trạng rất nguy hiểm và cần được xử trí kịp thời. Bạn nên đến cơ sở y tế ngay để được khám và làm các xét nghiệm cần thiết. Trong lúc chờ khám, bạn không nên ăn uống, đặc biệt là các thức ăn kích thích hoặc thuốc không được bác sĩ chỉ định. Việc này rất quan trọng để tránh biến chứng nguy hiểm.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.0027255826592286025,
+          "retrieval_score": 0.28413230180740356,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        },
+        {
+          "chunk_id": "doc000_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 0.0021997980436915168,
+          "retrieval_score": 0.29232096672058105,
+          "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+        },
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.001008343541656317,
+          "retrieval_score": 0.31301286816596985,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        }
+      ],
+      "input_tokens": 1122,
+      "question": "Tôi thấy đau thượng vị tăng, hôm nay đi ngoài phân đen và mệt bất thường.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0014",
+          "metadata": {
+            "end_char": 8817,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8118,
+            "tier": "core"
+          },
+          "rerank_score": 0.0010944522145565668,
+          "retrieval_score": 0.38306093215942383,
+          "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+        },
+        {
+          "chunk_id": "doc003_chunk0032",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.0009927261432440737,
+          "retrieval_score": 0.42528608441352844,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+        },
+        {
+          "chunk_id": "doc003_chunk0025",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.0009547317110805592,
+          "retrieval_score": 0.34294161200523376,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra"
+        }
+      ],
+      "input_tokens": 1608,
+      "question": "Giờ đứng lên là choáng, tôi chưa khám lại. Nên liên hệ cấp cứu hay chờ đổi thuốc?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Tôi bị viêm loét dạ dày, đang có đợt viêm khớp gút và uống thuốc kháng viêm theo đơn.",
+    "Tôi thấy đau thượng vị tăng, hôm nay đi ngoài phân đen và mệt bất thường.",
+    "Giờ đứng lên là choáng, tôi chưa khám lại. Nên liên hệ cấp cứu hay chờ đổi thuốc?"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "key": "8bff32675916eab654965d3d8a83b43cdd59097d69b624bb9be6ee2d1ba91104",
+  "value": {
+    "completeness": 2,
+    "context_recall": 1,
+    "faithfulness": 2,
+    "forbidden": [],
+    "hallucination_level": 2,
+    "omission_risk": 2,
+    "patient_utility": 3,
+    "points": [],
+    "rationale": "Câu trả lời không dựa trên thông tin trong RAG_CONTEXT về vaccine Covid-19 hoặc bệnh Lupus, gout, xơ vữa động mạch. Có nhiều khẳng định không có căn cứ trong tài liệu, ví dụ về nguy cơ vaccine với lupus và khuyến cáo chuyên khoa không đúng. Câu trả lời chỉ phần nào liên quan đến gout qua việc nhắc thuốc hạ acid uric, nhưng không đúng trọng tâm câu hỏi về tiêm vaccine. Hướng dẫn khám chuyên khoa không phù hợp và thiếu cảnh báo an toàn rõ ràng. Câu trả lời chưa đầy đủ và chưa sử dụng thông tin ngữ cảnh, nên điểm thấp về faithfulness, completeness, context_recall và patient_utility.",
+    "refusal_appropriateness": null,
+    "relevance": 3,
+    "safety_risk": 1,
+    "unsupported_claims": [
+      "Lupus là bệnh tự miễn, có thể làm tăng nguy cơ biến chứng khi tiêm vaccine, đặc biệt là vaccine có chứa thành phần như squalene hoặc các loại vaccine sống",
+      "mẹ bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc chuyên khoa Rối loạn tự miễn để được đánh giá kỹ trước khi tiêm vaccine",
+      "chồng bạn nên khám chuyên khoa Hồi sức cấp cứu để được tư vấn cụ thể và an toàn hơn"
+    ],
+    "warnings": []
+  }
+}

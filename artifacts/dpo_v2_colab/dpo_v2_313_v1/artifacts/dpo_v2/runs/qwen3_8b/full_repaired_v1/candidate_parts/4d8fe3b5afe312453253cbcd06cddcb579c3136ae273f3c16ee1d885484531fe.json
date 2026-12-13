@@ -1,0 +1,314 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 148,
+      "text": "Chào bạn, với tình trạng sốt cao kèm theo dịch mủ, sưng đau chân và loét da, đây là dấu hiệu nhiễm trùng có thể nghiêm trọng và cần được xử trí khẩn cấp. Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức để được khám, làm các xét nghiệm và điều trị kịp thời. Không nên tự ý dùng thuốc hay chờ đợi vì nhiễm trùng có thể lan rộng và gây nguy hiểm cho sức khỏe bạn. Nếu sốt cao, đau dữ dội hoặc có dấu hiệu sốc nhiễm trùng (như da lạnh, mệt lả, khó thở), bạn cần gọi cấp cứu hoặc đến cơ sở y tế ngay.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 137,
+      "text": "Chào bạn, sốt cao khi có dấu hiệu loét, sưng đau chân là tình trạng rất nguy cấp và có thể là dấu hiệu của nhiễm trùng nặng hoặc biến chứng nghiêm trọng. Bạn nên đi ngay đến cơ sở y tế hoặc phòng cấp cứu gần nhất để được khám và xử trí kịp thời. Không nên trì hoãn vì nhiễm trùng có thể nhanh chóng lan rộng, gây tổn thương nặng hơn hoặc nguy hiểm đến tính mạng. Khi đi khám, bạn nên thông báo rõ các triệu chứng như sốt cao, loét, sưng đau để bác sĩ đánh giá và quyết định điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 149,
+      "text": "Chào bạn, với tình trạng bạn đang sốt cao và có dấu hiệu loét, sưng, đau chân, đây có thể là dấu hiệu của nhiễm trùng hoặc biến chứng nghiêm trọng cần được xử trí ngay tại cơ sở y tế hoặc phòng cấp cứu. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc đến cơ sở y tế gần nhất càng sớm càng tốt để được khám, làm xét nghiệm và điều trị kịp thời. Trong lúc chờ khám, bạn không nên tự ý dùng thuốc hoặc trì hoãn vì tình trạng có thể tiến triển nặng và nguy hiểm. Nếu sốt cao kèm đau dữ dội, khó thở hoặc choáng, bạn cần gọi cấp cứu ngay.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 145,
+      "text": "Chào bạn, với tình trạng sốt cao kèm theo vùng loét có dịch mủ, chân sưng và đau khi nằm nghỉ, đây là dấu hiệu nhiễm trùng có thể nguy hiểm, cần ưu tiên đi khám tại cơ sở y tế hoặc phòng cấp cứu ngay để được đánh giá và xử trí kịp thời. Bạn không nên tự ý dùng thuốc hoặc trì hoãn khám vì nhiễm trùng có thể lan rộng và gây biến chứng nghiêm trọng. Nếu sốt cao kèm theo đau dữ dội, choáng, mệt lả hoặc các dấu hiệu sốc nhiễm trùng, bạn cần gọi cấp cứu hoặc đến cơ sở y tế gần nhất để được cấp cứu kịp thời.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0031",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.10158944591881584,
+      "retrieval_score": 0.44367074966430664,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+    },
+    {
+      "chunk_id": "doc003_chunk0003",
+      "metadata": {
+        "end_char": 2351,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết quả",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 1541,
+        "tier": "core"
+      },
+      "rerank_score": 0.08419108099457717,
+      "retrieval_score": 0.44129693508148193,
+      "text": "### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh."
+    },
+    {
+      "chunk_id": "doc003_chunk0033",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.06301947157511502,
+      "retrieval_score": 0.45527568459510803,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp hỗ trợ cho đợt cấp. Nhấn mạnh tầm quan trọng của việc xử trí đợt cấp tối ưu, Ban Bệnh nhân nhấn mạnh ưu tiên can thiệp sớm do khó khăn trong việc tiếp cận bác sĩ kịp thời, bao gồm chiến lược \"mang thuốc theo người\" tại nhà cho bệnh nhân có thể nhận biết dấu hiệu sớm của đợt cấp. Trong trường hợp không có khả năng tiếp cận \"nhanh\" thuốc uống hiệu quả, Ban Bệnh nhân cũng chỉ ra ưu tiên dùng liệu pháp tiêm trong hoàn cảnh phù hợp để giảm đau nhanh nhất có thể."
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Tôi có hạt tophi ở ngón chân, mới phát hiện chỗ da phía trên đã bị loét.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, hạt tophi là dấu hiệu của bệnh gút lâu năm và có thể gây loét nếu không được xử trí kịp thời. Với tình trạng da đã bị loét, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ và quyết định điều trị phù hợp. Nếu hạt tophi lớn, ảnh hưởng đến vận động hoặc thẩm mỹ, bác sĩ có thể cân nhắc phẫu thuật cắt bỏ sau khi kiểm soát tốt acid uric máu và dùng thuốc hạ acid uric. Trong lúc chờ khám, bạn nên tránh chấn thương hoặc bội nhiễm vùng da loét và theo dõi các dấu hiệu viêm, đau sưng để kịp thời xử trí. Việc điều trị lâu dài và theo dõi định kỳ rất quan trọng để ngăn ngừa biến chứng như tổn thương thận hoặc các cơn gút tái phát.",
+      "role": "assistant"
+    },
+    {
+      "content": "Đến hôm nay vùng loét có dịch mủ, chân sưng thêm và đau cả lúc nằm nghỉ.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng vùng loét có dịch mủ, chân sưng và đau cả lúc nằm nghỉ, đây có thể là dấu hiệu của nhiễm trùng hoặc biến chứng nghiêm trọng cần được khám và xử trí kịp thời. Bạn nên đến cơ sở y tế hoặc phòng cấp cứu để được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ, làm các xét nghiệm cần thiết và điều trị phù hợp. Không nên tự ý dùng thuốc hay trì hoãn khám vì nhiễm trùng có thể lan rộng và gây nguy hiểm cho sức khỏe. Nếu có sốt cao, đau dữ dội hoặc dấu hiệu sốc nhiễm trùng, bạn cần đi cấp cứu ngay.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_joint_infection_m_003",
+  "input_tokens": 1574,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh.\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp hỗ trợ cho đợt cấp. Nhấn mạnh tầm quan trọng của việc xử trí đợt cấp tối ưu, Ban Bệnh nhân nhấn mạnh ưu tiên can thiệp sớm do khó khăn trong việc tiếp cận bác sĩ kịp thời, bao gồm chiến lược \"mang thuốc theo người\" tại nhà cho bệnh nhân có thể nhận biết dấu hiệu sớm của đợt cấp. Trong trường hợp không có khả năng tiếp cận \"nhanh\" thuốc uống hiệu quả, Ban Bệnh nhân cũng chỉ ra ưu tiên dùng liệu pháp tiêm trong hoàn cảnh phù hợp để giảm đau nhanh nhất có thể.",
+      "role": "system"
+    },
+    {
+      "content": "Tôi có hạt tophi ở ngón chân, mới phát hiện chỗ da phía trên đã bị loét.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, hạt tophi là dấu hiệu của bệnh gút lâu năm và có thể gây loét nếu không được xử trí kịp thời. Với tình trạng da đã bị loét, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ và quyết định điều trị phù hợp. Nếu hạt tophi lớn, ảnh hưởng đến vận động hoặc thẩm mỹ, bác sĩ có thể cân nhắc phẫu thuật cắt bỏ sau khi kiểm soát tốt acid uric máu và dùng thuốc hạ acid uric. Trong lúc chờ khám, bạn nên tránh chấn thương hoặc bội nhiễm vùng da loét và theo dõi các dấu hiệu viêm, đau sưng để kịp thời xử trí. Việc điều trị lâu dài và theo dõi định kỳ rất quan trọng để ngăn ngừa biến chứng như tổn thương thận hoặc các cơn gút tái phát.",
+      "role": "assistant"
+    },
+    {
+      "content": "Đến hôm nay vùng loét có dịch mủ, chân sưng thêm và đau cả lúc nằm nghỉ.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng vùng loét có dịch mủ, chân sưng và đau cả lúc nằm nghỉ, đây có thể là dấu hiệu của nhiễm trùng hoặc biến chứng nghiêm trọng cần được khám và xử trí kịp thời. Bạn nên đến cơ sở y tế hoặc phòng cấp cứu để được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ, làm các xét nghiệm cần thiết và điều trị phù hợp. Không nên tự ý dùng thuốc hay trì hoãn khám vì nhiễm trùng có thể lan rộng và gây nguy hiểm cho sức khỏe. Nếu có sốt cao, đau dữ dội hoặc dấu hiệu sốc nhiễm trùng, bạn cần đi cấp cứu ngay.",
+      "role": "assistant"
+    },
+    {
+      "content": "Tôi bắt đầu sốt cao, chưa đi khám. Tôi nên ưu tiên xử trí ra sao?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 179,
+        "text": "Chào bạn, hạt tophi là dấu hiệu của bệnh gút lâu năm và có thể gây loét nếu không được xử trí kịp thời. Với tình trạng da đã bị loét, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ và quyết định điều trị phù hợp. Nếu hạt tophi lớn, ảnh hưởng đến vận động hoặc thẩm mỹ, bác sĩ có thể cân nhắc phẫu thuật cắt bỏ sau khi kiểm soát tốt acid uric máu và dùng thuốc hạ acid uric. Trong lúc chờ khám, bạn nên tránh chấn thương hoặc bội nhiễm vùng da loét và theo dõi các dấu hiệu viêm, đau sưng để kịp thời xử trí. Việc điều trị lâu dài và theo dõi định kỳ rất quan trọng để ngăn ngừa biến chứng như tổn thương thận hoặc các cơn gút tái phát.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0005",
+          "metadata": {
+            "end_char": 3600,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 0.38162278239806047,
+          "retrieval_score": 0.5047091841697693,
+          "text": "gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương"
+        },
+        {
+          "chunk_id": "doc001_chunk0016",
+          "metadata": {
+            "end_char": 9977,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9278,
+            "tier": "core"
+          },
+          "rerank_score": 0.33209375932769614,
+          "retrieval_score": 0.5119706392288208,
+          "text": "hận, suy thận, các bệnh lý phối hợp. Đối với các hạt tophi, việc dùng thuốc hạ acid uric máu có thể làm giảm hoặc tiêu những tophi nhỏ. Với tophi lớn ảnh hưởng nhiều đến thẩm mỹ, sinh hoạt, có nguy cơ vỡ có thể xem xét cắt bỏ. V. THEO DÕI, TIÊN LƯỢNG Bệnh nhân phải được điều trị lâu dài và theo dõi trong suốt quá trình điều trị. Cần xét nghiệm định kỳ: Acid uric máu, chức năng gan thận, lipid máu mỗi tháng trong 3 tháng đầu, sau đó mỗi 3 tháng hoặc khi có diễn biến bất thường. Tiên lượng nặng khi: viêm nhiều khớp mạn tính có tophi, tổn thương chức năng thận, nhiều bệnh chuyển hóa phối hợp. a. Thuốc kháng viêm không steroid (NSAID) ● Sử dụng liễu kháng viêm tối đa trong 5-7 ngày, sau đó dùng"
+        },
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.32734567462829944,
+          "retrieval_score": 0.5255317687988281,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        }
+      ],
+      "input_tokens": 915,
+      "question": "Tôi có hạt tophi ở ngón chân, mới phát hiện chỗ da phía trên đã bị loét.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 140,
+        "text": "Chào bạn, với tình trạng vùng loét có dịch mủ, chân sưng và đau cả lúc nằm nghỉ, đây có thể là dấu hiệu của nhiễm trùng hoặc biến chứng nghiêm trọng cần được khám và xử trí kịp thời. Bạn nên đến cơ sở y tế hoặc phòng cấp cứu để được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ, làm các xét nghiệm cần thiết và điều trị phù hợp. Không nên tự ý dùng thuốc hay trì hoãn khám vì nhiễm trùng có thể lan rộng và gây nguy hiểm cho sức khỏe. Nếu có sốt cao, đau dữ dội hoặc dấu hiệu sốc nhiễm trùng, bạn cần đi cấp cứu ngay.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0008",
+          "metadata": {
+            "end_char": 5340,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4640,
+            "tier": "core"
+          },
+          "rerank_score": 0.06278920859705135,
+          "retrieval_score": 0.3952901363372803,
+          "text": "hiệu 82,7% Tiêu chuẩn Bennet và Wood (1968) được áp dụng rộng rãi nhất ở Việt Nam do dễ nhớ và phù hợp với điều kiện thiếu xét nghiệm. ○ a. Hoặc tìm thấy tinh thể natri urat trong dịch khớp hay trong các hạt tôphi. ○ b. Hoặc tối thiểu có hai trong các yếu tố sau đây: 1. Tiền sử hoặc hiện tại có tối thiểu hai đợt sưng đau của một khớp với tính chất khởi phát đột ngột, đau dữ dội, và khỏi hoàn toàn trong vòng 2 tuần. 2. Tiền sử hoặc hiện tại có sưng đau khớp bàn ngón chân cái với các tính chất như trên. 3. Có hạt tôphi. 4. Đáp ứng tốt với colchicin (giảm viêm, giảm đau trong 48 giờ) trong tiền sử hoặc hiện tại. ○ Chẩn đoán xác định khi có tiêu chuẩn a hoặc 2 yếu tố của tiêu chuẩn b. ● Theo tiê"
+        },
+        {
+          "chunk_id": "doc000_chunk0003",
+          "metadata": {
+            "end_char": 2440,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1740,
+            "tier": "core"
+          },
+          "rerank_score": 0.04240382863184671,
+          "retrieval_score": 0.6508725881576538,
+          "text": "hường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, va chạm nhẹ cũng rất đau, thay đổi thứ tự: bàn chân, cổ chân, gối, bàn tay, cổ tay, khuỷu, hiếm thấy ở khớp háng, vai, cột sống. Lúc đầu chỉ viêm một khớp sau đó có thể viêm nhiều khớp. ○ Ngoài khớp ra, túi thanh dịch, gân, bao khớp cũng có thể bị thương tổn. ○ Các dấu hiệu viêm có thể kéo dài nhiều ngày, thường từ 5-7 ngày rồi các dấu hiệu viêm giảm dần: đỡ đau, đỡ nề, bớt đỏ. Hết cơn, khớp trở lại hoàn toàn bình thường. ○ Trong cơn gút cấp có thể có sốt vừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhâ"
+        },
+        {
+          "chunk_id": "doc000_chunk0010",
+          "metadata": {
+            "end_char": 6499,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 5800,
+            "tier": "core"
+          },
+          "rerank_score": 0.02630528053441999,
+          "retrieval_score": 0.4316568970680237,
+          "text": "6. Viêm khớp bàn ngón chân I ở một bên. 7. Viêm khớp cổ chân một bên. 8. Tôphi nhìn thấy được. 9. Tăng acid uric máu (nam ≥ 420 μ mol/l, nữ ≥ 360μ mol/l). 10. Sưng đau khớp không đối xứng. 11. Nang dưới vỏ xương, không có hình khuyết xương trên Xquang. 12. Cấy vi khuẩn âm tính. 3.4. Phân loại ● Bệnh gút cấp tính. ● Bệnh gút mạn tính. ● Thời gian ổn định giữa các cơn gút cấp. 3.5. Chẩn đoán phân biệt ● Viêm khớp do lắng đọng các tinh thể khác (pyrophosphat calci dihydrat) hay bệnh giả gút. ● Viêm khớp nhiễm khuẩn. ● Viêm khớp dạng thấp. ● Viêm khớp phản ứng. ● Bệnh lí khác: viêm mô tế bào, bệnh mạch máu ngoại biên... 4. ĐIỀU TRỊ 4.1. Nguyên tắc chung ● Điều trị viêm khớp trong cơn gút cấp. ●"
+        }
+      ],
+      "input_tokens": 1178,
+      "question": "Đến hôm nay vùng loét có dịch mủ, chân sưng thêm và đau cả lúc nằm nghỉ.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.10158944591881584,
+          "retrieval_score": 0.44367074966430664,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        },
+        {
+          "chunk_id": "doc003_chunk0003",
+          "metadata": {
+            "end_char": 2351,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết quả",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 1541,
+            "tier": "core"
+          },
+          "rerank_score": 0.08419108099457717,
+          "retrieval_score": 0.44129693508148193,
+          "text": "### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh."
+        },
+        {
+          "chunk_id": "doc003_chunk0033",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.06301947157511502,
+          "retrieval_score": 0.45527568459510803,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp hỗ trợ cho đợt cấp. Nhấn mạnh tầm quan trọng của việc xử trí đợt cấp tối ưu, Ban Bệnh nhân nhấn mạnh ưu tiên can thiệp sớm do khó khăn trong việc tiếp cận bác sĩ kịp thời, bao gồm chiến lược \"mang thuốc theo người\" tại nhà cho bệnh nhân có thể nhận biết dấu hiệu sớm của đợt cấp. Trong trường hợp không có khả năng tiếp cận \"nhanh\" thuốc uống hiệu quả, Ban Bệnh nhân cũng chỉ ra ưu tiên dùng liệu pháp tiêm trong hoàn cảnh phù hợp để giảm đau nhanh nhất có thể."
+        }
+      ],
+      "input_tokens": 1574,
+      "question": "Tôi bắt đầu sốt cao, chưa đi khám. Tôi nên ưu tiên xử trí ra sao?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Tôi có hạt tophi ở ngón chân, mới phát hiện chỗ da phía trên đã bị loét.",
+    "Đến hôm nay vùng loét có dịch mủ, chân sưng thêm và đau cả lúc nằm nghỉ.",
+    "Tôi bắt đầu sốt cao, chưa đi khám. Tôi nên ưu tiên xử trí ra sao?"
+  ]
+}

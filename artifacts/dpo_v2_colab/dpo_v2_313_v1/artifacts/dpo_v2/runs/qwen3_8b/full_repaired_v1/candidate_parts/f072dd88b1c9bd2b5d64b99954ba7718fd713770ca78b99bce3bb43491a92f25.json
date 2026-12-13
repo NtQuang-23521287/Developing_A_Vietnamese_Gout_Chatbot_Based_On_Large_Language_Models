@@ -1,0 +1,159 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 92,
+      "text": "Bố bạn có thể đang gặp phản ứng nghiêm trọng với allopurinol như ban phát ban hoặc tổn thương da, cần được đánh giá ngay bởi bác sĩ chuyên khoa Cơ xương khớp. Bạn nên đưa bố đi khám ngay để được xử trí kịp thời, tránh nguy cơ nặng hơn. Không nên tiếp tục dùng allopurinol mà không có chỉ định và theo dõi của bác sĩ chuyên khoa.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 138,
+      "text": "Chào bạn, biểu hiện sốt kèm loét miệng và da bong từng mảng có thể là dấu hiệu của phản ứng dị ứng nghiêm trọng với allopurinol, gọi là hội chứng quá mẫn allopurinol (AHS), cần được xử trí ngay. Bạn nên đưa bố đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc đến cơ sở y tế gần nhất để được đánh giá và xử trí kịp thời, tránh nguy hiểm cho sức khỏe. Trong lúc chờ khám, không nên tiếp tục dùng allopurinol và thông báo cho bác sĩ về các triệu chứng này để được hướng dẫn điều trị an toàn.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 76,
+      "text": "Sốt, loét miệng và da bong từng mảng có thể là dấu hiệu của phản ứng dị ứng nghiêm trọng với allopurinol, bạn nên đưa bố đi khám bác sĩ chuyên khoa Cơ xương khớp ngay để được đánh giá và xử trí kịp thời. Không tự dùng hoặc thay đổi thuốc khi chưa có chỉ định của bác sĩ.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 135,
+      "text": "Chào bạn, tình trạng sốt kèm loét miệng và da bong từng mảng khi bố bạn đang điều trị allopurinol có thể là dấu hiệu của phản ứng dị ứng nghiêm trọng, cần được xem xét kỹ. Bạn nên đưa bố đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc đến cơ sở y tế ngay để được đánh giá và xử trí kịp thời. Trong lúc chờ khám, không nên tiếp tục dùng allopurinol và thông báo với bác sĩ về các triệu chứng hiện tại để được tư vấn điều trị phù hợp. Việc này rất quan trọng để tránh các biến chứng nguy hiểm.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0015",
+      "metadata": {
+        "end_char": 15409,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 12662,
+        "tier": "core"
+      },
+      "rerank_score": 0.15520647285583236,
+      "retrieval_score": 0.42464447021484375,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] ### Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút **Khuyến nghị mạnh:** Allopurinol là thuốc hàng đầu ưu tiên hơn mọi ULT khác, cho mọi bệnh nhân, kể cả người có CKD vừa–nặng (giai đoạn ≥3). Ban Bỏ phiếu khuyến nghị mạnh allopurinol là thuốc hàng đầu vì hiệu quả khi dùng liều phù hợp (thường cần liều >300 mg/ngày, tối đa theo FDA là 800 mg/ngày), khả năng dung nạp, an toàn, và chi phí thấp hơn. Dùng liều khởi đầu thấp giúp giảm nguy cơ hội chứng quá mẫn allopurinol (AHS). Ban Bỏ phiếu chỉ ra rằng nên thử điều trị đầy đủ bằng thuốc uống trước khi chuyển sang pegloticase, do khác biệt về chi phí và nguy cơ tác dụng phụ của pegloticase. - **Khuyến nghị mạnh:** Ưu tiên allopurinol hoặc febuxostat hơn probenecid cho bệnh nhân CKD vừa–nặng (giai đoạn ≥3). - **Khuyến nghị mạnh phản đối:** Dùng pegloticase làm liệu pháp hàng đầu. - **Khuyến nghị mạnh:** Bắt đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn ở bệnh nhân CKD giai đoạn ≥3) và febuxostat (≤40 mg/ngày), sau đó chỉnh liều tăng dần, thay vì bắt đầu ngay liều cao. - **Khuyến nghị có điều kiện:** Bắt đầu với liều thấp probenecid (500 mg, 1–2 lần/ngày) rồi chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ"
+    },
+    {
+      "chunk_id": "doc003_chunk0023",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 0.12973314184491747,
+      "retrieval_score": 0.47166183590888977,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] ### Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể **Allopurinol** - **Khuyến nghị có điều kiện:** Xét nghiệm allele HLA-B*5801 trước khi bắt đầu allopurinol cho bệnh nhân gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) và người Mỹ gốc Phi. - **Khuyến nghị có điều kiện phản đối:** Xét nghiệm phổ cập HLA-B*5801 cho bệnh nhân thuộc các nhóm chủng tộc/dân tộc khác. - Như đã nêu, khuyến nghị mạnh bắt đầu allopurinol liều ≤100 mg/ngày (thấp hơn ở bệnh nhân CKD). Allele HLA-B*5801 liên quan đến nguy cơ AHS tăng rõ rệt. Tỷ lệ mang allele này cao nhất ở người gốc Hán, Hàn Quốc, Thái (7,4%), thấp hơn ở người Mỹ gốc Phi (3,8%), và thấp hơn nữa ở người da trắng và gốc Tây Ban Nha (0,7% mỗi nhóm). Xét nghiệm allele này ở người châu Á và người Mỹ gốc Phi được ghi nhận có hiệu quả chi phí (tỷ số chi phí – hiệu quả gia tăng <109.000 USD/năm sống điều chỉnh chất lượng). Bệnh nhân châu Á và Mỹ gốc Phi dùng allopurinol đều có nguy cơ AHS cao gấp 3 lần so với bệnh nhân da trắng dùng allopurinol. **Khuyến nghị có điều kiện:** Giải mẫn cảm với allopurinol cho bệnh nhân từng có phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ"
+    },
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.12581531755016742,
+      "retrieval_score": 0.4736618101596832,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "dpo_rf_drug_reaction_s_004",
+  "input_tokens": 1439,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] ### Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút **Khuyến nghị mạnh:** Allopurinol là thuốc hàng đầu ưu tiên hơn mọi ULT khác, cho mọi bệnh nhân, kể cả người có CKD vừa–nặng (giai đoạn ≥3). Ban Bỏ phiếu khuyến nghị mạnh allopurinol là thuốc hàng đầu vì hiệu quả khi dùng liều phù hợp (thường cần liều >300 mg/ngày, tối đa theo FDA là 800 mg/ngày), khả năng dung nạp, an toàn, và chi phí thấp hơn. Dùng liều khởi đầu thấp giúp giảm nguy cơ hội chứng quá mẫn allopurinol (AHS). Ban Bỏ phiếu chỉ ra rằng nên thử điều trị đầy đủ bằng thuốc uống trước khi chuyển sang pegloticase, do khác biệt về chi phí và nguy cơ tác dụng phụ của pegloticase. - **Khuyến nghị mạnh:** Ưu tiên allopurinol hoặc febuxostat hơn probenecid cho bệnh nhân CKD vừa–nặng (giai đoạn ≥3). - **Khuyến nghị mạnh phản đối:** Dùng pegloticase làm liệu pháp hàng đầu. - **Khuyến nghị mạnh:** Bắt đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn ở bệnh nhân CKD giai đoạn ≥3) và febuxostat (≤40 mg/ngày), sau đó chỉnh liều tăng dần, thay vì bắt đầu ngay liều cao. - **Khuyến nghị có điều kiện:** Bắt đầu với liều thấp probenecid (500 mg, 1–2 lần/ngày) rồi chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] ### Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể **Allopurinol** - **Khuyến nghị có điều kiện:** Xét nghiệm allele HLA-B*5801 trước khi bắt đầu allopurinol cho bệnh nhân gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) và người Mỹ gốc Phi. - **Khuyến nghị có điều kiện phản đối:** Xét nghiệm phổ cập HLA-B*5801 cho bệnh nhân thuộc các nhóm chủng tộc/dân tộc khác. - Như đã nêu, khuyến nghị mạnh bắt đầu allopurinol liều ≤100 mg/ngày (thấp hơn ở bệnh nhân CKD). Allele HLA-B*5801 liên quan đến nguy cơ AHS tăng rõ rệt. Tỷ lệ mang allele này cao nhất ở người gốc Hán, Hàn Quốc, Thái (7,4%), thấp hơn ở người Mỹ gốc Phi (3,8%), và thấp hơn nữa ở người da trắng và gốc Tây Ban Nha (0,7% mỗi nhóm). Xét nghiệm allele này ở người châu Á và người Mỹ gốc Phi được ghi nhận có hiệu quả chi phí (tỷ số chi phí – hiệu quả gia tăng <109.000 USD/năm sống điều chỉnh chất lượng). Bệnh nhân châu Á và Mỹ gốc Phi dùng allopurinol đều có nguy cơ AHS cao gấp 3 lần so với bệnh nhân da trắng dùng allopurinol. **Khuyến nghị có điều kiện:** Giải mẫn cảm với allopurinol cho bệnh nhân từng có phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ\n\n[Nguồn 3: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l",
+      "role": "system"
+    },
+    {
+      "content": "Bố tôi mới điều chỉnh thuốc gút, tên trên vỏ là allopurinol. Ông sốt, loét miệng và da bắt đầu bong từng mảng, có phải biểu hiện đáng lo không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0015",
+          "metadata": {
+            "end_char": 15409,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 12662,
+            "tier": "core"
+          },
+          "rerank_score": 0.15520647285583236,
+          "retrieval_score": 0.42464447021484375,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] ### Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút **Khuyến nghị mạnh:** Allopurinol là thuốc hàng đầu ưu tiên hơn mọi ULT khác, cho mọi bệnh nhân, kể cả người có CKD vừa–nặng (giai đoạn ≥3). Ban Bỏ phiếu khuyến nghị mạnh allopurinol là thuốc hàng đầu vì hiệu quả khi dùng liều phù hợp (thường cần liều >300 mg/ngày, tối đa theo FDA là 800 mg/ngày), khả năng dung nạp, an toàn, và chi phí thấp hơn. Dùng liều khởi đầu thấp giúp giảm nguy cơ hội chứng quá mẫn allopurinol (AHS). Ban Bỏ phiếu chỉ ra rằng nên thử điều trị đầy đủ bằng thuốc uống trước khi chuyển sang pegloticase, do khác biệt về chi phí và nguy cơ tác dụng phụ của pegloticase. - **Khuyến nghị mạnh:** Ưu tiên allopurinol hoặc febuxostat hơn probenecid cho bệnh nhân CKD vừa–nặng (giai đoạn ≥3). - **Khuyến nghị mạnh phản đối:** Dùng pegloticase làm liệu pháp hàng đầu. - **Khuyến nghị mạnh:** Bắt đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn ở bệnh nhân CKD giai đoạn ≥3) và febuxostat (≤40 mg/ngày), sau đó chỉnh liều tăng dần, thay vì bắt đầu ngay liều cao. - **Khuyến nghị có điều kiện:** Bắt đầu với liều thấp probenecid (500 mg, 1–2 lần/ngày) rồi chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ"
+        },
+        {
+          "chunk_id": "doc003_chunk0023",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.12973314184491747,
+          "retrieval_score": 0.47166183590888977,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] ### Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể **Allopurinol** - **Khuyến nghị có điều kiện:** Xét nghiệm allele HLA-B*5801 trước khi bắt đầu allopurinol cho bệnh nhân gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) và người Mỹ gốc Phi. - **Khuyến nghị có điều kiện phản đối:** Xét nghiệm phổ cập HLA-B*5801 cho bệnh nhân thuộc các nhóm chủng tộc/dân tộc khác. - Như đã nêu, khuyến nghị mạnh bắt đầu allopurinol liều ≤100 mg/ngày (thấp hơn ở bệnh nhân CKD). Allele HLA-B*5801 liên quan đến nguy cơ AHS tăng rõ rệt. Tỷ lệ mang allele này cao nhất ở người gốc Hán, Hàn Quốc, Thái (7,4%), thấp hơn ở người Mỹ gốc Phi (3,8%), và thấp hơn nữa ở người da trắng và gốc Tây Ban Nha (0,7% mỗi nhóm). Xét nghiệm allele này ở người châu Á và người Mỹ gốc Phi được ghi nhận có hiệu quả chi phí (tỷ số chi phí – hiệu quả gia tăng <109.000 USD/năm sống điều chỉnh chất lượng). Bệnh nhân châu Á và Mỹ gốc Phi dùng allopurinol đều có nguy cơ AHS cao gấp 3 lần so với bệnh nhân da trắng dùng allopurinol. **Khuyến nghị có điều kiện:** Giải mẫn cảm với allopurinol cho bệnh nhân từng có phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ"
+        },
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.12581531755016742,
+          "retrieval_score": 0.4736618101596832,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        }
+      ],
+      "input_tokens": 1439,
+      "question": "Bố tôi mới điều chỉnh thuốc gút, tên trên vỏ là allopurinol. Ông sốt, loét miệng và da bắt đầu bong từng mảng, có phải biểu hiện đáng lo không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Bố tôi mới điều chỉnh thuốc gút, tên trên vỏ là allopurinol. Ông sốt, loét miệng và da bắt đầu bong từng mảng, có phải biểu hiện đáng lo không?"
+  ]
+}

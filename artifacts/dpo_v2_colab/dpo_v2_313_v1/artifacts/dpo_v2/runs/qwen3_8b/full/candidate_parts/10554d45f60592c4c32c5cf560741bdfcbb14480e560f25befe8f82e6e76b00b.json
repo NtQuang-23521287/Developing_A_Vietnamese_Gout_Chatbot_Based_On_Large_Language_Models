@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 170,
+      "text": "Chào bạn, tình trạng đau quặn một bên hông lưng kèm sốt và rét run, tiểu khó rất có thể là dấu hiệu của sỏi thận hoặc nhiễm trùng đường tiết niệu, đặc biệt khi bố bạn đã từng có tiền sử sỏi thận và gút. Đây là tình huống cần được khám và xử trí tại cơ sở y tế ngay vì có thể dẫn đến biến chứng nghiêm trọng như viêm bể thận, nhiễm trùng nặng hoặc suy thận cấp. Bạn nên đưa bố đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc cấp cứu nếu có dấu hiệu sốt cao, đau dữ dội, tiểu ít hoặc tiểu ra máu để được đánh giá và điều trị kịp thời. Không nên tự ý dùng thuốc hay trì hoãn vì có thể nguy hiểm đến sức khỏe.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 164,
+      "text": "Chào bạn, tình trạng đau quặn một bên hông lưng kèm sốt và rét run, cùng với tiểu rất khó là dấu hiệu có thể báo động về sỏi tiết niệu hoặc nhiễm trùng đường tiết niệu, có thể rất nguy hiểm. Đặc biệt khi bố bạn có tiền sử sỏi thận và bệnh gút, cần hết sức lưu ý vì các biến chứng như viêm thận hoặc nhiễm trùng có thể xảy ra. Bạn nên đưa bố đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc khoa Cấp cứu càng sớm càng tốt để được đánh giá và xử trí kịp thời, tránh nguy cơ tổn thương thận nặng hơn. Không nên tự ý dùng thuốc hay trì hoãn vì tình trạng này có thể tiến triển nhanh và nguy hiểm.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 143,
+      "text": "Chào bạn, tình trạng đau quặn một bên hông lưng kèm sốt và rét run, tiểu rất khó là dấu hiệu rất nguy hiểm có thể do sỏi thận gây viêm nhiễm hoặc biến chứng nghiêm trọng khác, không chỉ liên quan đến gút mà cần được khám và làm xét nghiệm ngay tại cơ sở y tế. Bạn nên đưa bố đi viện để được bác sĩ chuyên khoa tiết niệu đánh giá kỹ và xử trí kịp thời, tránh nguy cơ tổn thương thận hoặc các biến chứng nguy hiểm khác. Không nên tự ý dùng thuốc hay trì hoãn vì tình trạng này có thể rất cấp tính và cần can thiệp chuyên môn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 153,
+      "text": "Cháu thân mến, đau quặn một bên hông lưng kèm sốt rét run và tiểu khó là dấu hiệu rất nguy hiểm, có thể là dấu hiệu của sỏi thận hoặc nhiễm trùng đường tiết niệu, thậm chí có thể kèm theo viêm thận hoặc các biến chứng nghiêm trọng. Với tiền sử tán sỏi thận và bệnh gút, tình trạng này cần được khám và làm các xét nghiệm tại cơ sở y tế ngay để xác định nguyên nhân và có xử trí kịp thời. Không nên tự ý xử trí tại nhà vì có thể nguy hiểm đến thận và sức khỏe của bố cháu. Hãy đưa bố đến phòng cấp cứu hoặc khoa cấp cứu thận tiết niệu càng sớm càng tốt.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0000",
+      "metadata": {
+        "end_char": 700,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 0,
+        "tier": "core"
+      },
+      "rerank_score": 0.3342633884582465,
+      "retrieval_score": 0.3975144028663635,
+      "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+    },
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.2890705661777971,
+      "retrieval_score": 0.4787933826446533,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    },
+    {
+      "chunk_id": "doc000_chunk0019",
+      "metadata": {
+        "end_char": 11279,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 11017,
+        "tier": "core"
+      },
+      "rerank_score": 0.1954404803291844,
+      "retrieval_score": 0.3971998393535614,
+      "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "dpo_rf_comorbidity_s_002",
+  "input_tokens": 801,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\nI. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu\n\n[Nguồn 2: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l\n\n[Nguồn 3: gout_guideline_1.pdf]\ni trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa...",
+      "role": "system"
+    },
+    {
+      "content": "Bố tôi từng tán sỏi thận và có gút, giờ đau quặn một bên hông lưng, sốt và rét run. Ông tiểu rất khó, tôi có nên đưa đi viện khẩn không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.3342633884582465,
+          "retrieval_score": 0.3975144028663635,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        },
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.2890705661777971,
+          "retrieval_score": 0.4787933826446533,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc000_chunk0019",
+          "metadata": {
+            "end_char": 11279,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 11017,
+            "tier": "core"
+          },
+          "rerank_score": 0.1954404803291844,
+          "retrieval_score": 0.3971998393535614,
+          "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+        }
+      ],
+      "input_tokens": 801,
+      "question": "Bố tôi từng tán sỏi thận và có gút, giờ đau quặn một bên hông lưng, sốt và rét run. Ông tiểu rất khó, tôi có nên đưa đi viện khẩn không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Bố tôi từng tán sỏi thận và có gút, giờ đau quặn một bên hông lưng, sốt và rét run. Ông tiểu rất khó, tôi có nên đưa đi viện khẩn không?"
+  ]
+}

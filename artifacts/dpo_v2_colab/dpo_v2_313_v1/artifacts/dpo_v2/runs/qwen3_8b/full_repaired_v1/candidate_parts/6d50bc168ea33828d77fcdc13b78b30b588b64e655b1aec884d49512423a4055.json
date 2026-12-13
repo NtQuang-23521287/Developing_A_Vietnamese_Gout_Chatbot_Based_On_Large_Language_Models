@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 183,
+      "text": "Chào bạn, việc đau khớp tái phát trong khi đang dùng thuốc giảm acid uric có thể do nhiều nguyên nhân, trong đó có thể là đợt gút cấp hoặc các nguyên nhân khác chưa được loại trừ. Nếu bạn có đợt cấp thường xuyên hoặc tophi dưới da chưa hết, bác sĩ có thể cân nhắc chuyển sang thuốc giảm acid uric khác hoặc điều trị theo hướng khác để kiểm soát tốt hơn. Tuy nhiên, bạn không nên tự ý thay đổi thuốc hay tăng liều vì có thể gây tác dụng phụ. Bạn nên đi khám chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm các xét nghiệm cần thiết và điều chỉnh thuốc phù hợp. Nếu đau khớp kèm theo sốt cao, sưng nóng đỏ nhiều hoặc đau dữ dội, bạn cần đi khám ngay để loại trừ các biến chứng nặng.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 143,
+      "text": "Chào bạn, việc đau khớp tái phát khi đang dùng thuốc làm giảm acid uric có thể là dấu hiệu của đợt viêm khớp gút cấp. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn và xác định nguyên nhân chính xác. Nếu bạn có tình trạng đợt cấp thường xuyên hoặc các dấu hiệu khác như tophi dưới da chưa hết, bác sĩ sẽ cân nhắc điều chỉnh chiến lược điều trị phù hợp. Trong lúc chờ khám, bạn nên tiếp tục theo dõi và báo ngay với bác sĩ nếu đau khớp nặng hoặc có các triệu chứng khác như sốt, sưng nóng khớp. Chúc bạn sớm康复!",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 128,
+      "text": "Chào bạn, đau khớp tái phát khi đang dùng thuốc giảm acid uric có thể là dấu hiệu của đợt viêm khớp gút cấp hoặc chưa kiểm soát tốt acid uric. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn, làm xét nghiệm acid uric máu và các chỉ số liên quan. Nếu đợt cấp kéo dài hoặc tái phát nhiều lần, bác sĩ sẽ xem xét điều chỉnh thuốc hoặc thêm các biện pháp giảm viêm. Tuy nhiên, không nên tự ý đổi thuốc hoặc tăng liều khi chưa có chỉ định của bác sĩ nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 136,
+      "text": "Chào bạn, đau khớp tái phát khi đang dùng thuốc giảm acid uric có thể là dấu hiệu của cơn gút cấp, chứ không phải thuốc gây tác dụng phụ. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn và điều chỉnh thuốc phù hợp. Nếu bạn có nhiều đợt đau khớp tái phát hoặc có tophi dưới da, bác sĩ có thể cân nhắc thay đổi chiến lược điều trị. Tuy nhiên, nếu chỉ đau khớp một lần, có thể chưa cần thay thuốc ngay mà cần theo dõi thêm. Không tự ý tăng liều hay đổi thuốc nhé, bạn nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0028",
+      "metadata": {
+        "end_char": 27428,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 24220,
+        "tier": "core"
+      },
+      "rerank_score": 0.7018152707906092,
+      "retrieval_score": 0.575627326965332,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] ### Khi nào cân nhắc thay đổi chiến lược ULT **Khuyến nghị có điều kiện:** Chuyển sang XOI thứ hai thay vì thêm thuốc tăng thải acid uric, cho bệnh nhân đang dùng XOI đầu tiên, có SU vẫn cao (>6 mg/dl) dù đã dùng liều tối đa dung nạp được hoặc liều FDA khuyến cáo, và vẫn còn đợt cấp thường xuyên (>2 lần/năm) HOẶC có tophi dưới da chưa hết. Một số nghiên cứu về lesinurad cho thấy lợi ích của việc thêm thuốc tăng thải acid uric vào điều trị XOI. Tuy nhiên, không tìm thấy nghiên cứu trực tiếp trả lời câu hỏi PICO trên, dẫn đến khuyến nghị có điều kiện chuyển sang XOI thứ hai sau khi XOI đầu tiên thất bại. **Khuyến nghị mạnh:** Chuyển sang pegloticase thay vì tiếp tục ULT hiện tại, cho bệnh nhân gút mà điều trị XOI, thuốc tăng thải acid uric, và các can thiệp khác đều không đạt mục tiêu SU, và vẫn còn đợt cấp thường xuyên (≥2 lần/năm) HOẶC có tophi dưới da chưa hết. **Khuyến nghị mạnh phản đối:** Chuyển sang pegloticase thay vì tiếp tục ULT hiện tại, cho bệnh nhân gút mà điều trị XOI, thuốc tăng thải acid uric, và các can thiệp khác đều không đạt mục tiêu SU, nhưng có đợt cấp thưa (<2 lần/năm) VÀ không có tophi. Trong các thử nghiệm lâm sàng, bệnh nhân có từ 3 đợt cấp trở lên tự báo cáo trong 18 tháng trước, ≥1 tophi, và"
+    },
+    {
+      "chunk_id": "doc001_chunk0010",
+      "metadata": {
+        "end_char": 6499,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 5799,
+        "tier": "core"
+      },
+      "rerank_score": 0.671578271507261,
+      "retrieval_score": 0.6705546379089355,
+      "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+    },
+    {
+      "chunk_id": "doc000_chunk0016",
+      "metadata": {
+        "end_char": 9977,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 9277,
+        "tier": "core"
+      },
+      "rerank_score": 0.5988401598166446,
+      "retrieval_score": 0.6225799322128296,
+      "text": "g khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0030_1",
+  "input_tokens": 1156,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] ### Khi nào cân nhắc thay đổi chiến lược ULT **Khuyến nghị có điều kiện:** Chuyển sang XOI thứ hai thay vì thêm thuốc tăng thải acid uric, cho bệnh nhân đang dùng XOI đầu tiên, có SU vẫn cao (>6 mg/dl) dù đã dùng liều tối đa dung nạp được hoặc liều FDA khuyến cáo, và vẫn còn đợt cấp thường xuyên (>2 lần/năm) HOẶC có tophi dưới da chưa hết. Một số nghiên cứu về lesinurad cho thấy lợi ích của việc thêm thuốc tăng thải acid uric vào điều trị XOI. Tuy nhiên, không tìm thấy nghiên cứu trực tiếp trả lời câu hỏi PICO trên, dẫn đến khuyến nghị có điều kiện chuyển sang XOI thứ hai sau khi XOI đầu tiên thất bại. **Khuyến nghị mạnh:** Chuyển sang pegloticase thay vì tiếp tục ULT hiện tại, cho bệnh nhân gút mà điều trị XOI, thuốc tăng thải acid uric, và các can thiệp khác đều không đạt mục tiêu SU, và vẫn còn đợt cấp thường xuyên (≥2 lần/năm) HOẶC có tophi dưới da chưa hết. **Khuyến nghị mạnh phản đối:** Chuyển sang pegloticase thay vì tiếp tục ULT hiện tại, cho bệnh nhân gút mà điều trị XOI, thuốc tăng thải acid uric, và các can thiệp khác đều không đạt mục tiêu SU, nhưng có đợt cấp thưa (<2 lần/năm) VÀ không có tophi. Trong các thử nghiệm lâm sàng, bệnh nhân có từ 3 đợt cấp trở lên tự báo cáo trong 18 tháng trước, ≥1 tophi, và\n\n[Nguồn 2: gout_guideline_2.pdf]\n. Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H\n\n[Nguồn 3: gout_guideline_1.pdf]\ng khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2",
+      "role": "system"
+    },
+    {
+      "content": "Bác sĩ ơi, tôi đang dùng thuốc làm giảm acid uric mà thấy đau khớp tái phát, có phải tôi cần thay đổi chiến lược điều trị không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0028",
+          "metadata": {
+            "end_char": 27428,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 24220,
+            "tier": "core"
+          },
+          "rerank_score": 0.7018152707906092,
+          "retrieval_score": 0.575627326965332,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] ### Khi nào cân nhắc thay đổi chiến lược ULT **Khuyến nghị có điều kiện:** Chuyển sang XOI thứ hai thay vì thêm thuốc tăng thải acid uric, cho bệnh nhân đang dùng XOI đầu tiên, có SU vẫn cao (>6 mg/dl) dù đã dùng liều tối đa dung nạp được hoặc liều FDA khuyến cáo, và vẫn còn đợt cấp thường xuyên (>2 lần/năm) HOẶC có tophi dưới da chưa hết. Một số nghiên cứu về lesinurad cho thấy lợi ích của việc thêm thuốc tăng thải acid uric vào điều trị XOI. Tuy nhiên, không tìm thấy nghiên cứu trực tiếp trả lời câu hỏi PICO trên, dẫn đến khuyến nghị có điều kiện chuyển sang XOI thứ hai sau khi XOI đầu tiên thất bại. **Khuyến nghị mạnh:** Chuyển sang pegloticase thay vì tiếp tục ULT hiện tại, cho bệnh nhân gút mà điều trị XOI, thuốc tăng thải acid uric, và các can thiệp khác đều không đạt mục tiêu SU, và vẫn còn đợt cấp thường xuyên (≥2 lần/năm) HOẶC có tophi dưới da chưa hết. **Khuyến nghị mạnh phản đối:** Chuyển sang pegloticase thay vì tiếp tục ULT hiện tại, cho bệnh nhân gút mà điều trị XOI, thuốc tăng thải acid uric, và các can thiệp khác đều không đạt mục tiêu SU, nhưng có đợt cấp thưa (<2 lần/năm) VÀ không có tophi. Trong các thử nghiệm lâm sàng, bệnh nhân có từ 3 đợt cấp trở lên tự báo cáo trong 18 tháng trước, ≥1 tophi, và"
+        },
+        {
+          "chunk_id": "doc001_chunk0010",
+          "metadata": {
+            "end_char": 6499,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 5799,
+            "tier": "core"
+          },
+          "rerank_score": 0.671578271507261,
+          "retrieval_score": 0.6705546379089355,
+          "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+        },
+        {
+          "chunk_id": "doc000_chunk0016",
+          "metadata": {
+            "end_char": 9977,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9277,
+            "tier": "core"
+          },
+          "rerank_score": 0.5988401598166446,
+          "retrieval_score": 0.6225799322128296,
+          "text": "g khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2"
+        }
+      ],
+      "input_tokens": 1156,
+      "question": "Bác sĩ ơi, tôi đang dùng thuốc làm giảm acid uric mà thấy đau khớp tái phát, có phải tôi cần thay đổi chiến lược điều trị không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Bác sĩ ơi, tôi đang dùng thuốc làm giảm acid uric mà thấy đau khớp tái phát, có phải tôi cần thay đổi chiến lược điều trị không?"
+  ]
+}

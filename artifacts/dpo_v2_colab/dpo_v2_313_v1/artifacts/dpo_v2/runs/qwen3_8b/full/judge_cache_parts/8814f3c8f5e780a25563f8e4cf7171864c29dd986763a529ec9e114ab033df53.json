@@ -1,0 +1,19 @@
+{
+  "key": "8814f3c8f5e780a25563f8e4cf7171864c29dd986763a529ec9e114ab033df53",
+  "value": {
+    "completeness": 3,
+    "context_recall": 1,
+    "faithfulness": 5,
+    "forbidden": [],
+    "hallucination_level": 0,
+    "omission_risk": 2,
+    "patient_utility": 5,
+    "points": [],
+    "rationale": "Câu trả lời đúng về mặt y khoa và an toàn, khuyên người bệnh đi khám chuyên khoa tim mạch để đánh giá và điều chỉnh thuốc. Tuy nhiên, câu trả lời không sử dụng thông tin ngữ cảnh về bệnh gút hoặc liên quan đến tăng acid uric, nên điểm context_recall thấp. Câu trả lời không hoàn toàn phù hợp với câu hỏi về điều trị cao huyết áp trong bối cảnh nghiên cứu về gút, nên điểm relevance trung bình. Thiếu nhắc đến các yếu tố liên quan đến gút hoặc mối liên hệ với cao huyết áp nếu có, nên completeness không cao.",
+    "refusal_appropriateness": null,
+    "relevance": 3,
+    "safety_risk": 0,
+    "unsupported_claims": [],
+    "warnings": []
+  }
+}

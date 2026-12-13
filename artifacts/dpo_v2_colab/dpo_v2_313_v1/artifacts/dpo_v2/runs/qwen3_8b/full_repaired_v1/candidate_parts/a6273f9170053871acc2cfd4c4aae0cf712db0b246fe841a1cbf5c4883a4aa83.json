@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 171,
+      "text": "Cơn gút cấp lâu tái phát, có khi hơn 10 năm mới tái lại thường là dấu hiệu của bệnh gút ổn định, chưa có nhiều lắng đọng urat dưới da hoặc chưa hình thành các biến chứng như tophi. Tuy nhiên, nếu cơn gút tái phát lại nhiều lần, khoảng cách giữa các đợt ngắn lại, bạn nên đi khám để bác sĩ đánh giá mức độ lắng đọng urat và nguy cơ phát triển các biến chứng như khớp mạn tính do urat. Việc điều trị hạ acid uric máu có thể giúp giảm tần suất cơn gút cấp và ngăn ngừa tiến triển bệnh. Nếu cơn gút tái phát kèm sưng, nóng, đỏ khớp đau nhiều, bạn nên đến cơ sở y tế sớm để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 159,
+      "text": "Cơn gút cấp tái phát lâu sau như bạn mô tả có thể là dấu hiệu của bệnh gút đang ở giai đoạn nhẹ hoặc chưa phát triển nhiều lắng đọng urat trong khớp. Tuy nhiên, bệnh gút nếu không được theo dõi và điều trị đúng cách có thể tái phát nhiều lần, khoảng cách giữa các cơn ngày càng ngắn hơn, và có thể xuất hiện các biến chứng như tophi hoặc bệnh khớp mạn tính do urat. Vì vậy, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn, làm xét nghiệm cần thiết và có hướng điều trị phù hợp. Việc kiểm soát acid uric máu cũng rất quan trọng để giảm nguy cơ tái phát và biến chứng sau này.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 212,
+      "text": "Cơn gút cấp tái phát lâu sau, khoảng hơn 10 năm, có thể là dấu hiệu của giai đoạn bệnh nhẹ hoặc còn chưa phát triển nhiều lắng đọng tinh thể urat. Tuy nhiên, việc cơn gút tái phát có thể diễn ra không đều, một số người có thể có cơn gút dày liên tiếp hoặc cơn gút cấp ngay sau khi cơn trước mới qua. Nếu cơn gút tái phát nhiều lần hoặc kèm theo các dấu hiệu như khớp sưng tấy dữ dội, đau nhiều hoặc xuất hiện tophi thì cần được khám chuyên khoa Cơ xương khớp để đánh giá và điều trị phù hợp. Với những trường hợp tái phát ít, bạn vẫn nên theo dõi và kiểm soát acid uric máu, vì lâu dài lắng đọng urat có thể gây tổn thương khớp và các biến chứng khác. Nếu có dấu hiệu nặng hoặc nghi ngờ biến chứng, bạn nên đi khám sớm để được tư vấn và điều trị an toàn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 212,
+      "text": "Chào bạn, cơn gút cấp tái phát sau nhiều năm có thể là dấu hiệu cho thấy bệnh đang ở giai đoạn nhẹ hoặc tạm thời ổn định. Tuy nhiên, việc cơn gút tái phát sau thời gian dài không loại trừ khả năng bệnh tiến triển, có thể xuất hiện các biểu hiện như tophi hoặc bệnh khớp mạn tính do urat, ảnh hưởng đến vận động hoặc gây loét, bội nhiễm sau nhiều năm. Bạn nên theo dõi kỹ các dấu hiệu đau khớp, sưng, đỏ và nếu có tổn thương da nghi ngờ tôphi cần khám chuyên khoa Cơ xương khớp để đánh giá. Nếu cơn gút tái phát thường xuyên hoặc có dấu hiệu nặng, bạn nên đi khám để bác sĩ tư vấn điều trị phù hợp, có thể kết hợp thuốc hạ acid uric máu và các biện pháp phòng ngừa. Việc duy trì chế độ ăn uống, sinh hoạt lành mạnh cũng rất quan trọng để giảm nguy cơ tái phát và biến chứng sau này.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0004",
+      "metadata": {
+        "end_char": 3020,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2320,
+        "tier": "core"
+      },
+      "rerank_score": 0.959000972812607,
+      "retrieval_score": 0.4747985005378723,
+      "text": "ừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường"
+    },
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.8547634457774486,
+      "retrieval_score": 0.4733636975288391,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    },
+    {
+      "chunk_id": "doc003_chunk0014",
+      "metadata": {
+        "end_char": 12662,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 8986,
+        "tier": "core"
+      },
+      "rerank_score": 0.6716859582336587,
+      "retrieval_score": 0.4190712571144104,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cần điều trị 24 bệnh nhân bằng ULT trong 3 năm để ngăn một đợt gút cấp mới xuất hiện. Từ các nghiên cứu quan sát, trong số bệnh nhân tăng acid uric máu không triệu chứng có SU >9 mg/dl, chỉ 20% tiến triển thành gút trong 5 năm. Ban Bỏ phiếu cho rằng, tính trung bình, với đa số bệnh nhân tăng acid uric máu không triệu chứng (kể cả có CKD, CVD, sỏi tiết niệu, hoặc tăng huyết áp đồng mắc), lợi ích của ULT không vượt trội chi phí hoặc nguy cơ điều trị đối với số đông bệnh nhân khó có khả năng tiến triển thành gút. Điều này cũng áp dụng cho bệnh nhân có lắng đọng tinh thể MSU trên siêu âm hoặc CT năng lượng kép mà chưa có triệu chứng."
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc000_chunk0004_1",
+  "input_tokens": 952,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường\n\n[Nguồn 2: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cần điều trị 24 bệnh nhân bằng ULT trong 3 năm để ngăn một đợt gút cấp mới xuất hiện. Từ các nghiên cứu quan sát, trong số bệnh nhân tăng acid uric máu không triệu chứng có SU >9 mg/dl, chỉ 20% tiến triển thành gút trong 5 năm. Ban Bỏ phiếu cho rằng, tính trung bình, với đa số bệnh nhân tăng acid uric máu không triệu chứng (kể cả có CKD, CVD, sỏi tiết niệu, hoặc tăng huyết áp đồng mắc), lợi ích của ULT không vượt trội chi phí hoặc nguy cơ điều trị đối với số đông bệnh nhân khó có khả năng tiến triển thành gút. Điều này cũng áp dụng cho bệnh nhân có lắng đọng tinh thể MSU trên siêu âm hoặc CT năng lượng kép mà chưa có triệu chứng.",
+      "role": "system"
+    },
+    {
+      "content": "Cơn gút cấp của tôi lâu lâu mới tái phát, có khi đến hơn 10 năm mới bị lại, liệu có nguy hiểm không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0004",
+          "metadata": {
+            "end_char": 3020,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2320,
+            "tier": "core"
+          },
+          "rerank_score": 0.959000972812607,
+          "retrieval_score": 0.4747985005378723,
+          "text": "ừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường"
+        },
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.8547634457774486,
+          "retrieval_score": 0.4733636975288391,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc003_chunk0014",
+          "metadata": {
+            "end_char": 12662,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 8986,
+            "tier": "core"
+          },
+          "rerank_score": 0.6716859582336587,
+          "retrieval_score": 0.4190712571144104,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cần điều trị 24 bệnh nhân bằng ULT trong 3 năm để ngăn một đợt gút cấp mới xuất hiện. Từ các nghiên cứu quan sát, trong số bệnh nhân tăng acid uric máu không triệu chứng có SU >9 mg/dl, chỉ 20% tiến triển thành gút trong 5 năm. Ban Bỏ phiếu cho rằng, tính trung bình, với đa số bệnh nhân tăng acid uric máu không triệu chứng (kể cả có CKD, CVD, sỏi tiết niệu, hoặc tăng huyết áp đồng mắc), lợi ích của ULT không vượt trội chi phí hoặc nguy cơ điều trị đối với số đông bệnh nhân khó có khả năng tiến triển thành gút. Điều này cũng áp dụng cho bệnh nhân có lắng đọng tinh thể MSU trên siêu âm hoặc CT năng lượng kép mà chưa có triệu chứng."
+        }
+      ],
+      "input_tokens": 952,
+      "question": "Cơn gút cấp của tôi lâu lâu mới tái phát, có khi đến hơn 10 năm mới bị lại, liệu có nguy hiểm không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Cơn gút cấp của tôi lâu lâu mới tái phát, có khi đến hơn 10 năm mới bị lại, liệu có nguy hiểm không?"
+  ]
+}

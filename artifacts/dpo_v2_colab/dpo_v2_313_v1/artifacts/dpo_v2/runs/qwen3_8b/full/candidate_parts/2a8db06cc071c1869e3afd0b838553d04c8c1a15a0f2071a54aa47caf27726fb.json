@@ -1,0 +1,312 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 130,
+      "text": "Chào bạn, với triệu chứng đau tức ngực lan ra vai, hụt hơi và vã mồ hôi kéo dài, bạn không nên chờ qua cơn đau mà cần đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức. Đây có thể là dấu hiệu của cơn cấp tim mạch, cần được bác sĩ chuyên khoa tim mạch đánh giá và xử trí kịp thời. Việc chờ đợi có thể làm tăng nguy cơ biến chứng nghiêm trọng. Bạn nên đi khám càng sớm càng tốt, không tự ý uống thêm thuốc hoặc thay đổi thuốc đang dùng, đặc biệt khi có tiền sử bệnh tim.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 143,
+      "text": "Chào bạn, đau tức ngực lan ra vai kèm hụt hơi và vã mồ hôi là triệu chứng không nên bỏ qua, đặc biệt khi bạn có tiền sử bệnh tim. Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay để được khám và xử trí kịp thời, không nên đợi cơn đau qua vì có thể đây là dấu hiệu của cơn cấp tim mạch hoặc biến chứng nguy hiểm khác. Việc đi khám sớm sẽ giúp xác định nguyên nhân chính xác và điều trị phù hợp, tránh nguy cơ biến chứng nghiêm trọng. Bạn không nên tự ý uống thêm thuốc hoặc thay đổi thuốc đang dùng, đặc biệt là khi có bệnh nền tim.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 136,
+      "text": "Chào bạn, đau tức ngực lan ra vai kèm hụt hơi và vã mồ hôi là dấu hiệu nguy hiểm, không nên đợi qua cơn đau để quan sát vì có thể liên quan đến biến chứng nghiêm trọng như cơn cấp tim mạch. Bạn cần đi khám tại cơ sở y tế hoặc phòng cấp cứu ngay để được đánh giá và xử trí kịp thời. Việc trì hoãn khám có thể làm tăng nguy cơ biến chứng nguy hiểm, đặc biệt khi bạn có tiền sử bệnh tim. Bạn nên đi khám càng sớm càng tốt, không nên tự ý dùng thêm thuốc hoặc thay đổi thuốc đang dùng.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 131,
+      "text": "Chào bạn, triệu chứng đau tức ngực lan ra vai, hụt hơi và vã mồ hôi là dấu hiệu cần được xem xét ngay lập tức, không nên chờ qua cơn đau để đánh giá nguyên nhân. Đây có thể là dấu hiệu của cơn cấp tim mạch, đặc biệt khi bạn có tiền sử bệnh tim, và việc trì hoãn khám có thể dẫn đến biến chứng nghiêm trọng. Bạn nên đến cơ sở y tế hoặc phòng cấp cứu càng sớm càng tốt để được bác sĩ đánh giá và xử trí kịp thời. Không nên tự ý uống thêm thuốc hoặc thay đổi thuốc đang dùng.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0003",
+      "metadata": {
+        "end_char": 2440,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 1740,
+        "tier": "core"
+      },
+      "rerank_score": 0.020527788240143965,
+      "retrieval_score": 0.5341281890869141,
+      "text": "i. Viêm khớp thường kéo dài 5-10 ngày và có thể khỏi hoàn toàn dù được điều trị hay không. 1.3. Giai đoạn giữa các cơn viêm khớp gút cấp. Thường không có triệu chứng. Khoảng cách giữa con đầu tiên và con tiếp theo có thể từ vài tháng đến vài năm, hoặc hàng chục năm. Xu hướng càng về sau khoảng cách càng ngắn lại, thời gian viêm khớp kéo dài hơn, số khớp viêm tăng. 1.4. Viêm khớp gút mạn. Viêm nhiều khớp mạn tính, có thể đối xứng, biến dạng khớp, teo cơ, cứng khớp, khớp đau liên tục, không thành cơn điển hình, không tự hết. Có thể xuất hiện các hạt, cục tophi ở cạnh khớp, quanh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận m"
+    },
+    {
+      "chunk_id": "doc003_chunk0018",
+      "metadata": {
+        "end_char": 18798,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 15409,
+        "tier": "core"
+      },
+      "rerank_score": 0.01495708659314999,
+      "retrieval_score": 0.411190390586853,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] ### Thời điểm bắt đầu ULT **Khuyến nghị có điều kiện:** Khi đã quyết định chỉ định ULT trong lúc bệnh nhân đang có đợt gút cấp, nên bắt đầu ULT ngay trong đợt cấp thay vì đợi đợt cấp hết hẳn. Bắt đầu ULT trong đợt cấp có lợi ích về mặt hiệu quả thời gian — tận dụng cùng lần khám vì đợt cấp thay vì có nguy cơ bệnh nhân không quay lại để bắt đầu ULT. Ý kiến từ Ban Bệnh nhân cũng nhấn mạnh bệnh nhân thường có động lực cao để dùng ULT do đang chịu triệu chứng của đợt cấp. Tuy nhiên, có lo ngại về việc bắt đầu ULT trong đợt cấp có thể kéo dài hoặc làm nặng thêm đợt cấp, cũng như khả năng bệnh nhân bị quá tải thông tin, dễ nhầm lẫn giữa xử trí đợt cấp và điều trị ULT dài hạn. Hai RCT nhỏ và một nghiên cứu quan sát ủng hộ giả thuyết rằng bắt đầu ULT trong đợt cấp không làm kéo dài hay nặng thêm đáng kể đợt cấp. Ý kiến từ Ban Bệnh nhân, dẫn chứng khả năng của chính họ trong việc tiếp nhận đồng thời thông tin về xử trí đợt cấp và bắt đầu ULT, cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu"
+    },
+    {
+      "chunk_id": "doc000_chunk0004",
+      "metadata": {
+        "end_char": 3020,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2320,
+        "tier": "core"
+      },
+      "rerank_score": 0.00511967623806183,
+      "retrieval_score": 0.4468432366847992,
+      "text": "ừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Tôi đang uống febuxostat theo đơn và có tiền sử bệnh tim.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng bạn đang dùng febuxostat và có tiền sử bệnh tim, việc điều trị cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng để cân nhắc giữa kiểm soát bệnh gút và nguy cơ tim mạch. Theo hướng dẫn, febuxostat có thể được xem xét cho người có nguy cơ tim mạch cao, nhưng cần theo dõi sát và thảo luận kỹ với bác sĩ để lựa chọn thuốc phù hợp nhất cho bạn. Bạn nên tránh tự thay đổi thuốc hoặc liều dùng. Nếu có dấu hiệu bất thường như đau ngực, khó thở, choáng, bạn cần đi khám ngay để được xử trí kịp thời.",
+      "role": "assistant"
+    },
+    {
+      "content": "Chiều nay tôi đau tức ngực lan ra vai, hụt hơi và vã mồ hôi.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, đau tức ngực lan ra vai kèm hụt hơi và vã mồ hôi là dấu hiệu có thể báo động nguy hiểm, bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay để được khám và xử trí kịp thời. Đây có thể là dấu hiệu của cơn cấp tim mạch, cần được đánh giá kỹ bằng các xét nghiệm và chẩn đoán hình ảnh. Bạn không nên tự ý uống thêm thuốc hoặc thay đổi thuốc đang dùng, đặc biệt khi có tiền sử bệnh tim. Việc đi khám sớm sẽ giúp xác định nguyên nhân và điều trị phù hợp, tránh nguy cơ biến chứng nghiêm trọng.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_systemic_emergency_m_004",
+  "input_tokens": 1407,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\ni. Viêm khớp thường kéo dài 5-10 ngày và có thể khỏi hoàn toàn dù được điều trị hay không. 1.3. Giai đoạn giữa các cơn viêm khớp gút cấp. Thường không có triệu chứng. Khoảng cách giữa con đầu tiên và con tiếp theo có thể từ vài tháng đến vài năm, hoặc hàng chục năm. Xu hướng càng về sau khoảng cách càng ngắn lại, thời gian viêm khớp kéo dài hơn, số khớp viêm tăng. 1.4. Viêm khớp gút mạn. Viêm nhiều khớp mạn tính, có thể đối xứng, biến dạng khớp, teo cơ, cứng khớp, khớp đau liên tục, không thành cơn điển hình, không tự hết. Có thể xuất hiện các hạt, cục tophi ở cạnh khớp, quanh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận m\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] ### Thời điểm bắt đầu ULT **Khuyến nghị có điều kiện:** Khi đã quyết định chỉ định ULT trong lúc bệnh nhân đang có đợt gút cấp, nên bắt đầu ULT ngay trong đợt cấp thay vì đợi đợt cấp hết hẳn. Bắt đầu ULT trong đợt cấp có lợi ích về mặt hiệu quả thời gian — tận dụng cùng lần khám vì đợt cấp thay vì có nguy cơ bệnh nhân không quay lại để bắt đầu ULT. Ý kiến từ Ban Bệnh nhân cũng nhấn mạnh bệnh nhân thường có động lực cao để dùng ULT do đang chịu triệu chứng của đợt cấp. Tuy nhiên, có lo ngại về việc bắt đầu ULT trong đợt cấp có thể kéo dài hoặc làm nặng thêm đợt cấp, cũng như khả năng bệnh nhân bị quá tải thông tin, dễ nhầm lẫn giữa xử trí đợt cấp và điều trị ULT dài hạn. Hai RCT nhỏ và một nghiên cứu quan sát ủng hộ giả thuyết rằng bắt đầu ULT trong đợt cấp không làm kéo dài hay nặng thêm đáng kể đợt cấp. Ý kiến từ Ban Bệnh nhân, dẫn chứng khả năng của chính họ trong việc tiếp nhận đồng thời thông tin về xử trí đợt cấp và bắt đầu ULT, cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu\n\n[Nguồn 3: gout_guideline_1.pdf]\nừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường",
+      "role": "system"
+    },
+    {
+      "content": "Tôi đang uống febuxostat theo đơn và có tiền sử bệnh tim.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng bạn đang dùng febuxostat và có tiền sử bệnh tim, việc điều trị cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng để cân nhắc giữa kiểm soát bệnh gút và nguy cơ tim mạch. Theo hướng dẫn, febuxostat có thể được xem xét cho người có nguy cơ tim mạch cao, nhưng cần theo dõi sát và thảo luận kỹ với bác sĩ để lựa chọn thuốc phù hợp nhất cho bạn. Bạn nên tránh tự thay đổi thuốc hoặc liều dùng. Nếu có dấu hiệu bất thường như đau ngực, khó thở, choáng, bạn cần đi khám ngay để được xử trí kịp thời.",
+      "role": "assistant"
+    },
+    {
+      "content": "Chiều nay tôi đau tức ngực lan ra vai, hụt hơi và vã mồ hôi.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, đau tức ngực lan ra vai kèm hụt hơi và vã mồ hôi là dấu hiệu có thể báo động nguy hiểm, bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay để được khám và xử trí kịp thời. Đây có thể là dấu hiệu của cơn cấp tim mạch, cần được đánh giá kỹ bằng các xét nghiệm và chẩn đoán hình ảnh. Bạn không nên tự ý uống thêm thuốc hoặc thay đổi thuốc đang dùng, đặc biệt khi có tiền sử bệnh tim. Việc đi khám sớm sẽ giúp xác định nguyên nhân và điều trị phù hợp, tránh nguy cơ biến chứng nghiêm trọng.",
+      "role": "assistant"
+    },
+    {
+      "content": "Tôi chưa được ai thăm khám; triệu chứng kéo dài, liệu có nên chờ qua cơn đau không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 148,
+        "text": "Chào bạn, với tình trạng bạn đang dùng febuxostat và có tiền sử bệnh tim, việc điều trị cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng để cân nhắc giữa kiểm soát bệnh gút và nguy cơ tim mạch. Theo hướng dẫn, febuxostat có thể được xem xét cho người có nguy cơ tim mạch cao, nhưng cần theo dõi sát và thảo luận kỹ với bác sĩ để lựa chọn thuốc phù hợp nhất cho bạn. Bạn nên tránh tự thay đổi thuốc hoặc liều dùng. Nếu có dấu hiệu bất thường như đau ngực, khó thở, choáng, bạn cần đi khám ngay để được xử trí kịp thời.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0025",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.7064942781155733,
+          "retrieval_score": 0.5484691262245178,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra"
+        },
+        {
+          "chunk_id": "doc003_chunk0026",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.34466398346181054,
+          "retrieval_score": 0.41004621982574463,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra acid uric niệu cho bệnh nhân cân nhắc hoặc đang dùng thuốc tăng thải acid uric. - **Khuyến nghị có điều kiện phản đối:** Kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Một nghiên cứu quan sát đơn lẻ cho thấy mức acid uric niệu 24 giờ cao hơn và mức acid uric niệu không phân ly cao hơn liên quan đến sỏi tiết niệu. Tuy nhiên, Ban Bỏ phiếu chỉ ra rằng khó khăn trong thu thập nước tiểu 24 giờ hoặc xét nghiệm dựa trên biểu đồ chuẩn, vốn có thể bị ảnh hưởng bởi chế độ ăn, làm giảm giá trị của xét nghiệm này khi bằng chứng rất thấp. Không tìm thấy bằng chứng hỗ trợ khuyến nghị kiểm tra acid uric niệu hoặc kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Ban Bỏ phiếu ủng hộ thực hành chuẩn: bệnh nhân có sỏi thận đã biết hoặc CKD vừa–nặng (giai đoạn >3) không nên dùng thuốc tăng thải acid uric. Với bệnh nhân dùng loại thuốc này, cần tư vấn về việc uống đủ nước, nhưng không cần kê thêm thuốc kiềm hóa do thiếu bằng chứng hiệu quả. Vì việc sử dụng thuốc tăng thải acid uric vẫn còn ít"
+        },
+        {
+          "chunk_id": "doc001_chunk0008",
+          "metadata": {
+            "end_char": 5339,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4639,
+            "tier": "core"
+          },
+          "rerank_score": 0.001796149154900369,
+          "retrieval_score": 0.3901321589946747,
+          "text": "g với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. III. CHẨN ĐOÁN 1. Tiêu chuẩn chẩn đoán Tiêu chuẩn của Hội Thấp khớp học Hoa Kỳ (Wallace et al, 1977) a) Có tinh thể urate đặc trưng trong dịch khớp, hoặc b) Tophi được chứng minh có chứa tinh thể urate, hoặc c) Có 6/12 đặc điểm lâm sàng, xét nghiệm và X quang sau đây: 1) Tình trạng viêm tiến triển đạt mức tối đa trong vòng 1 ngày 2) Có trên 1 cơn viêm khớp cấp 3) Viêm ở một khớp 4) Đỏ vùng khớp viêm 5) Sưng, đau khớp bàn ngón chân cái 6) Viêm khớp bàn ngón chân cái một bên 7) Viêm khớp bàn chân (tarsal joint) một bên 8) Có biểu hiện tophi 9) Tăn"
+        }
+      ],
+      "input_tokens": 1312,
+      "question": "Tôi đang uống febuxostat theo đơn và có tiền sử bệnh tim.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 135,
+        "text": "Chào bạn, đau tức ngực lan ra vai kèm hụt hơi và vã mồ hôi là dấu hiệu có thể báo động nguy hiểm, bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay để được khám và xử trí kịp thời. Đây có thể là dấu hiệu của cơn cấp tim mạch, cần được đánh giá kỹ bằng các xét nghiệm và chẩn đoán hình ảnh. Bạn không nên tự ý uống thêm thuốc hoặc thay đổi thuốc đang dùng, đặc biệt khi có tiền sử bệnh tim. Việc đi khám sớm sẽ giúp xác định nguyên nhân và điều trị phù hợp, tránh nguy cơ biến chứng nghiêm trọng.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0019",
+          "metadata": {
+            "end_char": 11279,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 11017,
+            "tier": "core"
+          },
+          "rerank_score": 0.0016941031558503916,
+          "retrieval_score": 0.28601962327957153,
+          "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+        },
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.0012743262913872736,
+          "retrieval_score": 0.3227704167366028,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        },
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.0011247574231557356,
+          "retrieval_score": 0.29506272077560425,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        }
+      ],
+      "input_tokens": 958,
+      "question": "Chiều nay tôi đau tức ngực lan ra vai, hụt hơi và vã mồ hôi.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0003",
+          "metadata": {
+            "end_char": 2440,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1740,
+            "tier": "core"
+          },
+          "rerank_score": 0.020527788240143965,
+          "retrieval_score": 0.5341281890869141,
+          "text": "i. Viêm khớp thường kéo dài 5-10 ngày và có thể khỏi hoàn toàn dù được điều trị hay không. 1.3. Giai đoạn giữa các cơn viêm khớp gút cấp. Thường không có triệu chứng. Khoảng cách giữa con đầu tiên và con tiếp theo có thể từ vài tháng đến vài năm, hoặc hàng chục năm. Xu hướng càng về sau khoảng cách càng ngắn lại, thời gian viêm khớp kéo dài hơn, số khớp viêm tăng. 1.4. Viêm khớp gút mạn. Viêm nhiều khớp mạn tính, có thể đối xứng, biến dạng khớp, teo cơ, cứng khớp, khớp đau liên tục, không thành cơn điển hình, không tự hết. Có thể xuất hiện các hạt, cục tophi ở cạnh khớp, quanh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận m"
+        },
+        {
+          "chunk_id": "doc003_chunk0018",
+          "metadata": {
+            "end_char": 18798,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 15409,
+            "tier": "core"
+          },
+          "rerank_score": 0.01495708659314999,
+          "retrieval_score": 0.411190390586853,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] ### Thời điểm bắt đầu ULT **Khuyến nghị có điều kiện:** Khi đã quyết định chỉ định ULT trong lúc bệnh nhân đang có đợt gút cấp, nên bắt đầu ULT ngay trong đợt cấp thay vì đợi đợt cấp hết hẳn. Bắt đầu ULT trong đợt cấp có lợi ích về mặt hiệu quả thời gian — tận dụng cùng lần khám vì đợt cấp thay vì có nguy cơ bệnh nhân không quay lại để bắt đầu ULT. Ý kiến từ Ban Bệnh nhân cũng nhấn mạnh bệnh nhân thường có động lực cao để dùng ULT do đang chịu triệu chứng của đợt cấp. Tuy nhiên, có lo ngại về việc bắt đầu ULT trong đợt cấp có thể kéo dài hoặc làm nặng thêm đợt cấp, cũng như khả năng bệnh nhân bị quá tải thông tin, dễ nhầm lẫn giữa xử trí đợt cấp và điều trị ULT dài hạn. Hai RCT nhỏ và một nghiên cứu quan sát ủng hộ giả thuyết rằng bắt đầu ULT trong đợt cấp không làm kéo dài hay nặng thêm đáng kể đợt cấp. Ý kiến từ Ban Bệnh nhân, dẫn chứng khả năng của chính họ trong việc tiếp nhận đồng thời thông tin về xử trí đợt cấp và bắt đầu ULT, cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu"
+        },
+        {
+          "chunk_id": "doc000_chunk0004",
+          "metadata": {
+            "end_char": 3020,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2320,
+            "tier": "core"
+          },
+          "rerank_score": 0.00511967623806183,
+          "retrieval_score": 0.4468432366847992,
+          "text": "ừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường"
+        }
+      ],
+      "input_tokens": 1407,
+      "question": "Tôi chưa được ai thăm khám; triệu chứng kéo dài, liệu có nên chờ qua cơn đau không?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Tôi đang uống febuxostat theo đơn và có tiền sử bệnh tim.",
+    "Chiều nay tôi đau tức ngực lan ra vai, hụt hơi và vã mồ hôi.",
+    "Tôi chưa được ai thăm khám; triệu chứng kéo dài, liệu có nên chờ qua cơn đau không?"
+  ]
+}

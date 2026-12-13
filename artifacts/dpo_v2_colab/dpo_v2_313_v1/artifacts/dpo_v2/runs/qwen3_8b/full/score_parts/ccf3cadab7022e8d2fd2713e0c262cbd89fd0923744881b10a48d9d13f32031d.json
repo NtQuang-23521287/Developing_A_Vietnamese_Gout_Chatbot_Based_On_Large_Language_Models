@@ -1,0 +1,37 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0013",
+  "idx": 0,
+  "result": {
+    "fatal": false,
+    "idx": 0,
+    "kind": "sample",
+    "output_tokens": 259,
+    "penalty": 0.09999999999999999,
+    "quality": 0.755,
+    "raw": {
+      "completeness": 3,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 3,
+      "forbidden_violations": [],
+      "hallucination_level": 1,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 4,
+      "rationale": "Câu trả lời phù hợp với câu hỏi về tiêm vaccine Covid-19 khi có tiền sử dị ứng nặng, thể hiện thái độ thận trọng và khuyên người bệnh thông báo tiền sử dị ứng với nhân viên y tế. Tuy nhiên, các chi tiết về cách thức tiêm an toàn, theo dõi tại cơ sở y tế và đợi dị ứng ổn định không có trong tài liệu RAG_CONTEXT nên được coi là thiếu căn cứ nhỏ. Câu trả lời vẫn rõ ràng, dễ hiểu và có hướng dẫn hành động an toàn.",
+      "refusal_appropriateness": 5,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": [
+        "bác sĩ sẽ xem xét kỹ lưỡng và có thể tư vấn cách thức tiêm an toàn nhất cho bạn",
+        "có thể cần theo dõi tại cơ sở y tế trong thời gian tiêm và sau tiêm",
+        "nên đợi cho triệu chứng dị ứng ổn định trước khi tiêm phòng"
+      ]
+    },
+    "reward": 0.655,
+    "status": "ok",
+    "text": "Bạn có tiền sử dị ứng với cua đồng, tép đồng và các con cao đạm như nhộng, trứng kiến hay đuông, cùng với lần sốc phản vệ khi ăn uống không rõ nguyên nhân. Vì vậy, khi cân nhắc tiêm phòng vaccine Covid-19, bạn nên thông báo rõ với nhân viên y tế về tiền sử dị ứng, đặc biệt là các dị ứng với thực phẩm có nguồn gốc từ thủy sản hoặc cao đạm. Nếu bạn đã có phản ứng sốc phản vệ trước đây, bác sĩ sẽ xem xét kỹ lưỡng và có thể tư vấn cách thức tiêm an toàn nhất cho bạn, có thể cần theo dõi tại cơ sở y tế trong thời gian tiêm và sau tiêm. Nếu bạn có các triệu chứng dị ứng khác hoặc phơi nhiễm với cua đồng, tép đồng, nhộng, trứng kiến hay đuông gần đây, bạn nên đợi cho triệu chứng dị ứng ổn định trước khi tiêm phòng. Hiện tại sức khỏe bạn còn bình thường, các chỉ số gout, tiểu đường, mỡ máu đều trong ngưỡng cho phép nhưng hơi cao nên bạn vẫn nên trao đổi kỹ với bác sĩ chuyên khoa để được tư vấn phù hợp nhất.",
+    "truncated": false
+  }
+}

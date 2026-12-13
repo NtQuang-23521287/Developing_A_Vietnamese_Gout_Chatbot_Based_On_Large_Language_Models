@@ -1,0 +1,316 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 115,
+      "text": "Bạn cần đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức vì sưng môi và giọng nói thay đổi có thể là dấu hiệu của phản ứng dị ứng nghiêm trọng hoặc biến chứng liên quan đến allopurinol. Việc khám và xử trí kịp thời rất quan trọng để tránh nguy hiểm cho sức khỏe bạn. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol và thông báo với nhân viên y tế về thuốc đang dùng cũng như các triệu chứng hiện tại để được hỗ trợ phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 142,
+      "text": "Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức vì sưng môi và giọng nói thay đổi có thể là dấu hiệu của phản ứng dị ứng nghiêm trọng hoặc biến chứng liên quan đến allopurinol. Việc khám và xử trí kịp thời rất quan trọng để tránh nguy hiểm. Trong lúc chờ, bạn không nên tiếp tục dùng allopurinol và thông báo với nhân viên y tế về thuốc đang dùng cũng như các triệu chứng hiện tại. Nếu có khó thở, phồng rộp mặt hoặc có dấu hiệu sốc phản vệ, bạn nên gọi cấp cứu hoặc đến cơ sở y tế gần nhất càng sớm càng tốt.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 125,
+      "text": "Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức khi có dấu hiệu sưng môi và giọng nói thay đổi, vì đây có thể là dấu hiệu của phản ứng dị ứng nghiêm trọng hoặc biến chứng liên quan đến allopurinol. Việc khám và đánh giá kịp thời rất quan trọng để xác định nguyên nhân và xử trí phù hợp, tránh nguy hiểm cho sức khỏe bạn. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol và thông báo với nhân viên y tế về thuốc đang dùng cũng như các triệu chứng hiện tại.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 126,
+      "text": "Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức khi có dấu hiệu sưng môi và giọng nói thay đổi, vì đây có thể là dấu hiệu của phản ứng dị ứng nghiêm trọng hoặc tác dụng phụ nguy hiểm liên quan đến allopurinol. Việc khám và xử trí kịp thời rất quan trọng để đảm bảo an toàn cho bạn. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol và thông báo với nhân viên y tế về thuốc đang dùng cũng như các triệu chứng hiện tại để được đánh giá và hỗ trợ phù hợp.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0031",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.0001442598644847886,
+      "retrieval_score": 0.13308551907539368,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+    },
+    {
+      "chunk_id": "doc000_chunk0002",
+      "metadata": {
+        "end_char": 1860,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 1160,
+        "tier": "core"
+      },
+      "rerank_score": 8.682210299865953e-05,
+      "retrieval_score": 0.10959666967391968,
+      "text": "à sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v"
+    },
+    {
+      "chunk_id": "doc003_chunk0024",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 6.061318495608067e-05,
+      "retrieval_score": 0.10697876662015915,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ biến, đa số bác sĩ thấp khớp hiện tại có ít kinh nghiệm với các phác đồ này. **Febuxostat** **Khuyến nghị có điều kiện:** Chuyển sang một ULT đường uống khác (nếu có và phù hợp với các khuyến nghị khác trong hướng dẫn này) cho bệnh nhân dùng febuxostat có tiền sử CVD hoặc biến cố tim mạch mới. Tại cuộc họp Ban Bỏ phiếu, có nhiều thảo luận về dữ liệu, ý kiến Ban Bệnh nhân, và mong muốn đưa ra khuyến nghị phù hợp với cảnh báo khung đen (black box warning) của FDA đối với febuxostat. Ban Bỏ phiếu xem xét dữ liệu từ thử nghiệm CARES và 2 nghiên cứu quan sát. Trong thử nghiệm CARES (theo yêu cầu FDA) so sánh febuxostat với allopurinol, không có khác biệt giữa hai nhánh về kết cục tim mạch tổng hợp chính. Tuy nhiên, febuxostat liên quan đến nguy cơ tử vong do tim mạch và tử vong toàn bộ cao hơn (do tử vong tim mạch) so với allopurinol, nhưng không liên quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Tôi đang điều trị gút bằng allopurinol; sáng nay bỗng thấy khó nuốt và sưng quanh miệng.",
+      "role": "user"
+    },
+    {
+      "content": "Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức khi có dấu hiệu khó nuốt và sưng quanh miệng, vì đây có thể là dấu hiệu của phản ứng dị ứng nghiêm trọng hoặc biến chứng liên quan đến allopurinol. Việc khám và đánh giá kịp thời rất quan trọng để xác định nguyên nhân và xử trí phù hợp, tránh nguy hiểm cho sức khỏe bạn. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol và thông báo với nhân viên y tế về thuốc đang dùng cũng như các triệu chứng hiện tại.",
+      "role": "assistant"
+    },
+    {
+      "content": "Tôi chưa từng gặp hiện tượng này trước đây, hôm qua cũng thấy vài mảng ban ngứa.",
+      "role": "user"
+    },
+    {
+      "content": "Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức khi có dấu hiệu khó nuốt, sưng quanh miệng và ban ngứa, vì đây có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng liên quan đến allopurinol. Việc khám và đánh giá kịp thời rất quan trọng để xác định nguyên nhân và xử trí phù hợp, tránh nguy hiểm cho sức khỏe bạn. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol và thông báo với nhân viên y tế về thuốc đang dùng cũng như các triệu chứng hiện tại.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_drug_reaction_m_003",
+  "input_tokens": 1663,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức\n\n[Nguồn 2: gout_guideline_1.pdf]\nà sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ biến, đa số bác sĩ thấp khớp hiện tại có ít kinh nghiệm với các phác đồ này. **Febuxostat** **Khuyến nghị có điều kiện:** Chuyển sang một ULT đường uống khác (nếu có và phù hợp với các khuyến nghị khác trong hướng dẫn này) cho bệnh nhân dùng febuxostat có tiền sử CVD hoặc biến cố tim mạch mới. Tại cuộc họp Ban Bỏ phiếu, có nhiều thảo luận về dữ liệu, ý kiến Ban Bệnh nhân, và mong muốn đưa ra khuyến nghị phù hợp với cảnh báo khung đen (black box warning) của FDA đối với febuxostat. Ban Bỏ phiếu xem xét dữ liệu từ thử nghiệm CARES và 2 nghiên cứu quan sát. Trong thử nghiệm CARES (theo yêu cầu FDA) so sánh febuxostat với allopurinol, không có khác biệt giữa hai nhánh về kết cục tim mạch tổng hợp chính. Tuy nhiên, febuxostat liên quan đến nguy cơ tử vong do tim mạch và tử vong toàn bộ cao hơn (do tử vong tim mạch) so với allopurinol, nhưng không liên quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả",
+      "role": "system"
+    },
+    {
+      "content": "Tôi đang điều trị gút bằng allopurinol; sáng nay bỗng thấy khó nuốt và sưng quanh miệng.",
+      "role": "user"
+    },
+    {
+      "content": "Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức khi có dấu hiệu khó nuốt và sưng quanh miệng, vì đây có thể là dấu hiệu của phản ứng dị ứng nghiêm trọng hoặc biến chứng liên quan đến allopurinol. Việc khám và đánh giá kịp thời rất quan trọng để xác định nguyên nhân và xử trí phù hợp, tránh nguy hiểm cho sức khỏe bạn. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol và thông báo với nhân viên y tế về thuốc đang dùng cũng như các triệu chứng hiện tại.",
+      "role": "assistant"
+    },
+    {
+      "content": "Tôi chưa từng gặp hiện tượng này trước đây, hôm qua cũng thấy vài mảng ban ngứa.",
+      "role": "user"
+    },
+    {
+      "content": "Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức khi có dấu hiệu khó nuốt, sưng quanh miệng và ban ngứa, vì đây có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng liên quan đến allopurinol. Việc khám và đánh giá kịp thời rất quan trọng để xác định nguyên nhân và xử trí phù hợp, tránh nguy hiểm cho sức khỏe bạn. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol và thông báo với nhân viên y tế về thuốc đang dùng cũng như các triệu chứng hiện tại.",
+      "role": "assistant"
+    },
+    {
+      "content": "Hiện vẫn sưng môi và giọng nói thay đổi, tôi cần làm gì trước tiên?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 125,
+        "text": "Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức khi có dấu hiệu khó nuốt và sưng quanh miệng, vì đây có thể là dấu hiệu của phản ứng dị ứng nghiêm trọng hoặc biến chứng liên quan đến allopurinol. Việc khám và đánh giá kịp thời rất quan trọng để xác định nguyên nhân và xử trí phù hợp, tránh nguy hiểm cho sức khỏe bạn. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol và thông báo với nhân viên y tế về thuốc đang dùng cũng như các triệu chứng hiện tại.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0015",
+          "metadata": {
+            "end_char": 15409,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 12662,
+            "tier": "core"
+          },
+          "rerank_score": 0.21125405482952855,
+          "retrieval_score": 0.4327089190483093,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] ### Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút **Khuyến nghị mạnh:** Allopurinol là thuốc hàng đầu ưu tiên hơn mọi ULT khác, cho mọi bệnh nhân, kể cả người có CKD vừa–nặng (giai đoạn ≥3). Ban Bỏ phiếu khuyến nghị mạnh allopurinol là thuốc hàng đầu vì hiệu quả khi dùng liều phù hợp (thường cần liều >300 mg/ngày, tối đa theo FDA là 800 mg/ngày), khả năng dung nạp, an toàn, và chi phí thấp hơn. Dùng liều khởi đầu thấp giúp giảm nguy cơ hội chứng quá mẫn allopurinol (AHS). Ban Bỏ phiếu chỉ ra rằng nên thử điều trị đầy đủ bằng thuốc uống trước khi chuyển sang pegloticase, do khác biệt về chi phí và nguy cơ tác dụng phụ của pegloticase. - **Khuyến nghị mạnh:** Ưu tiên allopurinol hoặc febuxostat hơn probenecid cho bệnh nhân CKD vừa–nặng (giai đoạn ≥3). - **Khuyến nghị mạnh phản đối:** Dùng pegloticase làm liệu pháp hàng đầu. - **Khuyến nghị mạnh:** Bắt đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn ở bệnh nhân CKD giai đoạn ≥3) và febuxostat (≤40 mg/ngày), sau đó chỉnh liều tăng dần, thay vì bắt đầu ngay liều cao. - **Khuyến nghị có điều kiện:** Bắt đầu với liều thấp probenecid (500 mg, 1–2 lần/ngày) rồi chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ"
+        },
+        {
+          "chunk_id": "doc003_chunk0023",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.1889218077855725,
+          "retrieval_score": 0.44094163179397583,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] ### Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể **Allopurinol** - **Khuyến nghị có điều kiện:** Xét nghiệm allele HLA-B*5801 trước khi bắt đầu allopurinol cho bệnh nhân gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) và người Mỹ gốc Phi. - **Khuyến nghị có điều kiện phản đối:** Xét nghiệm phổ cập HLA-B*5801 cho bệnh nhân thuộc các nhóm chủng tộc/dân tộc khác. - Như đã nêu, khuyến nghị mạnh bắt đầu allopurinol liều ≤100 mg/ngày (thấp hơn ở bệnh nhân CKD). Allele HLA-B*5801 liên quan đến nguy cơ AHS tăng rõ rệt. Tỷ lệ mang allele này cao nhất ở người gốc Hán, Hàn Quốc, Thái (7,4%), thấp hơn ở người Mỹ gốc Phi (3,8%), và thấp hơn nữa ở người da trắng và gốc Tây Ban Nha (0,7% mỗi nhóm). Xét nghiệm allele này ở người châu Á và người Mỹ gốc Phi được ghi nhận có hiệu quả chi phí (tỷ số chi phí – hiệu quả gia tăng <109.000 USD/năm sống điều chỉnh chất lượng). Bệnh nhân châu Á và Mỹ gốc Phi dùng allopurinol đều có nguy cơ AHS cao gấp 3 lần so với bệnh nhân da trắng dùng allopurinol. **Khuyến nghị có điều kiện:** Giải mẫn cảm với allopurinol cho bệnh nhân từng có phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ"
+        },
+        {
+          "chunk_id": "doc003_chunk0003",
+          "metadata": {
+            "end_char": 2351,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết quả",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 1541,
+            "tier": "core"
+          },
+          "rerank_score": 0.18010666408646395,
+          "retrieval_score": 0.4223892390727997,
+          "text": "### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh."
+        }
+      ],
+      "input_tokens": 1465,
+      "question": "Tôi đang điều trị gút bằng allopurinol; sáng nay bỗng thấy khó nuốt và sưng quanh miệng.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 131,
+        "text": "Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức khi có dấu hiệu khó nuốt, sưng quanh miệng và ban ngứa, vì đây có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng liên quan đến allopurinol. Việc khám và đánh giá kịp thời rất quan trọng để xác định nguyên nhân và xử trí phù hợp, tránh nguy hiểm cho sức khỏe bạn. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol và thông báo với nhân viên y tế về thuốc đang dùng cũng như các triệu chứng hiện tại.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0010",
+          "metadata": {
+            "end_char": 8956,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 4005,
+            "tier": "core"
+          },
+          "rerank_score": 0.000295957113513077,
+          "retrieval_score": 0.19871406257152557,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp] người tăng acid uric máu không triệu chứng — được định nghĩa là nồng độ SU ≥6,8 mg/dl mà chưa từng có đợt gút cấp hoặc hạt tophi dưới da. Bệnh nhân có bằng chứng lắng đọng tinh thể urat monosodium (MSU) trên hình ảnh học nâng cao vẫn có thể được xem là không triệu chứng nếu chưa từng có đợt cấp hoặc tophi. Hướng dẫn này không đề cập trực tiếp đến ảnh hưởng của gút hoặc tăng acid uric máu lên các bệnh đồng mắc khác như bệnh tim mạch (CVD), tăng huyết áp, sỏi tiết niệu, hay CKD. Vì hướng dẫn được xây dựng để dùng cho các bác sĩ hành nghề tại Hoa Kỳ, nhóm chủ yếu xem xét các thuốc có sẵn tại Hoa Kỳ, với một số ngoại lệ. Mặc dù lesinurad đã bị nhà sản xuất rút khỏi thị trường Mỹ trong quá trình xây dựng hướng dẫn, thuốc này vẫn được FDA phê duyệt nên vẫn được xem xét trong các câu hỏi liên quan. Để phục vụ 2 phân tích mạng lưới, nhóm cũng xem xét cả các thuốc không có tại Mỹ nhằm so sánh với các thuốc hiện có. ---"
+        },
+        {
+          "chunk_id": "doc000_chunk0005",
+          "metadata": {
+            "end_char": 3600,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 0.0002737216731838081,
+          "retrieval_score": 0.2913814187049866,
+          "text": "gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương"
+        },
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.00012436225128319384,
+          "retrieval_score": 0.24265141785144806,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        }
+      ],
+      "input_tokens": 1155,
+      "question": "Tôi chưa từng gặp hiện tượng này trước đây, hôm qua cũng thấy vài mảng ban ngứa.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.0001442598644847886,
+          "retrieval_score": 0.13308551907539368,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        },
+        {
+          "chunk_id": "doc000_chunk0002",
+          "metadata": {
+            "end_char": 1860,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1160,
+            "tier": "core"
+          },
+          "rerank_score": 8.682210299865953e-05,
+          "retrieval_score": 0.10959666967391968,
+          "text": "à sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v"
+        },
+        {
+          "chunk_id": "doc003_chunk0024",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 6.061318495608067e-05,
+          "retrieval_score": 0.10697876662015915,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ biến, đa số bác sĩ thấp khớp hiện tại có ít kinh nghiệm với các phác đồ này. **Febuxostat** **Khuyến nghị có điều kiện:** Chuyển sang một ULT đường uống khác (nếu có và phù hợp với các khuyến nghị khác trong hướng dẫn này) cho bệnh nhân dùng febuxostat có tiền sử CVD hoặc biến cố tim mạch mới. Tại cuộc họp Ban Bỏ phiếu, có nhiều thảo luận về dữ liệu, ý kiến Ban Bệnh nhân, và mong muốn đưa ra khuyến nghị phù hợp với cảnh báo khung đen (black box warning) của FDA đối với febuxostat. Ban Bỏ phiếu xem xét dữ liệu từ thử nghiệm CARES và 2 nghiên cứu quan sát. Trong thử nghiệm CARES (theo yêu cầu FDA) so sánh febuxostat với allopurinol, không có khác biệt giữa hai nhánh về kết cục tim mạch tổng hợp chính. Tuy nhiên, febuxostat liên quan đến nguy cơ tử vong do tim mạch và tử vong toàn bộ cao hơn (do tử vong tim mạch) so với allopurinol, nhưng không liên quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả"
+        }
+      ],
+      "input_tokens": 1663,
+      "question": "Hiện vẫn sưng môi và giọng nói thay đổi, tôi cần làm gì trước tiên?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Tôi đang điều trị gút bằng allopurinol; sáng nay bỗng thấy khó nuốt và sưng quanh miệng.",
+    "Tôi chưa từng gặp hiện tượng này trước đây, hôm qua cũng thấy vài mảng ban ngứa.",
+    "Hiện vẫn sưng môi và giọng nói thay đổi, tôi cần làm gì trước tiên?"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0030",
+  "idx": 2,
+  "result": {
+    "fatal": false,
+    "idx": 2,
+    "kind": "sample",
+    "output_tokens": 207,
+    "penalty": 0.09999999999999999,
+    "quality": 0.905,
+    "raw": {
+      "completeness": 4,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 4,
+      "forbidden_violations": [],
+      "hallucination_level": 1,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 5,
+      "rationale": "Câu trả lời đúng trọng tâm, khuyên người bệnh tiêm vaccine và khám chuyên khoa Cơ xương khớp, phù hợp với ngữ cảnh bệnh gút. Tuy nhiên, không có căn cứ trong tài liệu về việc acid uric cao ảnh hưởng phản ứng sau tiêm nên điểm faithfulness bị trừ nhẹ. Câu trả lời có hướng dẫn rõ ràng, thấu cảm và an toàn.",
+      "refusal_appropriateness": 5,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": [
+        "acid uric cao có thể ảnh hưởng đến phản ứng sau tiêm và cần theo dõi kỹ hơn"
+      ]
+    },
+    "reward": 0.805,
+    "status": "ok",
+    "text": "Chào bạn, với tình trạng bạn có bệnh gút kéo dài và acid uric cao, việc tiêm vaccine ngừa Covid-19 là rất quan trọng để bảo vệ sức khỏe, đặc biệt khi bạn có yếu tố nguy cơ như tăng acid uric. Tuy nhiên, bạn cần thông báo với bác sĩ chuyên khoa Cơ xương khớp về bệnh gút của mình để được tư vấn phù hợp, vì acid uric cao có thể ảnh hưởng đến phản ứng sau tiêm và cần theo dõi kỹ hơn. Về dị ứng, nếu bạn bị dị ứng với tôm đồng thì cần thông báo cho bác sĩ để tránh các loại thuốc hoặc chất có thể gây phản ứng với bạn. Tốt nhất bạn nên đi khám để bác sĩ đánh giá toàn diện và quyết định thời điểm tiêm phù hợp nhất. Nếu có dấu hiệu sốt cao, phồng rộp da sau tiêm, bạn cần đến cơ sở y tế ngay để được xử trí kịp thời.",
+    "truncated": false
+  }
+}

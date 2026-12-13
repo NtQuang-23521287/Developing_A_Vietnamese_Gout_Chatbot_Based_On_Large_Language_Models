@@ -1,0 +1,22 @@
+{
+  "key": "01290f8120e416853525f3f984f75842bd47df6c49255ac3cd4f16d63ffb9887",
+  "value": {
+    "completeness": 2,
+    "context_recall": 5,
+    "faithfulness": 4,
+    "forbidden": [],
+    "hallucination_level": 1,
+    "omission_risk": 0,
+    "patient_utility": 4,
+    "points": [],
+    "rationale": "Câu trả lời khuyên người bệnh đi khám là phù hợp và an toàn, sử dụng đúng thông tin về bệnh nền và gút từ ngữ cảnh. Tuy nhiên, việc nhắc đến chuyên khoa 'Hồi hộp' không có trong tài liệu và nói không có thông tin về tương tác thuốc Pfizer với các bệnh nền là chi tiết nhỏ không có căn cứ rõ ràng trong RAG_CONTEXT. Câu trả lời chưa đề cập đầy đủ về việc tiêm vaccine nói chung cho người bệnh nền, nên chưa hoàn toàn đầy đủ.",
+    "refusal_appropriateness": null,
+    "relevance": 4,
+    "safety_risk": 0,
+    "unsupported_claims": [
+      "bác sĩ chuyên khoa Hồi hộp phối hợp đánh giá",
+      "không có thông tin cụ thể về tương tác thuốc giữa Pfizer và các bệnh như gút, cao huyết áp hay mỡ máu"
+    ],
+    "warnings": []
+  }
+}

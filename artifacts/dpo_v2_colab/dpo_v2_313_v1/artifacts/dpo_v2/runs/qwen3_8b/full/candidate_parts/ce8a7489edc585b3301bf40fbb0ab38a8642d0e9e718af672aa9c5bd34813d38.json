@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 230,
+      "text": "Chào bạn, khi bạn mới bắt đầu điều trị allopurinol, việc dùng thêm thuốc chống viêm như colchicine, thuốc chống viêm không steroid (NSAID) hoặc prednisone có thể được cân nhắc để dự phòng viêm trong những tháng đầu, giúp giảm nguy cơ đợt gút cấp. Theo hướng dẫn, việc tiếp tục dự phòng kháng viêm đồng thời ít nhất 3–6 tháng sau khi bắt đầu allopurinol được khuyến nghị, vì thời gian ngắn hơn có thể làm tăng nguy cơ đợt cấp khi ngừng dự phòng. Tuy nhiên, việc chọn thuốc chống viêm và liều dùng cụ thể cần dựa trên tình trạng sức khỏe, chức năng thận của bạn và đánh giá của bác sĩ chuyên khoa Cơ xương khớp. Bạn nên trao đổi kỹ với bác sĩ để được tư vấn phù hợp, tránh tự ý thay đổi thuốc hoặc liều dùng. Nếu bạn có dấu hiệu đau, sưng khớp hoặc các triệu chứng bất thường trong quá trình điều trị, hãy đi khám sớm để được đánh giá và xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 167,
+      "text": "Chào bạn, khi bắt đầu điều trị allopurinol, theo hướng dẫn hiện tại, thường không khuyến cáo dùng thêm thuốc chống viêm ngay từ đầu để dự phòng viêm trong 3–6 tháng đầu. Tuy nhiên, bạn cần theo dõi kỹ và nếu có dấu hiệu viêm hoặc các cơn gút tái phát, hãy thông báo với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều chỉnh phù hợp. Việc dùng allopurinol cần được theo dõi cẩn thận, đặc biệt với người có bệnh thận mạn tính hoặc tuổi trên 70. Nếu có các triệu chứng đau, sưng khớp, sốt cao, bạn nên đến khám ngay để tránh biến chứng. Chúc bạn được điều trị an toàn và hiệu quả!",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 201,
+      "text": "Chào bạn, khi bắt đầu điều trị allopurinol, việc dùng thêm thuốc chống viêm như colchicine, NSAID hoặc prednisone trong ít nhất 3–6 tháng đầu là rất quan trọng để dự phòng đợt viêm khớp gút tái phát. Việc này giúp giảm nguy cơ cơn gút cấp xảy ra trong giai đoạn chuyển đổi nồng độ acid uric. Tuy nhiên, bạn không nên tự ý thay đổi liều hay ngừng thuốc chống viêm dự phòng khi chưa có chỉ định của bác sĩ chuyên khoa Cơ xương khớp. Bạn cần theo dõi sát các dấu hiệu viêm khớp và báo ngay với bác sĩ nếu có đợt cấp. Nếu bạn có bệnh thận mạn tính, tuổi lớn (trên 70 tuổi) hay các vấn đề khác, bác sĩ sẽ điều chỉnh thuốc phù hợp. Hãy tuân thủ đúng chỉ định để thuốc phát huy hiệu quả và an toàn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 159,
+      "text": "Chào bạn, với người mới bắt đầu điều trị allopurinol, việc dùng thêm thuốc chống viêm như colchicine, NSAID hoặc prednisone có thể giúp dự phòng viêm và giảm các cơn gút cấp trong vài tháng đầu. Theo hướng dẫn, thuốc chống viêm nên được dùng ít nhất 3–6 tháng sau khi bắt đầu allopurinol để tránh đợt tái phát. Bạn nên trao đổi với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn cụ thể liều dùng và thời gian dự phòng phù hợp với tình trạng của bạn, đặc biệt nếu bạn có bệnh thận hoặc các yếu tố nguy cơ khác. Không nên tự ý tăng hoặc ngừng thuốc mà không có chỉ định của bác sĩ nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0017",
+      "metadata": {
+        "end_char": 15409,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 12662,
+        "tier": "core"
+      },
+      "rerank_score": 0.8703770745957927,
+      "retrieval_score": 0.5591648817062378,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng ít nhất 3–6 tháng sau khi bắt đầu ULT được khuyến nghị vì thời gian ngắn hơn có liên quan đến đợt cấp khi ngừng dự phòng. Sau khi ngừng, nên theo dõi hoạt động của đợt cấp và tiếp tục điều trị kháng viêm khi cần nếu bệnh nhân vẫn còn đợt cấp. **Khuyến nghị mạnh:** Tiếp tục dự phòng kháng viêm đồng thời trong 3–6 tháng thay vì <3 tháng, với đánh giá liên tục và tiếp tục dự phòng khi cần nếu bệnh nhân vẫn còn đợt cấp."
+    },
+    {
+      "chunk_id": "doc000_chunk0014",
+      "metadata": {
+        "end_char": 8817,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8118,
+        "tier": "core"
+      },
+      "rerank_score": 0.38919824780973156,
+      "retrieval_score": 0.5482760667800903,
+      "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+    },
+    {
+      "chunk_id": "doc001_chunk0008",
+      "metadata": {
+        "end_char": 5339,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 4639,
+        "tier": "core"
+      },
+      "rerank_score": 0.15921740814605376,
+      "retrieval_score": 0.6298757195472717,
+      "text": "g với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. III. CHẨN ĐOÁN 1. Tiêu chuẩn chẩn đoán Tiêu chuẩn của Hội Thấp khớp học Hoa Kỳ (Wallace et al, 1977) a) Có tinh thể urate đặc trưng trong dịch khớp, hoặc b) Tophi được chứng minh có chứa tinh thể urate, hoặc c) Có 6/12 đặc điểm lâm sàng, xét nghiệm và X quang sau đây: 1) Tình trạng viêm tiến triển đạt mức tối đa trong vòng 1 ngày 2) Có trên 1 cơn viêm khớp cấp 3) Viêm ở một khớp 4) Đỏ vùng khớp viêm 5) Sưng, đau khớp bàn ngón chân cái 6) Viêm khớp bàn ngón chân cái một bên 7) Viêm khớp bàn chân (tarsal joint) một bên 8) Có biểu hiện tophi 9) Tăn"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0003_3",
+  "input_tokens": 987,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng ít nhất 3–6 tháng sau khi bắt đầu ULT được khuyến nghị vì thời gian ngắn hơn có liên quan đến đợt cấp khi ngừng dự phòng. Sau khi ngừng, nên theo dõi hoạt động của đợt cấp và tiếp tục điều trị kháng viêm khi cần nếu bệnh nhân vẫn còn đợt cấp. **Khuyến nghị mạnh:** Tiếp tục dự phòng kháng viêm đồng thời trong 3–6 tháng thay vì <3 tháng, với đánh giá liên tục và tiếp tục dự phòng khi cần nếu bệnh nhân vẫn còn đợt cấp.\n\n[Nguồn 2: gout_guideline_1.pdf]\ng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,\n\n[Nguồn 3: gout_guideline_2.pdf]\ng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. III. CHẨN ĐOÁN 1. Tiêu chuẩn chẩn đoán Tiêu chuẩn của Hội Thấp khớp học Hoa Kỳ (Wallace et al, 1977) a) Có tinh thể urate đặc trưng trong dịch khớp, hoặc b) Tophi được chứng minh có chứa tinh thể urate, hoặc c) Có 6/12 đặc điểm lâm sàng, xét nghiệm và X quang sau đây: 1) Tình trạng viêm tiến triển đạt mức tối đa trong vòng 1 ngày 2) Có trên 1 cơn viêm khớp cấp 3) Viêm ở một khớp 4) Đỏ vùng khớp viêm 5) Sưng, đau khớp bàn ngón chân cái 6) Viêm khớp bàn ngón chân cái một bên 7) Viêm khớp bàn chân (tarsal joint) một bên 8) Có biểu hiện tophi 9) Tăn",
+      "role": "system"
+    },
+    {
+      "content": "Tôi mới bắt đầu điều trị allopurinol, liệu có cần dùng thêm thuốc chống viêm để dự phòng viêm trong mấy tháng đầu không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0017",
+          "metadata": {
+            "end_char": 15409,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 12662,
+            "tier": "core"
+          },
+          "rerank_score": 0.8703770745957927,
+          "retrieval_score": 0.5591648817062378,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng ít nhất 3–6 tháng sau khi bắt đầu ULT được khuyến nghị vì thời gian ngắn hơn có liên quan đến đợt cấp khi ngừng dự phòng. Sau khi ngừng, nên theo dõi hoạt động của đợt cấp và tiếp tục điều trị kháng viêm khi cần nếu bệnh nhân vẫn còn đợt cấp. **Khuyến nghị mạnh:** Tiếp tục dự phòng kháng viêm đồng thời trong 3–6 tháng thay vì <3 tháng, với đánh giá liên tục và tiếp tục dự phòng khi cần nếu bệnh nhân vẫn còn đợt cấp."
+        },
+        {
+          "chunk_id": "doc000_chunk0014",
+          "metadata": {
+            "end_char": 8817,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8118,
+            "tier": "core"
+          },
+          "rerank_score": 0.38919824780973156,
+          "retrieval_score": 0.5482760667800903,
+          "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+        },
+        {
+          "chunk_id": "doc001_chunk0008",
+          "metadata": {
+            "end_char": 5339,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4639,
+            "tier": "core"
+          },
+          "rerank_score": 0.15921740814605376,
+          "retrieval_score": 0.6298757195472717,
+          "text": "g với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. III. CHẨN ĐOÁN 1. Tiêu chuẩn chẩn đoán Tiêu chuẩn của Hội Thấp khớp học Hoa Kỳ (Wallace et al, 1977) a) Có tinh thể urate đặc trưng trong dịch khớp, hoặc b) Tophi được chứng minh có chứa tinh thể urate, hoặc c) Có 6/12 đặc điểm lâm sàng, xét nghiệm và X quang sau đây: 1) Tình trạng viêm tiến triển đạt mức tối đa trong vòng 1 ngày 2) Có trên 1 cơn viêm khớp cấp 3) Viêm ở một khớp 4) Đỏ vùng khớp viêm 5) Sưng, đau khớp bàn ngón chân cái 6) Viêm khớp bàn ngón chân cái một bên 7) Viêm khớp bàn chân (tarsal joint) một bên 8) Có biểu hiện tophi 9) Tăn"
+        }
+      ],
+      "input_tokens": 987,
+      "question": "Tôi mới bắt đầu điều trị allopurinol, liệu có cần dùng thêm thuốc chống viêm để dự phòng viêm trong mấy tháng đầu không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi mới bắt đầu điều trị allopurinol, liệu có cần dùng thêm thuốc chống viêm để dự phòng viêm trong mấy tháng đầu không?"
+  ]
+}

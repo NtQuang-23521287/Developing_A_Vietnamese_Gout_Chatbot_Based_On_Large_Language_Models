@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 166,
+      "text": "Nếu bạn bị đau khớp do gút nhưng không dùng được colchicin, bạn có thể dùng một số thuốc kháng viêm không steroid (NSAID) như Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena hoặc các thuốc nhóm ức chế chọn lọc COX-2 như meloxicam, celecoxib, etoricoxib. Tuy nhiên, cần lưu ý các chống chỉ định như viêm loét dạ dày tá tràng hoặc suy thận. Bạn nên dùng liều thấp và theo hướng dẫn của bác sĩ chuyên khoa Cơ xương khớp để tránh tác dụng phụ. Nếu có dấu hiệu bất thường hoặc triệu chứng nặng, hãy đi khám sớm để được đánh giá và điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 162,
+      "text": "Nếu bạn bị đau khớp do gút nhưng không dùng được colchicin, có thể dùng một số thuốc kháng viêm không steroid (NSAID) như Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, hoặc các thuốc ức chế chọn lọc COX-2 như meloxicam, celecoxib, etoricoxib. Tuy nhiên, cần lưu ý các chống chỉ định của thuốc như viêm loét dạ dày, suy thận và không dùng đơn độc mà nên kết hợp với bác sĩ chuyên khoa Cơ xương khớp để điều chỉnh liều phù hợp. Nếu có dấu hiệu nặng hoặc bất thường, bạn nên đi khám sớm để được đánh giá và điều trị an toàn.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 171,
+      "text": "Nếu bạn bị đau khớp do gút nhưng không dùng được colchicin, có thể dùng một số thuốc kháng viêm không steroid như indometacin, naproxen, ibuprofen, ketoprofen, piroxicam, diclofenac hoặc các thuốc nhóm ức chế chọn lọc COX-2 như meloxicam, celecoxib, etoricoxib. Tuy nhiên, bạn cần lưu ý các chống chỉ định như viêm loét dạ dày, suy thận và không dùng nếu có các bệnh lý khác. Liều dùng nên được bác sĩ chuyên khoa Cơ xương khớp chỉ định phù hợp với tình trạng của bạn, đặc biệt nếu bạn có bệnh thận hoặc lớn tuổi. Nếu đau khớp kéo dài hoặc nặng, bạn nên đi khám để được đánh giá và điều trị chính xác.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 173,
+      "text": "Nếu bạn bị đau khớp do gút nhưng không dùng được colchicin, bạn có thể cân nhắc dùng các thuốc kháng viêm không steroid như indometacin, naproxen, ibuprofen, ketoprofen, piroxicam hoặc diclofenac. Tuy nhiên, cần lưu ý các chống chỉ định như viêm loét dạ dày tá tràng hoặc suy thận. Thuốc này có thể dùng đơn độc hoặc kết hợp với colchicin nếu phù hợp. Tuy nhiên, bạn nên tham khảo ý kiến bác sĩ chuyên khoa Cơ xương khớp để được tư vấn đúng liều và theo dõi an toàn, tránh các tác dụng phụ và tương tác thuốc. Nếu có dấu hiệu đau khớp nặng hoặc các triệu chứng nguy hiểm, hãy đi khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0014",
+      "metadata": {
+        "end_char": 8817,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8118,
+        "tier": "core"
+      },
+      "rerank_score": 0.9749645764612641,
+      "retrieval_score": 0.6176437139511108,
+      "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+    },
+    {
+      "chunk_id": "doc001_chunk0012",
+      "metadata": {
+        "end_char": 7659,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6959,
+        "tier": "core"
+      },
+      "rerank_score": 0.9319595797274409,
+      "retrieval_score": 0.6469897031784058,
+      "text": "ạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức"
+    },
+    {
+      "chunk_id": "doc000_chunk0015",
+      "metadata": {
+        "end_char": 9397,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8697,
+        "tier": "core"
+      },
+      "rerank_score": 0.9272316200722837,
+      "retrieval_score": 0.7193006277084351,
+      "text": "không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc000_chunk0014_3",
+  "input_tokens": 907,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,\n\n[Nguồn 2: gout_guideline_2.pdf]\nạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức\n\n[Nguồn 3: gout_guideline_1.pdf]\nkhông steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị đau khớp do gút nhưng không dùng được colchicin, có thể dùng thuốc kháng viêm không steroid nào thay thế?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0014",
+          "metadata": {
+            "end_char": 8817,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8118,
+            "tier": "core"
+          },
+          "rerank_score": 0.9749645764612641,
+          "retrieval_score": 0.6176437139511108,
+          "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+        },
+        {
+          "chunk_id": "doc001_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 0.9319595797274409,
+          "retrieval_score": 0.6469897031784058,
+          "text": "ạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức"
+        },
+        {
+          "chunk_id": "doc000_chunk0015",
+          "metadata": {
+            "end_char": 9397,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8697,
+            "tier": "core"
+          },
+          "rerank_score": 0.9272316200722837,
+          "retrieval_score": 0.7193006277084351,
+          "text": "không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop"
+        }
+      ],
+      "input_tokens": 907,
+      "question": "Tôi bị đau khớp do gút nhưng không dùng được colchicin, có thể dùng thuốc kháng viêm không steroid nào thay thế?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị đau khớp do gút nhưng không dùng được colchicin, có thể dùng thuốc kháng viêm không steroid nào thay thế?"
+  ]
+}

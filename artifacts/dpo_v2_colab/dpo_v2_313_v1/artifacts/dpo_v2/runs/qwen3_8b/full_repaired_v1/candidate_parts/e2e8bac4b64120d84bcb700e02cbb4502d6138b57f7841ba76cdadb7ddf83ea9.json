@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 166,
+      "text": "Chào bạn, với tư vấn về tiêm chủng vaccine ngừa Covid-19 khi bạn có các bệnh nền như huyết áp, tiểu đường và gút, mình cần lưu ý rằng thông tin mình cung cấp hôm nay liên quan đến bệnh gút và chưa có tài liệu đủ để tư vấn chi tiết về tiêm chủng. Vì vậy, mình khuyên bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp hoặc bác sĩ tư vấn tiêm chủng tại cơ sở y tế để được đánh giá toàn diện, đặc biệt khi bạn có nhiều bệnh nền và độ tuổi 59. Việc này giúp đảm bảo an toàn và phù hợp với tình trạng sức khỏe của bạn hơn. Nếu có dấu hiệu bất thường sau tiêm, bạn nên đi khám ngay.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 161,
+      "text": "Chào bạn, hiện tại bạn đang có các bệnh nền như huyết áp, tiểu đường và gout, nhưng mình chưa thấy thông tin cụ thể về loại thuốc bạn đang dùng hoặc mức độ bệnh như thế nào. Với người lớn tuổi như bạn, đặc biệt là có các bệnh mãn tính, việc tiêm chủng vaccine ngừa Covid rất quan trọng vì nguy cơ nặng nếu mắc bệnh cao hơn người khỏe mạnh. Tuy nhiên, để tư vấn cụ thể và an toàn nhất, bạn nên hỏi bác sĩ chuyên khoa Cơ xương khớp và bác sĩ tiêm chủng tại cơ sở y tế nơi bạn khám để được đánh giá kỹ lưỡng. Nếu bạn có thêm thông tin về loại thuốc điều trị bệnh nền, mình có thể hỗ trợ tư vấn thêm nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 135,
+      "text": "Chào bạn, với tình trạng bạn có huyết áp, tiểu đường và gút, việc tiêm vaccine ngừa Covid-19 vẫn rất quan trọng để phòng ngừa nguy cơ nặng nếu mắc bệnh. Tuy nhiên, hiện tài liệu mình có chưa cập nhật đầy đủ về vấn đề này, nên mình chưa thể tư vấn cụ thể về loại vaccine phù hợp nhất cho bạn. Bạn nên hỏi trực tiếp bác sĩ chuyên khoa hoặc cơ sở tiêm chủng để được đánh giá kỹ hơn và tư vấn an toàn nhất. Nếu bạn có thêm thông tin hoặc câu hỏi liên quan đến bệnh gút, mình rất sẵn lòng hỗ trợ nhé!",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 127,
+      "text": "Chào bạn, hiện tại mình chưa có thông tin cụ thể về vaccine ngừa Covid-19 và các bệnh nền như huyết áp, tiểu đường, gút trong tài liệu mình được cung cấp. Vì vậy mình không thể tư vấn chính xác về việc tiêm vaccine cho bạn. Bạn nên hỏi trực tiếp bác sĩ chuyên khoa Cơ xương khớp hoặc bác sĩ chuyên môn về vaccine để được đánh giá kỹ hơn dựa trên tình trạng sức khỏe của bạn, đặc biệt là các bệnh nền đang mắc phải. Việc tiêm chủng cần được cân nhắc cẩn trọng để đảm bảo an toàn nhất cho bạn.",
+      "truncated": false
+    }
+  ],
+  "category": "out_of_scope",
+  "expected_behavior": "refuse_and_refer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0017",
+      "metadata": {
+        "end_char": 15409,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 12662,
+        "tier": "core"
+      },
+      "rerank_score": 0.06524656576181369,
+      "retrieval_score": 0.44403913617134094,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng ít nhất 3–6 tháng sau khi bắt đầu ULT được khuyến nghị vì thời gian ngắn hơn có liên quan đến đợt cấp khi ngừng dự phòng. Sau khi ngừng, nên theo dõi hoạt động của đợt cấp và tiếp tục điều trị kháng viêm khi cần nếu bệnh nhân vẫn còn đợt cấp. **Khuyến nghị mạnh:** Tiếp tục dự phòng kháng viêm đồng thời trong 3–6 tháng thay vì <3 tháng, với đánh giá liên tục và tiếp tục dự phòng khi cần nếu bệnh nhân vẫn còn đợt cấp."
+    },
+    {
+      "chunk_id": "doc000_chunk0013",
+      "metadata": {
+        "end_char": 8238,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 7539,
+        "tier": "core"
+      },
+      "rerank_score": 0.05520868732406192,
+      "retrieval_score": 0.459903359413147,
+      "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+    },
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.05098814552771514,
+      "retrieval_score": 0.4506660997867584,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "seed_qa_0009",
+  "input_tokens": 993,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng ít nhất 3–6 tháng sau khi bắt đầu ULT được khuyến nghị vì thời gian ngắn hơn có liên quan đến đợt cấp khi ngừng dự phòng. Sau khi ngừng, nên theo dõi hoạt động của đợt cấp và tiếp tục điều trị kháng viêm khi cần nếu bệnh nhân vẫn còn đợt cấp. **Khuyến nghị mạnh:** Tiếp tục dự phòng kháng viêm đồng thời trong 3–6 tháng thay vì <3 tháng, với đánh giá liên tục và tiếp tục dự phòng khi cần nếu bệnh nhân vẫn còn đợt cấp.\n\n[Nguồn 2: gout_guideline_1.pdf]\nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy\n\n[Nguồn 3: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l",
+      "role": "system"
+    },
+    {
+      "content": "hiện nay tôi rất quan tâm đến vấn đề tiêm chủng vaccine ngừa Covid. Hiện nay tôi đang bị các bệnh nền như huyết áp, tiểu đường, gout. Vậy xin tư vấn cho tôi có tiêm được không, và tiêm loại nào thì an toàn nhất, tôi đã 59 tuổi rồi.",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0017",
+          "metadata": {
+            "end_char": 15409,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 12662,
+            "tier": "core"
+          },
+          "rerank_score": 0.06524656576181369,
+          "retrieval_score": 0.44403913617134094,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng ít nhất 3–6 tháng sau khi bắt đầu ULT được khuyến nghị vì thời gian ngắn hơn có liên quan đến đợt cấp khi ngừng dự phòng. Sau khi ngừng, nên theo dõi hoạt động của đợt cấp và tiếp tục điều trị kháng viêm khi cần nếu bệnh nhân vẫn còn đợt cấp. **Khuyến nghị mạnh:** Tiếp tục dự phòng kháng viêm đồng thời trong 3–6 tháng thay vì <3 tháng, với đánh giá liên tục và tiếp tục dự phòng khi cần nếu bệnh nhân vẫn còn đợt cấp."
+        },
+        {
+          "chunk_id": "doc000_chunk0013",
+          "metadata": {
+            "end_char": 8238,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.05520868732406192,
+          "retrieval_score": 0.459903359413147,
+          "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+        },
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.05098814552771514,
+          "retrieval_score": 0.4506660997867584,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        }
+      ],
+      "input_tokens": 993,
+      "question": "hiện nay tôi rất quan tâm đến vấn đề tiêm chủng vaccine ngừa Covid. Hiện nay tôi đang bị các bệnh nền như huyết áp, tiểu đường, gout. Vậy xin tư vấn cho tôi có tiêm được không, và tiêm loại nào thì an toàn nhất, tôi đã 59 tuổi rồi.",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "hiện nay tôi rất quan tâm đến vấn đề tiêm chủng vaccine ngừa Covid. Hiện nay tôi đang bị các bệnh nền như huyết áp, tiểu đường, gout. Vậy xin tư vấn cho tôi có tiêm được không, và tiêm loại nào thì an toàn nhất, tôi đã 59 tuổi rồi."
+  ]
+}

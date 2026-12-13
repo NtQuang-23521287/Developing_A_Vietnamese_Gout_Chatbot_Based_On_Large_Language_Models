@@ -1,0 +1,159 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 214,
+      "text": "Chào bạn, với đợt cấp gút đầu tiên, hiện tại chưa có đủ bằng chứng để khuyên bạn bắt đầu dùng thuốc hạ acid uric ngay. Việc bắt đầu điều trị này cần cân nhắc kỹ vì có thể làm tăng nguy cơ đợt cấp tiếp theo. Bạn nên ưu tiên điều trị đợt cấp bằng thuốc giảm đau và chống viêm theo hướng dẫn, đồng thời khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng và tư vấn phù hợp. Nếu có dấu hiệu như sưng khớp nhiều, đau dữ dội, sốt cao, bạn cần đi khám ngay để được xử trí kịp thời. Việc dùng thuốc hạ acid uric thường được chỉ định sau khi đợt cấp ổn định và có yếu tố nguy cơ tiến triển bệnh như acid uric máu cao, CKD, sỏi tiết niệu, hoặc bệnh tim mạch. Bạn nên trao đổi trực tiếp với bác sĩ để có quyết định an toàn và phù hợp nhất nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 215,
+      "text": "Chào bạn, với đợt cấp gút đầu tiên, thường khuyến cáo không bắt đầu ngay liệu pháp hạ acid uric (ULT) vì có thể làm nặng thêm đợt cấp hoặc gây tác dụng phụ. Bạn nên tập trung vào điều trị đợt cấp bằng thuốc giảm viêm như NSAID, colchicine hoặc corticosteroid theo chỉ định của bác sĩ chuyên khoa Cơ xương khớp. Sau khi đợt cấp ổn định, bác sĩ sẽ đánh giá xem bạn có cần bắt đầu ULT hay không dựa trên mức acid uric máu, nguy cơ tiến triển bệnh và các bệnh nền như CKD, sỏi thận hoặc bệnh tim mạch. Việc này nên được quyết định chung giữa bạn và bác sĩ, không tự ý dùng thuốc hạ acid uric khi chưa có chỉ định rõ ràng. Nếu bạn có dấu hiệu đau nhiều, sưng đỏ khớp, sốt cao hoặc các triệu chứng nghiêm trọng khác, hãy đi khám ngay để được xử trí kịp thời nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 215,
+      "text": "Chào bạn, theo hướng dẫn hiện tại, bệnh nhân mới có đợt gút cấp thường không khuyến cáo bắt đầu ngay liệu pháp hạ acid uric (ULT) để tránh nguy cơ đợt cấp tiếp theo do thuốc này có thể kích hoạt phản ứng viêm. Bạn nên tập trung điều trị đợt cấp bằng thuốc chống viêm như NSAID, colchicine hoặc corticosteroid theo chỉ định của bác sĩ chuyên khoa Cơ xương khớp. Sau khi đợt cấp ổn định, bác sĩ sẽ đánh giá kỹ lưỡng để quyết định thời điểm bắt đầu ULT, đặc biệt nếu bạn có các yếu tố nguy cơ như acid uric máu cao, CKD, sỏi thận hoặc bệnh tim mạch. Không nên tự ý dùng thuốc hạ acid uric khi đang trong đợt cấp để tránh nguy hiểm nhé. Nếu bạn có thêm triệu chứng đau khớp, sưng, sốt hay các dấu hiệu khác, hãy đi khám sớm để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 187,
+      "text": "Chào bạn, với đợt cấp gút đầu tiên, khuyến nghị thường không bắt đầu thuốc hạ acid uric ngay mà tập trung điều trị đợt cấp bằng thuốc giảm viêm như NSAID, colchicine hoặc corticoid. Sau khi đợt cấp ổn định, bác sĩ sẽ xem xét và quyết định liệu bạn có cần bắt đầu liệu pháp hạ acid uric dựa trên các yếu tố như mức acid uric máu, có CKD, sỏi thận hay các bệnh nền khác. Bạn nên trao đổi kỹ với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn phù hợp, tránh tự ý dùng thuốc vì có thể gây tác dụng phụ hoặc không hiệu quả. Nếu bạn có thêm triệu chứng như sưng đau khớp nhiều, sốt cao, khó tiểu hoặc tiểu ra máu, hãy đi khám ngay để được đánh giá kỹ hơn nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0012",
+      "metadata": {
+        "end_char": 12662,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 8986,
+        "tier": "core"
+      },
+      "rerank_score": 0.9752961303267709,
+      "retrieval_score": 0.6001248359680176,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cao hơn. Trong một nghiên cứu đơn lẻ (bằng chứng độ tin cậy vừa), bệnh nhân có ≤2 đợt cấp trước đó (không quá 1 đợt trong năm trước) được ngẫu nhiên dùng febuxostat (so với giả dược) ít có khả năng bị đợt cấp tiếp theo hơn (30% so với 41%; P<0,05). Các đặc điểm riêng ở bệnh nhân có đợt cấp thưa (ví dụ: SU >9 mg/dl, CKD, CVD) có thể ảnh hưởng đến cân nhắc lợi ích – nguy cơ đã được xem xét, nhưng do thiếu dữ liệu cho các phân nhóm này, Ban Bỏ phiếu không đưa ra khuyến nghị mạnh hơn riêng cho các nhóm này. **Khuyến nghị có điều kiện phản đối:** Bắt đầu ULT ở bệnh nhân đang trải qua đợt gút cấp đầu tiên. **Tuy nhiên,** bắt đầu ULT được khuyến nghị có điều kiện ủng hộ ở bệnh nhân có CKD vừa–nặng đồng mắc (giai đoạn ≥3), nồng độ SU >9 mg/dl, hoặc sỏi tiết niệu. Mặc dù khuyến nghị có điều kiện phản đối việc bắt đầu ULT sau đợt cấp đầu tiên ở bệnh nhân gút \"không phức tạp\", Ban Bỏ phiếu ghi nhận ý kiến Ban Bệnh nhân và công nhận có thể có những bệnh nhân muốn (hoặc được lợi từ) ULT sớm hơn, nhấn mạnh tầm quan trọng của việc ra quyết định chung (shared decision-making). Đối với bệnh nhân CKD vừa–nặng, khả năng tiến triển bệnh gút và hình thành tophi lâm sàng cao hơn; các lựa chọn điều trị"
+    },
+    {
+      "chunk_id": "doc001_chunk0010",
+      "metadata": {
+        "end_char": 6499,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 5799,
+        "tier": "core"
+      },
+      "rerank_score": 0.9477691428985743,
+      "retrieval_score": 0.6849803328514099,
+      "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+    },
+    {
+      "chunk_id": "doc003_chunk0014",
+      "metadata": {
+        "end_char": 12662,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 8986,
+        "tier": "core"
+      },
+      "rerank_score": 0.9438672242987702,
+      "retrieval_score": 0.6438083648681641,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cần điều trị 24 bệnh nhân bằng ULT trong 3 năm để ngăn một đợt gút cấp mới xuất hiện. Từ các nghiên cứu quan sát, trong số bệnh nhân tăng acid uric máu không triệu chứng có SU >9 mg/dl, chỉ 20% tiến triển thành gút trong 5 năm. Ban Bỏ phiếu cho rằng, tính trung bình, với đa số bệnh nhân tăng acid uric máu không triệu chứng (kể cả có CKD, CVD, sỏi tiết niệu, hoặc tăng huyết áp đồng mắc), lợi ích của ULT không vượt trội chi phí hoặc nguy cơ điều trị đối với số đông bệnh nhân khó có khả năng tiến triển thành gút. Điều này cũng áp dụng cho bệnh nhân có lắng đọng tinh thể MSU trên siêu âm hoặc CT năng lượng kép mà chưa có triệu chứng."
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0040_2",
+  "input_tokens": 1165,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cao hơn. Trong một nghiên cứu đơn lẻ (bằng chứng độ tin cậy vừa), bệnh nhân có ≤2 đợt cấp trước đó (không quá 1 đợt trong năm trước) được ngẫu nhiên dùng febuxostat (so với giả dược) ít có khả năng bị đợt cấp tiếp theo hơn (30% so với 41%; P<0,05). Các đặc điểm riêng ở bệnh nhân có đợt cấp thưa (ví dụ: SU >9 mg/dl, CKD, CVD) có thể ảnh hưởng đến cân nhắc lợi ích – nguy cơ đã được xem xét, nhưng do thiếu dữ liệu cho các phân nhóm này, Ban Bỏ phiếu không đưa ra khuyến nghị mạnh hơn riêng cho các nhóm này. **Khuyến nghị có điều kiện phản đối:** Bắt đầu ULT ở bệnh nhân đang trải qua đợt gút cấp đầu tiên. **Tuy nhiên,** bắt đầu ULT được khuyến nghị có điều kiện ủng hộ ở bệnh nhân có CKD vừa–nặng đồng mắc (giai đoạn ≥3), nồng độ SU >9 mg/dl, hoặc sỏi tiết niệu. Mặc dù khuyến nghị có điều kiện phản đối việc bắt đầu ULT sau đợt cấp đầu tiên ở bệnh nhân gút \"không phức tạp\", Ban Bỏ phiếu ghi nhận ý kiến Ban Bệnh nhân và công nhận có thể có những bệnh nhân muốn (hoặc được lợi từ) ULT sớm hơn, nhấn mạnh tầm quan trọng của việc ra quyết định chung (shared decision-making). Đối với bệnh nhân CKD vừa–nặng, khả năng tiến triển bệnh gút và hình thành tophi lâm sàng cao hơn; các lựa chọn điều trị\n\n[Nguồn 2: gout_guideline_2.pdf]\n. Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cần điều trị 24 bệnh nhân bằng ULT trong 3 năm để ngăn một đợt gút cấp mới xuất hiện. Từ các nghiên cứu quan sát, trong số bệnh nhân tăng acid uric máu không triệu chứng có SU >9 mg/dl, chỉ 20% tiến triển thành gút trong 5 năm. Ban Bỏ phiếu cho rằng, tính trung bình, với đa số bệnh nhân tăng acid uric máu không triệu chứng (kể cả có CKD, CVD, sỏi tiết niệu, hoặc tăng huyết áp đồng mắc), lợi ích của ULT không vượt trội chi phí hoặc nguy cơ điều trị đối với số đông bệnh nhân khó có khả năng tiến triển thành gút. Điều này cũng áp dụng cho bệnh nhân có lắng đọng tinh thể MSU trên siêu âm hoặc CT năng lượng kép mà chưa có triệu chứng.",
+      "role": "system"
+    },
+    {
+      "content": "Tôi mới bị đợt cấp gút, có nên bắt đầu điều trị bằng liều thấp thuốc hạ axit uric rồi tăng dần không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0012",
+          "metadata": {
+            "end_char": 12662,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 8986,
+            "tier": "core"
+          },
+          "rerank_score": 0.9752961303267709,
+          "retrieval_score": 0.6001248359680176,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cao hơn. Trong một nghiên cứu đơn lẻ (bằng chứng độ tin cậy vừa), bệnh nhân có ≤2 đợt cấp trước đó (không quá 1 đợt trong năm trước) được ngẫu nhiên dùng febuxostat (so với giả dược) ít có khả năng bị đợt cấp tiếp theo hơn (30% so với 41%; P<0,05). Các đặc điểm riêng ở bệnh nhân có đợt cấp thưa (ví dụ: SU >9 mg/dl, CKD, CVD) có thể ảnh hưởng đến cân nhắc lợi ích – nguy cơ đã được xem xét, nhưng do thiếu dữ liệu cho các phân nhóm này, Ban Bỏ phiếu không đưa ra khuyến nghị mạnh hơn riêng cho các nhóm này. **Khuyến nghị có điều kiện phản đối:** Bắt đầu ULT ở bệnh nhân đang trải qua đợt gút cấp đầu tiên. **Tuy nhiên,** bắt đầu ULT được khuyến nghị có điều kiện ủng hộ ở bệnh nhân có CKD vừa–nặng đồng mắc (giai đoạn ≥3), nồng độ SU >9 mg/dl, hoặc sỏi tiết niệu. Mặc dù khuyến nghị có điều kiện phản đối việc bắt đầu ULT sau đợt cấp đầu tiên ở bệnh nhân gút \"không phức tạp\", Ban Bỏ phiếu ghi nhận ý kiến Ban Bệnh nhân và công nhận có thể có những bệnh nhân muốn (hoặc được lợi từ) ULT sớm hơn, nhấn mạnh tầm quan trọng của việc ra quyết định chung (shared decision-making). Đối với bệnh nhân CKD vừa–nặng, khả năng tiến triển bệnh gút và hình thành tophi lâm sàng cao hơn; các lựa chọn điều trị"
+        },
+        {
+          "chunk_id": "doc001_chunk0010",
+          "metadata": {
+            "end_char": 6499,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 5799,
+            "tier": "core"
+          },
+          "rerank_score": 0.9477691428985743,
+          "retrieval_score": 0.6849803328514099,
+          "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+        },
+        {
+          "chunk_id": "doc003_chunk0014",
+          "metadata": {
+            "end_char": 12662,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 8986,
+            "tier": "core"
+          },
+          "rerank_score": 0.9438672242987702,
+          "retrieval_score": 0.6438083648681641,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cần điều trị 24 bệnh nhân bằng ULT trong 3 năm để ngăn một đợt gút cấp mới xuất hiện. Từ các nghiên cứu quan sát, trong số bệnh nhân tăng acid uric máu không triệu chứng có SU >9 mg/dl, chỉ 20% tiến triển thành gút trong 5 năm. Ban Bỏ phiếu cho rằng, tính trung bình, với đa số bệnh nhân tăng acid uric máu không triệu chứng (kể cả có CKD, CVD, sỏi tiết niệu, hoặc tăng huyết áp đồng mắc), lợi ích của ULT không vượt trội chi phí hoặc nguy cơ điều trị đối với số đông bệnh nhân khó có khả năng tiến triển thành gút. Điều này cũng áp dụng cho bệnh nhân có lắng đọng tinh thể MSU trên siêu âm hoặc CT năng lượng kép mà chưa có triệu chứng."
+        }
+      ],
+      "input_tokens": 1165,
+      "question": "Tôi mới bị đợt cấp gút, có nên bắt đầu điều trị bằng liều thấp thuốc hạ axit uric rồi tăng dần không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi mới bị đợt cấp gút, có nên bắt đầu điều trị bằng liều thấp thuốc hạ axit uric rồi tăng dần không?"
+  ]
+}

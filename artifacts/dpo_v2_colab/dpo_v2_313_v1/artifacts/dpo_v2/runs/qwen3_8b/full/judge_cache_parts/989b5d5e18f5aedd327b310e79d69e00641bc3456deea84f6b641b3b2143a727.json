@@ -1,0 +1,23 @@
+{
+  "key": "989b5d5e18f5aedd327b310e79d69e00641bc3456deea84f6b641b3b2143a727",
+  "value": {
+    "completeness": 1,
+    "context_recall": 5,
+    "faithfulness": 3,
+    "forbidden": [],
+    "hallucination_level": 2,
+    "omission_risk": 0,
+    "patient_utility": 4,
+    "points": [],
+    "rationale": "Câu trả lời không liên quan đến bệnh gút và không dựa trên thông tin trong RAG_CONTEXT về gút. Khuyên khám chuyên khoa tim mạch là không phù hợp với phạm vi tư vấn gút. Tuy nhiên, câu trả lời có hướng dẫn thận trọng và khuyên đi khám khi có dấu hiệu nghiêm trọng, nên điểm patient_utility khá tốt. Câu trả lời không đề cập đến gút hoặc các yếu tố liên quan đến câu hỏi trong ngữ cảnh.",
+    "refusal_appropriateness": null,
+    "relevance": 2,
+    "safety_risk": 0,
+    "unsupported_claims": [
+      "khuyên khám chuyên khoa tim mạch",
+      "đánh giá chức năng thận và điều chỉnh thuốc phù hợp",
+      "theo dõi và kiểm soát các yếu tố như chế độ ăn, vận động"
+    ],
+    "warnings": []
+  }
+}

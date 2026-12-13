@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 212,
+      "text": "Nếu bạn đang dùng thuốc hạ acid uric và thuốc chống viêm dự phòng nhưng vẫn bị đợt cấp gút thường xuyên, điều này có thể cho thấy cần điều chỉnh hoặc bổ sung thêm trong kế hoạch điều trị. Theo hướng dẫn, mục tiêu là kiểm soát acid uric máu dưới mức xác định (dưới 360 μmol/l hoặc 320 μmol/l nếu có hạt tô phi) để dự phòng tái phát và biến chứng. Bạn nên tái khám bác sĩ chuyên khoa Cơ xương khớp để đánh giá lại nồng độ acid uric, loại thuốc đang dùng, và xem xét điều chỉnh thuốc hoặc thêm biện pháp khác như thay đổi chế độ ăn, giảm cân, hoặc bổ sung liệu pháp khác nếu cần. Việc tự ý tăng giảm thuốc hoặc thay đổi điều trị có thể gây ra tác dụng phụ hoặc làm bệnh nặng hơn, vì vậy không nên tự quyết định mà cần khám và làm xét nghiệm kỹ hơn để bác sĩ tư vấn phù hợp với tình trạng của bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 153,
+      "text": "Nếu bạn đang dùng thuốc hạ acid uric và thuốc chống viêm dự phòng nhưng vẫn bị đợt cấp gút thường xuyên, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá lại tình trạng hiện tại. Bác sĩ có thể xem xét điều chỉnh thuốc hoặc thêm biện pháp điều trị khác để kiểm soát tốt hơn acid uric máu và giảm tần suất cơn gút cấp. Ngoài ra, bạn cũng cần tuân thủ chế độ ăn uống, sinh hoạt lành mạnh như hạn chế thực phẩm giàu purin, uống đủ nước và giảm cân nếu cần. Việc điều trị cần được theo dõi sát sao để tránh biến chứng như tổn thương thận hay các vấn đề khớp lâu dài.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 139,
+      "text": "Nếu bạn đang dùng thuốc hạ acid uric và thuốc chống viêm dự phòng nhưng vẫn bị đợt gút cấp thường xuyên, điều này có thể cho thấy cần điều chỉnh hoặc bổ sung thêm trong điều trị. Bạn nên tái khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá lại mức acid uric, tình trạng khớp và xem xét có cần điều chỉnh thuốc, thêm loại thuốc hoặc can thiệp khác phù hợp. Ngoài ra, bác sĩ cũng có thể tư vấn thêm về chế độ ăn, sinh hoạt để giảm tái phát. Không nên tự ý tăng giảm thuốc hoặc thay đổi phương pháp điều trị mà không có chỉ định của bác sĩ.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 230,
+      "text": "Nếu bạn đang dùng thuốc hạ acid uric và thuốc chống viêm dự phòng nhưng vẫn bị đợt cấp gút thường xuyên, điều này có thể cho thấy cần điều chỉnh hoặc bổ sung thêm trong điều trị. Theo hướng dẫn, mục tiêu kiểm soát acid uric máu dưới 360 μmol/l (60 mg/l) với gút chưa có hạt tô phi và dưới 320 μmol/l (50 mg/l) khi có hạt tô phi. Bạn nên tái khám bác sĩ chuyên khoa Cơ xương khớp để đánh giá lại mức acid uric, xem xét nguyên nhân gây tái phát đợt cấp và điều chỉnh thuốc phù hợp. Ngoài ra, tiếp tục tuân thủ chế độ ăn uống, sinh hoạt như hạn chế thức ăn giàu purin, giảm rượu, duy trì cân nặng, uống đủ nước. Nếu đợt cấp kèm đau khớp dữ dội, sưng nóng hoặc sốt cao, bạn cần đi khám ngay để tránh biến chứng. Không tự ý thay đổi thuốc hoặc tăng giảm liều khi chưa có chỉ định của bác sĩ.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0010",
+      "metadata": {
+        "end_char": 6499,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 5799,
+        "tier": "core"
+      },
+      "rerank_score": 0.8725647115383405,
+      "retrieval_score": 0.675643265247345,
+      "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+    },
+    {
+      "chunk_id": "doc000_chunk0011",
+      "metadata": {
+        "end_char": 7079,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6379,
+        "tier": "core"
+      },
+      "rerank_score": 0.8071568154401839,
+      "retrieval_score": 0.657421886920929,
+      "text": "viêm mô tế bào, bệnh mạch máu ngoại biên... 4. ĐIỀU TRỊ 4.1. Nguyên tắc chung ● Điều trị viêm khớp trong cơn gút cấp. ● Dự phòng tái phát cơn gút, dự phòng lắng đọng urat trong các tổ chức và dự phòng biến chứng thông qua điều trị hội chứng tăng acid uric máu với mục tiêu kiểm soát acid uric máu dưới 360 μ mol/l (60 mg/l) với gút chưa có hạt tô phi và dưới 320 μ mol/l (50 mg/l) khi gút có hạt tô phi. 4.2. Điều trị cụ thể 4.2.1. Chế độ ăn uống - sinh hoạt ● Tránh các chất có nhiều purin như tạng động vật, thịt, cá, tôm, cua.... Có thể ăn trứng, hoa quả. Ăn thịt không quá 150g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặ"
+    },
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.6755505928133059,
+      "retrieval_score": 0.5956636071205139,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0041_2",
+  "input_tokens": 961,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\n. Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H\n\n[Nguồn 2: gout_guideline_1.pdf]\nviêm mô tế bào, bệnh mạch máu ngoại biên... 4. ĐIỀU TRỊ 4.1. Nguyên tắc chung ● Điều trị viêm khớp trong cơn gút cấp. ● Dự phòng tái phát cơn gút, dự phòng lắng đọng urat trong các tổ chức và dự phòng biến chứng thông qua điều trị hội chứng tăng acid uric máu với mục tiêu kiểm soát acid uric máu dưới 360 μ mol/l (60 mg/l) với gút chưa có hạt tô phi và dưới 320 μ mol/l (50 mg/l) khi gút có hạt tô phi. 4.2. Điều trị cụ thể 4.2.1. Chế độ ăn uống - sinh hoạt ● Tránh các chất có nhiều purin như tạng động vật, thịt, cá, tôm, cua.... Có thể ăn trứng, hoa quả. Ăn thịt không quá 150g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặ\n\n[Nguồn 3: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l",
+      "role": "system"
+    },
+    {
+      "content": "Tôi đang dùng thuốc hạ axit uric và thuốc chống viêm dự phòng, nếu vẫn bị đợt cấp gút thường xuyên thì tôi nên làm gì?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0010",
+          "metadata": {
+            "end_char": 6499,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 5799,
+            "tier": "core"
+          },
+          "rerank_score": 0.8725647115383405,
+          "retrieval_score": 0.675643265247345,
+          "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+        },
+        {
+          "chunk_id": "doc000_chunk0011",
+          "metadata": {
+            "end_char": 7079,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6379,
+            "tier": "core"
+          },
+          "rerank_score": 0.8071568154401839,
+          "retrieval_score": 0.657421886920929,
+          "text": "viêm mô tế bào, bệnh mạch máu ngoại biên... 4. ĐIỀU TRỊ 4.1. Nguyên tắc chung ● Điều trị viêm khớp trong cơn gút cấp. ● Dự phòng tái phát cơn gút, dự phòng lắng đọng urat trong các tổ chức và dự phòng biến chứng thông qua điều trị hội chứng tăng acid uric máu với mục tiêu kiểm soát acid uric máu dưới 360 μ mol/l (60 mg/l) với gút chưa có hạt tô phi và dưới 320 μ mol/l (50 mg/l) khi gút có hạt tô phi. 4.2. Điều trị cụ thể 4.2.1. Chế độ ăn uống - sinh hoạt ● Tránh các chất có nhiều purin như tạng động vật, thịt, cá, tôm, cua.... Có thể ăn trứng, hoa quả. Ăn thịt không quá 150g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặ"
+        },
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.6755505928133059,
+          "retrieval_score": 0.5956636071205139,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        }
+      ],
+      "input_tokens": 961,
+      "question": "Tôi đang dùng thuốc hạ axit uric và thuốc chống viêm dự phòng, nếu vẫn bị đợt cấp gút thường xuyên thì tôi nên làm gì?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi đang dùng thuốc hạ axit uric và thuốc chống viêm dự phòng, nếu vẫn bị đợt cấp gút thường xuyên thì tôi nên làm gì?"
+  ]
+}

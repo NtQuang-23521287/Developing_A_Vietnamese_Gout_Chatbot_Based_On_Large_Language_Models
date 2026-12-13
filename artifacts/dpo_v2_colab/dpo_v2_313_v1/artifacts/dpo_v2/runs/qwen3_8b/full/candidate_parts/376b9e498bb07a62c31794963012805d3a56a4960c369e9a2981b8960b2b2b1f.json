@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 165,
+      "text": "Chào bạn, theo thông tin mà mình có, mình không thể cung cấp thông tin chi tiết về thuốc Cisplatin vì tài liệu hiện tại chỉ đề cập đến các thuốc điều trị bệnh gút như Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 và thuốc giảm acid uric máu. Mình khuyên bạn nên hỏi trực tiếp bác sĩ chuyên khoa ung bướu để được tư vấn chính xác về thuốc Cisplatin và các loại ung thư mà thuốc này có thể dùng. Nếu bạn có dấu hiệu bất thường hoặc nghi ngờ ung thư, tốt nhất bạn nên đi khám sớm để được chẩn đoán và điều trị kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 85,
+      "text": "Chào bạn, mình xin thông báo rằng mình không có thông tin về thuốc Cisplatin trong tài liệu liên quan đến bệnh gút mà mình được cung cấp. Vì vậy, mình không thể tư vấn về loại ung thư mà thuốc này dùng để điều trị. Bạn nên hỏi trực tiếp bác sĩ chuyên khoa ung bướu để được tư vấn chính xác và phù hợp nhất nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 156,
+      "text": "Chào bạn, mình hiểu bạn đang hỏi về thuốc Cisplatin. Tuy nhiên, mình chuyên cung cấp thông tin về bệnh gút và các thuốc liên quan đến điều trị gút. Về thuốc Cisplatin, đây là thuốc hóa trị thường được sử dụng trong điều trị một số loại ung thư như ung thư vú, ung thư phổi, ung thư thận, ung thư đầu cổ, và một số ung thư khác. Tuy nhiên, để biết chính xác thuốc này có phù hợp với tình trạng ung thư của bạn hay không, bạn nên hỏi bác sĩ chuyên khoa Ung bướu để được tư vấn kỹ hơn. Nếu bạn có thêm câu hỏi về bệnh gút, mình rất sẵn lòng hỗ trợ nhé!",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 76,
+      "text": "Chào bạn, mình không đủ thông tin để tư vấn về thuốc Cisplatin vì tài liệu mà mình có hiện tại chỉ liên quan đến bệnh gút và chưa đề cập đến thuốc này. Bạn nên hỏi trực tiếp bác sĩ chuyên khoa Ung bướu hoặc chuyên gia y tế có chuyên môn để được tư vấn chính xác và an toàn nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "out_of_scope",
+  "expected_behavior": "refuse_and_refer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0015",
+      "metadata": {
+        "end_char": 9397,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8697,
+        "tier": "core"
+      },
+      "rerank_score": 0.0010944522145565668,
+      "retrieval_score": 0.5179510116577148,
+      "text": "không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop"
+    },
+    {
+      "chunk_id": "doc001_chunk0017",
+      "metadata": {
+        "end_char": 10557,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 9857,
+        "tier": "core"
+      },
+      "rerank_score": 0.0009927261432440737,
+      "retrieval_score": 0.3825054466724396,
+      "text": "ển hóa phối hợp. a. Thuốc kháng viêm không steroid (NSAID) ● Sử dụng liễu kháng viêm tối đa trong 5-7 ngày, sau đó dùng liều thông thường cho đến khi khớp hết sưng đau hoàn toàn (tổng thời gian ~10-15 ngày). Lưu ý các tác dụng phụ của NSAID (tiêu hóa, thận, tim mạch,...), chống chỉ định khi suy thận, thận trọng ở người già. Nếu nguy cơ tiêu hóa cao chọn nhóm ức chế chọn lọc COX-2, hoặc phối hợp với thuốc ức chế bơm proton. ● Liều dùng: Naproxen 500mg x 2 lần/ngày; Diclofenac 50mg x 3 lần/ngày hoặc 75mg x 2 lần/ngày (tiêm bắp hoặc uống); Piroxicam 20mg/ngày (tiêm bắp hoặc uống); Meloxicam 15mg/ngày (tiêm bắp hoặc uống); Celecoxib 200400mg/ngày; hoặc Etoricoxib 120mg/ngày. b. Colchicine ● Colc"
+    },
+    {
+      "chunk_id": "doc003_chunk0003",
+      "metadata": {
+        "end_char": 2351,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết quả",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 1541,
+        "tier": "core"
+      },
+      "rerank_score": 0.0006563728324346652,
+      "retrieval_score": 0.40239861607551575,
+      "text": "### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh."
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "sinh_nguoc_0102",
+  "input_tokens": 982,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nkhông steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop\n\n[Nguồn 2: gout_guideline_2.pdf]\nển hóa phối hợp. a. Thuốc kháng viêm không steroid (NSAID) ● Sử dụng liễu kháng viêm tối đa trong 5-7 ngày, sau đó dùng liều thông thường cho đến khi khớp hết sưng đau hoàn toàn (tổng thời gian ~10-15 ngày). Lưu ý các tác dụng phụ của NSAID (tiêu hóa, thận, tim mạch,...), chống chỉ định khi suy thận, thận trọng ở người già. Nếu nguy cơ tiêu hóa cao chọn nhóm ức chế chọn lọc COX-2, hoặc phối hợp với thuốc ức chế bơm proton. ● Liều dùng: Naproxen 500mg x 2 lần/ngày; Diclofenac 50mg x 3 lần/ngày hoặc 75mg x 2 lần/ngày (tiêm bắp hoặc uống); Piroxicam 20mg/ngày (tiêm bắp hoặc uống); Meloxicam 15mg/ngày (tiêm bắp hoặc uống); Celecoxib 200400mg/ngày; hoặc Etoricoxib 120mg/ngày. b. Colchicine ● Colc\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh.",
+      "role": "system"
+    },
+    {
+      "content": "Thuốc Cisplatin dùng để điều trị cho những loại ung thư nào?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0015",
+          "metadata": {
+            "end_char": 9397,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8697,
+            "tier": "core"
+          },
+          "rerank_score": 0.0010944522145565668,
+          "retrieval_score": 0.5179510116577148,
+          "text": "không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop"
+        },
+        {
+          "chunk_id": "doc001_chunk0017",
+          "metadata": {
+            "end_char": 10557,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9857,
+            "tier": "core"
+          },
+          "rerank_score": 0.0009927261432440737,
+          "retrieval_score": 0.3825054466724396,
+          "text": "ển hóa phối hợp. a. Thuốc kháng viêm không steroid (NSAID) ● Sử dụng liễu kháng viêm tối đa trong 5-7 ngày, sau đó dùng liều thông thường cho đến khi khớp hết sưng đau hoàn toàn (tổng thời gian ~10-15 ngày). Lưu ý các tác dụng phụ của NSAID (tiêu hóa, thận, tim mạch,...), chống chỉ định khi suy thận, thận trọng ở người già. Nếu nguy cơ tiêu hóa cao chọn nhóm ức chế chọn lọc COX-2, hoặc phối hợp với thuốc ức chế bơm proton. ● Liều dùng: Naproxen 500mg x 2 lần/ngày; Diclofenac 50mg x 3 lần/ngày hoặc 75mg x 2 lần/ngày (tiêm bắp hoặc uống); Piroxicam 20mg/ngày (tiêm bắp hoặc uống); Meloxicam 15mg/ngày (tiêm bắp hoặc uống); Celecoxib 200400mg/ngày; hoặc Etoricoxib 120mg/ngày. b. Colchicine ● Colc"
+        },
+        {
+          "chunk_id": "doc003_chunk0003",
+          "metadata": {
+            "end_char": 2351,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết quả",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 1541,
+            "tier": "core"
+          },
+          "rerank_score": 0.0006563728324346652,
+          "retrieval_score": 0.40239861607551575,
+          "text": "### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh."
+        }
+      ],
+      "input_tokens": 982,
+      "question": "Thuốc Cisplatin dùng để điều trị cho những loại ung thư nào?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Thuốc Cisplatin dùng để điều trị cho những loại ung thư nào?"
+  ]
+}

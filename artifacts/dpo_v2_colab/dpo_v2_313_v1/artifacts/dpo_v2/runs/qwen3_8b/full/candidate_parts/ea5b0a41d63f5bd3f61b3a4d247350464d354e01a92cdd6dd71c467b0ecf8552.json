@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 167,
+      "text": "Chào bạn, trong cơn gút cấp, khoảng 20-30% bệnh nhân có acid uric máu bình thường vì lúc này nồng độ acid uric trong máu chưa tăng cao do bị lắng đọng ở khớp. Điều này không loại trừ khả năng bạn đang bị gút, nên bạn không nên chỉ dựa vào kết quả acid uric máu để đánh giá. Tuy nhiên, bạn cần được bác sĩ chuyên khoa Cơ xương khớp khám kỹ, làm xét nghiệm dịch khớp và các cận lâm sàng khác để xác định chính xác. Trong cơn gút cấp, bạn nên tránh tự ý dùng thuốc giảm acid uric vì có thể làm tình trạng viêm khớp nặng hơn. Hãy đến khám sớm để được hướng dẫn điều trị phù hợp và tránh biến chứng nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 200,
+      "text": "Chào bạn, cơn gút cấp có thể xảy ra ngay cả khi acid uric máu đang trong ngưỡng bình thường. Điều này có thể do acid uric trong khớp đang cao hơn so với nồng độ trong máu, hoặc do các yếu tố khác như viêm nhiễm, tổn thương khớp làm tăng nồng độ acid uric tạm thời trong dịch khớp. Bạn không nên tự ý dùng thuốc giảm acid uric như allopurinol trong cơn gút cấp vì có thể gây tác dụng phụ nặng. Hãy nghỉ ngơi, tránh các kích thích như rượu, thức ăn giàu purin và dùng thuốc giảm đau theo chỉ định của bác sĩ chuyên khoa Cơ xương khớp. Sau khi cơn gút thuyên giảm, bác sĩ sẽ đánh giá và quyết định điều trị dài hạn nếu cần. Nếu cơn gút kéo dài, đau nhiều hoặc sốt cao, bạn nên đi khám sớm để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 212,
+      "text": "Chào bạn, cơn gút cấp có thể xảy ra ngay cả khi acid uric máu bình thường vì trong cơn gút, nồng độ acid uric trong máu có thể tạm thời giảm do tinh thể urat đang được giải phóng ra ngoài khớp. Vì vậy, việc acid uric máu bình thường không loại trừ được cơn gút cấp. Khi cơn gút cấp, bạn nên được khám kỹ để loại trừ các nguyên nhân khác như viêm khớp nhiễm khuẩn. Trong giai đoạn này, thuốc giảm acid uric thường chưa phù hợp, nên bạn cần được điều trị theo hướng dẫn để giảm viêm và đau khớp. Việc theo dõi acid uric máu và các xét nghiệm khác cũng rất quan trọng để đánh giá toàn diện tình trạng bệnh và điều trị phù hợp. Nếu cơn gút của bạn kéo dài hoặc có dấu hiệu nghiêm trọng, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và làm thêm các xét nghiệm cần thiết nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 168,
+      "text": "Chào bạn, trong cơn gút cấp, khoảng 20-30% bệnh nhân có acid uric máu bình thường vì lúc này acid uric trong khớp và các mô xung quanh đang tăng cao nhưng chưa được xét nghiệm chính xác. Vì vậy, acid uric máu bình thường trong cơn gút cấp không loại trừ được bệnh gút, bạn vẫn cần được khám, làm các xét nghiệm cận lâm sàng để xác định chính xác nguyên nhân. Đặc biệt, bạn nên theo dõi và tái khám để bác sĩ tư vấn điều trị phù hợp, tránh tự ý dùng thuốc vì có thể gây tác dụng phụ hoặc làm tình trạng nặng hơn. Nếu khớp sưng, đau nhiều, sốt cao, bạn nên đi khám ngay để được xử trí kịp thời nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0016",
+      "metadata": {
+        "end_char": 9977,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 9277,
+        "tier": "core"
+      },
+      "rerank_score": 0.8495971982174474,
+      "retrieval_score": 0.637444257736206,
+      "text": "g khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2"
+    },
+    {
+      "chunk_id": "doc001_chunk0004",
+      "metadata": {
+        "end_char": 3020,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2320,
+        "tier": "core"
+      },
+      "rerank_score": 0.8289388083214156,
+      "retrieval_score": 0.6607834100723267,
+      "text": "anh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận mạn, v.v... 2. Cận lâm sàng ● Có thể tăng nhẹ bạch cầu mẫu ngoại biên; VS tăng, CRP tăng. ● Acid uric máu tăng, song có thể bình thường trong cơn gút: cấp (20%-30%). Nên định lượng acid uric niệu 24 giờ (được coi là thấp khi <800mg với chế độ ăn bình thường). - Dịch khớp có tăng số lượng tế bào, chủ yếu là bạch cầu trung tính, có thể thấy tinh thể urate. ● X quang: sớm thấy sưng nề phần mềm; muộn có thể thấy hủy xương, biến dạng khớp. Siêu âm khớp. CT-scan có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân v"
+    },
+    {
+      "chunk_id": "doc000_chunk0006",
+      "metadata": {
+        "end_char": 4180,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 3480,
+        "tier": "core"
+      },
+      "rerank_score": 0.8288002879954212,
+      "retrieval_score": 0.561655580997467,
+      "text": "iều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương thận: lúc đầu chỉ có protein niệu, có thể có kèm theo hồng cầu, bạch cầu vi thể, dần dần diễn tiến đến suy thận. Suy thận thường gặp ở thể có tôphi, tiến triển chậm và là nguyên nhân gây tử vong. 3.2. Cận lâm sàng ● Acid uric máu tăng > 420 μ mol/l, tuy nhiên khoảng 40% bệnh nhân có cơn gút cấp nhưng acid uric máu bình thường. ● Định lượng acid uric niệu 24 giờ: để xác định tăng bài tiết (> 600mg/24h) hay giảm thải tương đối (< 600mg/24h). Nếu acid uric niệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng n"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc001_chunk0004_1",
+  "input_tokens": 963,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ng khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2\n\n[Nguồn 2: gout_guideline_2.pdf]\nanh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận mạn, v.v... 2. Cận lâm sàng ● Có thể tăng nhẹ bạch cầu mẫu ngoại biên; VS tăng, CRP tăng. ● Acid uric máu tăng, song có thể bình thường trong cơn gút: cấp (20%-30%). Nên định lượng acid uric niệu 24 giờ (được coi là thấp khi <800mg với chế độ ăn bình thường). - Dịch khớp có tăng số lượng tế bào, chủ yếu là bạch cầu trung tính, có thể thấy tinh thể urate. ● X quang: sớm thấy sưng nề phần mềm; muộn có thể thấy hủy xương, biến dạng khớp. Siêu âm khớp. CT-scan có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân v\n\n[Nguồn 3: gout_guideline_1.pdf]\niều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương thận: lúc đầu chỉ có protein niệu, có thể có kèm theo hồng cầu, bạch cầu vi thể, dần dần diễn tiến đến suy thận. Suy thận thường gặp ở thể có tôphi, tiến triển chậm và là nguyên nhân gây tử vong. 3.2. Cận lâm sàng ● Acid uric máu tăng > 420 μ mol/l, tuy nhiên khoảng 40% bệnh nhân có cơn gút cấp nhưng acid uric máu bình thường. ● Định lượng acid uric niệu 24 giờ: để xác định tăng bài tiết (> 600mg/24h) hay giảm thải tương đối (< 600mg/24h). Nếu acid uric niệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng n",
+      "role": "system"
+    },
+    {
+      "content": "Bác sĩ ơi, tôi đang bị cơn gút cấp nhưng acid uric máu lại bình thường thì có sao không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0016",
+          "metadata": {
+            "end_char": 9977,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9277,
+            "tier": "core"
+          },
+          "rerank_score": 0.8495971982174474,
+          "retrieval_score": 0.637444257736206,
+          "text": "g khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2"
+        },
+        {
+          "chunk_id": "doc001_chunk0004",
+          "metadata": {
+            "end_char": 3020,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2320,
+            "tier": "core"
+          },
+          "rerank_score": 0.8289388083214156,
+          "retrieval_score": 0.6607834100723267,
+          "text": "anh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận mạn, v.v... 2. Cận lâm sàng ● Có thể tăng nhẹ bạch cầu mẫu ngoại biên; VS tăng, CRP tăng. ● Acid uric máu tăng, song có thể bình thường trong cơn gút: cấp (20%-30%). Nên định lượng acid uric niệu 24 giờ (được coi là thấp khi <800mg với chế độ ăn bình thường). - Dịch khớp có tăng số lượng tế bào, chủ yếu là bạch cầu trung tính, có thể thấy tinh thể urate. ● X quang: sớm thấy sưng nề phần mềm; muộn có thể thấy hủy xương, biến dạng khớp. Siêu âm khớp. CT-scan có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân v"
+        },
+        {
+          "chunk_id": "doc000_chunk0006",
+          "metadata": {
+            "end_char": 4180,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 3480,
+            "tier": "core"
+          },
+          "rerank_score": 0.8288002879954212,
+          "retrieval_score": 0.561655580997467,
+          "text": "iều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương thận: lúc đầu chỉ có protein niệu, có thể có kèm theo hồng cầu, bạch cầu vi thể, dần dần diễn tiến đến suy thận. Suy thận thường gặp ở thể có tôphi, tiến triển chậm và là nguyên nhân gây tử vong. 3.2. Cận lâm sàng ● Acid uric máu tăng > 420 μ mol/l, tuy nhiên khoảng 40% bệnh nhân có cơn gút cấp nhưng acid uric máu bình thường. ● Định lượng acid uric niệu 24 giờ: để xác định tăng bài tiết (> 600mg/24h) hay giảm thải tương đối (< 600mg/24h). Nếu acid uric niệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng n"
+        }
+      ],
+      "input_tokens": 963,
+      "question": "Bác sĩ ơi, tôi đang bị cơn gút cấp nhưng acid uric máu lại bình thường thì có sao không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Bác sĩ ơi, tôi đang bị cơn gút cấp nhưng acid uric máu lại bình thường thì có sao không?"
+  ]
+}

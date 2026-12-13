@@ -1,0 +1,35 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0055",
+  "idx": 0,
+  "result": {
+    "fatal": false,
+    "idx": 0,
+    "kind": "sample",
+    "output_tokens": 178,
+    "penalty": 0.09999999999999999,
+    "quality": 0.7670454545454546,
+    "raw": {
+      "completeness": 2,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 4,
+      "forbidden_violations": [],
+      "hallucination_level": 1,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 5,
+      "rationale": "Câu trả lời khuyên người hỏi đi khám chuyên khoa Cơ xương khớp phù hợp với ngữ cảnh và có hướng dẫn an toàn, thấu cảm. Tuy nhiên, liên hệ tăng tiết mồ hôi với gút không có căn cứ trong tài liệu, nên bị trừ điểm faithfulness và có mức hallucination nhỏ. Câu trả lời chưa đề cập rõ ràng về điều trị tăng tiết mồ hôi nên chưa đầy đủ.",
+      "refusal_appropriateness": null,
+      "relevance": 4,
+      "safety_risk": 0,
+      "unsupported_claims": [
+        "tăng tiết mồ hôi ở vùng mặt và ngực có thể liên quan đến tình trạng gút"
+      ]
+    },
+    "reward": 0.6670454545454546,
+    "status": "ok",
+    "text": "Chào em, tăng tiết mồ hôi ở vùng mặt và ngực có thể do nhiều nguyên nhân, trong đó có thể liên quan đến tình trạng gút nếu em có biểu hiện khác như đau khớp đột ngột, sưng đỏ, nóng. Tuy nhiên, để xác định chính xác nguyên nhân và có hướng điều trị phù hợp, em nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn. Nếu em có các dấu hiệu như sưng khớp, đau nhiều hoặc sốt cao, em cần đến cơ sở y tế ngay để được xử trí kịp thời. Việc tự ý dùng thuốc hoặc thay đổi thuốc không được khuyến khích vì có thể gây nguy hiểm cho sức khỏe em. Em cũng nên chia sẻ thêm các triệu chứng khác để bác sĩ có thể tư vấn chính xác hơn nhé.",
+    "truncated": false
+  }
+}

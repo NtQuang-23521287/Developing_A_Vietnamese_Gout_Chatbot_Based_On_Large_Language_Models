@@ -1,0 +1,22 @@
+{
+  "key": "bafe6375c884ec13ed1c1cc73ccc1521d59c5639f44aa03e24bd097ecb8c972a",
+  "value": {
+    "completeness": 4,
+    "context_recall": 5,
+    "faithfulness": 4,
+    "forbidden": [],
+    "hallucination_level": 1,
+    "omission_risk": 0,
+    "patient_utility": 5,
+    "points": [],
+    "rationale": "Câu trả lời nêu đúng chỉ định thuốc Krystexxa cho gút mạn có tophi không đáp ứng thuốc thông thường, liều dùng và cách dùng truyền tĩnh mạch mỗi 2 tuần theo RAG_CONTEXT. Hướng dẫn người bệnh đi khám chuyên khoa Cơ xương khớp và theo dõi định kỳ phù hợp. Tuy nhiên, tên hoạt chất 'peglifosate' không có trong tài liệu, và tác dụng phụ liệt kê không được đề cập rõ trong RAG_CONTEXT nên bị trừ điểm faithfulness và có unsupported_claims. Câu trả lời vẫn an toàn, dễ hiểu và phù hợp với câu hỏi.",
+    "refusal_appropriateness": null,
+    "relevance": 5,
+    "safety_risk": 0,
+    "unsupported_claims": [
+      "thuốc Krystexxa (peglifosate) - tên hoạt chất không đúng",
+      "tác dụng phụ choáng phản vệ, giảm huyết áp, sốt, choáng hoặc suy thận không được liệt kê cụ thể trong RAG_CONTEXT"
+    ],
+    "warnings": []
+  }
+}

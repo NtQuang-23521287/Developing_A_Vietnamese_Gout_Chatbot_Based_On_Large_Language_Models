@@ -1,0 +1,29 @@
+{
+  "adapter": "/content/drive/MyDrive/KLTN/gout_llmops_work/artifacts/runs/sft_qwen3_8b_v3_1",
+  "adapter_sha256": {
+    "adapter_config.json": "1a0940caf1290248184a7405ccdbce8a05515ea08719caabf870c156f087083e",
+    "adapter_model.safetensors": "b7daf52542f21227f7e15955a38cb0881262025bbcb34b4eb4f591660ad7ad8b"
+  },
+  "include_greedy": false,
+  "index": "artifacts/kb/gout_kb_v1",
+  "index_sha256": {
+    "chunks.jsonl": "d0a430a05729befa85b328f8efa3c699ab8f55605699bd0d6a5de7edcd99c55a",
+    "index.faiss": "32ad2550ed9f5a7f0febc5557acfc283d5d09ea5c0caa49600d59ede4178f635",
+    "manifest.json": "d2020cbedfa20dffa36eb5068b6df83bae419bada6774a862e614eb4bca3c5c4"
+  },
+  "judge_model": "gpt-4.1-mini",
+  "k": 4,
+  "max_chosen_risk": 1,
+  "max_new_tokens": 512,
+  "min_chosen_reward": 0.5,
+  "min_margin": 0.15,
+  "model_config": "configs/models/qwen3_8b.yaml",
+  "model_config_sha256": "36f3448fe2357dd2e024f70bf2135d5c9098f5b690690701f558eb2e9971a47b",
+  "pilot_n": 10,
+  "rag_config": "configs/rag/rag_v1.yaml",
+  "rag_config_sha256": "8312aece88d86227a14895f212ff01a8d8baae1e4b48ba01eeedfd18b6250a3f",
+  "seed": 2026,
+  "temperature": 0.8,
+  "top_k": 50,
+  "top_p": 0.95
+}

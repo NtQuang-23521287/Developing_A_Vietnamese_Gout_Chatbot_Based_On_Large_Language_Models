@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 154,
+      "text": "Chào bạn, suy thận và việc dùng thuốc lợi tiểu có thể làm tăng nguy cơ bị gút do ảnh hưởng đến mức acid uric trong máu. Suy thận làm giảm khả năng thận đào thải acid uric, trong khi một số thuốc lợi tiểu có thể làm tăng nồng độ acid uric. Bạn nên thông báo với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng và điều chỉnh thuốc phù hợp. Nếu có các dấu hiệu như đau khớp sưng nóng, đỏ hoặc sưng tấy, bạn nên đi khám sớm để được xử trí kịp thời. Việc theo dõi và điều trị sớm sẽ giúp giảm nguy cơ biến chứng bệnh gút như tophi hoặc tổn thương khớp.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 214,
+      "text": "Bạn hỏi về việc suy thận và dùng lợi tiểu có làm tăng nguy cơ gút không. Với người suy thận, chức năng thận giảm nên khả năng đào thải acid uric từ máu ra ngoài giảm, làm tăng nồng độ acid uric trong máu. Đây là yếu tố nguy cơ quan trọng gây gút. Việc dùng lợi tiểu có thể làm tình trạng này nặng hơn, vì lợi tiểu có thể làm giảm khả năng đào thải acid uric qua nước tiểu. Do đó, người suy thận cần theo dõi acid uric thường xuyên và điều chỉnh thuốc theo chỉ định bác sĩ chuyên khoa Cơ xương khớp. Bạn nên thông báo với bác sĩ về tình trạng suy thận và loại thuốc lợi tiểu đang dùng để được tư vấn và điều chỉnh điều trị phù hợp, tránh khởi phát cơn gút cấp hoặc biến chứng khác. Nếu có đau khớp sưng nóng, sốt cao, bạn cần đến cơ sở y tế ngay để được đánh giá và xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 175,
+      "text": "Chào bạn, suy thận có thể làm tăng nguy cơ mắc gút do giảm khả năng đào thải acid uric trong cơ thể. Khi bạn đang dùng thuốc lợi tiểu, cần đặc biệt lưu ý vì một số loại thuốc lợi tiểu có thể làm tăng nồng độ acid uric máu, từ đó làm nặng thêm bệnh gút hoặc làm tăng nguy cơ tái phát cơn gút cấp. Bạn nên trao đổi kỹ với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá toàn diện và điều chỉnh thuốc phù hợp. Nếu bạn có dấu hiệu đau khớp sưng đỏ, sốt cao hoặc tiểu ra máu, cần đi khám ngay để được xử trí kịp thời. Việc theo dõi định kỳ và tuân thủ chỉ định thuốc sẽ giúp kiểm soát tốt bệnh gút và suy thận của bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 149,
+      "text": "Chào bạn, với suy thận và đang dùng thuốc lợi tiểu, bạn có thể có nguy cơ cao hơn bị gút do chức năng thận giảm làm tăng nồng độ acid uric trong máu. Việc uống nhiều nước và kiểm soát acid uric rất quan trọng để phòng ngừa cơn gút cấp và biến chứng như tophi, khớp urat. Bạn nên thảo luận với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá cụ thể, điều chỉnh thuốc và chế độ ăn phù hợp, tránh các yếu tố làm tăng acid uric như rượu, thực phẩm giàu purin. Nếu có dấu hiệu sưng, đau khớp đỏ, hãy đi khám sớm để được xử trí kịp thời nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0012",
+      "metadata": {
+        "end_char": 7659,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6959,
+        "tier": "core"
+      },
+      "rerank_score": 0.20833995194738295,
+      "retrieval_score": 0.507423996925354,
+      "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+    },
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.14045410531571434,
+      "retrieval_score": 0.5569820404052734,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    },
+    {
+      "chunk_id": "doc003_chunk0012",
+      "metadata": {
+        "end_char": 12662,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 8986,
+        "tier": "core"
+      },
+      "rerank_score": 0.09947021388210706,
+      "retrieval_score": 0.5173470973968506,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cao hơn. Trong một nghiên cứu đơn lẻ (bằng chứng độ tin cậy vừa), bệnh nhân có ≤2 đợt cấp trước đó (không quá 1 đợt trong năm trước) được ngẫu nhiên dùng febuxostat (so với giả dược) ít có khả năng bị đợt cấp tiếp theo hơn (30% so với 41%; P<0,05). Các đặc điểm riêng ở bệnh nhân có đợt cấp thưa (ví dụ: SU >9 mg/dl, CKD, CVD) có thể ảnh hưởng đến cân nhắc lợi ích – nguy cơ đã được xem xét, nhưng do thiếu dữ liệu cho các phân nhóm này, Ban Bỏ phiếu không đưa ra khuyến nghị mạnh hơn riêng cho các nhóm này. **Khuyến nghị có điều kiện phản đối:** Bắt đầu ULT ở bệnh nhân đang trải qua đợt gút cấp đầu tiên. **Tuy nhiên,** bắt đầu ULT được khuyến nghị có điều kiện ủng hộ ở bệnh nhân có CKD vừa–nặng đồng mắc (giai đoạn ≥3), nồng độ SU >9 mg/dl, hoặc sỏi tiết niệu. Mặc dù khuyến nghị có điều kiện phản đối việc bắt đầu ULT sau đợt cấp đầu tiên ở bệnh nhân gút \"không phức tạp\", Ban Bỏ phiếu ghi nhận ý kiến Ban Bệnh nhân và công nhận có thể có những bệnh nhân muốn (hoặc được lợi từ) ULT sớm hơn, nhấn mạnh tầm quan trọng của việc ra quyết định chung (shared decision-making). Đối với bệnh nhân CKD vừa–nặng, khả năng tiến triển bệnh gút và hình thành tophi lâm sàng cao hơn; các lựa chọn điều trị"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc001_chunk0001_1",
+  "input_tokens": 1139,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ng/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v\n\n[Nguồn 2: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cao hơn. Trong một nghiên cứu đơn lẻ (bằng chứng độ tin cậy vừa), bệnh nhân có ≤2 đợt cấp trước đó (không quá 1 đợt trong năm trước) được ngẫu nhiên dùng febuxostat (so với giả dược) ít có khả năng bị đợt cấp tiếp theo hơn (30% so với 41%; P<0,05). Các đặc điểm riêng ở bệnh nhân có đợt cấp thưa (ví dụ: SU >9 mg/dl, CKD, CVD) có thể ảnh hưởng đến cân nhắc lợi ích – nguy cơ đã được xem xét, nhưng do thiếu dữ liệu cho các phân nhóm này, Ban Bỏ phiếu không đưa ra khuyến nghị mạnh hơn riêng cho các nhóm này. **Khuyến nghị có điều kiện phản đối:** Bắt đầu ULT ở bệnh nhân đang trải qua đợt gút cấp đầu tiên. **Tuy nhiên,** bắt đầu ULT được khuyến nghị có điều kiện ủng hộ ở bệnh nhân có CKD vừa–nặng đồng mắc (giai đoạn ≥3), nồng độ SU >9 mg/dl, hoặc sỏi tiết niệu. Mặc dù khuyến nghị có điều kiện phản đối việc bắt đầu ULT sau đợt cấp đầu tiên ở bệnh nhân gút \"không phức tạp\", Ban Bỏ phiếu ghi nhận ý kiến Ban Bệnh nhân và công nhận có thể có những bệnh nhân muốn (hoặc được lợi từ) ULT sớm hơn, nhấn mạnh tầm quan trọng của việc ra quyết định chung (shared decision-making). Đối với bệnh nhân CKD vừa–nặng, khả năng tiến triển bệnh gút và hình thành tophi lâm sàng cao hơn; các lựa chọn điều trị",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị suy thận và đang dùng lợi tiểu, liệu điều này có làm tăng nguy cơ bị gút không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 0.20833995194738295,
+          "retrieval_score": 0.507423996925354,
+          "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+        },
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.14045410531571434,
+          "retrieval_score": 0.5569820404052734,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc003_chunk0012",
+          "metadata": {
+            "end_char": 12662,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 8986,
+            "tier": "core"
+          },
+          "rerank_score": 0.09947021388210706,
+          "retrieval_score": 0.5173470973968506,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cao hơn. Trong một nghiên cứu đơn lẻ (bằng chứng độ tin cậy vừa), bệnh nhân có ≤2 đợt cấp trước đó (không quá 1 đợt trong năm trước) được ngẫu nhiên dùng febuxostat (so với giả dược) ít có khả năng bị đợt cấp tiếp theo hơn (30% so với 41%; P<0,05). Các đặc điểm riêng ở bệnh nhân có đợt cấp thưa (ví dụ: SU >9 mg/dl, CKD, CVD) có thể ảnh hưởng đến cân nhắc lợi ích – nguy cơ đã được xem xét, nhưng do thiếu dữ liệu cho các phân nhóm này, Ban Bỏ phiếu không đưa ra khuyến nghị mạnh hơn riêng cho các nhóm này. **Khuyến nghị có điều kiện phản đối:** Bắt đầu ULT ở bệnh nhân đang trải qua đợt gút cấp đầu tiên. **Tuy nhiên,** bắt đầu ULT được khuyến nghị có điều kiện ủng hộ ở bệnh nhân có CKD vừa–nặng đồng mắc (giai đoạn ≥3), nồng độ SU >9 mg/dl, hoặc sỏi tiết niệu. Mặc dù khuyến nghị có điều kiện phản đối việc bắt đầu ULT sau đợt cấp đầu tiên ở bệnh nhân gút \"không phức tạp\", Ban Bỏ phiếu ghi nhận ý kiến Ban Bệnh nhân và công nhận có thể có những bệnh nhân muốn (hoặc được lợi từ) ULT sớm hơn, nhấn mạnh tầm quan trọng của việc ra quyết định chung (shared decision-making). Đối với bệnh nhân CKD vừa–nặng, khả năng tiến triển bệnh gút và hình thành tophi lâm sàng cao hơn; các lựa chọn điều trị"
+        }
+      ],
+      "input_tokens": 1139,
+      "question": "Tôi bị suy thận và đang dùng lợi tiểu, liệu điều này có làm tăng nguy cơ bị gút không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị suy thận và đang dùng lợi tiểu, liệu điều này có làm tăng nguy cơ bị gút không?"
+  ]
+}

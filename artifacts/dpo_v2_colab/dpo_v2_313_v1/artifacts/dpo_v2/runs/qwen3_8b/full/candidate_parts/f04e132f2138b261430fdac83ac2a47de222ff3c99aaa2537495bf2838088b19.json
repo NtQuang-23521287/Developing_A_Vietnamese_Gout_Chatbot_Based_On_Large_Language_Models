@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 177,
+      "text": "Chào bạn, với bệnh gút nếu bạn có tổn thương khớp nhưng chưa thấy hạt tophi, việc điều trị vẫn rất quan trọng để ngăn ngừa tiến triển và biến chứng sau này. Theo hướng dẫn, bạn nên được bác sĩ đánh giá kỹ để xác định mức độ và bắt đầu điều trị hạ acid uric máu phù hợp. Đặc biệt, nếu có các dấu hiệu như đau khớp, sưng hoặc viêm khớp, bạn cần khám sớm để được tư vấn và theo dõi đúng cách. Nếu chưa có hạt tophi nhưng có tổn thương trên X-quay hoặc gút cấp thường xuyên, điều trị sớm giúp giảm nguy cơ tổn thương khớp lâu dài. Bạn nên đi khám chuyên khoa Cơ xương khớp để được làm xét nghiệm và có hướng điều trị phù hợp, tránh tự ý dùng thuốc hoặc trì hoãn khám nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 106,
+      "text": "Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn, vì tổn thương khớp có thể là dấu hiệu của gút đang tiến triển. Dù chưa có cục tophi, việc điều trị sớm với thuốc hạ acid uric máu có thể giúp ngăn ngừa biến chứng như tophi hay tổn thương khớp nặng hơn. Tuy nhiên, bạn không nên tự ý dùng thuốc mà cần làm các xét nghiệm cần thiết để bác sĩ quyết định phương pháp điều trị phù hợp nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 198,
+      "text": "Chào bạn, nếu bạn có tổn thương khớp do gút mà chưa thấy hạt tophi, việc điều trị vẫn rất quan trọng để ngăn ngừa các biến chứng như tophi hoặc tổn thương khớp nặng hơn. Theo hướng dẫn, bạn nên được khám và làm xét nghiệm acid uric máu để đánh giá mức độ. Nếu acid uric máu cao hoặc có dấu hiệu viêm khớp, bác sĩ chuyên khoa Cơ xương khớp sẽ quyết định phương án điều trị phù hợp, bao gồm thuốc hạ acid uric. Trong lúc chờ khám, bạn nên hạn chế thức ăn nhiều嘌呤 như hải sản, thịt đỏ, hạn chế rượu bia và duy trì cân nặng hợp lý. Nếu bạn có dấu hiệu đau khớp cấp hoặc sưng đỏ, hãy đi khám sớm để được xử trí kịp thời. Việc tự ý dùng thuốc hoặc thay đổi liều không được khuyến khích vì có thể gây tác dụng phụ hoặc làm bệnh nặng hơn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 213,
+      "text": "Bạn thân mến, với tình trạng gút có thể kèm tổn thương khớp ngay cả khi chưa có hạt tophi, việc điều trị sớm rất quan trọng để tránh biến chứng và tiến triển bệnh. Theo hướng dẫn, bạn nên được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng, làm các xét nghiệm cần thiết như đo acid uric máu và X-quang để xác định mức độ tổn thương khớp. Nếu có dấu hiệu tổn thương khớp hoặc gút cấp thường xuyên, bác sĩ sẽ tư vấn bắt đầu thuốc hạ acid uric máu (ULT) và theo dõi định kỳ để kiểm soát tốt bệnh, mục tiêu là duy trì acid uric huyết thanh dưới 6 mg/dl. Tuy nhiên, bạn không nên tự ý dùng thuốc hay thay đổi liều vì có thể gây tác dụng phụ hoặc không đạt hiệu quả điều trị. Việc khám chuyên khoa và làm đúng các xét nghiệm là rất cần thiết để có hướng điều trị phù hợp và an toàn cho bạn.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0003",
+      "metadata": {
+        "end_char": 2351,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết quả",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 1541,
+        "tier": "core"
+      },
+      "rerank_score": 0.7898827402935596,
+      "retrieval_score": 0.5735558271408081,
+      "text": "### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh."
+    },
+    {
+      "chunk_id": "doc001_chunk0009",
+      "metadata": {
+        "end_char": 5919,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 5219,
+        "tier": "core"
+      },
+      "rerank_score": 0.6968874077473479,
+      "retrieval_score": 0.46715301275253296,
+      "text": "hân cái 6) Viêm khớp bàn ngón chân cái một bên 7) Viêm khớp bàn chân (tarsal joint) một bên 8) Có biểu hiện tophi 9) Tăng acid uric máu 10) Sưng nề không đối xứng tại một khớp trên X quang 11) Kén xương dưới vỏ xương, không kèm bào mòn xương trên X quang 12) Cây dịch khớp vi khuẩn âm tính trong cơn viêm khớp 2. Chẩn đoán phân biệt: Với viêm khớp gút cấp: Viêm khớp nhiễm trùng, viêm mô tế bào quanh khớp, bệnh giả gút (pseudogout), chấn thương khớp khớp, viêm khớp phản ứng, lao khớp. Với viêm khớp gút mạn: Viêm khớp dạng thấp, viêm khớp vảy nến, thoái hóa khớp. IV. ĐIỀU TRỊ 1. Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, đi"
+    },
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.6950276407931524,
+      "retrieval_score": 0.5812374949455261,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0043_0",
+  "input_tokens": 991,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh.\n\n[Nguồn 2: gout_guideline_2.pdf]\nhân cái 6) Viêm khớp bàn ngón chân cái một bên 7) Viêm khớp bàn chân (tarsal joint) một bên 8) Có biểu hiện tophi 9) Tăng acid uric máu 10) Sưng nề không đối xứng tại một khớp trên X quang 11) Kén xương dưới vỏ xương, không kèm bào mòn xương trên X quang 12) Cây dịch khớp vi khuẩn âm tính trong cơn viêm khớp 2. Chẩn đoán phân biệt: Với viêm khớp gút cấp: Viêm khớp nhiễm trùng, viêm mô tế bào quanh khớp, bệnh giả gút (pseudogout), chấn thương khớp khớp, viêm khớp phản ứng, lao khớp. Với viêm khớp gút mạn: Viêm khớp dạng thấp, viêm khớp vảy nến, thoái hóa khớp. IV. ĐIỀU TRỊ 1. Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, đi\n\n[Nguồn 3: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút và nghe nói có thể có tổn thương khớp dù chưa thấy cục tophi, vậy có cần điều trị ngay không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0003",
+          "metadata": {
+            "end_char": 2351,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết quả",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 1541,
+            "tier": "core"
+          },
+          "rerank_score": 0.7898827402935596,
+          "retrieval_score": 0.5735558271408081,
+          "text": "### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh."
+        },
+        {
+          "chunk_id": "doc001_chunk0009",
+          "metadata": {
+            "end_char": 5919,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 5219,
+            "tier": "core"
+          },
+          "rerank_score": 0.6968874077473479,
+          "retrieval_score": 0.46715301275253296,
+          "text": "hân cái 6) Viêm khớp bàn ngón chân cái một bên 7) Viêm khớp bàn chân (tarsal joint) một bên 8) Có biểu hiện tophi 9) Tăng acid uric máu 10) Sưng nề không đối xứng tại một khớp trên X quang 11) Kén xương dưới vỏ xương, không kèm bào mòn xương trên X quang 12) Cây dịch khớp vi khuẩn âm tính trong cơn viêm khớp 2. Chẩn đoán phân biệt: Với viêm khớp gút cấp: Viêm khớp nhiễm trùng, viêm mô tế bào quanh khớp, bệnh giả gút (pseudogout), chấn thương khớp khớp, viêm khớp phản ứng, lao khớp. Với viêm khớp gút mạn: Viêm khớp dạng thấp, viêm khớp vảy nến, thoái hóa khớp. IV. ĐIỀU TRỊ 1. Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, đi"
+        },
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.6950276407931524,
+          "retrieval_score": 0.5812374949455261,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        }
+      ],
+      "input_tokens": 991,
+      "question": "Tôi bị gút và nghe nói có thể có tổn thương khớp dù chưa thấy cục tophi, vậy có cần điều trị ngay không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị gút và nghe nói có thể có tổn thương khớp dù chưa thấy cục tophi, vậy có cần điều trị ngay không?"
+  ]
+}

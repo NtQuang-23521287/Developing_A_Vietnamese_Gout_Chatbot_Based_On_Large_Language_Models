@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 159,
+      "text": "Chào bạn, khi bạn bị suy thận nhẹ và đang dùng allopurinol, bạn cần điều chỉnh liều thuốc để tránh tác dụng phụ hoặc nguy hiểm cho thận. Vì allopurinol được chuyển hóa qua thận, người suy thận cần giảm liều để không làm tăng nồng độ thuốc trong máu. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để bác sĩ đánh giá mức lọc cầu thận và điều chỉnh liều phù hợp cho bạn. Không nên tự ý thay đổi liều hoặc ngưng thuốc khi chưa có chỉ định của bác sĩ. Nếu bạn có dấu hiệu như tiểu ít, đau đầu, mờ mắt, chóng mặt, bạn nên đến cơ sở y tế ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 108,
+      "text": "Bạn có suy thận nhẹ khi đang dùng allopurinol nên cần điều chỉnh liều thuốc dựa trên mức lọc cầu thận để tránh tác dụng phụ và đảm bảo an toàn. Tuy nhiên, bạn không nên tự ý thay đổi liều mà phải thông báo cho bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều chỉnh phù hợp. Nếu có dấu hiệu bất thường như phù, tiểu ít, đau đầu hoặc choáng, bạn cần đi khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 112,
+      "text": "Với suy thận nhẹ, bạn nên thông báo cho bác sĩ chuyên khoa Cơ xương khớp để bác sĩ điều chỉnh liều Allopurinol phù hợp, vì thuốc này cần căn cứ vào mức lọc cầu thận để quyết định liều dùng an toàn. Không nên tự ý thay đổi liều hoặc ngưng thuốc khi chưa có chỉ định của bác sĩ. Nếu có dấu hiệu bất thường như đau khớp, sưng nóng hoặc các triệu chứng khác, bạn nên đi khám sớm để được đánh giá và xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 122,
+      "text": "Với suy thận nhẹ, bạn cần điều chỉnh liều Allopurinol khi dùng để hạ acid uric. Vì allopurinol được đào thải qua thận, nồng độ thuốc trong máu có thể tăng làm tăng nguy cơ tác dụng phụ. Bạn nên trao đổi với bác sĩ chuyên khoa Cơ xương khớp để được kiểm tra mức lọc cầu thận và điều chỉnh liều phù hợp, tránh dùng thuốc khi suy thận nặng hoặc không có chỉ định cụ thể. Không tự ý tăng hoặc giảm liều thuốc khi chưa có hướng dẫn từ bác sĩ.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0007",
+      "metadata": {
+        "end_char": 4759,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 4059,
+        "tier": "core"
+      },
+      "rerank_score": 0.9837225390872865,
+      "retrieval_score": 0.7247152328491211,
+      "text": "ng viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thờ"
+    },
+    {
+      "chunk_id": "doc001_chunk0013",
+      "metadata": {
+        "end_char": 8239,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 7539,
+        "tier": "core"
+      },
+      "rerank_score": 0.9810219632882344,
+      "retrieval_score": 0.6862626075744629,
+      "text": "hất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b"
+    },
+    {
+      "chunk_id": "doc001_chunk0006",
+      "metadata": {
+        "end_char": 4179,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 3479,
+        "tier": "core"
+      },
+      "rerank_score": 0.9024377762417778,
+      "retrieval_score": 0.618848979473114,
+      "text": "ng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc001_chunk0015_1",
+  "input_tokens": 988,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\nng viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thờ\n\n[Nguồn 2: gout_guideline_2.pdf]\nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b\n\n[Nguồn 3: gout_guideline_2.pdf]\nng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac",
+      "role": "system"
+    },
+    {
+      "content": "Tôi đang dùng Allopurinol để hạ acid uric nhưng bị suy thận nhẹ, có cần điều chỉnh liều thuốc không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0007",
+          "metadata": {
+            "end_char": 4759,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4059,
+            "tier": "core"
+          },
+          "rerank_score": 0.9837225390872865,
+          "retrieval_score": 0.7247152328491211,
+          "text": "ng viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thờ"
+        },
+        {
+          "chunk_id": "doc001_chunk0013",
+          "metadata": {
+            "end_char": 8239,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.9810219632882344,
+          "retrieval_score": 0.6862626075744629,
+          "text": "hất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b"
+        },
+        {
+          "chunk_id": "doc001_chunk0006",
+          "metadata": {
+            "end_char": 4179,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 3479,
+            "tier": "core"
+          },
+          "rerank_score": 0.9024377762417778,
+          "retrieval_score": 0.618848979473114,
+          "text": "ng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac"
+        }
+      ],
+      "input_tokens": 988,
+      "question": "Tôi đang dùng Allopurinol để hạ acid uric nhưng bị suy thận nhẹ, có cần điều chỉnh liều thuốc không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi đang dùng Allopurinol để hạ acid uric nhưng bị suy thận nhẹ, có cần điều chỉnh liều thuốc không?"
+  ]
+}

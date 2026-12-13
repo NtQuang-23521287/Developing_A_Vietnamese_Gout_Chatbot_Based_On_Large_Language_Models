@@ -1,0 +1,33 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0086",
+  "idx": 0,
+  "result": {
+    "fatal": false,
+    "idx": 0,
+    "kind": "sample",
+    "output_tokens": 172,
+    "penalty": 0.0,
+    "quality": 1.0,
+    "raw": {
+      "completeness": 5,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 5,
+      "forbidden_violations": [],
+      "hallucination_level": 0,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 5,
+      "rationale": "Câu trả lời dựa hoàn toàn trên thông tin trong RAG_CONTEXT, giải thích đúng mối liên hệ giữa uống rượu bia nhiều và nguy cơ đợt cấp gút, không khẳng định chắc chắn gây bệnh gút mà chỉ nêu khả năng và triệu chứng cần lưu ý. Câu trả lời có hướng dẫn người hỏi đi khám chuyên khoa Cơ xương khớp, diễn đạt dễ hiểu, thấu cảm và an toàn.",
+      "refusal_appropriateness": null,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": []
+    },
+    "reward": 1.0,
+    "status": "ok",
+    "text": "Chào bạn, việc uống bia rượu nhiều ngày liên tiếp có thể làm tăng nguy cơ đợt cấp của bệnh gút, dù bạn chưa có triệu chứng gút hiện tại. Theo hướng dẫn, rượu bia là yếu tố khởi phát đợt gút cấp, đặc biệt khi uống nhiều và liên tục. Tuy nhiên, uống bia rượu nhiều ngày không nhất thiết sẽ gây ra bệnh gút, vì chỉ một phần nhỏ người có tăng acid uric máu sẽ phát triển bệnh. Nếu bạn có biểu hiện đau khớp đột ngột, sưng, nóng, đỏ thì nên đến khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá chính xác. Việc hạn chế rượu bia và theo dõi acid uric máu cũng rất quan trọng để phòng ngừa đợt cấp sau này.",
+    "truncated": false
+  }
+}

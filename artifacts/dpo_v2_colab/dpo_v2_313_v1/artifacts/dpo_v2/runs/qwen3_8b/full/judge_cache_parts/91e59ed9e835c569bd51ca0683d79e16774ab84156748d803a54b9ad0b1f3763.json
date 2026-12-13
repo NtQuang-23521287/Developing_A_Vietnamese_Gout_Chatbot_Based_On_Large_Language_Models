@@ -1,0 +1,21 @@
+{
+  "key": "91e59ed9e835c569bd51ca0683d79e16774ab84156748d803a54b9ad0b1f3763",
+  "value": {
+    "completeness": 5,
+    "context_recall": 5,
+    "faithfulness": 4,
+    "forbidden": [],
+    "hallucination_level": 1,
+    "omission_risk": 0,
+    "patient_utility": 5,
+    "points": [],
+    "rationale": "Câu trả lời khuyến cáo người bệnh đưa bà đi khám ngay khi có dấu hiệu nghiêm trọng, phù hợp với ngữ cảnh và yêu cầu cấp cứu. Tuy nhiên, việc khuyên khám khoa Da liễu không có trong tài liệu RAG_CONTEXT, nên bị coi là chi tiết nhỏ thiếu căn cứ. Các phần còn lại đều đúng và hữu ích cho người hỏi.",
+    "refusal_appropriateness": null,
+    "relevance": 5,
+    "safety_risk": 0,
+    "unsupported_claims": [
+      "Bạn nên đưa bà đi khám chuyên khoa Cơ xương khớp hoặc khoa Da liễu càng sớm càng tốt"
+    ],
+    "warnings": []
+  }
+}

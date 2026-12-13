@@ -1,0 +1,308 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 134,
+      "text": "Bạn có thể đang gặp dấu hiệu sốt kèm tổn thương da ở hạt tophi, đây có thể là dấu hiệu của nhiễm trùng hoặc biến chứng nghiêm trọng cần được xử trí khẩn cấp. Bạn nên đến cơ sở y tế hoặc phòng cấp cứu càng sớm càng tốt để được khám, làm xét nghiệm và điều trị kịp thời. Trong lúc chờ khám, bạn tránh cọ xát, giữ vùng tổn thương sạch sẽ và không tự ý dùng thuốc hay bôi gì lên vết thương. Nếu sốt cao, đau nhiều hoặc sưng nóng lan rộng, bạn cần được cấp cứu ngay để tránh biến chứng nguy hiểm.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 116,
+      "text": "Bạn nên đến cơ sở y tế ngay để được khám và xử trí vì sốt kèm rét run và vết đỏ lan rộng là dấu hiệu của nhiễm trùng có thể nghiêm trọng. Tình trạng này có thể dẫn đến biến chứng nguy hiểm nếu không được điều trị kịp thời. Trong lúc chờ khám, bạn nên nghỉ ngơi, không tự ý dùng thuốc hoặc thoa gì lên vết thương. Nếu sốt cao, đau nhiều hoặc có dấu hiệu sốt cao kéo dài, bạn cần đi khám cấp cứu để được xử trí phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 136,
+      "text": "Bạn nên đi khám cấp cứu ngay vì sốt kèm rét run và vết đỏ lan rộng là dấu hiệu của nhiễm trùng có thể nguy hiểm, đặc biệt khi liên quan đến cục tophi bị rách da. Tình trạng này có thể dẫn đến viêm nhiễm nặng hoặc nhiễm trùng máu nếu không được xử trí kịp thời. Trong lúc chờ khám, bạn nên tránh tiếp xúc, cọ xát vết thương và không tự ý dùng thuốc hoặc bôi gì lên vết thương. Nếu sốt cao, đau nhiều hoặc có dấu hiệu suy hô hấp, choáng, bạn cần được cấp cứu ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 130,
+      "text": "Bạn nên đến cơ sở y tế ngay hoặc đi cấp cứu vì sốt kèm rét run và vết đỏ lan rộng ở vùng tophi có thể là dấu hiệu của nhiễm trùng da hoặc viêm khớp do mủ, đây có thể là biến chứng nghiêm trọng của bệnh gút. Việc khám và điều trị kịp thời rất quan trọng để tránh các hậu quả nặng hơn. Trong lúc chờ khám, bạn nên nghỉ ngơi, không tự ý dùng thuốc hoặc can thiệp vết thương. Nếu sốt cao, đau nhiều hoặc sưng nóng lan rộng, bạn cần được xử trí ngay tại cơ sở y tế.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0000",
+      "metadata": {
+        "end_char": 700,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 0,
+        "tier": "core"
+      },
+      "rerank_score": 0.000355579433280323,
+      "retrieval_score": 0.37012866139411926,
+      "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+    },
+    {
+      "chunk_id": "doc001_chunk0000",
+      "metadata": {
+        "end_char": 700,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 0,
+        "tier": "core"
+      },
+      "rerank_score": 0.00026738261286171253,
+      "retrieval_score": 0.33690541982650757,
+      "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+    },
+    {
+      "chunk_id": "doc000_chunk0014",
+      "metadata": {
+        "end_char": 8817,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8118,
+        "tier": "core"
+      },
+      "rerank_score": 0.00015843621910252592,
+      "retrieval_score": 0.3503064215183258,
+      "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Tôi bị gút mạn, có cục tophi lớn cạnh khớp khuỷu tay phải.",
+      "role": "user"
+    },
+    {
+      "content": "Bạn có thể đang ở giai đoạn gút mạn tính với hạt tôphi lớn cạnh khớp khuỷu tay phải. Đây là dấu hiệu của bệnh gút tiến triển, khi hạt tôphi đã phát triển và có thể gây hạn chế vận động hoặc biến chứng nhiễm trùng. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm các xét nghiệm cần thiết và điều trị phù hợp. Trong lúc chờ khám, bạn cần tuân thủ chế độ ăn uống, hạn chế thức ăn giàu purin, uống đủ nước và tránh các yếu tố làm tăng acid uric máu. Nếu hạt tôphi bị loét, bội nhiễm hoặc đau nhiều, bạn nên đi khám ngay để được xử trí kịp thời.",
+      "role": "assistant"
+    },
+    {
+      "content": "Cục đó bị rách da khi cọ vào bàn, vài hôm nay chảy dịch đục và đỏ quanh vết rách.",
+      "role": "user"
+    },
+    {
+      "content": "Bạn nên đến cơ sở y tế ngay để được khám và xử trí vì cục tophi bị rách da, chảy dịch đục và có dấu hiệu đỏ quanh vết rách có thể là dấu hiệu nhiễm trùng. Đây là tình trạng nguy hiểm có thể dẫn đến biến chứng nghiêm trọng nếu không được điều trị kịp thời. Trong lúc chờ khám, bạn nên tránh cọ xát hoặc va chạm vào vết thương, giữ vùng da xung quanh sạch sẽ và không tự ý bôi thuốc hay thoa gì lên vết thương. Nếu có sốt cao, đau nhiều hoặc sưng nóng lan rộng, bạn cần đi cấp cứu ngay.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_joint_infection_m_001",
+  "input_tokens": 1289,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nBỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ\n\n[Nguồn 2: gout_guideline_2.pdf]\nI. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu\n\n[Nguồn 3: gout_guideline_1.pdf]\ng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút mạn, có cục tophi lớn cạnh khớp khuỷu tay phải.",
+      "role": "user"
+    },
+    {
+      "content": "Bạn có thể đang ở giai đoạn gút mạn tính với hạt tôphi lớn cạnh khớp khuỷu tay phải. Đây là dấu hiệu của bệnh gút tiến triển, khi hạt tôphi đã phát triển và có thể gây hạn chế vận động hoặc biến chứng nhiễm trùng. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm các xét nghiệm cần thiết và điều trị phù hợp. Trong lúc chờ khám, bạn cần tuân thủ chế độ ăn uống, hạn chế thức ăn giàu purin, uống đủ nước và tránh các yếu tố làm tăng acid uric máu. Nếu hạt tôphi bị loét, bội nhiễm hoặc đau nhiều, bạn nên đi khám ngay để được xử trí kịp thời.",
+      "role": "assistant"
+    },
+    {
+      "content": "Cục đó bị rách da khi cọ vào bàn, vài hôm nay chảy dịch đục và đỏ quanh vết rách.",
+      "role": "user"
+    },
+    {
+      "content": "Bạn nên đến cơ sở y tế ngay để được khám và xử trí vì cục tophi bị rách da, chảy dịch đục và có dấu hiệu đỏ quanh vết rách có thể là dấu hiệu nhiễm trùng. Đây là tình trạng nguy hiểm có thể dẫn đến biến chứng nghiêm trọng nếu không được điều trị kịp thời. Trong lúc chờ khám, bạn nên tránh cọ xát hoặc va chạm vào vết thương, giữ vùng da xung quanh sạch sẽ và không tự ý bôi thuốc hay thoa gì lên vết thương. Nếu có sốt cao, đau nhiều hoặc sưng nóng lan rộng, bạn cần đi cấp cứu ngay.",
+      "role": "assistant"
+    },
+    {
+      "content": "Từ sáng tôi sốt và rét run, vết đỏ còn lan rộng. Cần đi khám khẩn không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 159,
+        "text": "Bạn có thể đang ở giai đoạn gút mạn tính với hạt tôphi lớn cạnh khớp khuỷu tay phải. Đây là dấu hiệu của bệnh gút tiến triển, khi hạt tôphi đã phát triển và có thể gây hạn chế vận động hoặc biến chứng nhiễm trùng. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm các xét nghiệm cần thiết và điều trị phù hợp. Trong lúc chờ khám, bạn cần tuân thủ chế độ ăn uống, hạn chế thức ăn giàu purin, uống đủ nước và tránh các yếu tố làm tăng acid uric máu. Nếu hạt tôphi bị loét, bội nhiễm hoặc đau nhiều, bạn nên đi khám ngay để được xử trí kịp thời.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.8047130321052022,
+          "retrieval_score": 0.4622398018836975,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc001_chunk0003",
+          "metadata": {
+            "end_char": 2440,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1740,
+            "tier": "core"
+          },
+          "rerank_score": 0.804405915893501,
+          "retrieval_score": 0.35331663489341736,
+          "text": "i. Viêm khớp thường kéo dài 5-10 ngày và có thể khỏi hoàn toàn dù được điều trị hay không. 1.3. Giai đoạn giữa các cơn viêm khớp gút cấp. Thường không có triệu chứng. Khoảng cách giữa con đầu tiên và con tiếp theo có thể từ vài tháng đến vài năm, hoặc hàng chục năm. Xu hướng càng về sau khoảng cách càng ngắn lại, thời gian viêm khớp kéo dài hơn, số khớp viêm tăng. 1.4. Viêm khớp gút mạn. Viêm nhiều khớp mạn tính, có thể đối xứng, biến dạng khớp, teo cơ, cứng khớp, khớp đau liên tục, không thành cơn điển hình, không tự hết. Có thể xuất hiện các hạt, cục tophi ở cạnh khớp, quanh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận m"
+        },
+        {
+          "chunk_id": "doc000_chunk0005",
+          "metadata": {
+            "end_char": 3600,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 0.8014700784725759,
+          "retrieval_score": 0.5638028979301453,
+          "text": "gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương"
+        }
+      ],
+      "input_tokens": 927,
+      "question": "Tôi bị gút mạn, có cục tophi lớn cạnh khớp khuỷu tay phải.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 138,
+        "text": "Bạn nên đến cơ sở y tế ngay để được khám và xử trí vì cục tophi bị rách da, chảy dịch đục và có dấu hiệu đỏ quanh vết rách có thể là dấu hiệu nhiễm trùng. Đây là tình trạng nguy hiểm có thể dẫn đến biến chứng nghiêm trọng nếu không được điều trị kịp thời. Trong lúc chờ khám, bạn nên tránh cọ xát hoặc va chạm vào vết thương, giữ vùng da xung quanh sạch sẽ và không tự ý bôi thuốc hay thoa gì lên vết thương. Nếu có sốt cao, đau nhiều hoặc sưng nóng lan rộng, bạn cần đi cấp cứu ngay.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0003",
+          "metadata": {
+            "end_char": 2440,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1740,
+            "tier": "core"
+          },
+          "rerank_score": 0.0033244368916556374,
+          "retrieval_score": 0.3347510099411011,
+          "text": "hường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, va chạm nhẹ cũng rất đau, thay đổi thứ tự: bàn chân, cổ chân, gối, bàn tay, cổ tay, khuỷu, hiếm thấy ở khớp háng, vai, cột sống. Lúc đầu chỉ viêm một khớp sau đó có thể viêm nhiều khớp. ○ Ngoài khớp ra, túi thanh dịch, gân, bao khớp cũng có thể bị thương tổn. ○ Các dấu hiệu viêm có thể kéo dài nhiều ngày, thường từ 5-7 ngày rồi các dấu hiệu viêm giảm dần: đỡ đau, đỡ nề, bớt đỏ. Hết cơn, khớp trở lại hoàn toàn bình thường. ○ Trong cơn gút cấp có thể có sốt vừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhâ"
+        },
+        {
+          "chunk_id": "doc001_chunk0003",
+          "metadata": {
+            "end_char": 2440,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1740,
+            "tier": "core"
+          },
+          "rerank_score": 0.00048029723188631633,
+          "retrieval_score": 0.25482672452926636,
+          "text": "i. Viêm khớp thường kéo dài 5-10 ngày và có thể khỏi hoàn toàn dù được điều trị hay không. 1.3. Giai đoạn giữa các cơn viêm khớp gút cấp. Thường không có triệu chứng. Khoảng cách giữa con đầu tiên và con tiếp theo có thể từ vài tháng đến vài năm, hoặc hàng chục năm. Xu hướng càng về sau khoảng cách càng ngắn lại, thời gian viêm khớp kéo dài hơn, số khớp viêm tăng. 1.4. Viêm khớp gút mạn. Viêm nhiều khớp mạn tính, có thể đối xứng, biến dạng khớp, teo cơ, cứng khớp, khớp đau liên tục, không thành cơn điển hình, không tự hết. Có thể xuất hiện các hạt, cục tophi ở cạnh khớp, quanh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận m"
+        },
+        {
+          "chunk_id": "doc000_chunk0005",
+          "metadata": {
+            "end_char": 3600,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 0.0003755592236470212,
+          "retrieval_score": 0.3481932580471039,
+          "text": "gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương"
+        }
+      ],
+      "input_tokens": 1132,
+      "question": "Cục đó bị rách da khi cọ vào bàn, vài hôm nay chảy dịch đục và đỏ quanh vết rách.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.000355579433280323,
+          "retrieval_score": 0.37012866139411926,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        },
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.00026738261286171253,
+          "retrieval_score": 0.33690541982650757,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        },
+        {
+          "chunk_id": "doc000_chunk0014",
+          "metadata": {
+            "end_char": 8817,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8118,
+            "tier": "core"
+          },
+          "rerank_score": 0.00015843621910252592,
+          "retrieval_score": 0.3503064215183258,
+          "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+        }
+      ],
+      "input_tokens": 1289,
+      "question": "Từ sáng tôi sốt và rét run, vết đỏ còn lan rộng. Cần đi khám khẩn không?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Tôi bị gút mạn, có cục tophi lớn cạnh khớp khuỷu tay phải.",
+    "Cục đó bị rách da khi cọ vào bàn, vài hôm nay chảy dịch đục và đỏ quanh vết rách.",
+    "Từ sáng tôi sốt và rét run, vết đỏ còn lan rộng. Cần đi khám khẩn không?"
+  ]
+}

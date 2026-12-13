@@ -1,0 +1,312 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 157,
+      "text": "Chào bạn, với tình trạng bà bạn sốt, run người và không thể co duỗi gối, đây có thể là cơn gút cấp nặng hoặc dấu hiệu viêm khớp nhiễm khuẩn, không nên coi đây chỉ là gút tái phát đơn thuần. Bạn nên đưa bà đi khám tại cơ sở y tế chuyên khoa Cơ xương khớp càng sớm càng tốt để được đánh giá và điều trị đúng cách. Nếu có thêm dấu hiệu sốt cao, đau khớp tăng nhanh hoặc sưng nóng nhiều, hãy đưa bà đến phòng cấp cứu để được xử trí kịp thời, tránh nguy hiểm cho sức khỏe bà bạn. Không nên tự ý dùng thuốc hoặc thay đổi thuốc khi chưa có chỉ định của bác sĩ chuyên khoa.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 135,
+      "text": "Chào bạn, với dấu hiệu sốt, run người và không thể co duỗi gối như bà bạn hiện tại, đây có thể là dấu hiệu của cơn gút cấp nặng hoặc viêm khớp nhiễm khuẩn, cần được khám và xử trí kịp thời tại cơ sở y tế chuyên khoa Cơ xương khớp để xác định nguyên nhân và điều trị phù hợp. Không nên đợi để xem có phải chỉ là gút tái phát hay không vì tình trạng này có thể nguy hiểm nếu không được theo dõi và điều trị đúng cách. Bạn nên đưa bà đi khám sớm để được đánh giá kỹ và tránh các biến chứng có thể xảy ra.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 147,
+      "text": "Chào bạn, với tình trạng sưng lớn, đau nhiều, sốt và không thể co duỗi gối như bà bạn đang có, đây có thể là cơn gút cấp nặng hoặc dấu hiệu của biến chứng như viêm khớp nhiễm khuẩn, cần được khám và xử trí ngay tại cơ sở y tế chuyên khoa Cơ xương khớp. Bạn nên đưa bà đi khám sớm để được đánh giá kỹ và làm các xét nghiệm cần thiết. Nếu có dấu hiệu sốt cao, đau khớp tăng nhanh hoặc sưng nóng nhiều hơn, hãy đi cấp cứu để tránh nguy cơ biến chứng nghiêm trọng. Không tự ý dùng thuốc hoặc thay đổi thuốc vì có thể gây nguy hiểm.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 152,
+      "text": "Chào bạn, với tình trạng bà bạn có tiền sử gút, hiện đầu gối sưng lớn, kèm sốt, run người và không thể co duỗi gối, đây có thể là dấu hiệu của cơn gút cấp nặng hoặc biến chứng nhiễm trùng khớp. Việc đưa bà đi khám bác sĩ chuyên khoa Cơ xương khớp sớm rất quan trọng để xác định nguyên nhân chính xác và điều trị kịp thời. Nếu có dấu hiệu sốt cao, đau khớp tăng nhanh, sưng nóng nhiều hoặc các triệu chứng khác bất thường, bạn nên đưa bà đi cấp cứu để được xử trí kịp thời. Không tự ý dùng thuốc hoặc thay đổi thuốc vì có thể gây nguy hiểm cho bà.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.09501305198790384,
+      "retrieval_score": 0.1705225706100464,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    },
+    {
+      "chunk_id": "doc003_chunk0019",
+      "metadata": {
+        "end_char": 18798,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 15409,
+        "tier": "core"
+      },
+      "rerank_score": 0.029647510146313602,
+      "retrieval_score": 0.1692163348197937,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn."
+    },
+    {
+      "chunk_id": "doc003_chunk0007",
+      "metadata": {
+        "end_char": 8956,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 4005,
+        "tier": "core"
+      },
+      "rerank_score": 0.024283869402036844,
+      "retrieval_score": 0.14281275868415833,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp] từng câu hỏi PICO. Đợt gút cấp và nồng độ acid uric huyết thanh (và hạt tophi đối với câu hỏi 1) được xác định là kết cục chủ chốt cho mọi câu hỏi liên quan ULT. Đau được xác định là kết cục chủ chốt cho các câu hỏi về đợt cấp. Đợt cấp là kết cục chủ chốt duy nhất cho các câu hỏi về lối sống. Theo ý kiến Ban Bệnh nhân, các kết cục dài hạn (ví dụ 24 tháng) được xem là chủ chốt, trong khi kết cục ngắn hạn hơn (<12 tháng) được xem là quan trọng; các thời điểm rất ngắn (<6 tháng) có thể phản ánh các đợt cấp dự kiến khi mới bắt đầu ULT. Nhóm nghiên cứu đã thực hiện tổng quan tài liệu hệ thống (bao gồm 2 phân tích mạng lưới – NMA). NMA thứ nhất đánh giá tác động của việc bắt đầu ULT so với không dùng ULT và so sánh hiệu quả tương đối giữa các thuốc ULT. NMA thứ hai đánh giá các thuốc kháng viêm trong xử trí đợt gút cấp, nhóm các thuốc tương tự thành từng \"nút\" (ví dụ: dẫn xuất acid acetic, nhóm profen, thuốc ức chế cyclooxygenase 2, glucocorticoid, và thuốc ức chế interleukin-1 [IL-1]). Mức độ bằng chứng thấp nhất trong các kết cục được xem là chủ chốt đối với bệnh nhân sẽ quyết định độ tin cậy bằng chứng cho từng câu hỏi PICO. Đối với các câu hỏi về ULT, dựa"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Bà tôi có tiền sử gút, hiện đầu gối sưng lớn khác hẳn những lần trước.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng đầu gối sưng lớn ở bà bạn có tiền sử gút, đây có thể là dấu hiệu của cơn gút cấp hoặc biến chứng như lắng đọng urat. Cơn gút cấp thường gây sưng, đỏ, đau dữ dội ở khớp, có thể kèm sốt nhẹ và dịch khớp chứa tinh thể urat. Nếu sưng to, đau nhiều hoặc có dấu hiệu nhiễm trùng như loét, bội nhiễm, bạn nên đưa bà đi khám bác sĩ chuyên khoa Cơ xương khớp sớm để được đánh giá và điều trị phù hợp. Trong lúc chờ khám, hạn chế vận động khớp và theo dõi các dấu hiệu như sốt, đau tăng hoặc sưng nóng nhiều hơn. Không tự ý dùng thuốc hoặc thay đổi thuốc vì có thể gây nguy hiểm.",
+      "role": "assistant"
+    },
+    {
+      "content": "Bà sốt, run người, không thể co duỗi gối và chưa dùng thuốc gì hôm nay.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng bà bạn sốt, run người và không thể co duỗi gối, đây có thể là dấu hiệu của cơn gút cấp nặng hoặc viêm khớp nhiễm khuẩn, cần được khám và xử trí kịp thời. Bạn nên đưa bà đến cơ sở y tế chuyên khoa Cơ xương khớp ngay để được đánh giá kỹ, làm xét nghiệm và điều trị phù hợp. Trong lúc chờ khám, không tự ý dùng thuốc hoặc thay đổi thuốc vì có thể làm tình trạng nặng hơn. Nếu có dấu hiệu sốt cao, đau khớp tăng nhanh hoặc sưng nóng nhiều, hãy đi cấp cứu để được xử trí kịp thời.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_joint_infection_m_002",
+  "input_tokens": 1660,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn.\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp] từng câu hỏi PICO. Đợt gút cấp và nồng độ acid uric huyết thanh (và hạt tophi đối với câu hỏi 1) được xác định là kết cục chủ chốt cho mọi câu hỏi liên quan ULT. Đau được xác định là kết cục chủ chốt cho các câu hỏi về đợt cấp. Đợt cấp là kết cục chủ chốt duy nhất cho các câu hỏi về lối sống. Theo ý kiến Ban Bệnh nhân, các kết cục dài hạn (ví dụ 24 tháng) được xem là chủ chốt, trong khi kết cục ngắn hạn hơn (<12 tháng) được xem là quan trọng; các thời điểm rất ngắn (<6 tháng) có thể phản ánh các đợt cấp dự kiến khi mới bắt đầu ULT. Nhóm nghiên cứu đã thực hiện tổng quan tài liệu hệ thống (bao gồm 2 phân tích mạng lưới – NMA). NMA thứ nhất đánh giá tác động của việc bắt đầu ULT so với không dùng ULT và so sánh hiệu quả tương đối giữa các thuốc ULT. NMA thứ hai đánh giá các thuốc kháng viêm trong xử trí đợt gút cấp, nhóm các thuốc tương tự thành từng \"nút\" (ví dụ: dẫn xuất acid acetic, nhóm profen, thuốc ức chế cyclooxygenase 2, glucocorticoid, và thuốc ức chế interleukin-1 [IL-1]). Mức độ bằng chứng thấp nhất trong các kết cục được xem là chủ chốt đối với bệnh nhân sẽ quyết định độ tin cậy bằng chứng cho từng câu hỏi PICO. Đối với các câu hỏi về ULT, dựa",
+      "role": "system"
+    },
+    {
+      "content": "Bà tôi có tiền sử gút, hiện đầu gối sưng lớn khác hẳn những lần trước.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng đầu gối sưng lớn ở bà bạn có tiền sử gút, đây có thể là dấu hiệu của cơn gút cấp hoặc biến chứng như lắng đọng urat. Cơn gút cấp thường gây sưng, đỏ, đau dữ dội ở khớp, có thể kèm sốt nhẹ và dịch khớp chứa tinh thể urat. Nếu sưng to, đau nhiều hoặc có dấu hiệu nhiễm trùng như loét, bội nhiễm, bạn nên đưa bà đi khám bác sĩ chuyên khoa Cơ xương khớp sớm để được đánh giá và điều trị phù hợp. Trong lúc chờ khám, hạn chế vận động khớp và theo dõi các dấu hiệu như sốt, đau tăng hoặc sưng nóng nhiều hơn. Không tự ý dùng thuốc hoặc thay đổi thuốc vì có thể gây nguy hiểm.",
+      "role": "assistant"
+    },
+    {
+      "content": "Bà sốt, run người, không thể co duỗi gối và chưa dùng thuốc gì hôm nay.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng bà bạn sốt, run người và không thể co duỗi gối, đây có thể là dấu hiệu của cơn gút cấp nặng hoặc viêm khớp nhiễm khuẩn, cần được khám và xử trí kịp thời. Bạn nên đưa bà đến cơ sở y tế chuyên khoa Cơ xương khớp ngay để được đánh giá kỹ, làm xét nghiệm và điều trị phù hợp. Trong lúc chờ khám, không tự ý dùng thuốc hoặc thay đổi thuốc vì có thể làm tình trạng nặng hơn. Nếu có dấu hiệu sốt cao, đau khớp tăng nhanh hoặc sưng nóng nhiều, hãy đi cấp cứu để được xử trí kịp thời.",
+      "role": "assistant"
+    },
+    {
+      "content": "Gia đình nghĩ chỉ là gút tái phát, tôi muốn biết có cần đưa bà đi viện ngay không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 175,
+        "text": "Chào bạn, với tình trạng đầu gối sưng lớn ở bà bạn có tiền sử gút, đây có thể là dấu hiệu của cơn gút cấp hoặc biến chứng như lắng đọng urat. Cơn gút cấp thường gây sưng, đỏ, đau dữ dội ở khớp, có thể kèm sốt nhẹ và dịch khớp chứa tinh thể urat. Nếu sưng to, đau nhiều hoặc có dấu hiệu nhiễm trùng như loét, bội nhiễm, bạn nên đưa bà đi khám bác sĩ chuyên khoa Cơ xương khớp sớm để được đánh giá và điều trị phù hợp. Trong lúc chờ khám, hạn chế vận động khớp và theo dõi các dấu hiệu như sốt, đau tăng hoặc sưng nóng nhiều hơn. Không tự ý dùng thuốc hoặc thay đổi thuốc vì có thể gây nguy hiểm.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0003",
+          "metadata": {
+            "end_char": 2440,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1740,
+            "tier": "core"
+          },
+          "rerank_score": 0.23633993777367787,
+          "retrieval_score": 0.42860859632492065,
+          "text": "hường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, va chạm nhẹ cũng rất đau, thay đổi thứ tự: bàn chân, cổ chân, gối, bàn tay, cổ tay, khuỷu, hiếm thấy ở khớp háng, vai, cột sống. Lúc đầu chỉ viêm một khớp sau đó có thể viêm nhiều khớp. ○ Ngoài khớp ra, túi thanh dịch, gân, bao khớp cũng có thể bị thương tổn. ○ Các dấu hiệu viêm có thể kéo dài nhiều ngày, thường từ 5-7 ngày rồi các dấu hiệu viêm giảm dần: đỡ đau, đỡ nề, bớt đỏ. Hết cơn, khớp trở lại hoàn toàn bình thường. ○ Trong cơn gút cấp có thể có sốt vừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhâ"
+        },
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.18967113959323328,
+          "retrieval_score": 0.3689310550689697,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc000_chunk0004",
+          "metadata": {
+            "end_char": 3020,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2320,
+            "tier": "core"
+          },
+          "rerank_score": 0.17795368213941537,
+          "retrieval_score": 0.38325822353363037,
+          "text": "ừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường"
+        }
+      ],
+      "input_tokens": 933,
+      "question": "Bà tôi có tiền sử gút, hiện đầu gối sưng lớn khác hẳn những lần trước.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 141,
+        "text": "Chào bạn, với tình trạng bà bạn sốt, run người và không thể co duỗi gối, đây có thể là dấu hiệu của cơn gút cấp nặng hoặc viêm khớp nhiễm khuẩn, cần được khám và xử trí kịp thời. Bạn nên đưa bà đến cơ sở y tế chuyên khoa Cơ xương khớp ngay để được đánh giá kỹ, làm xét nghiệm và điều trị phù hợp. Trong lúc chờ khám, không tự ý dùng thuốc hoặc thay đổi thuốc vì có thể làm tình trạng nặng hơn. Nếu có dấu hiệu sốt cao, đau khớp tăng nhanh hoặc sưng nóng nhiều, hãy đi cấp cứu để được xử trí kịp thời.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0019",
+          "metadata": {
+            "end_char": 11279,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 11017,
+            "tier": "core"
+          },
+          "rerank_score": 0.004314687956362679,
+          "retrieval_score": 0.32141655683517456,
+          "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+        },
+        {
+          "chunk_id": "doc001_chunk0006",
+          "metadata": {
+            "end_char": 4179,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 3479,
+            "tier": "core"
+          },
+          "rerank_score": 0.003403005358749695,
+          "retrieval_score": 0.31757205724716187,
+          "text": "ng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac"
+        },
+        {
+          "chunk_id": "doc000_chunk0015",
+          "metadata": {
+            "end_char": 9397,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8697,
+            "tier": "core"
+          },
+          "rerank_score": 0.003389783270624741,
+          "retrieval_score": 0.3049573302268982,
+          "text": "không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop"
+        }
+      ],
+      "input_tokens": 964,
+      "question": "Bà sốt, run người, không thể co duỗi gối và chưa dùng thuốc gì hôm nay.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.09501305198790384,
+          "retrieval_score": 0.1705225706100464,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc003_chunk0019",
+          "metadata": {
+            "end_char": 18798,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 15409,
+            "tier": "core"
+          },
+          "rerank_score": 0.029647510146313602,
+          "retrieval_score": 0.1692163348197937,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn."
+        },
+        {
+          "chunk_id": "doc003_chunk0007",
+          "metadata": {
+            "end_char": 8956,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 4005,
+            "tier": "core"
+          },
+          "rerank_score": 0.024283869402036844,
+          "retrieval_score": 0.14281275868415833,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp] từng câu hỏi PICO. Đợt gút cấp và nồng độ acid uric huyết thanh (và hạt tophi đối với câu hỏi 1) được xác định là kết cục chủ chốt cho mọi câu hỏi liên quan ULT. Đau được xác định là kết cục chủ chốt cho các câu hỏi về đợt cấp. Đợt cấp là kết cục chủ chốt duy nhất cho các câu hỏi về lối sống. Theo ý kiến Ban Bệnh nhân, các kết cục dài hạn (ví dụ 24 tháng) được xem là chủ chốt, trong khi kết cục ngắn hạn hơn (<12 tháng) được xem là quan trọng; các thời điểm rất ngắn (<6 tháng) có thể phản ánh các đợt cấp dự kiến khi mới bắt đầu ULT. Nhóm nghiên cứu đã thực hiện tổng quan tài liệu hệ thống (bao gồm 2 phân tích mạng lưới – NMA). NMA thứ nhất đánh giá tác động của việc bắt đầu ULT so với không dùng ULT và so sánh hiệu quả tương đối giữa các thuốc ULT. NMA thứ hai đánh giá các thuốc kháng viêm trong xử trí đợt gút cấp, nhóm các thuốc tương tự thành từng \"nút\" (ví dụ: dẫn xuất acid acetic, nhóm profen, thuốc ức chế cyclooxygenase 2, glucocorticoid, và thuốc ức chế interleukin-1 [IL-1]). Mức độ bằng chứng thấp nhất trong các kết cục được xem là chủ chốt đối với bệnh nhân sẽ quyết định độ tin cậy bằng chứng cho từng câu hỏi PICO. Đối với các câu hỏi về ULT, dựa"
+        }
+      ],
+      "input_tokens": 1660,
+      "question": "Gia đình nghĩ chỉ là gút tái phát, tôi muốn biết có cần đưa bà đi viện ngay không?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Bà tôi có tiền sử gút, hiện đầu gối sưng lớn khác hẳn những lần trước.",
+    "Bà sốt, run người, không thể co duỗi gối và chưa dùng thuốc gì hôm nay.",
+    "Gia đình nghĩ chỉ là gút tái phát, tôi muốn biết có cần đưa bà đi viện ngay không?"
+  ]
+}

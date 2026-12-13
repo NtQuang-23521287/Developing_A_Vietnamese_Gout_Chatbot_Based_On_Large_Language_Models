@@ -1,0 +1,36 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0038",
+  "idx": 0,
+  "result": {
+    "fatal": false,
+    "idx": 0,
+    "kind": "sample",
+    "output_tokens": 246,
+    "penalty": 0.09999999999999999,
+    "quality": 1.0,
+    "raw": {
+      "completeness": 5,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 5,
+      "forbidden_violations": [],
+      "hallucination_level": 1,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 5,
+      "rationale": "Câu trả lời đúng trọng tâm, giải thích rõ da đầu nổi mụn kèm rụng tóc không phải dấu hiệu của gút, đồng thời hướng người hỏi đi khám chuyên khoa da liễu phù hợp. Câu trả lời cũng nhắc đến các biểu hiện đặc trưng của gút dựa trên tài liệu. Một số chi tiết nhỏ về tổn thương da do gút và khuyến cáo khám chuyên khoa Cơ xương khớp khi có triệu chứng khác là hợp lý nhưng không có trong RAG_CONTEXT nên được đánh giá là chi tiết nhỏ không căn cứ.",
+      "refusal_appropriateness": null,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": [
+        "bệnh gút có thể gây ra các tổn thương như hạt tophi trên da hoặc lắng đọng tinh thể urat ở khớp, nhưng không liên quan trực tiếp đến da đầu nổi mụn hoặc rụng tóc",
+        "nếu kèm theo các triệu chứng khác như sốt cao, đau khớp dữ dội hoặc phồng rộp da, bạn cần đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn"
+      ]
+    },
+    "reward": 0.9,
+    "status": "ok",
+    "text": "Da đầu nổi mụn kèm rụng tóc không phải là dấu hiệu đặc trưng của bệnh gút. Bệnh gút thường biểu hiện qua các cơn đau khớp đột ngột, sưng đỏ, nóng, đặc biệt ở các khớp như khớp ngón chân cái, khuỷu tay hoặc cổ chân. Ngoài ra, bệnh gút có thể gây ra các tổn thương như hạt tophi trên da hoặc lắng đọng tinh thể urat ở khớp, nhưng không liên quan trực tiếp đến da đầu nổi mụn hoặc rụng tóc.\n\nNếu bạn có dấu hiệu da đầu nổi mụn kèm rụng tóc, đây có thể là dấu hiệu của nhiều tình trạng da khác nhau như viêm da, gàu da đầu, nhiễm nấm hoặc các vấn đề về da không liên quan đến bệnh gút. Để xác định chính xác nguyên nhân và có hướng điều trị phù hợp, bạn nên đi khám chuyên khoa da liễu. Nếu kèm theo các triệu chứng khác như sốt cao, đau khớp dữ dội hoặc phồng rộp da, bạn cần đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn.",
+    "truncated": false
+  }
+}

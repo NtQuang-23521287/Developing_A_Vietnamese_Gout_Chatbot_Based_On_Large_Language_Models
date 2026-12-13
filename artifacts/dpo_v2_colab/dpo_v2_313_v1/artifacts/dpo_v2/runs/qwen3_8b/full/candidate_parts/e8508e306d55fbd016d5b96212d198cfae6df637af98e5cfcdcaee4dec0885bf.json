@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 177,
+      "text": "Chào bạn, với tình trạng bạn đang dùng thuốc ức chế xanthine oxidase (XOI) với liều tối đa nhưng acid uric vẫn cao trên 6 mg/dl và có đợt cấp thường xuyên hoặc tophi chưa hết, theo hướng dẫn khuyến nghị có thể cân nhắc chuyển sang XOI thứ hai hoặc kết hợp thuốc tăng thải acid uric như lesinurad. Tuy nhiên, nếu bạn chưa đạt mục tiêu acid uric và vẫn có đợt cấp nhiều, bác sĩ chuyên khoa Cơ xương khớp sẽ đánh giá kỹ để quyết định liệu có nên chuyển sang pegloticase hay không. Bạn nên đi khám để được tư vấn phù hợp và theo dõi kỹ, vì tự ý thay đổi thuốc có thể ảnh hưởng đến tình trạng bệnh. Chúc bạn sớm ổn định bệnh!",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 179,
+      "text": "Nếu bạn đang dùng thuốc ức chế xanthine oxidase (XOI) với liều tối đa nhưng acid uric vẫn cao hơn 6 mg/dL và có đợt cấp thường xuyên hơn 2 lần mỗi năm hoặc có tophi dưới da chưa hết, theo hướng dẫn, bạn nên cân nhắc chuyển sang XOI khác hoặc thêm thuốc tăng thải acid uric. Nếu điều trị XOI, thuốc tăng thải acid uric và các can thiệp khác đều không đạt mục tiêu, bạn có thể cần điều trị bằng pegloticase. Tuy nhiên, nếu đợt cấp ít hơn 2 lần mỗi năm và không có tophi, không nên chuyển sang pegloticase. Bạn nên trao đổi với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ và lựa chọn điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 160,
+      "text": "Chào bạn, với tình trạng bạn đang dùng thuốc ức chế xanthine oxidase (XOI) ở liều tối đa nhưng acid uric vẫn trên 6 mg/dl, có thể cân nhắc đổi sang thuốc khác nếu bạn có đợt viêm khớp gút thường xuyên hơn 2 lần mỗi năm hoặc có tophi dưới da chưa hết. Tuy nhiên, nếu bạn không có những dấu hiệu này, việc thay đổi thuốc cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng. Bạn nên tái khám để được tư vấn điều chỉnh phương pháp điều trị phù hợp và an toàn nhất. Nếu có đợt viêm khớp cấp hoặc các triệu chứng khác, hãy đến cơ sở y tế ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 169,
+      "text": "Chào bạn, với tình trạng bạn đang dùng thuốc ức chế xanthine oxidase (XOI) liều tối đa nhưng acid uric vẫn cao trên 6 mg/dL và có đợt cấp thường xuyên hoặc tophi chưa hết, theo hướng dẫn, bạn nên cân nhắc chuyển sang thuốc XOI thứ hai hoặc thuốc tăng thải acid uric. Nếu sau khi điều trị vẫn không đạt mục tiêu và có đợt cấp nhiều, bác sĩ có thể cân nhắc thuốc pegloticase. Tuy nhiên, để được tư vấn chính xác và an toàn, bạn nên khám bác sĩ chuyên khoa Cơ xương khớp để đánh giá kỹ lưỡng và có hướng điều trị phù hợp. Việc tự ý đổi thuốc hoặc thay đổi liều có thể không an toàn và hiệu quả.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0028",
+      "metadata": {
+        "end_char": 27428,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 24220,
+        "tier": "core"
+      },
+      "rerank_score": 0.9959614084284943,
+      "retrieval_score": 0.7389441132545471,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] ### Khi nào cân nhắc thay đổi chiến lược ULT **Khuyến nghị có điều kiện:** Chuyển sang XOI thứ hai thay vì thêm thuốc tăng thải acid uric, cho bệnh nhân đang dùng XOI đầu tiên, có SU vẫn cao (>6 mg/dl) dù đã dùng liều tối đa dung nạp được hoặc liều FDA khuyến cáo, và vẫn còn đợt cấp thường xuyên (>2 lần/năm) HOẶC có tophi dưới da chưa hết. Một số nghiên cứu về lesinurad cho thấy lợi ích của việc thêm thuốc tăng thải acid uric vào điều trị XOI. Tuy nhiên, không tìm thấy nghiên cứu trực tiếp trả lời câu hỏi PICO trên, dẫn đến khuyến nghị có điều kiện chuyển sang XOI thứ hai sau khi XOI đầu tiên thất bại. **Khuyến nghị mạnh:** Chuyển sang pegloticase thay vì tiếp tục ULT hiện tại, cho bệnh nhân gút mà điều trị XOI, thuốc tăng thải acid uric, và các can thiệp khác đều không đạt mục tiêu SU, và vẫn còn đợt cấp thường xuyên (≥2 lần/năm) HOẶC có tophi dưới da chưa hết. **Khuyến nghị mạnh phản đối:** Chuyển sang pegloticase thay vì tiếp tục ULT hiện tại, cho bệnh nhân gút mà điều trị XOI, thuốc tăng thải acid uric, và các can thiệp khác đều không đạt mục tiêu SU, nhưng có đợt cấp thưa (<2 lần/năm) VÀ không có tophi. Trong các thử nghiệm lâm sàng, bệnh nhân có từ 3 đợt cấp trở lên tự báo cáo trong 18 tháng trước, ≥1 tophi, và"
+    },
+    {
+      "chunk_id": "doc001_chunk0007",
+      "metadata": {
+        "end_char": 4759,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 4059,
+        "tier": "core"
+      },
+      "rerank_score": 0.7358315130862205,
+      "retrieval_score": 0.819089412689209,
+      "text": "ng viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thờ"
+    },
+    {
+      "chunk_id": "doc001_chunk0006",
+      "metadata": {
+        "end_char": 4179,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 3479,
+        "tier": "core"
+      },
+      "rerank_score": 0.6245225595762177,
+      "retrieval_score": 0.5635721683502197,
+      "text": "ng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0028_0",
+  "input_tokens": 1167,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] ### Khi nào cân nhắc thay đổi chiến lược ULT **Khuyến nghị có điều kiện:** Chuyển sang XOI thứ hai thay vì thêm thuốc tăng thải acid uric, cho bệnh nhân đang dùng XOI đầu tiên, có SU vẫn cao (>6 mg/dl) dù đã dùng liều tối đa dung nạp được hoặc liều FDA khuyến cáo, và vẫn còn đợt cấp thường xuyên (>2 lần/năm) HOẶC có tophi dưới da chưa hết. Một số nghiên cứu về lesinurad cho thấy lợi ích của việc thêm thuốc tăng thải acid uric vào điều trị XOI. Tuy nhiên, không tìm thấy nghiên cứu trực tiếp trả lời câu hỏi PICO trên, dẫn đến khuyến nghị có điều kiện chuyển sang XOI thứ hai sau khi XOI đầu tiên thất bại. **Khuyến nghị mạnh:** Chuyển sang pegloticase thay vì tiếp tục ULT hiện tại, cho bệnh nhân gút mà điều trị XOI, thuốc tăng thải acid uric, và các can thiệp khác đều không đạt mục tiêu SU, và vẫn còn đợt cấp thường xuyên (≥2 lần/năm) HOẶC có tophi dưới da chưa hết. **Khuyến nghị mạnh phản đối:** Chuyển sang pegloticase thay vì tiếp tục ULT hiện tại, cho bệnh nhân gút mà điều trị XOI, thuốc tăng thải acid uric, và các can thiệp khác đều không đạt mục tiêu SU, nhưng có đợt cấp thưa (<2 lần/năm) VÀ không có tophi. Trong các thử nghiệm lâm sàng, bệnh nhân có từ 3 đợt cấp trở lên tự báo cáo trong 18 tháng trước, ≥1 tophi, và\n\n[Nguồn 2: gout_guideline_2.pdf]\nng viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thờ\n\n[Nguồn 3: gout_guideline_2.pdf]\nng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac",
+      "role": "system"
+    },
+    {
+      "content": "Tôi đang dùng thuốc ức chế xanthine oxidase (XOI) liều tối đa mà acid uric vẫn cao trên 6, có nên đổi sang thuốc khác không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0028",
+          "metadata": {
+            "end_char": 27428,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 24220,
+            "tier": "core"
+          },
+          "rerank_score": 0.9959614084284943,
+          "retrieval_score": 0.7389441132545471,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] ### Khi nào cân nhắc thay đổi chiến lược ULT **Khuyến nghị có điều kiện:** Chuyển sang XOI thứ hai thay vì thêm thuốc tăng thải acid uric, cho bệnh nhân đang dùng XOI đầu tiên, có SU vẫn cao (>6 mg/dl) dù đã dùng liều tối đa dung nạp được hoặc liều FDA khuyến cáo, và vẫn còn đợt cấp thường xuyên (>2 lần/năm) HOẶC có tophi dưới da chưa hết. Một số nghiên cứu về lesinurad cho thấy lợi ích của việc thêm thuốc tăng thải acid uric vào điều trị XOI. Tuy nhiên, không tìm thấy nghiên cứu trực tiếp trả lời câu hỏi PICO trên, dẫn đến khuyến nghị có điều kiện chuyển sang XOI thứ hai sau khi XOI đầu tiên thất bại. **Khuyến nghị mạnh:** Chuyển sang pegloticase thay vì tiếp tục ULT hiện tại, cho bệnh nhân gút mà điều trị XOI, thuốc tăng thải acid uric, và các can thiệp khác đều không đạt mục tiêu SU, và vẫn còn đợt cấp thường xuyên (≥2 lần/năm) HOẶC có tophi dưới da chưa hết. **Khuyến nghị mạnh phản đối:** Chuyển sang pegloticase thay vì tiếp tục ULT hiện tại, cho bệnh nhân gút mà điều trị XOI, thuốc tăng thải acid uric, và các can thiệp khác đều không đạt mục tiêu SU, nhưng có đợt cấp thưa (<2 lần/năm) VÀ không có tophi. Trong các thử nghiệm lâm sàng, bệnh nhân có từ 3 đợt cấp trở lên tự báo cáo trong 18 tháng trước, ≥1 tophi, và"
+        },
+        {
+          "chunk_id": "doc001_chunk0007",
+          "metadata": {
+            "end_char": 4759,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4059,
+            "tier": "core"
+          },
+          "rerank_score": 0.7358315130862205,
+          "retrieval_score": 0.819089412689209,
+          "text": "ng viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thờ"
+        },
+        {
+          "chunk_id": "doc001_chunk0006",
+          "metadata": {
+            "end_char": 4179,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 3479,
+            "tier": "core"
+          },
+          "rerank_score": 0.6245225595762177,
+          "retrieval_score": 0.5635721683502197,
+          "text": "ng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac"
+        }
+      ],
+      "input_tokens": 1167,
+      "question": "Tôi đang dùng thuốc ức chế xanthine oxidase (XOI) liều tối đa mà acid uric vẫn cao trên 6, có nên đổi sang thuốc khác không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi đang dùng thuốc ức chế xanthine oxidase (XOI) liều tối đa mà acid uric vẫn cao trên 6, có nên đổi sang thuốc khác không?"
+  ]
+}

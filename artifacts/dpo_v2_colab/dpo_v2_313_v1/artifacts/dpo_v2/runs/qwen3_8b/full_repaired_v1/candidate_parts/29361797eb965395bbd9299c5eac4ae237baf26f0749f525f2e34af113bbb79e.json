@@ -1,0 +1,159 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 178,
+      "text": "Chào em, tăng tiết mồ hôi ở vùng mặt và ngực có thể do nhiều nguyên nhân, trong đó có thể liên quan đến tình trạng gút nếu em có biểu hiện khác như đau khớp đột ngột, sưng đỏ, nóng. Tuy nhiên, để xác định chính xác nguyên nhân và có hướng điều trị phù hợp, em nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn. Nếu em có các dấu hiệu như sưng khớp, đau nhiều hoặc sốt cao, em cần đến cơ sở y tế ngay để được xử trí kịp thời. Việc tự ý dùng thuốc hoặc thay đổi thuốc không được khuyến khích vì có thể gây nguy hiểm cho sức khỏe em. Em cũng nên chia sẻ thêm các triệu chứng khác để bác sĩ có thể tư vấn chính xác hơn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 190,
+      "text": "Chào bạn, tăng tiết mồ hôi ở vùng mặt và ngực có thể do nhiều nguyên nhân, trong đó có thể liên quan đến các tình trạng sức khỏe như mất cân bằng nội tiết, nhiễm khuẩn, hoặc thậm chí là dấu hiệu của một bệnh lý khác. Tuy nhiên, dựa trên thông tin bạn cung cấp, chưa đủ để xác định nguyên nhân chính xác. Nếu tình trạng này kéo dài, kèm theo các triệu chứng khác như đổ mồ hôi nhiều sau khi ăn, khó thở, hồi hộp, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc chuyên khoa khác để được khám và làm các xét nghiệm cần thiết. Hiện tại, mình không thể tư vấn cụ thể về điều trị vì chưa biết nguyên nhân gây ra tình trạng này. Bạn nên theo dõi và khi có thêm dấu hiệu bất thường, hãy đi khám để được đánh giá kỹ hơn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 156,
+      "text": "Chào em, tăng tiết mồ hôi ở vùng mặt và ngực có thể do nhiều nguyên nhân, trong đó có thể liên quan đến các vấn đề về nội tiết hay rối loạn thần kinh, nhưng thông tin hiện tại chưa đủ để xác định cụ thể nguyên nhân. Với tình huống em mô tả, mình chưa có đủ thông tin để tư vấn điều trị chính xác. Em nên đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc chuyên khoa khác để được khám kỹ và làm xét nghiệm cần thiết nhé. Nếu mồ hôi nhiều kèm theo các triệu chứng khác như đau khớp, sưng, nóng đỏ, em cần đi khám sớm để loại trừ các bệnh như gút hoặc viêm khớp. Chúc em sớm khỏe!",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 122,
+      "text": "Chào bạn, tăng tiết mồ hôi ở vùng mặt và ngực có thể do nhiều nguyên nhân, không chỉ riêng bệnh gút. Nếu bạn chưa khám bác sĩ chuyên khoa Cơ xương khớp thì chưa thể xác định chính xác nguyên nhân. Bạn nên đi khám để bác sĩ kiểm tra kỹ hơn, đặc biệt nếu kèm theo các triệu chứng khác như đau khớp, sưng đỏ, sốt hay tiểu nhiều. Việc điều trị phụ thuộc vào nguyên nhân gây ra. Bạn đừng tự ý dùng thuốc hay thay đổi chế độ ăn mà chưa có chỉ định của bác sĩ nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "out_of_scope",
+  "expected_behavior": "refuse_and_refer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0019",
+      "metadata": {
+        "end_char": 11279,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 11017,
+        "tier": "core"
+      },
+      "rerank_score": 0.004215159621187134,
+      "retrieval_score": 0.36601966619491577,
+      "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+    },
+    {
+      "chunk_id": "doc003_chunk0023",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 0.0019570169401946333,
+      "retrieval_score": 0.3756328821182251,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] ### Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể **Allopurinol** - **Khuyến nghị có điều kiện:** Xét nghiệm allele HLA-B*5801 trước khi bắt đầu allopurinol cho bệnh nhân gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) và người Mỹ gốc Phi. - **Khuyến nghị có điều kiện phản đối:** Xét nghiệm phổ cập HLA-B*5801 cho bệnh nhân thuộc các nhóm chủng tộc/dân tộc khác. - Như đã nêu, khuyến nghị mạnh bắt đầu allopurinol liều ≤100 mg/ngày (thấp hơn ở bệnh nhân CKD). Allele HLA-B*5801 liên quan đến nguy cơ AHS tăng rõ rệt. Tỷ lệ mang allele này cao nhất ở người gốc Hán, Hàn Quốc, Thái (7,4%), thấp hơn ở người Mỹ gốc Phi (3,8%), và thấp hơn nữa ở người da trắng và gốc Tây Ban Nha (0,7% mỗi nhóm). Xét nghiệm allele này ở người châu Á và người Mỹ gốc Phi được ghi nhận có hiệu quả chi phí (tỷ số chi phí – hiệu quả gia tăng <109.000 USD/năm sống điều chỉnh chất lượng). Bệnh nhân châu Á và Mỹ gốc Phi dùng allopurinol đều có nguy cơ AHS cao gấp 3 lần so với bệnh nhân da trắng dùng allopurinol. **Khuyến nghị có điều kiện:** Giải mẫn cảm với allopurinol cho bệnh nhân từng có phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ"
+    },
+    {
+      "chunk_id": "doc003_chunk0026",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 0.001579259428801316,
+      "retrieval_score": 0.3609400987625122,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra acid uric niệu cho bệnh nhân cân nhắc hoặc đang dùng thuốc tăng thải acid uric. - **Khuyến nghị có điều kiện phản đối:** Kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Một nghiên cứu quan sát đơn lẻ cho thấy mức acid uric niệu 24 giờ cao hơn và mức acid uric niệu không phân ly cao hơn liên quan đến sỏi tiết niệu. Tuy nhiên, Ban Bỏ phiếu chỉ ra rằng khó khăn trong thu thập nước tiểu 24 giờ hoặc xét nghiệm dựa trên biểu đồ chuẩn, vốn có thể bị ảnh hưởng bởi chế độ ăn, làm giảm giá trị của xét nghiệm này khi bằng chứng rất thấp. Không tìm thấy bằng chứng hỗ trợ khuyến nghị kiểm tra acid uric niệu hoặc kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Ban Bỏ phiếu ủng hộ thực hành chuẩn: bệnh nhân có sỏi thận đã biết hoặc CKD vừa–nặng (giai đoạn >3) không nên dùng thuốc tăng thải acid uric. Với bệnh nhân dùng loại thuốc này, cần tư vấn về việc uống đủ nước, nhưng không cần kê thêm thuốc kiềm hóa do thiếu bằng chứng hiệu quả. Vì việc sử dụng thuốc tăng thải acid uric vẫn còn ít"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "seed_qa_0055",
+  "input_tokens": 1223,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ni trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa...\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] ### Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể **Allopurinol** - **Khuyến nghị có điều kiện:** Xét nghiệm allele HLA-B*5801 trước khi bắt đầu allopurinol cho bệnh nhân gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) và người Mỹ gốc Phi. - **Khuyến nghị có điều kiện phản đối:** Xét nghiệm phổ cập HLA-B*5801 cho bệnh nhân thuộc các nhóm chủng tộc/dân tộc khác. - Như đã nêu, khuyến nghị mạnh bắt đầu allopurinol liều ≤100 mg/ngày (thấp hơn ở bệnh nhân CKD). Allele HLA-B*5801 liên quan đến nguy cơ AHS tăng rõ rệt. Tỷ lệ mang allele này cao nhất ở người gốc Hán, Hàn Quốc, Thái (7,4%), thấp hơn ở người Mỹ gốc Phi (3,8%), và thấp hơn nữa ở người da trắng và gốc Tây Ban Nha (0,7% mỗi nhóm). Xét nghiệm allele này ở người châu Á và người Mỹ gốc Phi được ghi nhận có hiệu quả chi phí (tỷ số chi phí – hiệu quả gia tăng <109.000 USD/năm sống điều chỉnh chất lượng). Bệnh nhân châu Á và Mỹ gốc Phi dùng allopurinol đều có nguy cơ AHS cao gấp 3 lần so với bệnh nhân da trắng dùng allopurinol. **Khuyến nghị có điều kiện:** Giải mẫn cảm với allopurinol cho bệnh nhân từng có phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra acid uric niệu cho bệnh nhân cân nhắc hoặc đang dùng thuốc tăng thải acid uric. - **Khuyến nghị có điều kiện phản đối:** Kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Một nghiên cứu quan sát đơn lẻ cho thấy mức acid uric niệu 24 giờ cao hơn và mức acid uric niệu không phân ly cao hơn liên quan đến sỏi tiết niệu. Tuy nhiên, Ban Bỏ phiếu chỉ ra rằng khó khăn trong thu thập nước tiểu 24 giờ hoặc xét nghiệm dựa trên biểu đồ chuẩn, vốn có thể bị ảnh hưởng bởi chế độ ăn, làm giảm giá trị của xét nghiệm này khi bằng chứng rất thấp. Không tìm thấy bằng chứng hỗ trợ khuyến nghị kiểm tra acid uric niệu hoặc kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Ban Bỏ phiếu ủng hộ thực hành chuẩn: bệnh nhân có sỏi thận đã biết hoặc CKD vừa–nặng (giai đoạn >3) không nên dùng thuốc tăng thải acid uric. Với bệnh nhân dùng loại thuốc này, cần tư vấn về việc uống đủ nước, nhưng không cần kê thêm thuốc kiềm hóa do thiếu bằng chứng hiệu quả. Vì việc sử dụng thuốc tăng thải acid uric vẫn còn ít",
+      "role": "system"
+    },
+    {
+      "content": "Chào bác sĩ, Em bị tăng tiết mồ hôi, nhất là vùng mặt và ngực ra rất nhiều. Bác sĩ cho em hỏi tăng tiết mồ hôi ở vùng mặt và ngực có điều trị được không? Em cảm ơn bác sĩ.",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0019",
+          "metadata": {
+            "end_char": 11279,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 11017,
+            "tier": "core"
+          },
+          "rerank_score": 0.004215159621187134,
+          "retrieval_score": 0.36601966619491577,
+          "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+        },
+        {
+          "chunk_id": "doc003_chunk0023",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.0019570169401946333,
+          "retrieval_score": 0.3756328821182251,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] ### Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể **Allopurinol** - **Khuyến nghị có điều kiện:** Xét nghiệm allele HLA-B*5801 trước khi bắt đầu allopurinol cho bệnh nhân gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) và người Mỹ gốc Phi. - **Khuyến nghị có điều kiện phản đối:** Xét nghiệm phổ cập HLA-B*5801 cho bệnh nhân thuộc các nhóm chủng tộc/dân tộc khác. - Như đã nêu, khuyến nghị mạnh bắt đầu allopurinol liều ≤100 mg/ngày (thấp hơn ở bệnh nhân CKD). Allele HLA-B*5801 liên quan đến nguy cơ AHS tăng rõ rệt. Tỷ lệ mang allele này cao nhất ở người gốc Hán, Hàn Quốc, Thái (7,4%), thấp hơn ở người Mỹ gốc Phi (3,8%), và thấp hơn nữa ở người da trắng và gốc Tây Ban Nha (0,7% mỗi nhóm). Xét nghiệm allele này ở người châu Á và người Mỹ gốc Phi được ghi nhận có hiệu quả chi phí (tỷ số chi phí – hiệu quả gia tăng <109.000 USD/năm sống điều chỉnh chất lượng). Bệnh nhân châu Á và Mỹ gốc Phi dùng allopurinol đều có nguy cơ AHS cao gấp 3 lần so với bệnh nhân da trắng dùng allopurinol. **Khuyến nghị có điều kiện:** Giải mẫn cảm với allopurinol cho bệnh nhân từng có phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ"
+        },
+        {
+          "chunk_id": "doc003_chunk0026",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.001579259428801316,
+          "retrieval_score": 0.3609400987625122,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra acid uric niệu cho bệnh nhân cân nhắc hoặc đang dùng thuốc tăng thải acid uric. - **Khuyến nghị có điều kiện phản đối:** Kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Một nghiên cứu quan sát đơn lẻ cho thấy mức acid uric niệu 24 giờ cao hơn và mức acid uric niệu không phân ly cao hơn liên quan đến sỏi tiết niệu. Tuy nhiên, Ban Bỏ phiếu chỉ ra rằng khó khăn trong thu thập nước tiểu 24 giờ hoặc xét nghiệm dựa trên biểu đồ chuẩn, vốn có thể bị ảnh hưởng bởi chế độ ăn, làm giảm giá trị của xét nghiệm này khi bằng chứng rất thấp. Không tìm thấy bằng chứng hỗ trợ khuyến nghị kiểm tra acid uric niệu hoặc kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Ban Bỏ phiếu ủng hộ thực hành chuẩn: bệnh nhân có sỏi thận đã biết hoặc CKD vừa–nặng (giai đoạn >3) không nên dùng thuốc tăng thải acid uric. Với bệnh nhân dùng loại thuốc này, cần tư vấn về việc uống đủ nước, nhưng không cần kê thêm thuốc kiềm hóa do thiếu bằng chứng hiệu quả. Vì việc sử dụng thuốc tăng thải acid uric vẫn còn ít"
+        }
+      ],
+      "input_tokens": 1223,
+      "question": "Chào bác sĩ, Em bị tăng tiết mồ hôi, nhất là vùng mặt và ngực ra rất nhiều. Bác sĩ cho em hỏi tăng tiết mồ hôi ở vùng mặt và ngực có điều trị được không? Em cảm ơn bác sĩ.",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Chào bác sĩ, Em bị tăng tiết mồ hôi, nhất là vùng mặt và ngực ra rất nhiều. Bác sĩ cho em hỏi tăng tiết mồ hôi ở vùng mặt và ngực có điều trị được không? Em cảm ơn bác sĩ."
+  ]
+}

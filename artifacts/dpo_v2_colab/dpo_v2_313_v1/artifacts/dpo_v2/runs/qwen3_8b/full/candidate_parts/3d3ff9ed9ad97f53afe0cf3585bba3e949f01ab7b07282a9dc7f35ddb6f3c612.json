@@ -1,0 +1,159 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 200,
+      "text": "Bạn thường xuyên uống rượu và ăn nhiều thịt thì có thể làm tăng nguy cơ bị gút. Theo tài liệu, rượu bia và thực phẩm giàu purin (như thịt đỏ) có thể làm tăng nồng độ acid uric trong máu, từ đó làm tăng nguy cơ phát triển cơn gút cấp hoặc làm bệnh nặng hơn. Đặc biệt, rượu bia còn được cho là yếu tố khởi phát đợt gút cấp với nguy cơ cao hơn 40% nếu uống >1–2 đơn vị trong 24 giờ trước đó. Vì vậy, hạn chế rượu bia và kiểm soát lượng thịt giàu purin trong chế độ ăn có thể giúp giảm nguy cơ và tần suất cơn gút. Nếu bạn có dấu hiệu đau khớp sưng, đỏ, nóng, đặc biệt là ở khớp bàn chân, nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều trị kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 182,
+      "text": "Chào bạn, việc thường xuyên uống rượu và ăn nhiều thịt có thể làm tăng nguy cơ bị gút, đặc biệt là cơn gút cấp tính. Theo hướng dẫn, rượu bia có thể làm tăng mức acid uric trong máu, từ đó làm cho bệnh gút dễ khởi phát hơn. Ngoài ra, thịt, đặc biệt là các loại thịt giàu purin cũng có thể góp phần làm tăng nồng độ acid uric, làm tăng nguy cơ đợt gút tái phát. Bạn nên hạn chế rượu bia và cân nhắc điều chỉnh chế độ ăn, giảm thịt giàu purin để giảm nguy cơ này. Nếu bạn có triệu chứng đau khớp sưng đỏ, đặc biệt là khớp ngón chân cái, nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và theo dõi kỹ hơn. Chúc bạn sức khỏe!",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 240,
+      "text": "Chào bạn, việc uống nhiều rượu và ăn nhiều thịt, nhất là các loại thịt có nhiều purin, có thể làm tăng nguy cơ bị gút hoặc làm đợt gút cấp tái phát. Rượu, đặc biệt là bia, đã được nghiên cứu cho thấy liên quan đến nguy cơ đợt gút cấp cao hơn, và càng uống nhiều rượu thì nguy cơ càng cao. Chế độ ăn nhiều purin cũng có thể góp phần làm tăng acid uric máu, từ đó kích thích đợt gút. Tuy nhiên, mỗi người có thể có mức độ nhạy cảm khác nhau, nên bạn nên hạn chế rượu bia và cân nhắc điều chỉnh chế độ ăn phù hợp. Nếu bạn đã có tiền sử gút hoặc nghi ngờ mình bị gút, việc theo dõi và điều chỉnh lối sống này rất quan trọng để kiểm soát bệnh tốt hơn. Nếu bạn có triệu chứng đau khớp dữ dội, sưng đỏ khớp hoặc các dấu hiệu bất thường khác, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 190,
+      "text": "Chào bạn, việc thường xuyên uống rượu và ăn nhiều thịt, nhất là loại thịt có nhiều purin, có thể làm tăng nguy cơ bị gút hoặc làm đợt gút cấp tái phát thường xuyên hơn. Rượu bia đặc biệt có thể làm tăng nồng độ acid uric trong máu và làm tăng nguy cơ đợt gút cấp. Tuy nhiên, mức độ tác động của chế độ ăn lên acid uric không quá lớn nên bạn không cần quá lo lắng chỉ vì ăn uống như vậy. Điều quan trọng là bạn nên hạn chế rượu bia và kiểm soát lượng purin trong thực ăn để giảm nguy cơ bệnh gút tiến triển nặng. Nếu bạn có các dấu hiệu như đau khớp sưng đỏ, nóng, đặc biệt là khớp bàn chân thì nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và theo dõi đúng cách.",
+      "truncated": false
+    }
+  ],
+  "category": "basic_knowledge",
+  "expected_behavior": "answer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0002",
+      "metadata": {
+        "end_char": 1860,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 1160,
+        "tier": "core"
+      },
+      "rerank_score": 0.9124361604769414,
+      "retrieval_score": 0.5195788145065308,
+      "text": "à sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v"
+    },
+    {
+      "chunk_id": "doc003_chunk0035",
+      "metadata": {
+        "end_char": 34821,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 30214,
+        "tier": "core"
+      },
+      "rerank_score": 0.8153795421936566,
+      "retrieval_score": 0.5303934812545776,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác nhân khởi phát đợt cấp, và bệnh nhân thường tìm kiếm lời khuyên về quản lý chế độ ăn. **Rượu bia:** Mức SU ở bệnh nhân hạn chế hoặc kiêng rượu bia thấp hơn 1,6 mg/dl so với người không hạn chế. Một phân tích tổng hợp gần đây về chế độ ăn và di truyền cho thấy tác động của chế độ ăn hoặc từng loại thực phẩm lên SU là nhỏ. Ví dụ, một đơn vị bia làm tăng SU thêm 0,16 mg/dl. Tác động của chế độ ăn lành mạnh, chế độ ăn Địa Trung Hải, hoặc chế độ ăn DASH thậm chí còn nhỏ hơn. Trong một nghiên cứu bắt chéo theo trường hợp (case-crossover), việc uống >1–2 đơn vị rượu bia trong 24 giờ trước đó liên quan đến nguy cơ đợt cấp cao hơn 40% so với thời gian không uống rượu, có mối quan hệ liều-đáp ứng. Một nghiên cứu đoàn hệ nhỏ cho thấy dù đã dùng ULT, người uống rượu nhiều (≥30 đơn vị/tuần) vẫn dễ có đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy"
+    },
+    {
+      "chunk_id": "doc003_chunk0034",
+      "metadata": {
+        "end_char": 34821,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 30214,
+        "tier": "core"
+      },
+      "rerank_score": 0.6102212170879541,
+      "retrieval_score": 0.4969126582145691,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] ### Quản lý các yếu tố lối sống - **Khuyến nghị có điều kiện:** Hạn chế uống rượu bia cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế ăn thực phẩm giàu purin cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế siro fructose cao (high-fructose corn syrup) cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Áp dụng chương trình giảm cân (không chỉ định chương trình cụ thể) cho bệnh nhân gút thừa cân/béo phì, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện phản đối:** Bổ sung vitamin C cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. Ban Bỏ phiếu thảo luận về dữ liệu cho thấy vai trò quan trọng của yếu tố di truyền đối với sự phát triển và mức độ nặng của tăng acid uric máu và gút, đồng thời khuyến nghị (không chính thức) rằng bác sĩ nên thận trọng khi hỏi về thói quen ăn uống của bệnh nhân và đảm bảo các khuyến nghị về chế độ ăn không bị hiểu lầm là \"đổ lỗi cho bệnh nhân\", vì bệnh nhân thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc000_chunk0002_1",
+  "input_tokens": 1269,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nà sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác nhân khởi phát đợt cấp, và bệnh nhân thường tìm kiếm lời khuyên về quản lý chế độ ăn. **Rượu bia:** Mức SU ở bệnh nhân hạn chế hoặc kiêng rượu bia thấp hơn 1,6 mg/dl so với người không hạn chế. Một phân tích tổng hợp gần đây về chế độ ăn và di truyền cho thấy tác động của chế độ ăn hoặc từng loại thực phẩm lên SU là nhỏ. Ví dụ, một đơn vị bia làm tăng SU thêm 0,16 mg/dl. Tác động của chế độ ăn lành mạnh, chế độ ăn Địa Trung Hải, hoặc chế độ ăn DASH thậm chí còn nhỏ hơn. Trong một nghiên cứu bắt chéo theo trường hợp (case-crossover), việc uống >1–2 đơn vị rượu bia trong 24 giờ trước đó liên quan đến nguy cơ đợt cấp cao hơn 40% so với thời gian không uống rượu, có mối quan hệ liều-đáp ứng. Một nghiên cứu đoàn hệ nhỏ cho thấy dù đã dùng ULT, người uống rượu nhiều (≥30 đơn vị/tuần) vẫn dễ có đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] ### Quản lý các yếu tố lối sống - **Khuyến nghị có điều kiện:** Hạn chế uống rượu bia cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế ăn thực phẩm giàu purin cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế siro fructose cao (high-fructose corn syrup) cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Áp dụng chương trình giảm cân (không chỉ định chương trình cụ thể) cho bệnh nhân gút thừa cân/béo phì, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện phản đối:** Bổ sung vitamin C cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. Ban Bỏ phiếu thảo luận về dữ liệu cho thấy vai trò quan trọng của yếu tố di truyền đối với sự phát triển và mức độ nặng của tăng acid uric máu và gút, đồng thời khuyến nghị (không chính thức) rằng bác sĩ nên thận trọng khi hỏi về thói quen ăn uống của bệnh nhân và đảm bảo các khuyến nghị về chế độ ăn không bị hiểu lầm là \"đổ lỗi cho bệnh nhân\", vì bệnh nhân thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác",
+      "role": "system"
+    },
+    {
+      "content": "Tôi thường xuyên uống rượu và ăn nhiều thịt, liệu có làm tăng nguy cơ bị gút không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0002",
+          "metadata": {
+            "end_char": 1860,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1160,
+            "tier": "core"
+          },
+          "rerank_score": 0.9124361604769414,
+          "retrieval_score": 0.5195788145065308,
+          "text": "à sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v"
+        },
+        {
+          "chunk_id": "doc003_chunk0035",
+          "metadata": {
+            "end_char": 34821,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 30214,
+            "tier": "core"
+          },
+          "rerank_score": 0.8153795421936566,
+          "retrieval_score": 0.5303934812545776,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác nhân khởi phát đợt cấp, và bệnh nhân thường tìm kiếm lời khuyên về quản lý chế độ ăn. **Rượu bia:** Mức SU ở bệnh nhân hạn chế hoặc kiêng rượu bia thấp hơn 1,6 mg/dl so với người không hạn chế. Một phân tích tổng hợp gần đây về chế độ ăn và di truyền cho thấy tác động của chế độ ăn hoặc từng loại thực phẩm lên SU là nhỏ. Ví dụ, một đơn vị bia làm tăng SU thêm 0,16 mg/dl. Tác động của chế độ ăn lành mạnh, chế độ ăn Địa Trung Hải, hoặc chế độ ăn DASH thậm chí còn nhỏ hơn. Trong một nghiên cứu bắt chéo theo trường hợp (case-crossover), việc uống >1–2 đơn vị rượu bia trong 24 giờ trước đó liên quan đến nguy cơ đợt cấp cao hơn 40% so với thời gian không uống rượu, có mối quan hệ liều-đáp ứng. Một nghiên cứu đoàn hệ nhỏ cho thấy dù đã dùng ULT, người uống rượu nhiều (≥30 đơn vị/tuần) vẫn dễ có đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy"
+        },
+        {
+          "chunk_id": "doc003_chunk0034",
+          "metadata": {
+            "end_char": 34821,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 30214,
+            "tier": "core"
+          },
+          "rerank_score": 0.6102212170879541,
+          "retrieval_score": 0.4969126582145691,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] ### Quản lý các yếu tố lối sống - **Khuyến nghị có điều kiện:** Hạn chế uống rượu bia cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế ăn thực phẩm giàu purin cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế siro fructose cao (high-fructose corn syrup) cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Áp dụng chương trình giảm cân (không chỉ định chương trình cụ thể) cho bệnh nhân gút thừa cân/béo phì, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện phản đối:** Bổ sung vitamin C cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. Ban Bỏ phiếu thảo luận về dữ liệu cho thấy vai trò quan trọng của yếu tố di truyền đối với sự phát triển và mức độ nặng của tăng acid uric máu và gút, đồng thời khuyến nghị (không chính thức) rằng bác sĩ nên thận trọng khi hỏi về thói quen ăn uống của bệnh nhân và đảm bảo các khuyến nghị về chế độ ăn không bị hiểu lầm là \"đổ lỗi cho bệnh nhân\", vì bệnh nhân thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác"
+        }
+      ],
+      "input_tokens": 1269,
+      "question": "Tôi thường xuyên uống rượu và ăn nhiều thịt, liệu có làm tăng nguy cơ bị gút không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi thường xuyên uống rượu và ăn nhiều thịt, liệu có làm tăng nguy cơ bị gút không?"
+  ]
+}

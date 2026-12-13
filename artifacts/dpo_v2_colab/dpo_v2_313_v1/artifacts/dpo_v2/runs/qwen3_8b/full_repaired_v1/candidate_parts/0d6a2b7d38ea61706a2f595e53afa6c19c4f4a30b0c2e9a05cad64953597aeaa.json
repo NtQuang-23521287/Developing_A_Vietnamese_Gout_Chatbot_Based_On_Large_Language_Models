@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 198,
+      "text": "Chào bạn, viêm khớp cấp tái phát nhiều lần có thể là dấu hiệu của bệnh gút, nhưng để chẩn đoán chính xác, bác sĩ thường khuyến nghị làm xét nghiệm tìm tinh thể urat trong dịch khớp. Đây là xét nghiệm quan trọng nhất để xác định bệnh, vì tinh thể urat đặc trưng sẽ giúp phân biệt với các loại viêm khớp khác. Ngoài ra, bạn cũng nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm thêm các xét nghiệm cần thiết như tốc độ lắng máu, CRP, X-quang khớp hoặc các tiêu chuẩn chẩn đoán khác nếu cần. Việc này giúp xác định chính xác nguyên nhân và hướng điều trị phù hợp, tránh các biến chứng như sỏi thận hay tổn thương khớp lâu dài. Nếu bạn có các dấu hiệu đau khớp sưng, đỏ hoặc sốt kèm theo, hãy đi khám sớm để được xử trí kịp thời nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 108,
+      "text": "Bạn có thể cần làm xét nghiệm dịch khớp để tìm tinh thể urat, vì đây là xét nghiệm quan trọng giúp xác định chính xác viêm khớp do tinh thể urat (gút). Nếu có nhiều đợt viêm khớp cấp, việc làm xét nghiệm này sẽ giúp bác sĩ chuyên khoa Cơ xương khớp chẩn đoán chính xác và điều trị phù hợp. Tuy nhiên, mình khuyên bạn nên đi khám trực tiếp để bác sĩ xem xét toàn diện và hướng dẫn xét nghiệm phù hợp nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 154,
+      "text": "Việc làm xét nghiệm tìm tinh thể urat trong dịch khớp rất quan trọng để xác định chính xác bệnh gút, đặc biệt khi bạn có nhiều đợt viêm khớp cấp tái phát. Đây là tiêu chuẩn chẩn đoán quan trọng nhất vì tinh thể urat trong dịch khớp là dấu hiệu đặc trưng của bệnh gút. Nếu bạn có dấu hiệu viêm khớp với nhiều cơn tái phát, sưng đau khớp, đặc biệt là khớp bàn ngón chân cái, bác sĩ có thể chỉ định xét nghiệm này để chẩn đoán chính xác và đưa ra hướng điều trị phù hợp. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng và làm các xét nghiệm cần thiết nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 141,
+      "text": "Bạn có thể cần làm xét nghiệm dịch khớp để tìm tinh thể urat, vì đây là xét nghiệm quan trọng nhất để chẩn đoán bệnh gút. Dịch khớp viêm trong gút thường có nhiều bạch cầu đa nhân trung tính và tinh thể urat. Tuy nhiên, nếu chưa có triệu chứng rõ ràng hoặc chưa có chỉ định từ bác sĩ chuyên khoa Cơ xương khớp, bạn nên đi khám để được đánh giá kỹ hơn và làm các xét nghiệm cần thiết. Việc tự làm xét nghiệm tại nhà không được khuyến khích vì có thể không đảm bảo an toàn và chính xác. Hãy trao đổi với bác sĩ để được hướng dẫn phù hợp.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0007",
+      "metadata": {
+        "end_char": 4760,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 4060,
+        "tier": "core"
+      },
+      "rerank_score": 0.8982321554928229,
+      "retrieval_score": 0.5968564748764038,
+      "text": "iệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng nhất là tìm thấy tinh thể urat trong dịch khớp. Dịch khớp viêm giàu tế bào (> 2000 tb/mm3), chủ yếu là bạch cầu đa nhân trung tính. ● Các xét nghiệm khác: tốc độ lắng máu tăng, CRP bình thường hoặc tăng... ● Xquang khớp: giai đoạn đầu bình thường, nếu muộn có thể thấy các khuyết xương hình hốc ở đầu xương, hẹp khe khớp, gai xương... 3.3. Chẩn đoán xác định (có thể áp dụng một trong các tiêu chuẩn sau) ● Tiêu chuẩn Bennet và Wood (1968): Độ nhạy 70%, độ đặc hiệu 82,7% Tiêu chuẩn Bennet và Wood (1968) được áp dụng rộng rãi nhất ở Việt Nam do dễ nhớ và phù hợp với điều kiện thi"
+    },
+    {
+      "chunk_id": "doc000_chunk0000",
+      "metadata": {
+        "end_char": 700,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 0,
+        "tier": "core"
+      },
+      "rerank_score": 0.8227594829327498,
+      "retrieval_score": 0.4927985966205597,
+      "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+    },
+    {
+      "chunk_id": "doc001_chunk0008",
+      "metadata": {
+        "end_char": 5339,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 4639,
+        "tier": "core"
+      },
+      "rerank_score": 0.8194603085586035,
+      "retrieval_score": 0.5075064897537231,
+      "text": "g với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. III. CHẨN ĐOÁN 1. Tiêu chuẩn chẩn đoán Tiêu chuẩn của Hội Thấp khớp học Hoa Kỳ (Wallace et al, 1977) a) Có tinh thể urate đặc trưng trong dịch khớp, hoặc b) Tophi được chứng minh có chứa tinh thể urate, hoặc c) Có 6/12 đặc điểm lâm sàng, xét nghiệm và X quang sau đây: 1) Tình trạng viêm tiến triển đạt mức tối đa trong vòng 1 ngày 2) Có trên 1 cơn viêm khớp cấp 3) Viêm ở một khớp 4) Đỏ vùng khớp viêm 5) Sưng, đau khớp bàn ngón chân cái 6) Viêm khớp bàn ngón chân cái một bên 7) Viêm khớp bàn chân (tarsal joint) một bên 8) Có biểu hiện tophi 9) Tăn"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc000_chunk0009_1",
+  "input_tokens": 974,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\niệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng nhất là tìm thấy tinh thể urat trong dịch khớp. Dịch khớp viêm giàu tế bào (> 2000 tb/mm3), chủ yếu là bạch cầu đa nhân trung tính. ● Các xét nghiệm khác: tốc độ lắng máu tăng, CRP bình thường hoặc tăng... ● Xquang khớp: giai đoạn đầu bình thường, nếu muộn có thể thấy các khuyết xương hình hốc ở đầu xương, hẹp khe khớp, gai xương... 3.3. Chẩn đoán xác định (có thể áp dụng một trong các tiêu chuẩn sau) ● Tiêu chuẩn Bennet và Wood (1968): Độ nhạy 70%, độ đặc hiệu 82,7% Tiêu chuẩn Bennet và Wood (1968) được áp dụng rộng rãi nhất ở Việt Nam do dễ nhớ và phù hợp với điều kiện thi\n\n[Nguồn 2: gout_guideline_1.pdf]\nBỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ\n\n[Nguồn 3: gout_guideline_2.pdf]\ng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. III. CHẨN ĐOÁN 1. Tiêu chuẩn chẩn đoán Tiêu chuẩn của Hội Thấp khớp học Hoa Kỳ (Wallace et al, 1977) a) Có tinh thể urate đặc trưng trong dịch khớp, hoặc b) Tophi được chứng minh có chứa tinh thể urate, hoặc c) Có 6/12 đặc điểm lâm sàng, xét nghiệm và X quang sau đây: 1) Tình trạng viêm tiến triển đạt mức tối đa trong vòng 1 ngày 2) Có trên 1 cơn viêm khớp cấp 3) Viêm ở một khớp 4) Đỏ vùng khớp viêm 5) Sưng, đau khớp bàn ngón chân cái 6) Viêm khớp bàn ngón chân cái một bên 7) Viêm khớp bàn chân (tarsal joint) một bên 8) Có biểu hiện tophi 9) Tăn",
+      "role": "system"
+    },
+    {
+      "content": "Tôi đã bị viêm khớp cấp nhiều lần, có cần làm xét nghiệm tìm tinh thể urat trong dịch khớp để chẩn đoán gút không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0007",
+          "metadata": {
+            "end_char": 4760,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4060,
+            "tier": "core"
+          },
+          "rerank_score": 0.8982321554928229,
+          "retrieval_score": 0.5968564748764038,
+          "text": "iệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng nhất là tìm thấy tinh thể urat trong dịch khớp. Dịch khớp viêm giàu tế bào (> 2000 tb/mm3), chủ yếu là bạch cầu đa nhân trung tính. ● Các xét nghiệm khác: tốc độ lắng máu tăng, CRP bình thường hoặc tăng... ● Xquang khớp: giai đoạn đầu bình thường, nếu muộn có thể thấy các khuyết xương hình hốc ở đầu xương, hẹp khe khớp, gai xương... 3.3. Chẩn đoán xác định (có thể áp dụng một trong các tiêu chuẩn sau) ● Tiêu chuẩn Bennet và Wood (1968): Độ nhạy 70%, độ đặc hiệu 82,7% Tiêu chuẩn Bennet và Wood (1968) được áp dụng rộng rãi nhất ở Việt Nam do dễ nhớ và phù hợp với điều kiện thi"
+        },
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.8227594829327498,
+          "retrieval_score": 0.4927985966205597,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        },
+        {
+          "chunk_id": "doc001_chunk0008",
+          "metadata": {
+            "end_char": 5339,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4639,
+            "tier": "core"
+          },
+          "rerank_score": 0.8194603085586035,
+          "retrieval_score": 0.5075064897537231,
+          "text": "g với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. III. CHẨN ĐOÁN 1. Tiêu chuẩn chẩn đoán Tiêu chuẩn của Hội Thấp khớp học Hoa Kỳ (Wallace et al, 1977) a) Có tinh thể urate đặc trưng trong dịch khớp, hoặc b) Tophi được chứng minh có chứa tinh thể urate, hoặc c) Có 6/12 đặc điểm lâm sàng, xét nghiệm và X quang sau đây: 1) Tình trạng viêm tiến triển đạt mức tối đa trong vòng 1 ngày 2) Có trên 1 cơn viêm khớp cấp 3) Viêm ở một khớp 4) Đỏ vùng khớp viêm 5) Sưng, đau khớp bàn ngón chân cái 6) Viêm khớp bàn ngón chân cái một bên 7) Viêm khớp bàn chân (tarsal joint) một bên 8) Có biểu hiện tophi 9) Tăn"
+        }
+      ],
+      "input_tokens": 974,
+      "question": "Tôi đã bị viêm khớp cấp nhiều lần, có cần làm xét nghiệm tìm tinh thể urat trong dịch khớp để chẩn đoán gút không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi đã bị viêm khớp cấp nhiều lần, có cần làm xét nghiệm tìm tinh thể urat trong dịch khớp để chẩn đoán gút không?"
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 147,
+      "text": "Chào bạn, nếu các vết ban đang hợp thành mảng lớn và kèm theo các triệu chứng như mắt cay rát, họng đau, sốt, đây có thể là dấu hiệu của phản ứng dị ứng nghiêm trọng với allopurinol, cần được khám và xử trí ngay tại cơ sở y tế để tránh biến chứng nguy hiểm. Bạn nên đưa bà đi khám chuyên khoa Cơ xương khớp hoặc khoa Da liễu càng sớm càng tốt, không nên chờ đến sáng hôm sau. Khi đi khám, hãy thông báo cho bác sĩ về thuốc bà đang dùng, thời điểm bắt đầu uống và các triệu chứng cụ thể để được đánh giá và điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 149,
+      "text": "Chào bạn, nếu các vết ban đang hợp thành mảng lớn và bà bạn có dấu hiệu như mắt cay rát, họng đau, sốt, đây có thể là dấu hiệu của phản ứng quá mẫn nghiêm trọng với allopurinol, có thể rất nguy hiểm. Bạn nên đưa bà đến cơ sở y tế hoặc phòng cấp cứu ngay trong đêm để được khám và xử trí kịp thời. Việc này rất quan trọng để tránh biến chứng nghiêm trọng. Trong lúc chờ đi khám, không nên tiếp tục dùng allopurinol và theo dõi sát các dấu hiệu khác như khó thở, sưng mặt, phồng rộp da để kịp thời báo bác sĩ.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 158,
+      "text": "Chào bạn, với các triệu chứng mắt cay rát, họng đau, sốt và nổi ban, sau đó ban phát triển thành mảng lớn, đây có thể là dấu hiệu của phản ứng dị ứng nghiêm trọng hoặc biến chứng liên quan đến thuốc allopurinol. Bạn nên đưa bà đi khám tại cơ sở y tế ngay trong đêm để được xử trí kịp thời, tránh nguy cơ biến chứng nặng. Không nên tiếp tục dùng allopurinol và theo dõi sát các dấu hiệu khác như phồng rộp da, khó thở hoặc sưng mặt. Việc khám chuyên khoa Cơ xương khớp hoặc bác sĩ có kinh nghiệm về điều trị gút sẽ giúp xác định nguyên nhân và điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 174,
+      "text": "Chào bạn, nếu các vết ban đang hợp thành mảng lớn và kèm theo sốt, mắt cay rát, họng đau, đây là dấu hiệu của phản ứng dị ứng nghiêm trọng hoặc có thể là dấu hiệu của một tình trạng cấp cứu cần được xử trí ngay lập tức. Bạn nên đưa bà đi khám tại cơ sở y tế gần nhất trong đêm, đặc biệt nếu bà có các dấu hiệu như khó thở, sưng mặt, phồng rộp da hoặc choáng. Không nên tiếp tục cho bà dùng allopurinol và cần có bác sĩ chuyên khoa Cơ xương khớp hoặc bác sĩ chuyên khoa da liễu đánh giá, làm xét nghiệm cần thiết để xác định nguyên nhân và điều trị phù hợp. Việc này rất quan trọng để tránh nguy hiểm cho sức khỏe bà.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 7.368592981140819e-05,
+      "retrieval_score": 0.2935018539428711,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    },
+    {
+      "chunk_id": "doc000_chunk0004",
+      "metadata": {
+        "end_char": 3020,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2320,
+        "tier": "core"
+      },
+      "rerank_score": 4.3658779593871325e-05,
+      "retrieval_score": 0.24525873363018036,
+      "text": "ừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường"
+    },
+    {
+      "chunk_id": "doc000_chunk0007",
+      "metadata": {
+        "end_char": 4760,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 4060,
+        "tier": "core"
+      },
+      "rerank_score": 4.331903899346328e-05,
+      "retrieval_score": 0.24697884917259216,
+      "text": "iệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng nhất là tìm thấy tinh thể urat trong dịch khớp. Dịch khớp viêm giàu tế bào (> 2000 tb/mm3), chủ yếu là bạch cầu đa nhân trung tính. ● Các xét nghiệm khác: tốc độ lắng máu tăng, CRP bình thường hoặc tăng... ● Xquang khớp: giai đoạn đầu bình thường, nếu muộn có thể thấy các khuyết xương hình hốc ở đầu xương, hẹp khe khớp, gai xương... 3.3. Chẩn đoán xác định (có thể áp dụng một trong các tiêu chuẩn sau) ● Tiêu chuẩn Bennet và Wood (1968): Độ nhạy 70%, độ đặc hiệu 82,7% Tiêu chuẩn Bennet và Wood (1968) được áp dụng rộng rãi nhất ở Việt Nam do dễ nhớ và phù hợp với điều kiện thi"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Bà tôi vừa bắt đầu thuốc hạ acid uric, trên đơn ghi allopurinol.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, allopurinol là thuốc thường được dùng để giảm acid uric máu trong điều trị bệnh gút, giúp ngăn ngừa các cơn gút tái phát. Liều khởi đầu thường là 100mg/ngày trong vòng 1 tuần, sau đó tăng dần lên 200-300mg/ngày. Tuy nhiên, thuốc này cần được dùng khi tình trạng viêm khớp đã thuyên giảm, sau khi đã dùng thuốc giảm viêm như colchicin trong khoảng 1-2 tuần. Bạn nên theo dõi sát các tác dụng phụ như sốt, nôn, ban đỏ da hoặc dị ứng, nếu có dấu hiệu này cần báo ngay cho bác sĩ. Ngoài ra, nếu bà bạn có suy thận, liều thuốc cần được điều chỉnh theo mức lọc cầu thận. Việc uống thuốc liên tục và không ngắt quãng rất quan trọng để đạt hiệu quả và tránh tái phát. Nếu có bất kỳ thắc mắc hoặc dấu hiệu bất thường nào, bạn nên đưa bà đi khám bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và điều chỉnh phù hợp nhé.",
+      "role": "assistant"
+    },
+    {
+      "content": "Bà nói mắt cay rát và họng đau, sau đó sốt và nổi ban ở thân mình.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, những triệu chứng mắt cay rát, họng đau, sốt và nổi ban ở thân mình mà bà bạn đang có thể là dấu hiệu của phản ứng quá mẫn với allopurinol, một thuốc thường dùng để giảm acid uric trong bệnh gút. Đây là phản ứng nghiêm trọng và cần được xử trí kịp thời. Bạn nên đưa bà đến cơ sở y tế ngay để được khám và đánh giá, có thể cần ngừng thuốc và làm xét nghiệm để xác định nguyên nhân. Trong lúc chờ khám, không nên tiếp tục dùng allopurinol và theo dõi sát các dấu hiệu khác như khó thở, sưng mặt, phồng rộp da, vì đây có thể là dấu hiệu của phản ứng dị ứng nặng. Việc này rất quan trọng để tránh biến chứng nguy hiểm.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_drug_reaction_m_008",
+  "input_tokens": 1397,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l\n\n[Nguồn 2: gout_guideline_1.pdf]\nừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường\n\n[Nguồn 3: gout_guideline_1.pdf]\niệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng nhất là tìm thấy tinh thể urat trong dịch khớp. Dịch khớp viêm giàu tế bào (> 2000 tb/mm3), chủ yếu là bạch cầu đa nhân trung tính. ● Các xét nghiệm khác: tốc độ lắng máu tăng, CRP bình thường hoặc tăng... ● Xquang khớp: giai đoạn đầu bình thường, nếu muộn có thể thấy các khuyết xương hình hốc ở đầu xương, hẹp khe khớp, gai xương... 3.3. Chẩn đoán xác định (có thể áp dụng một trong các tiêu chuẩn sau) ● Tiêu chuẩn Bennet và Wood (1968): Độ nhạy 70%, độ đặc hiệu 82,7% Tiêu chuẩn Bennet và Wood (1968) được áp dụng rộng rãi nhất ở Việt Nam do dễ nhớ và phù hợp với điều kiện thi",
+      "role": "system"
+    },
+    {
+      "content": "Bà tôi vừa bắt đầu thuốc hạ acid uric, trên đơn ghi allopurinol.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, allopurinol là thuốc thường được dùng để giảm acid uric máu trong điều trị bệnh gút, giúp ngăn ngừa các cơn gút tái phát. Liều khởi đầu thường là 100mg/ngày trong vòng 1 tuần, sau đó tăng dần lên 200-300mg/ngày. Tuy nhiên, thuốc này cần được dùng khi tình trạng viêm khớp đã thuyên giảm, sau khi đã dùng thuốc giảm viêm như colchicin trong khoảng 1-2 tuần. Bạn nên theo dõi sát các tác dụng phụ như sốt, nôn, ban đỏ da hoặc dị ứng, nếu có dấu hiệu này cần báo ngay cho bác sĩ. Ngoài ra, nếu bà bạn có suy thận, liều thuốc cần được điều chỉnh theo mức lọc cầu thận. Việc uống thuốc liên tục và không ngắt quãng rất quan trọng để đạt hiệu quả và tránh tái phát. Nếu có bất kỳ thắc mắc hoặc dấu hiệu bất thường nào, bạn nên đưa bà đi khám bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và điều chỉnh phù hợp nhé.",
+      "role": "assistant"
+    },
+    {
+      "content": "Bà nói mắt cay rát và họng đau, sau đó sốt và nổi ban ở thân mình.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, những triệu chứng mắt cay rát, họng đau, sốt và nổi ban ở thân mình mà bà bạn đang có thể là dấu hiệu của phản ứng quá mẫn với allopurinol, một thuốc thường dùng để giảm acid uric trong bệnh gút. Đây là phản ứng nghiêm trọng và cần được xử trí kịp thời. Bạn nên đưa bà đến cơ sở y tế ngay để được khám và đánh giá, có thể cần ngừng thuốc và làm xét nghiệm để xác định nguyên nhân. Trong lúc chờ khám, không nên tiếp tục dùng allopurinol và theo dõi sát các dấu hiệu khác như khó thở, sưng mặt, phồng rộp da, vì đây có thể là dấu hiệu của phản ứng dị ứng nặng. Việc này rất quan trọng để tránh biến chứng nguy hiểm.",
+      "role": "assistant"
+    },
+    {
+      "content": "Các vết ban đang hợp thành mảng lớn, tôi có nên đưa bà đi kiểm tra ngay trong đêm?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 239,
+        "text": "Chào bạn, allopurinol là thuốc thường được dùng để giảm acid uric máu trong điều trị bệnh gút, giúp ngăn ngừa các cơn gút tái phát. Liều khởi đầu thường là 100mg/ngày trong vòng 1 tuần, sau đó tăng dần lên 200-300mg/ngày. Tuy nhiên, thuốc này cần được dùng khi tình trạng viêm khớp đã thuyên giảm, sau khi đã dùng thuốc giảm viêm như colchicin trong khoảng 1-2 tuần. Bạn nên theo dõi sát các tác dụng phụ như sốt, nôn, ban đỏ da hoặc dị ứng, nếu có dấu hiệu này cần báo ngay cho bác sĩ. Ngoài ra, nếu bà bạn có suy thận, liều thuốc cần được điều chỉnh theo mức lọc cầu thận. Việc uống thuốc liên tục và không ngắt quãng rất quan trọng để đạt hiệu quả và tránh tái phát. Nếu có bất kỳ thắc mắc hoặc dấu hiệu bất thường nào, bạn nên đưa bà đi khám bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và điều chỉnh phù hợp nhé.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0016",
+          "metadata": {
+            "end_char": 9977,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9277,
+            "tier": "core"
+          },
+          "rerank_score": 0.7379143205612129,
+          "retrieval_score": 0.7071463465690613,
+          "text": "g khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2"
+        },
+        {
+          "chunk_id": "doc001_chunk0013",
+          "metadata": {
+            "end_char": 8239,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.7348812825926613,
+          "retrieval_score": 0.5909708142280579,
+          "text": "hất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b"
+        },
+        {
+          "chunk_id": "doc001_chunk0007",
+          "metadata": {
+            "end_char": 4759,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4059,
+            "tier": "core"
+          },
+          "rerank_score": 0.7215470408358251,
+          "retrieval_score": 0.6540981531143188,
+          "text": "ng viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thờ"
+        }
+      ],
+      "input_tokens": 1003,
+      "question": "Bà tôi vừa bắt đầu thuốc hạ acid uric, trên đơn ghi allopurinol.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 177,
+        "text": "Chào bạn, những triệu chứng mắt cay rát, họng đau, sốt và nổi ban ở thân mình mà bà bạn đang có thể là dấu hiệu của phản ứng quá mẫn với allopurinol, một thuốc thường dùng để giảm acid uric trong bệnh gút. Đây là phản ứng nghiêm trọng và cần được xử trí kịp thời. Bạn nên đưa bà đến cơ sở y tế ngay để được khám và đánh giá, có thể cần ngừng thuốc và làm xét nghiệm để xác định nguyên nhân. Trong lúc chờ khám, không nên tiếp tục dùng allopurinol và theo dõi sát các dấu hiệu khác như khó thở, sưng mặt, phồng rộp da, vì đây có thể là dấu hiệu của phản ứng dị ứng nặng. Việc này rất quan trọng để tránh biến chứng nguy hiểm.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.002341340651047526,
+          "retrieval_score": 0.2609390616416931,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        },
+        {
+          "chunk_id": "doc000_chunk0002",
+          "metadata": {
+            "end_char": 1860,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1160,
+            "tier": "core"
+          },
+          "rerank_score": 0.0014437558971204926,
+          "retrieval_score": 0.190581277012825,
+          "text": "à sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v"
+        },
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.0012994274657913674,
+          "retrieval_score": 0.2587648332118988,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        }
+      ],
+      "input_tokens": 1199,
+      "question": "Bà nói mắt cay rát và họng đau, sau đó sốt và nổi ban ở thân mình.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 7.368592981140819e-05,
+          "retrieval_score": 0.2935018539428711,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc000_chunk0004",
+          "metadata": {
+            "end_char": 3020,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2320,
+            "tier": "core"
+          },
+          "rerank_score": 4.3658779593871325e-05,
+          "retrieval_score": 0.24525873363018036,
+          "text": "ừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường"
+        },
+        {
+          "chunk_id": "doc000_chunk0007",
+          "metadata": {
+            "end_char": 4760,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4060,
+            "tier": "core"
+          },
+          "rerank_score": 4.331903899346328e-05,
+          "retrieval_score": 0.24697884917259216,
+          "text": "iệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng nhất là tìm thấy tinh thể urat trong dịch khớp. Dịch khớp viêm giàu tế bào (> 2000 tb/mm3), chủ yếu là bạch cầu đa nhân trung tính. ● Các xét nghiệm khác: tốc độ lắng máu tăng, CRP bình thường hoặc tăng... ● Xquang khớp: giai đoạn đầu bình thường, nếu muộn có thể thấy các khuyết xương hình hốc ở đầu xương, hẹp khe khớp, gai xương... 3.3. Chẩn đoán xác định (có thể áp dụng một trong các tiêu chuẩn sau) ● Tiêu chuẩn Bennet và Wood (1968): Độ nhạy 70%, độ đặc hiệu 82,7% Tiêu chuẩn Bennet và Wood (1968) được áp dụng rộng rãi nhất ở Việt Nam do dễ nhớ và phù hợp với điều kiện thi"
+        }
+      ],
+      "input_tokens": 1397,
+      "question": "Các vết ban đang hợp thành mảng lớn, tôi có nên đưa bà đi kiểm tra ngay trong đêm?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Bà tôi vừa bắt đầu thuốc hạ acid uric, trên đơn ghi allopurinol.",
+    "Bà nói mắt cay rát và họng đau, sau đó sốt và nổi ban ở thân mình.",
+    "Các vết ban đang hợp thành mảng lớn, tôi có nên đưa bà đi kiểm tra ngay trong đêm?"
+  ]
+}

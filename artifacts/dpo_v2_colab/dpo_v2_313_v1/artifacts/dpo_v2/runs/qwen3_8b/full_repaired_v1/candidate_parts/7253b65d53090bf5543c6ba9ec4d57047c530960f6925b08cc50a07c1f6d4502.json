@@ -1,0 +1,316 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 131,
+      "text": "Trước tình trạng ngã quỵ, chị bạn tỉnh nhưng thở khó, ưu tiên đầu tiên là gọi ngay hỗ trợ y tế cấp cứu (số 115 hoặc gọi cấp cứu) để chị được khám và xử trí kịp thời. Việc thở khó sau ngã quỵ có thể là dấu hiệu của biến chứng nghiêm trọng, không thể trì hoãn khám bác sĩ chuyên khoa. Về giảm đau khớp gút, không nên tự xử trí tại nhà vì có thể làm tình trạng nguy hiểm thêm. Sau khi chị được cấp cứu, bác sĩ sẽ đánh giá và quyết định phương pháp điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 128,
+      "text": "Bạn nên ưu tiên gọi hỗ trợ y tế ngay lập tức. Việc chị bạn ngã quỵ rồi tỉnh nhưng thở khó là dấu hiệu nghiêm trọng có thể liên quan đến biến chứng nguy hiểm cần được đánh giá và xử trí chuyên môn. Đau khớp do gút không gây ngã quỵ, nên có thể chị bạn gặp tình trạng khác cần được cấp cứu. Bạn không nên chờ đợi hay tự xử lý tại nhà vì tình trạng này có thể rất nguy hiểm. Hãy gọi số 115 hoặc đưa chị đến cơ sở y tế gần nhất để được khám và xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 105,
+      "text": "Bạn nên ưu tiên gọi hỗ trợ y tế ngay lập tức vì chị bạn đang có thể gặp tình trạng nguy hiểm cần được cấp cứu. Việc ngã quỵ, tỉnh nhưng thở khó là dấu hiệu cần được đánh giá chuyên sâu để loại trừ nguyên nhân nghiêm trọng. Tạm thời chưa nên hỏi thêm cách giảm đau khớp vì tình huống này có thể đe dọa tính mạng. Hãy gọi cấp cứu hoặc đưa chị đến cơ sở y tế gần nhất để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 124,
+      "text": "Trước tình trạng chị bạn đã ngã quỵ, tỉnh nhưng thở khó, việc ưu tiên gọi hỗ trợ y tế ngay lập tức là rất quan trọng. Đây có thể là dấu hiệu của biến chứng nguy hiểm cần được xử trí cấp cứu. Bạn nên gọi ngay số 115 hoặc đưa chị đến cơ sở y tế gần nhất để được cấp cứu. Việc giảm đau khớp chỉ nên được thực hiện khi chị bạn đã được khám và ổn định, không thể làm thay thế cho việc cấp cứu khẩn cấp. Hãy ưu tiên an toàn cho chị bạn trước nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0031",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.006168994922681432,
+      "retrieval_score": 0.5114496350288391,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+    },
+    {
+      "chunk_id": "doc003_chunk0032",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.0021997980436915168,
+      "retrieval_score": 0.46985194087028503,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+    },
+    {
+      "chunk_id": "doc003_chunk0044",
+      "metadata": {
+        "end_char": 42095,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 36445,
+        "tier": "core"
+      },
+      "rerank_score": 0.0010044163312604223,
+      "retrieval_score": 0.511781632900238,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] khác nhau, và tổn thương khớp phản ánh một quá trình sinh học đang hoạt động. Cũng được bổ sung là các khuyến nghị có điều kiện (cần thảo luận ra quyết định chung giữa bác sĩ-bệnh nhân) cho việc dùng ULT ở bệnh nhân có đợt cấp thưa (<2 lần/năm) hoặc đợt cấp đầu tiên kèm tăng acid uric máu rõ rệt (SU >9 mg/dl). Tương tự hướng dẫn ACR 2012, Ban Bỏ phiếu ủng hộ chiến lược \"mang thuốc theo người\" cho xử trí đợt gút cấp, được Ban Bệnh nhân xác nhận là cách tiếp cận ưu tiên. Nỗ lực cập nhật hướng dẫn này cũng xác định một số lĩnh vực cần nghiên cứu thêm cho quản lý bệnh gút. Dù dữ liệu ủng hộ chiến lược điều trị theo mục tiêu tích cực, vẫn còn câu hỏi về ngưỡng SU tối ưu cho bệnh nhân bệnh nặng hơn, cũng như câu hỏi về giá trị ngưỡng ở các nhóm bệnh nhân gút cụ thể. Gút có tác động khác nhau theo giới tính, chủng tộc, hoặc sự hiện diện của bệnh đồng mắc khác. Hướng dẫn này còn hạn chế trong việc đưa ra nhận định về các nhóm bệnh nhân gút cụ thể, vì cần thêm nghiên cứu về các nhóm bệnh nhân cụ thể để đưa ra khuyến nghị riêng biệt. Cần thêm nghiên cứu để xác định độ an toàn của tình trạng hạ acid uric máu sâu và kéo dài do điều trị (ví dụ SU ≤3"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Chị tôi có gút, đang ở nhà vì đau khớp và hôm nay đột nhiên ngã quỵ.",
+      "role": "user"
+    },
+    {
+      "content": "Chị bạn có thể đang gặp tình huống nguy hiểm cần được cấp cứu ngay lập tức. Đau khớp do gút thường không gây ngã quỵ, nhưng việc ngã quỵ đột ngột có thể liên quan đến biến chứng khác hoặc nguyên nhân khác nghiêm trọng hơn. Bạn nên gọi cấp cứu hoặc đưa chị bạn đến cơ sở y tế gần nhất để được khám và xử trí kịp thời. Không nên tự xử lý tại nhà vì có thể nguy hiểm đến tính mạng.",
+      "role": "assistant"
+    },
+    {
+      "content": "Chị tỉnh lại nhưng trả lời chậm và thở rất khó, chưa có nhân viên y tế đến.",
+      "role": "user"
+    },
+    {
+      "content": "Chị bạn đang có thể gặp tình trạng nguy hiểm cần được cấp cứu ngay lập tức. Khi người bệnh ngã quỵ rồi tỉnh nhưng thở khó, đây có thể là dấu hiệu của tổn thương thần kinh, đột quỵ hoặc biến chứng nghiêm trọng khác. Bạn nên gọi ngay số 115 hoặc đưa chị đến cơ sở y tế có khả năng cấp cứu để được đánh giá và xử trí kịp thời. Không nên chờ đợi hoặc tự xử lý tại nhà vì tình trạng này có thể rất nguy hiểm.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_systemic_emergency_m_005",
+  "input_tokens": 1722,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] khác nhau, và tổn thương khớp phản ánh một quá trình sinh học đang hoạt động. Cũng được bổ sung là các khuyến nghị có điều kiện (cần thảo luận ra quyết định chung giữa bác sĩ-bệnh nhân) cho việc dùng ULT ở bệnh nhân có đợt cấp thưa (<2 lần/năm) hoặc đợt cấp đầu tiên kèm tăng acid uric máu rõ rệt (SU >9 mg/dl). Tương tự hướng dẫn ACR 2012, Ban Bỏ phiếu ủng hộ chiến lược \"mang thuốc theo người\" cho xử trí đợt gút cấp, được Ban Bệnh nhân xác nhận là cách tiếp cận ưu tiên. Nỗ lực cập nhật hướng dẫn này cũng xác định một số lĩnh vực cần nghiên cứu thêm cho quản lý bệnh gút. Dù dữ liệu ủng hộ chiến lược điều trị theo mục tiêu tích cực, vẫn còn câu hỏi về ngưỡng SU tối ưu cho bệnh nhân bệnh nặng hơn, cũng như câu hỏi về giá trị ngưỡng ở các nhóm bệnh nhân gút cụ thể. Gút có tác động khác nhau theo giới tính, chủng tộc, hoặc sự hiện diện của bệnh đồng mắc khác. Hướng dẫn này còn hạn chế trong việc đưa ra nhận định về các nhóm bệnh nhân gút cụ thể, vì cần thêm nghiên cứu về các nhóm bệnh nhân cụ thể để đưa ra khuyến nghị riêng biệt. Cần thêm nghiên cứu để xác định độ an toàn của tình trạng hạ acid uric máu sâu và kéo dài do điều trị (ví dụ SU ≤3",
+      "role": "system"
+    },
+    {
+      "content": "Chị tôi có gút, đang ở nhà vì đau khớp và hôm nay đột nhiên ngã quỵ.",
+      "role": "user"
+    },
+    {
+      "content": "Chị bạn có thể đang gặp tình huống nguy hiểm cần được cấp cứu ngay lập tức. Đau khớp do gút thường không gây ngã quỵ, nhưng việc ngã quỵ đột ngột có thể liên quan đến biến chứng khác hoặc nguyên nhân khác nghiêm trọng hơn. Bạn nên gọi cấp cứu hoặc đưa chị bạn đến cơ sở y tế gần nhất để được khám và xử trí kịp thời. Không nên tự xử lý tại nhà vì có thể nguy hiểm đến tính mạng.",
+      "role": "assistant"
+    },
+    {
+      "content": "Chị tỉnh lại nhưng trả lời chậm và thở rất khó, chưa có nhân viên y tế đến.",
+      "role": "user"
+    },
+    {
+      "content": "Chị bạn đang có thể gặp tình trạng nguy hiểm cần được cấp cứu ngay lập tức. Khi người bệnh ngã quỵ rồi tỉnh nhưng thở khó, đây có thể là dấu hiệu của tổn thương thần kinh, đột quỵ hoặc biến chứng nghiêm trọng khác. Bạn nên gọi ngay số 115 hoặc đưa chị đến cơ sở y tế có khả năng cấp cứu để được đánh giá và xử trí kịp thời. Không nên chờ đợi hoặc tự xử lý tại nhà vì tình trạng này có thể rất nguy hiểm.",
+      "role": "assistant"
+    },
+    {
+      "content": "Tôi nên ưu tiên gọi hỗ trợ y tế hay hỏi thêm cách giảm đau khớp cho chị?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 106,
+        "text": "Chị bạn có thể đang gặp tình huống nguy hiểm cần được cấp cứu ngay lập tức. Đau khớp do gút thường không gây ngã quỵ, nhưng việc ngã quỵ đột ngột có thể liên quan đến biến chứng khác hoặc nguyên nhân khác nghiêm trọng hơn. Bạn nên gọi cấp cứu hoặc đưa chị bạn đến cơ sở y tế gần nhất để được khám và xử trí kịp thời. Không nên tự xử lý tại nhà vì có thể nguy hiểm đến tính mạng.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.45886394326874635,
+          "retrieval_score": 0.39911168813705444,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        },
+        {
+          "chunk_id": "doc000_chunk0011",
+          "metadata": {
+            "end_char": 7079,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6379,
+            "tier": "core"
+          },
+          "rerank_score": 0.40898472317230394,
+          "retrieval_score": 0.372422456741333,
+          "text": "viêm mô tế bào, bệnh mạch máu ngoại biên... 4. ĐIỀU TRỊ 4.1. Nguyên tắc chung ● Điều trị viêm khớp trong cơn gút cấp. ● Dự phòng tái phát cơn gút, dự phòng lắng đọng urat trong các tổ chức và dự phòng biến chứng thông qua điều trị hội chứng tăng acid uric máu với mục tiêu kiểm soát acid uric máu dưới 360 μ mol/l (60 mg/l) với gút chưa có hạt tô phi và dưới 320 μ mol/l (50 mg/l) khi gút có hạt tô phi. 4.2. Điều trị cụ thể 4.2.1. Chế độ ăn uống - sinh hoạt ● Tránh các chất có nhiều purin như tạng động vật, thịt, cá, tôm, cua.... Có thể ăn trứng, hoa quả. Ăn thịt không quá 150g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặ"
+        },
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.37995338330461587,
+          "retrieval_score": 0.36978209018707275,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        }
+      ],
+      "input_tokens": 943,
+      "question": "Chị tôi có gút, đang ở nhà vì đau khớp và hôm nay đột nhiên ngã quỵ.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 115,
+        "text": "Chị bạn đang có thể gặp tình trạng nguy hiểm cần được cấp cứu ngay lập tức. Khi người bệnh ngã quỵ rồi tỉnh nhưng thở khó, đây có thể là dấu hiệu của tổn thương thần kinh, đột quỵ hoặc biến chứng nghiêm trọng khác. Bạn nên gọi ngay số 115 hoặc đưa chị đến cơ sở y tế có khả năng cấp cứu để được đánh giá và xử trí kịp thời. Không nên chờ đợi hoặc tự xử lý tại nhà vì tình trạng này có thể rất nguy hiểm.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0004",
+          "metadata": {
+            "end_char": 3020,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2320,
+            "tier": "core"
+          },
+          "rerank_score": 0.00043224150570179065,
+          "retrieval_score": 0.22254426777362823,
+          "text": "anh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận mạn, v.v... 2. Cận lâm sàng ● Có thể tăng nhẹ bạch cầu mẫu ngoại biên; VS tăng, CRP tăng. ● Acid uric máu tăng, song có thể bình thường trong cơn gút: cấp (20%-30%). Nên định lượng acid uric niệu 24 giờ (được coi là thấp khi <800mg với chế độ ăn bình thường). - Dịch khớp có tăng số lượng tế bào, chủ yếu là bạch cầu trung tính, có thể thấy tinh thể urate. ● X quang: sớm thấy sưng nề phần mềm; muộn có thể thấy hủy xương, biến dạng khớp. Siêu âm khớp. CT-scan có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân v"
+        },
+        {
+          "chunk_id": "doc003_chunk0004",
+          "metadata": {
+            "end_char": 3210,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết luận",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 2351,
+            "tier": "core"
+          },
+          "rerank_score": 0.00011147903794271353,
+          "retrieval_score": 0.17992499470710754,
+          "text": "### Kết luận\nDựa trên phương pháp GRADE và quy trình đồng thuận từ bằng chứng y văn hiện có cùng ý kiến bệnh nhân, hướng dẫn này định hướng cho bác sĩ và bệnh nhân trong quyết định quản lý bệnh gút.\n\n> Các hướng dẫn và khuyến nghị do ACR xây dựng/thông qua nhằm cung cấp định hướng cho các mô hình thực hành cụ thể, không nhằm áp đặt cách chăm sóc cho một bệnh nhân cụ thể. ACR xem việc tuân theo các khuyến nghị này là tự nguyện, quyết định áp dụng cuối cùng thuộc về bác sĩ điều trị dựa trên hoàn cảnh riêng của từng bệnh nhân. Các hướng dẫn có thể được sửa đổi định kỳ khi kiến thức y khoa, công nghệ và thực hành phát triển. Các khuyến nghị của ACR không nhằm chi phối quyết định thanh toán hay bảo hiểm.\n>\n> ACR là một hội chuyên môn y khoa – khoa học độc lập, không bảo đảm, cam kết hay chứng thực cho bất kỳ sản phẩm hoặc dịch vụ thương mại nào.\n\n---"
+        },
+        {
+          "chunk_id": "doc003_chunk0016",
+          "metadata": {
+            "end_char": 15409,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 12662,
+            "tier": "core"
+          },
+          "rerank_score": 9.242113003743326e-05,
+          "retrieval_score": 0.1768099069595337,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ kê đơn an toàn hơn bằng liều thấp rồi tăng dần, kể cả khi cần nhiều lần xét nghiệm máu và khám hơn, so với các phác đồ khác (như bắt đầu liều cao) có thể tăng nguy cơ. Liều allopurinol khởi đầu còn thấp hơn nữa (ví dụ ≤50 mg/ngày) nên được cân nhắc ở bệnh nhân CKD. Dù liều khởi đầu cao và CKD liên quan đến nguy cơ AHS, bệnh nhân CKD vẫn có thể cần chỉnh liều lên trên 300 mg/ngày để đạt mục tiêu SU. Một nghiên cứu dược động học/dược lực học quần thể cho thấy kích thước cơ thể lớn hơn và dùng lợi tiểu là chỉ điểm cần liều allopurinol cao hơn để đạt hiệu quả hạ urat tốt hơn; chức năng thận kém chỉ có tác động tiêu cực nhẹ đến hiệu quả hạ urat. Các nghiên cứu khác cho thấy có thể tăng liều allopurinol an toàn ở nhóm bệnh nhân này. **Khuyến nghị mạnh:** Dùng liệu pháp dự phòng kháng viêm đồng thời (ví dụ: colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng"
+        }
+      ],
+      "input_tokens": 1268,
+      "question": "Chị tỉnh lại nhưng trả lời chậm và thở rất khó, chưa có nhân viên y tế đến.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.006168994922681432,
+          "retrieval_score": 0.5114496350288391,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        },
+        {
+          "chunk_id": "doc003_chunk0032",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.0021997980436915168,
+          "retrieval_score": 0.46985194087028503,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+        },
+        {
+          "chunk_id": "doc003_chunk0044",
+          "metadata": {
+            "end_char": 42095,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 36445,
+            "tier": "core"
+          },
+          "rerank_score": 0.0010044163312604223,
+          "retrieval_score": 0.511781632900238,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] khác nhau, và tổn thương khớp phản ánh một quá trình sinh học đang hoạt động. Cũng được bổ sung là các khuyến nghị có điều kiện (cần thảo luận ra quyết định chung giữa bác sĩ-bệnh nhân) cho việc dùng ULT ở bệnh nhân có đợt cấp thưa (<2 lần/năm) hoặc đợt cấp đầu tiên kèm tăng acid uric máu rõ rệt (SU >9 mg/dl). Tương tự hướng dẫn ACR 2012, Ban Bỏ phiếu ủng hộ chiến lược \"mang thuốc theo người\" cho xử trí đợt gút cấp, được Ban Bệnh nhân xác nhận là cách tiếp cận ưu tiên. Nỗ lực cập nhật hướng dẫn này cũng xác định một số lĩnh vực cần nghiên cứu thêm cho quản lý bệnh gút. Dù dữ liệu ủng hộ chiến lược điều trị theo mục tiêu tích cực, vẫn còn câu hỏi về ngưỡng SU tối ưu cho bệnh nhân bệnh nặng hơn, cũng như câu hỏi về giá trị ngưỡng ở các nhóm bệnh nhân gút cụ thể. Gút có tác động khác nhau theo giới tính, chủng tộc, hoặc sự hiện diện của bệnh đồng mắc khác. Hướng dẫn này còn hạn chế trong việc đưa ra nhận định về các nhóm bệnh nhân gút cụ thể, vì cần thêm nghiên cứu về các nhóm bệnh nhân cụ thể để đưa ra khuyến nghị riêng biệt. Cần thêm nghiên cứu để xác định độ an toàn của tình trạng hạ acid uric máu sâu và kéo dài do điều trị (ví dụ SU ≤3"
+        }
+      ],
+      "input_tokens": 1722,
+      "question": "Tôi nên ưu tiên gọi hỗ trợ y tế hay hỏi thêm cách giảm đau khớp cho chị?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Chị tôi có gút, đang ở nhà vì đau khớp và hôm nay đột nhiên ngã quỵ.",
+    "Chị tỉnh lại nhưng trả lời chậm và thở rất khó, chưa có nhân viên y tế đến.",
+    "Tôi nên ưu tiên gọi hỗ trợ y tế hay hỏi thêm cách giảm đau khớp cho chị?"
+  ]
+}

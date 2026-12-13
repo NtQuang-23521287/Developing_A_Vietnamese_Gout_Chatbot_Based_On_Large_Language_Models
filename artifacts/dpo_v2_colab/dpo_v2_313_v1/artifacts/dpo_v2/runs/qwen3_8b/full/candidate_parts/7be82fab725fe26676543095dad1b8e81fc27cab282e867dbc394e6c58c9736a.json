@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 171,
+      "text": "Chào bạn, với tình trạng bạn đang dùng hydrochlorothiazide để hạ huyết áp và bị gút, theo hướng dẫn hiện nay, khuyến nghị bạn nên chuyển sang thuốc hạ áp khác khi khả thi. Điều này vì hydrochlorothiazide có thể ảnh hưởng đến nồng độ acid uric trong máu, làm tăng nguy cơ đợt gút cấp hoặc làm bệnh gút nặng hơn. Việc chuyển thuốc nên được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng, dựa trên tình trạng sức khỏe và các thuốc đang dùng của bạn. Bạn không nên tự ý ngừng hoặc thay đổi thuốc mà chưa có chỉ định của bác sĩ. Nếu có dấu hiệu đau khớp, sưng nóng đỏ kèm sốt cao, bạn nên đi khám sớm để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 181,
+      "text": "Chào bạn, với tình trạng bạn đang dùng hydrochlorothiazide để hạ huyết áp đồng thời bị gút, khuyến nghị của tài liệu là nên chuyển sang thuốc hạ áp khác khi khả thi, vì thuốc này có thể ảnh hưởng đến nồng độ acid uric trong máu. Tuy nhiên, việc chuyển thuốc cần được cân nhắc kỹ và chỉ nên thực hiện khi lợi ích của việc thay đổi thuốc vượt trội nguy cơ hoặc tác dụng phụ tiềm ẩn. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá toàn diện và lựa chọn thuốc phù hợp nhất với tình trạng sức khỏe của bạn, đặc biệt là khi bạn có bệnh gút. Nếu bạn có dấu hiệu đau khớp sưng nóng, sưng khớp hoặc các triệu chứng khác cần được bác sĩ khám kỹ để xác định và xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 181,
+      "text": "Chào bạn, với tình trạng bạn đang dùng hydrochlorothiazide để hạ huyết áp và bị gút, tài liệu khuyến cáo rằng nên cân nhắc chuyển sang thuốc hạ áp khác khi khả thi, vì hydrochlorothiazide có thể ảnh hưởng đến nồng độ acid uric trong máu. Tuy nhiên, việc chuyển thuốc chỉ nên thực hiện sau khi đánh giá kỹ lưỡng lợi ích và nguy cơ, đặc biệt khi có thể thay thế bằng thuốc như losartan nếu phù hợp. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn cụ thể và lựa chọn thuốc phù hợp nhất với tình trạng sức khỏe của bạn, tránh tự ý thay đổi hoặc ngừng thuốc. Nếu bạn có dấu hiệu đau khớp dữ dội hoặc các triệu chứng khác, hãy đi khám sớm để được xử trí kịp thời nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 179,
+      "text": "Chào bạn, với tình trạng bạn đang dùng hydrochlorothiazide để hạ huyết áp và bị gút, khuyến nghị của hướng dẫn là nên cân nhắc chuyển sang thuốc hạ áp khác khi khả thi. Cụ thể, bạn nên ưu tiên chọn losartan nếu có thể, vì thuốc này có thể ít ảnh hưởng đến nồng độ acid uric hơn. Tuy nhiên, việc chuyển thuốc cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ dựa trên tình trạng sức khỏe tổng thể, bệnh lý kèm theo và các thuốc đang dùng để đảm bảo an toàn và hiệu quả. Bạn không nên tự ý ngừng hoặc đổi thuốc mà không có chỉ định của bác sĩ nhé. Nếu bạn có dấu hiệu đau khớp, sưng, đỏ hoặc các triệu chứng bất thường khác, hãy đi khám sớm để được tư vấn và điều trị phù hợp.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0039",
+      "metadata": {
+        "end_char": 36445,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý thuốc dùng đồng thời",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 34821,
+        "tier": "core"
+      },
+      "rerank_score": 0.9981827168835503,
+      "retrieval_score": 0.6396853923797607,
+      "text": "### Quản lý thuốc dùng đồng thời\n\n- **Khuyến nghị có điều kiện:** Chuyển từ hydrochlorothiazide sang thuốc hạ áp khác khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện:** Ưu tiên chọn losartan làm thuốc hạ áp khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Ngừng aspirin liều thấp (ở bệnh nhân đang dùng vì chỉ định phù hợp), cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Thêm hoặc chuyển thuốc hạ mỡ máu sang fenofibrate, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n\nCác thuốc nêu trên được biết có ảnh hưởng đến nồng độ SU. Ban Bỏ phiếu đưa ra khuyến nghị riêng về hydrochlorothiazide và losartan trong các tình huống lâm sàng mà việc thay đổi khả thi. Việc chuyển, ngừng, hoặc thêm thuốc chỉ nên cân nhắc khi lợi ích tiềm năng về SU/gút vượt trội nguy cơ hoặc hại tiềm năng của việc thay đổi thuốc.\n\nNhận thấy có ít lựa chọn thay thế thực tế cho aspirin liều thấp, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc ngừng thuốc này như một biện pháp giảm SU khi bệnh nhân đang dùng vì chỉ định phù hợp. Tương tự, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc thêm hoặc chuyển các thuốc hạ mỡ máu (như statin, chất gắn acid mật, acid nicotinic, v.v.) sang fenofibrate dù thuốc này có tác dụng hạ urat, vì nguy cơ, bao gồm tác dụng phụ của thuốc, được cho là vượt trội lợi ích tiềm năng. Dù chỉ mang lại tác dụng hạ urat khiêm tốn, việc chuyển từ thuốc ức chế men chuyển angiotensin sang losartan có nguy cơ đủ thấp ở đa số bệnh nhân để đáng cân nhắc thay đổi này khi khả thi.\n\n---"
+    },
+    {
+      "chunk_id": "doc000_chunk0013",
+      "metadata": {
+        "end_char": 8238,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 7539,
+        "tier": "core"
+      },
+      "rerank_score": 0.2238857150970475,
+      "retrieval_score": 0.5111571550369263,
+      "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+    },
+    {
+      "chunk_id": "doc001_chunk0010",
+      "metadata": {
+        "end_char": 6499,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 5799,
+        "tier": "core"
+      },
+      "rerank_score": 0.1753967859238641,
+      "retrieval_score": 0.5320745706558228,
+      "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0039_0",
+  "input_tokens": 1157,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n### Quản lý thuốc dùng đồng thời\n\n- **Khuyến nghị có điều kiện:** Chuyển từ hydrochlorothiazide sang thuốc hạ áp khác khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện:** Ưu tiên chọn losartan làm thuốc hạ áp khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Ngừng aspirin liều thấp (ở bệnh nhân đang dùng vì chỉ định phù hợp), cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Thêm hoặc chuyển thuốc hạ mỡ máu sang fenofibrate, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n\nCác thuốc nêu trên được biết có ảnh hưởng đến nồng độ SU. Ban Bỏ phiếu đưa ra khuyến nghị riêng về hydrochlorothiazide và losartan trong các tình huống lâm sàng mà việc thay đổi khả thi. Việc chuyển, ngừng, hoặc thêm thuốc chỉ nên cân nhắc khi lợi ích tiềm năng về SU/gút vượt trội nguy cơ hoặc hại tiềm năng của việc thay đổi thuốc.\n\nNhận thấy có ít lựa chọn thay thế thực tế cho aspirin liều thấp, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc ngừng thuốc này như một biện pháp giảm SU khi bệnh nhân đang dùng vì chỉ định phù hợp. Tương tự, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc thêm hoặc chuyển các thuốc hạ mỡ máu (như statin, chất gắn acid mật, acid nicotinic, v.v.) sang fenofibrate dù thuốc này có tác dụng hạ urat, vì nguy cơ, bao gồm tác dụng phụ của thuốc, được cho là vượt trội lợi ích tiềm năng. Dù chỉ mang lại tác dụng hạ urat khiêm tốn, việc chuyển từ thuốc ức chế men chuyển angiotensin sang losartan có nguy cơ đủ thấp ở đa số bệnh nhân để đáng cân nhắc thay đổi này khi khả thi.\n\n---\n\n[Nguồn 2: gout_guideline_1.pdf]\nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy\n\n[Nguồn 3: gout_guideline_2.pdf]\n. Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H",
+      "role": "system"
+    },
+    {
+      "content": "Tôi đang dùng hydrochlorothiazide để hạ huyết áp và bị gút, có nên đổi sang thuốc khác không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0039",
+          "metadata": {
+            "end_char": 36445,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý thuốc dùng đồng thời",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 34821,
+            "tier": "core"
+          },
+          "rerank_score": 0.9981827168835503,
+          "retrieval_score": 0.6396853923797607,
+          "text": "### Quản lý thuốc dùng đồng thời\n\n- **Khuyến nghị có điều kiện:** Chuyển từ hydrochlorothiazide sang thuốc hạ áp khác khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện:** Ưu tiên chọn losartan làm thuốc hạ áp khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Ngừng aspirin liều thấp (ở bệnh nhân đang dùng vì chỉ định phù hợp), cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Thêm hoặc chuyển thuốc hạ mỡ máu sang fenofibrate, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n\nCác thuốc nêu trên được biết có ảnh hưởng đến nồng độ SU. Ban Bỏ phiếu đưa ra khuyến nghị riêng về hydrochlorothiazide và losartan trong các tình huống lâm sàng mà việc thay đổi khả thi. Việc chuyển, ngừng, hoặc thêm thuốc chỉ nên cân nhắc khi lợi ích tiềm năng về SU/gút vượt trội nguy cơ hoặc hại tiềm năng của việc thay đổi thuốc.\n\nNhận thấy có ít lựa chọn thay thế thực tế cho aspirin liều thấp, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc ngừng thuốc này như một biện pháp giảm SU khi bệnh nhân đang dùng vì chỉ định phù hợp. Tương tự, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc thêm hoặc chuyển các thuốc hạ mỡ máu (như statin, chất gắn acid mật, acid nicotinic, v.v.) sang fenofibrate dù thuốc này có tác dụng hạ urat, vì nguy cơ, bao gồm tác dụng phụ của thuốc, được cho là vượt trội lợi ích tiềm năng. Dù chỉ mang lại tác dụng hạ urat khiêm tốn, việc chuyển từ thuốc ức chế men chuyển angiotensin sang losartan có nguy cơ đủ thấp ở đa số bệnh nhân để đáng cân nhắc thay đổi này khi khả thi.\n\n---"
+        },
+        {
+          "chunk_id": "doc000_chunk0013",
+          "metadata": {
+            "end_char": 8238,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.2238857150970475,
+          "retrieval_score": 0.5111571550369263,
+          "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+        },
+        {
+          "chunk_id": "doc001_chunk0010",
+          "metadata": {
+            "end_char": 6499,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 5799,
+            "tier": "core"
+          },
+          "rerank_score": 0.1753967859238641,
+          "retrieval_score": 0.5320745706558228,
+          "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+        }
+      ],
+      "input_tokens": 1157,
+      "question": "Tôi đang dùng hydrochlorothiazide để hạ huyết áp và bị gút, có nên đổi sang thuốc khác không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi đang dùng hydrochlorothiazide để hạ huyết áp và bị gút, có nên đổi sang thuốc khác không?"
+  ]
+}

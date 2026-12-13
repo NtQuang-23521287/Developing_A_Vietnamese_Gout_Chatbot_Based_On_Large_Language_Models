@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 180,
+      "text": "Chào bạn, với acid uric máu cao trên 12mg/dl và nguy cơ sỏi thận, đây là tình trạng cần được theo dõi và có thể cần điều trị để tránh tổn thương thận lâu dài. Tuy nhiên, việc điều trị cụ thể thường dựa trên nhiều yếu tố như mức acid uric niệu 24 giờ, tình trạng thận và các bệnh lý kèm theo. Bạn nên đưa chồng đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn và có hướng điều trị phù hợp. Trong thời gian chờ khám, chú ý thay đổi chế độ ăn uống, hạn chế thực phẩm giàu嘌呤 và duy trì lối sống lành mạnh. Nếu có dấu hiệu đau khớp, sưng đỏ hoặc tiểu nhiều, tiểu đau hãy đi khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 196,
+      "text": "Chào bạn, acid uric máu cao trên 12mg/dl kết hợp với nguy cơ sỏi thận là tình trạng cần được theo dõi và điều trị cẩn thận. Theo hướng dẫn, khi acid uric máu vượt ngưỡng này, đặc biệt nếu có các yếu tố nguy cơ như sỏi thận hoặc tổn thương thận, việc điều trị có thể được cân nhắc để giảm nguy cơ biến chứng. Tuy nhiên, việc lựa chọn loại thuốc phù hợp cần dựa trên nhiều yếu tố như thời điểm cơn gút cấp hay không, chức năng thận, và các bệnh lý kèm theo. Bạn nên đưa chồng đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng và có hướng điều trị an toàn, hiệu quả. Nếu chồng bạn có dấu hiệu đau khớp cấp, sưng nóng đỏ, bạn cũng nên đưa đi khám sớm để tránh tổn thương khớp nặng hơn.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 232,
+      "text": "Chào bạn, với trường hợp chồng bạn có acid uric máu cao trên 12mg/dl và nguy cơ sỏi thận, đây là dấu hiệu cần được theo dõi và điều trị thận trọng. Theo hướng dẫn, người có acid uric máu quá cao như vậy thường được xem là có nguy cơ tổn thương thận hoặc sỏi thận, đặc biệt khi có acid uric niệu cao hơn 800mg/24 giờ. Tuy nhiên, để xác định chính xác và lựa chọn phương pháp điều trị phù hợp, bác sĩ chuyên khoa Cơ xương khớp cần làm thêm các xét nghiệm cận lâm sàng như định lượng acid uric niệu 24 giờ và đánh giá tổng thể sức khỏe, chức năng thận. Bạn nên đưa chồng đi khám chuyên khoa để được tư vấn và điều trị phù hợp, tránh tự ý dùng thuốc hoặc thay đổi liều vì có thể gây tác dụng phụ hoặc làm tình trạng nặng hơn. Việc theo dõi và điều chỉnh chế độ ăn uống, sinh hoạt cũng rất quan trọng trong giai đoạn này.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 132,
+      "text": "Bạn chồng bạn có acid uric máu cao trên 12mg/dl kèm nguy cơ sỏi thận thì đây là dấu hiệu cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ. Với tình trạng này, việc điều trị kịp thời là rất quan trọng để ngăn ngừa tổn thương thận và sỏi thận. Bạn nên đưa chồng đi khám để bác sĩ xác định nguyên nhân, mức độ acid uric và có hướng điều trị phù hợp, đồng thời tư vấn chế độ ăn, sinh hoạt giảm acid uric máu. Tự ý dùng thuốc hoặc trì hoãn khám có thể làm tình trạng nặng hơn.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0010",
+      "metadata": {
+        "end_char": 6499,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 5799,
+        "tier": "core"
+      },
+      "rerank_score": 0.99440175138534,
+      "retrieval_score": 0.7575370073318481,
+      "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+    },
+    {
+      "chunk_id": "doc000_chunk0006",
+      "metadata": {
+        "end_char": 4180,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 3480,
+        "tier": "core"
+      },
+      "rerank_score": 0.6568784108522014,
+      "retrieval_score": 0.6120203733444214,
+      "text": "iều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương thận: lúc đầu chỉ có protein niệu, có thể có kèm theo hồng cầu, bạch cầu vi thể, dần dần diễn tiến đến suy thận. Suy thận thường gặp ở thể có tôphi, tiến triển chậm và là nguyên nhân gây tử vong. 3.2. Cận lâm sàng ● Acid uric máu tăng > 420 μ mol/l, tuy nhiên khoảng 40% bệnh nhân có cơn gút cấp nhưng acid uric máu bình thường. ● Định lượng acid uric niệu 24 giờ: để xác định tăng bài tiết (> 600mg/24h) hay giảm thải tương đối (< 600mg/24h). Nếu acid uric niệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng n"
+    },
+    {
+      "chunk_id": "doc001_chunk0014",
+      "metadata": {
+        "end_char": 8818,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8119,
+        "tier": "core"
+      },
+      "rerank_score": 0.2617081269202903,
+      "retrieval_score": 0.6080743074417114,
+      "text": "u 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b. Thuốc tăng thải acid uric. Hiếm được sử dụng hơn so với nhóm ức chế tổng hợp acid uric: ● Probenecid (bắt đầu 250mg x 2 lần/ngày, sau tăng lên 500mg x 2 - 3 lần/ngày), hoặc có thể dùng Sulphinpyrazone, hoặc Benzbromarone. ● Chống chỉ định: Tuổi > 60, gút mạn có tophi, tiền sử và hiện tại có sỏi hệ niệu hoặc có nguy cơ sỏi hệ niệu, suy thận, acid uric niệu 24 giờ bình thường hoặc cao (>800mg/24giờ). c. Thuốc tiêu hủy acid uric trong máu (Uricase): Pegloticase (Krystexxa) là một thuốc sinh học điều trị hạ acid uric máu ở bệnh gút mạn có tophi ở người lớn không đáp ứng hoặc"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc001_chunk0010_2",
+  "input_tokens": 982,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\n. Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H\n\n[Nguồn 2: gout_guideline_1.pdf]\niều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương thận: lúc đầu chỉ có protein niệu, có thể có kèm theo hồng cầu, bạch cầu vi thể, dần dần diễn tiến đến suy thận. Suy thận thường gặp ở thể có tôphi, tiến triển chậm và là nguyên nhân gây tử vong. 3.2. Cận lâm sàng ● Acid uric máu tăng > 420 μ mol/l, tuy nhiên khoảng 40% bệnh nhân có cơn gút cấp nhưng acid uric máu bình thường. ● Định lượng acid uric niệu 24 giờ: để xác định tăng bài tiết (> 600mg/24h) hay giảm thải tương đối (< 600mg/24h). Nếu acid uric niệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng n\n\n[Nguồn 3: gout_guideline_2.pdf]\nu 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b. Thuốc tăng thải acid uric. Hiếm được sử dụng hơn so với nhóm ức chế tổng hợp acid uric: ● Probenecid (bắt đầu 250mg x 2 lần/ngày, sau tăng lên 500mg x 2 - 3 lần/ngày), hoặc có thể dùng Sulphinpyrazone, hoặc Benzbromarone. ● Chống chỉ định: Tuổi > 60, gút mạn có tophi, tiền sử và hiện tại có sỏi hệ niệu hoặc có nguy cơ sỏi hệ niệu, suy thận, acid uric niệu 24 giờ bình thường hoặc cao (>800mg/24giờ). c. Thuốc tiêu hủy acid uric trong máu (Uricase): Pegloticase (Krystexxa) là một thuốc sinh học điều trị hạ acid uric máu ở bệnh gút mạn có tophi ở người lớn không đáp ứng hoặc",
+      "role": "system"
+    },
+    {
+      "content": "Chồng tôi acid uric máu cao trên 12mg/dl, có nguy cơ sỏi thận, liệu có cần điều trị ngay không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0010",
+          "metadata": {
+            "end_char": 6499,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 5799,
+            "tier": "core"
+          },
+          "rerank_score": 0.99440175138534,
+          "retrieval_score": 0.7575370073318481,
+          "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+        },
+        {
+          "chunk_id": "doc000_chunk0006",
+          "metadata": {
+            "end_char": 4180,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 3480,
+            "tier": "core"
+          },
+          "rerank_score": 0.6568784108522014,
+          "retrieval_score": 0.6120203733444214,
+          "text": "iều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương thận: lúc đầu chỉ có protein niệu, có thể có kèm theo hồng cầu, bạch cầu vi thể, dần dần diễn tiến đến suy thận. Suy thận thường gặp ở thể có tôphi, tiến triển chậm và là nguyên nhân gây tử vong. 3.2. Cận lâm sàng ● Acid uric máu tăng > 420 μ mol/l, tuy nhiên khoảng 40% bệnh nhân có cơn gút cấp nhưng acid uric máu bình thường. ● Định lượng acid uric niệu 24 giờ: để xác định tăng bài tiết (> 600mg/24h) hay giảm thải tương đối (< 600mg/24h). Nếu acid uric niệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng n"
+        },
+        {
+          "chunk_id": "doc001_chunk0014",
+          "metadata": {
+            "end_char": 8818,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8119,
+            "tier": "core"
+          },
+          "rerank_score": 0.2617081269202903,
+          "retrieval_score": 0.6080743074417114,
+          "text": "u 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b. Thuốc tăng thải acid uric. Hiếm được sử dụng hơn so với nhóm ức chế tổng hợp acid uric: ● Probenecid (bắt đầu 250mg x 2 lần/ngày, sau tăng lên 500mg x 2 - 3 lần/ngày), hoặc có thể dùng Sulphinpyrazone, hoặc Benzbromarone. ● Chống chỉ định: Tuổi > 60, gút mạn có tophi, tiền sử và hiện tại có sỏi hệ niệu hoặc có nguy cơ sỏi hệ niệu, suy thận, acid uric niệu 24 giờ bình thường hoặc cao (>800mg/24giờ). c. Thuốc tiêu hủy acid uric trong máu (Uricase): Pegloticase (Krystexxa) là một thuốc sinh học điều trị hạ acid uric máu ở bệnh gút mạn có tophi ở người lớn không đáp ứng hoặc"
+        }
+      ],
+      "input_tokens": 982,
+      "question": "Chồng tôi acid uric máu cao trên 12mg/dl, có nguy cơ sỏi thận, liệu có cần điều trị ngay không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Chồng tôi acid uric máu cao trên 12mg/dl, có nguy cơ sỏi thận, liệu có cần điều trị ngay không?"
+  ]
+}

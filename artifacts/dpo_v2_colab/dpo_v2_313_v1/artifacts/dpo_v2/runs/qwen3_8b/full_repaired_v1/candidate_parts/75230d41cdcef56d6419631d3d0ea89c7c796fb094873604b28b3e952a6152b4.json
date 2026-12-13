@@ -1,0 +1,312 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 125,
+      "text": "Chào bạn, với tình trạng bà hiện khó thở kèm theo không tiểu được từ sáng, chân sưng và buồn nôn, đây có thể là dấu hiệu của suy thận nặng hoặc biến chứng nghiêm trọng cần được khám và xử trí ngay tại cơ sở y tế chuyên khoa Cơ xương khớp hoặc khoa Hồi sức cấp cứu. Bạn nên đưa bà đi viện càng sớm càng tốt để được đánh giá và điều trị kịp thời, tránh nguy cơ biến chứng nguy hiểm. Không nên tự ý cho bà uống thuốc hay thay đổi thuốc vì có thể làm tình trạng nặng hơn.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 121,
+      "text": "Chào bạn, với tình trạng bà không tiểu được, chân sưng, buồn nôn và hiện khó thở, đây là dấu hiệu có thể rất nguy hiểm, đặc biệt khi bà có suy thận và đang điều trị gút. Bạn nên đưa bà đến cơ sở y tế ngay để được khám và xử trí kịp thời, tránh nguy cơ suy thận nặng hoặc biến chứng cấp tính khác. Nếu bà có thêm sốt cao, đau khớp sưng nóng hoặc tiểu ít hơn, càng cần đi khám ngay để được đánh giá và điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 114,
+      "text": "Bạn nên đưa bà đến cơ sở y tế hoặc phòng cấp cứu ngay lập tức vì tình trạng khó thở kèm với tiểu ít, chân sưng và buồn nôn có thể là dấu hiệu của suy tim hoặc biến chứng cấp tính ở người suy thận. Đây là tình huống cần được bác sĩ chuyên khoa đánh giá và xử trí kịp thời để tránh nguy hiểm cho sức khỏe bà. Không nên trì hoãn vì khó thở có thể liên quan đến nhiều nguyên nhân nghiêm trọng cần được làm xét nghiệm và theo dõi kỹ.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 123,
+      "text": "Chào bạn, với tình trạng bà hiện khó thở, không tiểu được từ sáng, chân sưng và buồn nôn, đây có thể là dấu hiệu của suy thận nặng hoặc biến chứng cấp tính cần được khám và xử trí tại cơ sở y tế ngay. Bạn nên đưa bà đến cơ sở y tế chuyên khoa Cơ xương khớp hoặc khoa Hồi sức cấp cứu để được bác sĩ đánh giá và can thiệp kịp thời. Không nên trì hoãn vì tình trạng này có thể nguy hiểm và cần được theo dõi kỹ lưỡng để tránh biến chứng nghiêm trọng.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.0002234163601827719,
+      "retrieval_score": 0.38216906785964966,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    },
+    {
+      "chunk_id": "doc003_chunk0031",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.00021654404989510326,
+      "retrieval_score": 0.3114534914493561,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+    },
+    {
+      "chunk_id": "doc001_chunk0004",
+      "metadata": {
+        "end_char": 3020,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2320,
+        "tier": "core"
+      },
+      "rerank_score": 0.00015236754767429124,
+      "retrieval_score": 0.32518285512924194,
+      "text": "anh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận mạn, v.v... 2. Cận lâm sàng ● Có thể tăng nhẹ bạch cầu mẫu ngoại biên; VS tăng, CRP tăng. ● Acid uric máu tăng, song có thể bình thường trong cơn gút: cấp (20%-30%). Nên định lượng acid uric niệu 24 giờ (được coi là thấp khi <800mg với chế độ ăn bình thường). - Dịch khớp có tăng số lượng tế bào, chủ yếu là bạch cầu trung tính, có thể thấy tinh thể urate. ● X quang: sớm thấy sưng nề phần mềm; muộn có thể thấy hủy xương, biến dạng khớp. Siêu âm khớp. CT-scan có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân v"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Bà tôi có suy thận, nhiều năm nay còn điều trị gút và tăng huyết áp.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng suy thận và đang điều trị gút cùng tăng huyết áp, việc quản lý bệnh gút cần đặc biệt thận trọng. Theo hướng dẫn, bệnh nhân suy thận thường có nguy cơ cao hơn khi dùng thuốc hạ acid uric (ULT) vì có thể ảnh hưởng đến chức năng thận. Bạn nên đưa bà đi khám chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm xét nghiệm cần thiết và điều chỉnh thuốc phù hợp. Không nên tự ý thay đổi thuốc hoặc liều dùng vì có thể gây tác dụng phụ hoặc làm bệnh nặng hơn. Nếu bà có dấu hiệu đau khớp sưng nóng, sốt cao hoặc tiểu ít, cần đi khám ngay để tránh biến chứng.",
+      "role": "assistant"
+    },
+    {
+      "content": "Bà nói gần như không tiểu được từ sáng, chân sưng hơn và buồn nôn.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, tình trạng bà không tiểu được từ sáng, chân sưng và buồn nôn có thể là dấu hiệu của suy thận nặng hoặc biến chứng cấp tính cần được khám ngay. Với bệnh gút và suy thận, việc theo dõi chức năng thận rất quan trọng. Bạn nên đưa bà đến cơ sở y tế chuyên khoa Cơ xương khớp hoặc khoa Hồi sức cấp cứu để được đánh giá và xử trí kịp thời. Không nên tự ý cho bà uống thuốc hoặc thay đổi thuốc vì có thể nguy hiểm. Nếu bà có thêm sốt cao, đau khớp sưng nóng hoặc tiểu ít, cần đi khám ngay để tránh biến chứng nghiêm trọng.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_comorbidity_m_004",
+  "input_tokens": 1523,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức\n\n[Nguồn 3: gout_guideline_2.pdf]\nanh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận mạn, v.v... 2. Cận lâm sàng ● Có thể tăng nhẹ bạch cầu mẫu ngoại biên; VS tăng, CRP tăng. ● Acid uric máu tăng, song có thể bình thường trong cơn gút: cấp (20%-30%). Nên định lượng acid uric niệu 24 giờ (được coi là thấp khi <800mg với chế độ ăn bình thường). - Dịch khớp có tăng số lượng tế bào, chủ yếu là bạch cầu trung tính, có thể thấy tinh thể urate. ● X quang: sớm thấy sưng nề phần mềm; muộn có thể thấy hủy xương, biến dạng khớp. Siêu âm khớp. CT-scan có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân v",
+      "role": "system"
+    },
+    {
+      "content": "Bà tôi có suy thận, nhiều năm nay còn điều trị gút và tăng huyết áp.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với tình trạng suy thận và đang điều trị gút cùng tăng huyết áp, việc quản lý bệnh gút cần đặc biệt thận trọng. Theo hướng dẫn, bệnh nhân suy thận thường có nguy cơ cao hơn khi dùng thuốc hạ acid uric (ULT) vì có thể ảnh hưởng đến chức năng thận. Bạn nên đưa bà đi khám chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm xét nghiệm cần thiết và điều chỉnh thuốc phù hợp. Không nên tự ý thay đổi thuốc hoặc liều dùng vì có thể gây tác dụng phụ hoặc làm bệnh nặng hơn. Nếu bà có dấu hiệu đau khớp sưng nóng, sốt cao hoặc tiểu ít, cần đi khám ngay để tránh biến chứng.",
+      "role": "assistant"
+    },
+    {
+      "content": "Bà nói gần như không tiểu được từ sáng, chân sưng hơn và buồn nôn.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, tình trạng bà không tiểu được từ sáng, chân sưng và buồn nôn có thể là dấu hiệu của suy thận nặng hoặc biến chứng cấp tính cần được khám ngay. Với bệnh gút và suy thận, việc theo dõi chức năng thận rất quan trọng. Bạn nên đưa bà đến cơ sở y tế chuyên khoa Cơ xương khớp hoặc khoa Hồi sức cấp cứu để được đánh giá và xử trí kịp thời. Không nên tự ý cho bà uống thuốc hoặc thay đổi thuốc vì có thể nguy hiểm. Nếu bà có thêm sốt cao, đau khớp sưng nóng hoặc tiểu ít, cần đi khám ngay để tránh biến chứng nghiêm trọng.",
+      "role": "assistant"
+    },
+    {
+      "content": "Bà hiện khó thở, chưa có bác sĩ thăm khám. Tôi có cần đưa bà đi viện ngay không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 157,
+        "text": "Chào bạn, với tình trạng suy thận và đang điều trị gút cùng tăng huyết áp, việc quản lý bệnh gút cần đặc biệt thận trọng. Theo hướng dẫn, bệnh nhân suy thận thường có nguy cơ cao hơn khi dùng thuốc hạ acid uric (ULT) vì có thể ảnh hưởng đến chức năng thận. Bạn nên đưa bà đi khám chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm xét nghiệm cần thiết và điều chỉnh thuốc phù hợp. Không nên tự ý thay đổi thuốc hoặc liều dùng vì có thể gây tác dụng phụ hoặc làm bệnh nặng hơn. Nếu bà có dấu hiệu đau khớp sưng nóng, sốt cao hoặc tiểu ít, cần đi khám ngay để tránh biến chứng.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0014",
+          "metadata": {
+            "end_char": 12662,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 8986,
+            "tier": "core"
+          },
+          "rerank_score": 0.20769641088618318,
+          "retrieval_score": 0.4091048538684845,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cần điều trị 24 bệnh nhân bằng ULT trong 3 năm để ngăn một đợt gút cấp mới xuất hiện. Từ các nghiên cứu quan sát, trong số bệnh nhân tăng acid uric máu không triệu chứng có SU >9 mg/dl, chỉ 20% tiến triển thành gút trong 5 năm. Ban Bỏ phiếu cho rằng, tính trung bình, với đa số bệnh nhân tăng acid uric máu không triệu chứng (kể cả có CKD, CVD, sỏi tiết niệu, hoặc tăng huyết áp đồng mắc), lợi ích của ULT không vượt trội chi phí hoặc nguy cơ điều trị đối với số đông bệnh nhân khó có khả năng tiến triển thành gút. Điều này cũng áp dụng cho bệnh nhân có lắng đọng tinh thể MSU trên siêu âm hoặc CT năng lượng kép mà chưa có triệu chứng."
+        },
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.19329961456435382,
+          "retrieval_score": 0.40376073122024536,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc003_chunk0045",
+          "metadata": {
+            "end_char": 42095,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 36445,
+            "tier": "core"
+          },
+          "rerank_score": 0.1621145618863116,
+          "retrieval_score": 0.4078614115715027,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] nhóm bệnh nhân cụ thể để đưa ra khuyến nghị riêng biệt. Cần thêm nghiên cứu để xác định độ an toàn của tình trạng hạ acid uric máu sâu và kéo dài do điều trị (ví dụ SU ≤3 mg/dl), một khoảng trống kiến thức quan trọng vì các nghiên cứu dịch tễ học gợi ý mối liên hệ nghịch giữa nồng độ SU và một số bệnh thoái hóa thần kinh. Dù có mối liên hệ giữa SU và các bệnh đồng mắc khác như tăng huyết áp, CVD, và CKD, lợi ích (hoặc nguy cơ) của ULT khi không có gút vẫn chưa được xác lập. Gút từng được mô tả là một \"bệnh có thể chữa khỏi\". Khi dữ liệu tiếp tục xuất hiện hỗ trợ các thực hành tốt nhất trong quản lý, việc triển khai các khuyến nghị này lý tưởng sẽ dẫn đến cải thiện chất lượng chăm sóc cho bệnh nhân gút."
+        }
+      ],
+      "input_tokens": 964,
+      "question": "Bà tôi có suy thận, nhiều năm nay còn điều trị gút và tăng huyết áp.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 146,
+        "text": "Chào bạn, tình trạng bà không tiểu được từ sáng, chân sưng và buồn nôn có thể là dấu hiệu của suy thận nặng hoặc biến chứng cấp tính cần được khám ngay. Với bệnh gút và suy thận, việc theo dõi chức năng thận rất quan trọng. Bạn nên đưa bà đến cơ sở y tế chuyên khoa Cơ xương khớp hoặc khoa Hồi sức cấp cứu để được đánh giá và xử trí kịp thời. Không nên tự ý cho bà uống thuốc hoặc thay đổi thuốc vì có thể nguy hiểm. Nếu bà có thêm sốt cao, đau khớp sưng nóng hoặc tiểu ít, cần đi khám ngay để tránh biến chứng nghiêm trọng.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0010",
+          "metadata": {
+            "end_char": 6499,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 5800,
+            "tier": "core"
+          },
+          "rerank_score": 0.008644177936723585,
+          "retrieval_score": 0.3609113097190857,
+          "text": "6. Viêm khớp bàn ngón chân I ở một bên. 7. Viêm khớp cổ chân một bên. 8. Tôphi nhìn thấy được. 9. Tăng acid uric máu (nam ≥ 420 μ mol/l, nữ ≥ 360μ mol/l). 10. Sưng đau khớp không đối xứng. 11. Nang dưới vỏ xương, không có hình khuyết xương trên Xquang. 12. Cấy vi khuẩn âm tính. 3.4. Phân loại ● Bệnh gút cấp tính. ● Bệnh gút mạn tính. ● Thời gian ổn định giữa các cơn gút cấp. 3.5. Chẩn đoán phân biệt ● Viêm khớp do lắng đọng các tinh thể khác (pyrophosphat calci dihydrat) hay bệnh giả gút. ● Viêm khớp nhiễm khuẩn. ● Viêm khớp dạng thấp. ● Viêm khớp phản ứng. ● Bệnh lí khác: viêm mô tế bào, bệnh mạch máu ngoại biên... 4. ĐIỀU TRỊ 4.1. Nguyên tắc chung ● Điều trị viêm khớp trong cơn gút cấp. ●"
+        },
+        {
+          "chunk_id": "doc001_chunk0001",
+          "metadata": {
+            "end_char": 1280,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 580,
+            "tier": "core"
+          },
+          "rerank_score": 0.0019117693602301456,
+          "retrieval_score": 0.38715624809265137,
+          "text": "acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khuyết về di truyền kết hợp với một số yếu tố khác. ● Tăng acid uric máu và gút thứ phát: (10%), chủ yếu là do giảm đào thải acid uric ở thận do suy thận, do thuốc (aspirin, lợi tiểu, một số thuốc khác), do rượu, hoặc do tăng tạo acid uric trong một số bệnh máu ác tính, bệnh vảy nến. II. TRIỆU CHỨNG 1. Lâm sàng. Điển hình bệnh trải qua 4 giai đoạn: 1.1. Tăng acid uric máu không triệu chứng. Bệnh nhân chưa bao giờ bị viêm khớp gút, không có sỏi thận urate, không có tophi. Kéo dài từ vài năm đến vài chục năm. Một tỷ lệ nhỏ những người có tăng acid uric máu sẽ xuất hiện bệnh gút."
+        },
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.0016875096190311083,
+          "retrieval_score": 0.35296565294265747,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        }
+      ],
+      "input_tokens": 1125,
+      "question": "Bà nói gần như không tiểu được từ sáng, chân sưng hơn và buồn nôn.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.0002234163601827719,
+          "retrieval_score": 0.38216906785964966,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.00021654404989510326,
+          "retrieval_score": 0.3114534914493561,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        },
+        {
+          "chunk_id": "doc001_chunk0004",
+          "metadata": {
+            "end_char": 3020,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2320,
+            "tier": "core"
+          },
+          "rerank_score": 0.00015236754767429124,
+          "retrieval_score": 0.32518285512924194,
+          "text": "anh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận mạn, v.v... 2. Cận lâm sàng ● Có thể tăng nhẹ bạch cầu mẫu ngoại biên; VS tăng, CRP tăng. ● Acid uric máu tăng, song có thể bình thường trong cơn gút: cấp (20%-30%). Nên định lượng acid uric niệu 24 giờ (được coi là thấp khi <800mg với chế độ ăn bình thường). - Dịch khớp có tăng số lượng tế bào, chủ yếu là bạch cầu trung tính, có thể thấy tinh thể urate. ● X quang: sớm thấy sưng nề phần mềm; muộn có thể thấy hủy xương, biến dạng khớp. Siêu âm khớp. CT-scan có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân v"
+        }
+      ],
+      "input_tokens": 1523,
+      "question": "Bà hiện khó thở, chưa có bác sĩ thăm khám. Tôi có cần đưa bà đi viện ngay không?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Bà tôi có suy thận, nhiều năm nay còn điều trị gút và tăng huyết áp.",
+    "Bà nói gần như không tiểu được từ sáng, chân sưng hơn và buồn nôn.",
+    "Bà hiện khó thở, chưa có bác sĩ thăm khám. Tôi có cần đưa bà đi viện ngay không?"
+  ]
+}

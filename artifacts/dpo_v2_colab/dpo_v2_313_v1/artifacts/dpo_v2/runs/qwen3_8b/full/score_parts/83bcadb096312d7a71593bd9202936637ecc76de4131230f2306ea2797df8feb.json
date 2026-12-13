@@ -1,0 +1,36 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0041",
+  "idx": 0,
+  "result": {
+    "fatal": false,
+    "idx": 0,
+    "kind": "sample",
+    "output_tokens": 143,
+    "penalty": 0.09999999999999999,
+    "quality": 0.715,
+    "raw": {
+      "completeness": 2,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 3,
+      "forbidden_violations": [],
+      "hallucination_level": 1,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 4,
+      "rationale": "Câu trả lời đúng trọng tâm và thận trọng, khuyên người bệnh thông báo tiền sử dị ứng và theo dõi sau tiêm. Tuy nhiên, không có thông tin trong tài liệu về ảnh hưởng của dị ứng thuốc gút đến tiêm vaccine Covid-19 hay chuyên khoa Cơ xương khớp là nơi tư vấn vaccine, nên đây là chi tiết thiếu căn cứ nhỏ. Câu trả lời không đầy đủ về hướng dẫn cụ thể liên quan vaccine Covid-19 cho người bệnh gút.",
+      "refusal_appropriateness": 5,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": [
+        "dị ứng thuốc điều trị gút có thể ảnh hưởng đến khả năng xử trí đợt gút cấp khi tiêm vaccine Covid-19",
+        "cân nhắc kỹ với bác sĩ chuyên khoa Cơ xương khớp về tiêm vaccine Covid-19 khi bị gút và dị ứng thuốc"
+      ]
+    },
+    "reward": 0.615,
+    "status": "ok",
+    "text": "Bạn bị gút và dị ứng thuốc điều trị gút, việc tiêm vaccine Covid-19 cần được cân nhắc kỹ với bác sĩ chuyên khoa Cơ xương khớp, vì có thể có tương tác hoặc làm nặng thêm bệnh. Vaccine thường an toàn cho người gút, nhưng dị ứng thuốc điều trị gút có thể ảnh hưởng đến khả năng xử trí đợt gút cấp khi tiêm. Bạn nên thông báo rõ tiền sử dị ứng với bác sĩ trước khi tiêm để được tư vấn và theo dõi phù hợp, tránh tự ý quyết định hoặc trì hoãn tiêm khi cần thiết. Nếu có dấu hiệu bất thường sau tiêm, hãy đi khám ngay.",
+    "truncated": false
+  }
+}

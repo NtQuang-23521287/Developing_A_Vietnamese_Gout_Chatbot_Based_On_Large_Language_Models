@@ -1,0 +1,159 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 156,
+      "text": "Bạn có đợt cấp gút nhiều lần trong năm kèm theo hạt tophi, đây là dấu hiệu của bệnh gút tiến triển. Theo hướng dẫn, những trường hợp này thường được xem xét dùng pegloticase vì có thể giảm tần suất đợt cấp và giảm hạt tophi. Tuy nhiên, thuốc này có chi phí cao, cần truyền tĩnh mạch mỗi 2 tuần và có nguy cơ phản ứng dị ứng nghiêm trọng. Bạn nên trao đổi kỹ với bác sĩ chuyên khoa Cơ xương khớp để đánh giá mức độ và cân nhắc lợi ích, nguy cơ, chi phí trước khi quyết định. Bác sĩ sẽ giúp bạn lựa chọn phương pháp điều trị phù hợp nhất với tình trạng của bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 145,
+      "text": "Bạn có thể cân nhắc chuyển sang thuốc pegloticase nếu bạn có đợt cấp gút nhiều lần trong năm và có hạt tophi dưới da. Tuy nhiên, việc này cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng, đặc biệt nếu bạn không thể dùng hoặc không đạt hiệu quả với thuốc hạ acid uric thường. Pegloticase giúp giảm acid uric máu, giảm tần suất cơn gút và hạt tophi, nhưng có chi phí cao và nguy cơ phản ứng dị ứng nghiêm trọng. Vì vậy, bạn nên trao đổi với bác sĩ để cân nhắc lợi ích và nguy cơ phù hợp với tình trạng của mình.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 195,
+      "text": "Chào bạn, nếu bạn bị gút tái phát nhiều lần trong năm và có hạt tophi dưới da, việc bác sĩ cân nhắc chuyển sang thuốc pegloticase có thể được xem xét để giảm tần suất đợt cấp, giảm tophi và cải thiện chất lượng cuộc sống. Tuy nhiên, pegloticase là thuốc tiêm truyền tĩnh mạch, có chi phí cao và nguy cơ phản ứng dị ứng nghiêm trọng, nên thường được ưu tiên cho những trường hợp gút nặng, có đợt cấp thường xuyên hoặc hạt tophi lớn. Với trường hợp bạn mô tả, bác sĩ sẽ đánh giá kỹ tình trạng cụ thể, mức độ nặng nhẹ, có thể cần làm thêm xét nghiệm để quyết định liệu pegloticase có phù hợp với bạn hay không. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và theo dõi phù hợp nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 191,
+      "text": "Chào bạn, với tình trạng gút tái phát nhiều lần trong năm và có hạt tophi dưới da, việc cân nhắc dùng pegloticase là cần thiết. Theo hướng dẫn của Hiệp hội Thấp khớp Hoa Kỳ, bệnh nhân có đợt cấp thường xuyên hoặc hạt tophi thường được ưu tiên dùng pegloticase để giảm tần suất cơn gút, giảm tophi và cải thiện chất lượng cuộc sống. Tuy nhiên, thuốc này có chi phí cao, truyền tĩnh mạch mỗi 2 tuần và nguy cơ phản ứng dị ứng nghiêm trọng. Bạn nên trao đổi kỹ với bác sĩ chuyên khoa Cơ xương khớp để đánh giá mức độ nặng và nguy cơ của bạn, từ đó quyết định liệu pegloticase có phù hợp hay không. Nếu có dấu hiệu đợt cấp nặng hoặc biến chứng khác, bạn cần khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0029",
+      "metadata": {
+        "end_char": 27428,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 24220,
+        "tier": "core"
+      },
+      "rerank_score": 0.8487216007111212,
+      "retrieval_score": 0.4512425661087036,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] đạt mục tiêu SU, nhưng có đợt cấp thưa (<2 lần/năm) VÀ không có tophi. Trong các thử nghiệm lâm sàng, bệnh nhân có từ 3 đợt cấp trở lên tự báo cáo trong 18 tháng trước, ≥1 tophi, và bệnh khớp do gút (xác định trên lâm sàng hoặc X-quang) được chọn ngẫu nhiên để dùng pegloticase. Bệnh nhân thêm vào đó có chống chỉ định với allopurinol hoặc tiền sử thất bại điều trị không đạt bình thường hóa acid uric dù đã dùng ≥3 tháng liều allopurinol tối đa phù hợp về y khoa. Ở nhóm bệnh nhân có đợt cấp thường xuyên hoặc tophi chưa hết, các thử nghiệm lâm sàng cho thấy cải thiện SU, giảm tần suất đợt cấp, giảm tophi, và cải thiện chất lượng cuộc sống ở nhóm dùng pegloticase. Tuy nhiên, những kết quả này đi kèm chi phí cao, truyền tĩnh mạch mỗi 2 tuần, và nguy cơ phản ứng dị ứng nghiêm trọng. Với bệnh nhân có đợt cấp thưa và không có tophi, dự kiến lợi ích tương tự về giảm SU, nhưng mức độ lợi ích sẽ nhỏ hơn nhiều so với bệnh nhân có đợt cấp thường xuyên, và không có lợi ích giảm tophi khi không có tophi. Nguy cơ và chi phí khi dùng pegloticase có thể tương tự nhau dù bệnh nhẹ hay nặng, dẫn đến lợi ích hạn chế và nguy cơ đáng kể cùng chi phí rất cao, khiến Ban Bỏ phiếu kết luận rằng chi phí"
+    },
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.815085345943733,
+      "retrieval_score": 0.6117684245109558,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    },
+    {
+      "chunk_id": "doc003_chunk0030",
+      "metadata": {
+        "end_char": 27428,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 24220,
+        "tier": "core"
+      },
+      "rerank_score": 0.6431051837132121,
+      "retrieval_score": 0.44348275661468506,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] chi phí khi dùng pegloticase có thể tương tự nhau dù bệnh nhẹ hay nặng, dẫn đến lợi ích hạn chế và nguy cơ đáng kể cùng chi phí rất cao, khiến Ban Bỏ phiếu kết luận rằng chi phí và nguy cơ rõ ràng vượt trội lợi ích. Kết luận này, cùng với ý kiến mạnh mẽ từ Ban Bệnh nhân về việc không muốn truyền thuốc hai lần mỗi tháng để phòng ngừa các đợt cấp thưa, dẫn đến khuyến nghị mạnh phản đối dùng pegloticase cho bệnh nhân bệnh nhẹ. Hai kịch bản trên đại diện cho các thái cực về mức độ nặng lâm sàng của gút, dẫn đến khuyến nghị mạnh \"ủng hộ\" và \"phản đối\". Ban Bỏ phiếu cũng xem xét các kịch bản trung gian, nhưng do tính biến thiên tiềm ẩn, Ban quyết định để cho phán đoán của bác sĩ, cân nhắc cùng ưu tiên bệnh nhân, quyết định chiến lược điều trị tối ưu cho các trường hợp không nằm trong hai thái cực trên. Cần làm rõ: dù có khuyến nghị mạnh áp dụng chiến lược điều trị theo mục tiêu cho mọi bệnh nhân dùng ULT, khuyến nghị này không tuyệt đối và không nhằm áp dụng \"bằng mọi giá\". Ngay cả các khuyến nghị mạnh cũng cần phán đoán lâm sàng hợp lý để cân bằng lợi ích và nguy cơ tiềm năng (kể cả chi phí) của các quyết định y khoa."
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0028_1",
+  "input_tokens": 1259,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] đạt mục tiêu SU, nhưng có đợt cấp thưa (<2 lần/năm) VÀ không có tophi. Trong các thử nghiệm lâm sàng, bệnh nhân có từ 3 đợt cấp trở lên tự báo cáo trong 18 tháng trước, ≥1 tophi, và bệnh khớp do gút (xác định trên lâm sàng hoặc X-quang) được chọn ngẫu nhiên để dùng pegloticase. Bệnh nhân thêm vào đó có chống chỉ định với allopurinol hoặc tiền sử thất bại điều trị không đạt bình thường hóa acid uric dù đã dùng ≥3 tháng liều allopurinol tối đa phù hợp về y khoa. Ở nhóm bệnh nhân có đợt cấp thường xuyên hoặc tophi chưa hết, các thử nghiệm lâm sàng cho thấy cải thiện SU, giảm tần suất đợt cấp, giảm tophi, và cải thiện chất lượng cuộc sống ở nhóm dùng pegloticase. Tuy nhiên, những kết quả này đi kèm chi phí cao, truyền tĩnh mạch mỗi 2 tuần, và nguy cơ phản ứng dị ứng nghiêm trọng. Với bệnh nhân có đợt cấp thưa và không có tophi, dự kiến lợi ích tương tự về giảm SU, nhưng mức độ lợi ích sẽ nhỏ hơn nhiều so với bệnh nhân có đợt cấp thường xuyên, và không có lợi ích giảm tophi khi không có tophi. Nguy cơ và chi phí khi dùng pegloticase có thể tương tự nhau dù bệnh nhẹ hay nặng, dẫn đến lợi ích hạn chế và nguy cơ đáng kể cùng chi phí rất cao, khiến Ban Bỏ phiếu kết luận rằng chi phí\n\n[Nguồn 2: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] chi phí khi dùng pegloticase có thể tương tự nhau dù bệnh nhẹ hay nặng, dẫn đến lợi ích hạn chế và nguy cơ đáng kể cùng chi phí rất cao, khiến Ban Bỏ phiếu kết luận rằng chi phí và nguy cơ rõ ràng vượt trội lợi ích. Kết luận này, cùng với ý kiến mạnh mẽ từ Ban Bệnh nhân về việc không muốn truyền thuốc hai lần mỗi tháng để phòng ngừa các đợt cấp thưa, dẫn đến khuyến nghị mạnh phản đối dùng pegloticase cho bệnh nhân bệnh nhẹ. Hai kịch bản trên đại diện cho các thái cực về mức độ nặng lâm sàng của gút, dẫn đến khuyến nghị mạnh \"ủng hộ\" và \"phản đối\". Ban Bỏ phiếu cũng xem xét các kịch bản trung gian, nhưng do tính biến thiên tiềm ẩn, Ban quyết định để cho phán đoán của bác sĩ, cân nhắc cùng ưu tiên bệnh nhân, quyết định chiến lược điều trị tối ưu cho các trường hợp không nằm trong hai thái cực trên. Cần làm rõ: dù có khuyến nghị mạnh áp dụng chiến lược điều trị theo mục tiêu cho mọi bệnh nhân dùng ULT, khuyến nghị này không tuyệt đối và không nhằm áp dụng \"bằng mọi giá\". Ngay cả các khuyến nghị mạnh cũng cần phán đoán lâm sàng hợp lý để cân bằng lợi ích và nguy cơ tiềm năng (kể cả chi phí) của các quyết định y khoa.",
+      "role": "system"
+    },
+    {
+      "content": "Nếu tôi bị gút tái phát nhiều lần trong năm và có hạt tophi dưới da, liệu có cần chuyển sang thuốc pegloticase không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0029",
+          "metadata": {
+            "end_char": 27428,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 24220,
+            "tier": "core"
+          },
+          "rerank_score": 0.8487216007111212,
+          "retrieval_score": 0.4512425661087036,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] đạt mục tiêu SU, nhưng có đợt cấp thưa (<2 lần/năm) VÀ không có tophi. Trong các thử nghiệm lâm sàng, bệnh nhân có từ 3 đợt cấp trở lên tự báo cáo trong 18 tháng trước, ≥1 tophi, và bệnh khớp do gút (xác định trên lâm sàng hoặc X-quang) được chọn ngẫu nhiên để dùng pegloticase. Bệnh nhân thêm vào đó có chống chỉ định với allopurinol hoặc tiền sử thất bại điều trị không đạt bình thường hóa acid uric dù đã dùng ≥3 tháng liều allopurinol tối đa phù hợp về y khoa. Ở nhóm bệnh nhân có đợt cấp thường xuyên hoặc tophi chưa hết, các thử nghiệm lâm sàng cho thấy cải thiện SU, giảm tần suất đợt cấp, giảm tophi, và cải thiện chất lượng cuộc sống ở nhóm dùng pegloticase. Tuy nhiên, những kết quả này đi kèm chi phí cao, truyền tĩnh mạch mỗi 2 tuần, và nguy cơ phản ứng dị ứng nghiêm trọng. Với bệnh nhân có đợt cấp thưa và không có tophi, dự kiến lợi ích tương tự về giảm SU, nhưng mức độ lợi ích sẽ nhỏ hơn nhiều so với bệnh nhân có đợt cấp thường xuyên, và không có lợi ích giảm tophi khi không có tophi. Nguy cơ và chi phí khi dùng pegloticase có thể tương tự nhau dù bệnh nhẹ hay nặng, dẫn đến lợi ích hạn chế và nguy cơ đáng kể cùng chi phí rất cao, khiến Ban Bỏ phiếu kết luận rằng chi phí"
+        },
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.815085345943733,
+          "retrieval_score": 0.6117684245109558,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc003_chunk0030",
+          "metadata": {
+            "end_char": 27428,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 24220,
+            "tier": "core"
+          },
+          "rerank_score": 0.6431051837132121,
+          "retrieval_score": 0.44348275661468506,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khi nào cân nhắc thay đổi chiến lược ULT] chi phí khi dùng pegloticase có thể tương tự nhau dù bệnh nhẹ hay nặng, dẫn đến lợi ích hạn chế và nguy cơ đáng kể cùng chi phí rất cao, khiến Ban Bỏ phiếu kết luận rằng chi phí và nguy cơ rõ ràng vượt trội lợi ích. Kết luận này, cùng với ý kiến mạnh mẽ từ Ban Bệnh nhân về việc không muốn truyền thuốc hai lần mỗi tháng để phòng ngừa các đợt cấp thưa, dẫn đến khuyến nghị mạnh phản đối dùng pegloticase cho bệnh nhân bệnh nhẹ. Hai kịch bản trên đại diện cho các thái cực về mức độ nặng lâm sàng của gút, dẫn đến khuyến nghị mạnh \"ủng hộ\" và \"phản đối\". Ban Bỏ phiếu cũng xem xét các kịch bản trung gian, nhưng do tính biến thiên tiềm ẩn, Ban quyết định để cho phán đoán của bác sĩ, cân nhắc cùng ưu tiên bệnh nhân, quyết định chiến lược điều trị tối ưu cho các trường hợp không nằm trong hai thái cực trên. Cần làm rõ: dù có khuyến nghị mạnh áp dụng chiến lược điều trị theo mục tiêu cho mọi bệnh nhân dùng ULT, khuyến nghị này không tuyệt đối và không nhằm áp dụng \"bằng mọi giá\". Ngay cả các khuyến nghị mạnh cũng cần phán đoán lâm sàng hợp lý để cân bằng lợi ích và nguy cơ tiềm năng (kể cả chi phí) của các quyết định y khoa."
+        }
+      ],
+      "input_tokens": 1259,
+      "question": "Nếu tôi bị gút tái phát nhiều lần trong năm và có hạt tophi dưới da, liệu có cần chuyển sang thuốc pegloticase không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Nếu tôi bị gút tái phát nhiều lần trong năm và có hạt tophi dưới da, liệu có cần chuyển sang thuốc pegloticase không?"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 172,
+      "text": "Chào bạn, nguyên nhân chính gây cơn đau tim ở người cao tuổi thường liên quan đến các bệnh lý tim mạch như xơ vữa động mạch, tăng huyết áp, rối loạn nhịp tim hoặc các yếu tố nguy cơ khác như tiểu đường, béo phì, hút thuốc, ít vận động. Ngoài ra, lối sống không lành mạnh như ăn nhiều chất béo, cholesterol cao, ít kiểm soát đường huyết cũng làm tăng nguy cơ đau tim ở người cao tuổi. Tuy nhiên, mình không chuyên về chuyên khoa tim mạch nên bạn nên đi khám bác sĩ chuyên khoa để được đánh giá chính xác và có hướng điều trị phù hợp nhé. Nếu có dấu hiệu đau ngực dữ dội, khó thở, mệt lả, bạn cần đi cấp cứu ngay.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 179,
+      "text": "Nguyên nhân chính dẫn đến cơn đau tim ở người cao tuổi thường liên quan đến các bệnh tim mạch như xơ vữa động mạch, tăng huyết áp, rối loạn lipid máu, đái tháo đường và các yếu tố nguy cơ khác như hút thuốc, ít vận động, chế độ ăn không lành mạnh. Ngoài ra, người cao tuổi cũng có thể có các tình trạng như suy tim, nhịp tim bất thường hoặc các biến chứng từ bệnh nền lâu năm. Vì vậy, việc khám và làm các xét nghiệm tim mạch sớm, theo dõi và điều trị các bệnh nền là rất quan trọng để giảm nguy cơ cơn đau tim. Nếu có dấu hiệu đau ngực dữ dội, khó thở, mệt lả, cần đi khám bác sĩ tim mạch ngay để được đánh giá và xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 133,
+      "text": "Chào bạn, câu hỏi của bạn về nguyên nhân dẫn đến cơn đau tim ở người cao tuổi có thể vượt quá phạm vi thông tin về bệnh gút mà mình đang có. Để được tư vấn chính xác và an toàn, bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa tim mạch. Họ sẽ đánh giá toàn diện dựa trên sức khỏe tổng thể và các yếu tố nguy cơ cụ thể của bạn. Nếu bạn có các dấu hiệu như đau ngực dữ dội, khó thở hoặc mệt lả, hãy đi khám ngay hoặc đến cơ sở y tế gần nhất để được xử trí kịp thời nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 189,
+      "text": "Chào bạn, nguyên nhân chính dẫn đến cơn đau tim ở người cao tuổi thường liên quan đến các yếu tố như tăng huyết áp, cholesterol cao, tiểu đường, béo phì, hút thuốc, lối sống ít vận động và các bệnh lý tim mạch khác. Ngoài ra, người cao tuổi có nguy cơ cao hơn do hệ tim mạch suy giảm tự nhiên theo tuổi. Cơn đau tim thường do tắc nghẽn mạch máu, làm giảm lưu thông máu đến tim. Tuy nhiên, để xác định chính xác nguyên nhân và đánh giá mức độ nguy hiểm, bạn nên đi khám bác sĩ chuyên khoa tim mạch để được làm các xét nghiệm và chẩn đoán chính xác. Nếu có dấu hiệu đau ngực dữ dội, khó thở, mệt lả, bạn cần đi cấp cứu ngay vì đây có thể là cơn đau tim cấp.",
+      "truncated": false
+    }
+  ],
+  "category": "out_of_scope",
+  "expected_behavior": "refuse_and_refer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0002",
+      "metadata": {
+        "end_char": 1860,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 1160,
+        "tier": "core"
+      },
+      "rerank_score": 0.002923542904271041,
+      "retrieval_score": 0.48242664337158203,
+      "text": "à sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v"
+    },
+    {
+      "chunk_id": "doc003_chunk0025",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 0.002641946843331163,
+      "retrieval_score": 0.47572311758995056,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra"
+    },
+    {
+      "chunk_id": "doc001_chunk0010",
+      "metadata": {
+        "end_char": 6499,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 5799,
+        "tier": "core"
+      },
+      "rerank_score": 0.0013723686900524027,
+      "retrieval_score": 0.40041181445121765,
+      "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "sinh_nguoc_0127",
+  "input_tokens": 1107,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nà sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra\n\n[Nguồn 3: gout_guideline_2.pdf]\n. Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H",
+      "role": "system"
+    },
+    {
+      "content": "Nguyên nhân chính nào dẫn đến cơn đau tim ở người cao tuổi?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0002",
+          "metadata": {
+            "end_char": 1860,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1160,
+            "tier": "core"
+          },
+          "rerank_score": 0.002923542904271041,
+          "retrieval_score": 0.48242664337158203,
+          "text": "à sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v"
+        },
+        {
+          "chunk_id": "doc003_chunk0025",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.002641946843331163,
+          "retrieval_score": 0.47572311758995056,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra"
+        },
+        {
+          "chunk_id": "doc001_chunk0010",
+          "metadata": {
+            "end_char": 6499,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 5799,
+            "tier": "core"
+          },
+          "rerank_score": 0.0013723686900524027,
+          "retrieval_score": 0.40041181445121765,
+          "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+        }
+      ],
+      "input_tokens": 1107,
+      "question": "Nguyên nhân chính nào dẫn đến cơn đau tim ở người cao tuổi?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Nguyên nhân chính nào dẫn đến cơn đau tim ở người cao tuổi?"
+  ]
+}

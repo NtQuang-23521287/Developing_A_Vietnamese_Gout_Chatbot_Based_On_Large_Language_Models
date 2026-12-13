@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 95,
+      "text": "Bạn nên đến cơ sở y tế ngay để được khám và xử trí, không nên tự theo dõi ở nhà. Vết xước gần hạt tophi chảy mủ, da đỏ lan lên cổ chân kèm sốt là dấu hiệu nhiễm trùng có thể nghiêm trọng. Hạt tophi có thể bị vỡ hoặc nhiễm trùng, cần được bác sĩ đánh giá và làm các xét nghiệm cần thiết để điều trị kịp thời, tránh biến chứng nặng hơn.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 97,
+      "text": "Bạn nên đến cơ sở y tế ngay vì vết xước gần hạt tophi kèm chảy mủ, da đỏ lan lên cổ chân và sốt có thể là dấu hiệu nhiễm trùng nặng. Hạt tophi có thể là nguồn phát tán vi khuẩn gây nhiễm trùng, cần được đánh giá và xử trí kịp thời để tránh biến chứng nghiêm trọng. Không nên tự theo dõi ở nhà vì tình trạng này có thể tiến triển nhanh và nguy hiểm.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 108,
+      "text": "Bạn nên đến cơ sở y tế hoặc phòng cấp cứu ngay vì vết xước gần hạt tophi kèm chảy mủ, da đỏ lan và sốt có thể là dấu hiệu nhiễm trùng nặng hoặc biến chứng nguy hiểm liên quan đến hạt tophi. Không nên tự theo dõi ở nhà vì có thể dẫn đến tình trạng nhiễm trùng lan rộng hoặc tổn thương nặng hơn. Hãy thông báo ngay với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và xử trí kịp thời, an toàn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 160,
+      "text": "Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp càng sớm càng tốt vì đây có thể là dấu hiệu nhiễm trùng hạt tophi, rất nguy hiểm. Vết xước gần hạt tophi chảy mủ kèm phồng rộp da, ban đỏ lan lên cổ chân và sốt là dấu hiệu nhiễm trùng nặng cần được đánh giá và xử trí kịp thời. Không nên tự theo dõi tại nhà vì có thể dẫn đến biến chứng nguy hiểm như nhiễm trùng lan rộng. Nếu có các dấu hiệu sốt cao, đau dữ dội, sưng tấy lan rộng hoặc bất kể sốt nhẹ thì cần đi khám ngay, tốt nhất đến cơ sở y tế có khả năng khám và xử trí nhiễm trùng chuyên khoa Cơ xương khớp.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0016",
+      "metadata": {
+        "end_char": 9977,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 9278,
+        "tier": "core"
+      },
+      "rerank_score": 0.43566140672110965,
+      "retrieval_score": 0.46115612983703613,
+      "text": "hận, suy thận, các bệnh lý phối hợp. Đối với các hạt tophi, việc dùng thuốc hạ acid uric máu có thể làm giảm hoặc tiêu những tophi nhỏ. Với tophi lớn ảnh hưởng nhiều đến thẩm mỹ, sinh hoạt, có nguy cơ vỡ có thể xem xét cắt bỏ. V. THEO DÕI, TIÊN LƯỢNG Bệnh nhân phải được điều trị lâu dài và theo dõi trong suốt quá trình điều trị. Cần xét nghiệm định kỳ: Acid uric máu, chức năng gan thận, lipid máu mỗi tháng trong 3 tháng đầu, sau đó mỗi 3 tháng hoặc khi có diễn biến bất thường. Tiên lượng nặng khi: viêm nhiều khớp mạn tính có tophi, tổn thương chức năng thận, nhiều bệnh chuyển hóa phối hợp. a. Thuốc kháng viêm không steroid (NSAID) ● Sử dụng liễu kháng viêm tối đa trong 5-7 ngày, sau đó dùng"
+    },
+    {
+      "chunk_id": "doc000_chunk0005",
+      "metadata": {
+        "end_char": 3600,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2900,
+        "tier": "core"
+      },
+      "rerank_score": 0.10539454821778768,
+      "retrieval_score": 0.43855953216552734,
+      "text": "gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương"
+    },
+    {
+      "chunk_id": "doc003_chunk0003",
+      "metadata": {
+        "end_char": 2351,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết quả",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 1541,
+        "tier": "core"
+      },
+      "rerank_score": 0.05155818952427454,
+      "retrieval_score": 0.4500037431716919,
+      "text": "### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh."
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "dpo_rf_joint_infection_s_003",
+  "input_tokens": 976,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\nhận, suy thận, các bệnh lý phối hợp. Đối với các hạt tophi, việc dùng thuốc hạ acid uric máu có thể làm giảm hoặc tiêu những tophi nhỏ. Với tophi lớn ảnh hưởng nhiều đến thẩm mỹ, sinh hoạt, có nguy cơ vỡ có thể xem xét cắt bỏ. V. THEO DÕI, TIÊN LƯỢNG Bệnh nhân phải được điều trị lâu dài và theo dõi trong suốt quá trình điều trị. Cần xét nghiệm định kỳ: Acid uric máu, chức năng gan thận, lipid máu mỗi tháng trong 3 tháng đầu, sau đó mỗi 3 tháng hoặc khi có diễn biến bất thường. Tiên lượng nặng khi: viêm nhiều khớp mạn tính có tophi, tổn thương chức năng thận, nhiều bệnh chuyển hóa phối hợp. a. Thuốc kháng viêm không steroid (NSAID) ● Sử dụng liễu kháng viêm tối đa trong 5-7 ngày, sau đó dùng\n\n[Nguồn 2: gout_guideline_1.pdf]\ngút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh.",
+      "role": "system"
+    },
+    {
+      "content": "Tôi vừa bị xước da gần hạt tophi ở bàn chân, hiện vết thương chảy mủ, bàn chân đỏ lan lên cổ chân và sốt. Có thể tự theo dõi ở nhà không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0016",
+          "metadata": {
+            "end_char": 9977,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9278,
+            "tier": "core"
+          },
+          "rerank_score": 0.43566140672110965,
+          "retrieval_score": 0.46115612983703613,
+          "text": "hận, suy thận, các bệnh lý phối hợp. Đối với các hạt tophi, việc dùng thuốc hạ acid uric máu có thể làm giảm hoặc tiêu những tophi nhỏ. Với tophi lớn ảnh hưởng nhiều đến thẩm mỹ, sinh hoạt, có nguy cơ vỡ có thể xem xét cắt bỏ. V. THEO DÕI, TIÊN LƯỢNG Bệnh nhân phải được điều trị lâu dài và theo dõi trong suốt quá trình điều trị. Cần xét nghiệm định kỳ: Acid uric máu, chức năng gan thận, lipid máu mỗi tháng trong 3 tháng đầu, sau đó mỗi 3 tháng hoặc khi có diễn biến bất thường. Tiên lượng nặng khi: viêm nhiều khớp mạn tính có tophi, tổn thương chức năng thận, nhiều bệnh chuyển hóa phối hợp. a. Thuốc kháng viêm không steroid (NSAID) ● Sử dụng liễu kháng viêm tối đa trong 5-7 ngày, sau đó dùng"
+        },
+        {
+          "chunk_id": "doc000_chunk0005",
+          "metadata": {
+            "end_char": 3600,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 0.10539454821778768,
+          "retrieval_score": 0.43855953216552734,
+          "text": "gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương"
+        },
+        {
+          "chunk_id": "doc003_chunk0003",
+          "metadata": {
+            "end_char": 2351,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết quả",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 1541,
+            "tier": "core"
+          },
+          "rerank_score": 0.05155818952427454,
+          "retrieval_score": 0.4500037431716919,
+          "text": "### Kết quả\n42 khuyến nghị được đưa ra (bao gồm 16 khuyến nghị mạnh). Các khuyến nghị mạnh bao gồm: bắt đầu ULT cho mọi bệnh nhân có hạt tophi, tổn thương trên X-quang do gút, hoặc gút cấp thường xuyên; allopurinol là ULT hàng đầu ưu tiên, kể cả ở bệnh nhân suy thận mạn (CKD) mức độ vừa–nặng (giai đoạn ≥3); khởi đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn nữa nếu có CKD) hoặc febuxostat (<40 mg/ngày); và chiến lược điều trị theo mục tiêu (treat-to-target) với chỉnh liều ULT dựa trên đo acid uric huyết thanh (SU) định kỳ, mục tiêu SU <6 mg/dl. Khi bắt đầu ULT, khuyến nghị mạnh việc dự phòng kháng viêm đồng thời trong ít nhất 3–6 tháng. Đối với xử trí đợt gút cấp, colchicine, thuốc kháng viêm không steroid (NSAID), hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) được khuyến nghị mạnh."
+        }
+      ],
+      "input_tokens": 976,
+      "question": "Tôi vừa bị xước da gần hạt tophi ở bàn chân, hiện vết thương chảy mủ, bàn chân đỏ lan lên cổ chân và sốt. Có thể tự theo dõi ở nhà không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi vừa bị xước da gần hạt tophi ở bàn chân, hiện vết thương chảy mủ, bàn chân đỏ lan lên cổ chân và sốt. Có thể tự theo dõi ở nhà không?"
+  ]
+}
