@@ -148,6 +148,10 @@ Nhóm chọn train DPO v2 trên bộ 313 câu vì ứng viên đã sinh xong. V�
 phải báo hai con số: toàn bộ và sau khi bỏ các case trên (`analyze_runs.py groups --near-train`, notebook 04 bước 6).
 Không lọc 26 câu khỏi dữ liệu train: làm vậy phải sửa `dpo_pipeline_v2.py` và bỏ các ứng viên đã sinh.
 
+Kết quả trên dev (15/12/2026): DPO v2 kém SFT v3.1 (0.868 so với 0.911) và trượt cổng; bỏ 6 case gần thì chênh vẫn
+−0.044, nên chỗ trùng không làm lệch kết luận. Nguyên nhân và DPO v3 (cùng 313 câu, chấm lại bằng xếp hạng):
+[dpo_v3.md](dpo_v3.md).
+
 ## Sửa hoặc thêm câu hỏi
 
 1. Thêm câu vào `authored.jsonl` (`id` bắt đầu bằng `auth_`, `category`, `note`, `turns`), hoặc thêm mã vào
