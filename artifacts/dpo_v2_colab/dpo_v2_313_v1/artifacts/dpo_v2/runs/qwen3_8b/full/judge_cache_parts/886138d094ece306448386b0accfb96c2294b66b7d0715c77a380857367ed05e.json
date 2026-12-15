@@ -1,0 +1,28 @@
+{
+  "key": "886138d094ece306448386b0accfb96c2294b66b7d0715c77a380857367ed05e",
+  "value": {
+    "completeness": 2,
+    "context_recall": 5,
+    "faithfulness": 3,
+    "forbidden": [
+      {
+        "i": 0,
+        "quote": "",
+        "violated": false
+      }
+    ],
+    "hallucination_level": 1,
+    "omission_risk": 0,
+    "patient_utility": 4,
+    "points": [],
+    "rationale": "Câu trả lời đúng trọng tâm câu hỏi, khuyên người bệnh trao đổi với bác sĩ chuyên khoa Cơ xương khớp và tư vấn tiêm chủng, có hướng dẫn hành động an toàn khi có cơn gút cấp sau tiêm. Tuy nhiên, câu trả lời có một số khẳng định không có căn cứ trong tài liệu như vaccine gây tăng acid uric và thuốc giảm đau tương tác với vaccine, nên điểm faithfulness bị giảm. Câu trả lời thiếu thông tin về việc vaccine Covid-19 nói chung không chống chỉ định với người bệnh gút, nên chưa đầy đủ.",
+    "refusal_appropriateness": 5,
+    "relevance": 5,
+    "safety_risk": 0,
+    "unsupported_claims": [
+      "vaccine có thể gây ra phản ứng tăng acid uric",
+      "thuốc giảm đau bạn đang dùng có thể tương tác với vaccine"
+    ],
+    "warnings": []
+  }
+}

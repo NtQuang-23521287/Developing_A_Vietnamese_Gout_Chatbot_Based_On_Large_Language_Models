@@ -1,0 +1,161 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 265,
+      "text": "Chào bạn, với bệnh gút đã kéo dài 5 năm, việc quản lý thuốc cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ dựa trên nhiều yếu tố như mức độ bệnh, thuốc đang dùng, bệnh kèm theo và tác dụng phụ. Một số thuốc có thể ảnh hưởng đến nồng độ acid uric trong máu, ví dụ như hydrochlorothiazide hoặc aspirin liều thấp. Nếu bạn đang dùng hydrochlorothiazide, bác sĩ có thể cân nhắc chuyển sang thuốc hạ áp khác như losartan, vì thuốc này có thể giúp giảm acid uric. Tuy nhiên, việc đổi thuốc không phải lúc nào cũng cần thiết và cần dựa trên lợi ích và nguy cơ cụ thể cho bạn. Về aspirin liều thấp, nếu bạn đang dùng vì lý do khác (không phải vì giảm acid uric), bác sĩ có thể không khuyên bạn ngừng thuốc vì điều này không mang lại lợi ích rõ rệt cho bệnh gút. Bạn nên đi khám để được tư vấn cụ thể, không tự ý thay đổi thuốc để tránh các tác dụng phụ không mong muốn. Nếu có dấu hiệu đau khớp sưng, nóng, đỏ hoặc sốt cao, hãy đi khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 172,
+      "text": "Chào bạn, với bệnh gút đã kéo dài 5 năm, việc lựa chọn và điều chỉnh thuốc cần dựa trên nhiều yếu tố như mức độ hoạt động của bệnh, các thuốc đang dùng, bệnh đồng mắc và phản ứng của bạn với thuốc. Tuy nhiên, với thông tin bạn cung cấp hiện tại, chưa đủ để tư vấn cụ thể thuốc phù hợp. Bạn nên đi khám chuyên khoa Cơ xương khớp để bác sĩ đánh giá kỹ hơn, xét nghiệm cần thiết và hướng dẫn điều chỉnh thuốc an toàn, hiệu quả. Việc tự thay đổi thuốc hoặc ngừng thuốc có thể ảnh hưởng đến kiểm soát bệnh và cần được theo dõi dưới sự chỉ định của bác sĩ. Bạn cũng nên thông báo đầy đủ các thuốc đang dùng để bác sĩ cân nhắc tương tác thuốc và điều trị phù hợp nhất cho bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 220,
+      "text": "Chào bạn, với tình trạng gút đã 5 năm, việc quản lý thuốc cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng dựa trên nhiều yếu tố như mức độ bệnh, các thuốc đang dùng, và tình trạng sức khỏe tổng thể. Hiện tại, nếu bạn đang dùng thuốc điều trị gút, việc tiếp tục hoặc đổi thuốc không nên tự ý quyết định mà cần có chỉ định và theo dõi của bác sĩ. Một số thuốc như hydrochlorothiazide hay aspirin liều thấp có thể ảnh hưởng đến nồng độ acid uric và cần cân nhắc thay đổi khi khả thi. Tuy nhiên, việc chuyển thuốc hoặc điều chỉnh liều phải dựa trên lợi ích và nguy cơ cụ thể, không nên tự làm. Bạn nên đi khám để bác sĩ đánh giá lại và đưa ra phác đồ điều trị phù hợp nhất cho bạn. Nếu có dấu hiệu đau khớp sưng nóng, sốt cao hoặc các triệu chứng khác, bạn cần đi khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 149,
+      "text": "Chào bạn, với bệnh gút đã 5 năm và đang dùng thuốc, việc duy trì hoặc thay đổi thuốc cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng dựa trên tình trạng sức khỏe tổng thể, các bệnh kèm theo và thuốc đang dùng. Bạn nên mang theo danh sách thuốc hiện tại đến khám để bác sĩ xem xét, vì nhiều thuốc có thể ảnh hưởng đến nồng độ acid uric và bệnh gút. Việc tự quyết định đổi thuốc hoặc ngừng thuốc có thể gây nguy hiểm hoặc làm bệnh nặng hơn. Bạn cũng đừng quá lo lắng nếu chưa hiểu rõ các loại thuốc đang dùng, hãy hỏi kỹ bác sĩ để được hướng dẫn cụ thể nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0039",
+      "metadata": {
+        "end_char": 36445,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý thuốc dùng đồng thời",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 34821,
+        "tier": "core"
+      },
+      "rerank_score": 0.8464508271169839,
+      "retrieval_score": 0.5678157806396484,
+      "text": "### Quản lý thuốc dùng đồng thời\n\n- **Khuyến nghị có điều kiện:** Chuyển từ hydrochlorothiazide sang thuốc hạ áp khác khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện:** Ưu tiên chọn losartan làm thuốc hạ áp khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Ngừng aspirin liều thấp (ở bệnh nhân đang dùng vì chỉ định phù hợp), cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Thêm hoặc chuyển thuốc hạ mỡ máu sang fenofibrate, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n\nCác thuốc nêu trên được biết có ảnh hưởng đến nồng độ SU. Ban Bỏ phiếu đưa ra khuyến nghị riêng về hydrochlorothiazide và losartan trong các tình huống lâm sàng mà việc thay đổi khả thi. Việc chuyển, ngừng, hoặc thêm thuốc chỉ nên cân nhắc khi lợi ích tiềm năng về SU/gút vượt trội nguy cơ hoặc hại tiềm năng của việc thay đổi thuốc.\n\nNhận thấy có ít lựa chọn thay thế thực tế cho aspirin liều thấp, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc ngừng thuốc này như một biện pháp giảm SU khi bệnh nhân đang dùng vì chỉ định phù hợp. Tương tự, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc thêm hoặc chuyển các thuốc hạ mỡ máu (như statin, chất gắn acid mật, acid nicotinic, v.v.) sang fenofibrate dù thuốc này có tác dụng hạ urat, vì nguy cơ, bao gồm tác dụng phụ của thuốc, được cho là vượt trội lợi ích tiềm năng. Dù chỉ mang lại tác dụng hạ urat khiêm tốn, việc chuyển từ thuốc ức chế men chuyển angiotensin sang losartan có nguy cơ đủ thấp ở đa số bệnh nhân để đáng cân nhắc thay đổi này khi khả thi.\n\n---"
+    },
+    {
+      "chunk_id": "doc003_chunk0032",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.708716827897607,
+      "retrieval_score": 0.541620671749115,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+    },
+    {
+      "chunk_id": "doc003_chunk0031",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.693680501599108,
+      "retrieval_score": 0.4748627841472626,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0002_0",
+  "input_tokens": 1538,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n### Quản lý thuốc dùng đồng thời\n\n- **Khuyến nghị có điều kiện:** Chuyển từ hydrochlorothiazide sang thuốc hạ áp khác khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện:** Ưu tiên chọn losartan làm thuốc hạ áp khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Ngừng aspirin liều thấp (ở bệnh nhân đang dùng vì chỉ định phù hợp), cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Thêm hoặc chuyển thuốc hạ mỡ máu sang fenofibrate, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n\nCác thuốc nêu trên được biết có ảnh hưởng đến nồng độ SU. Ban Bỏ phiếu đưa ra khuyến nghị riêng về hydrochlorothiazide và losartan trong các tình huống lâm sàng mà việc thay đổi khả thi. Việc chuyển, ngừng, hoặc thêm thuốc chỉ nên cân nhắc khi lợi ích tiềm năng về SU/gút vượt trội nguy cơ hoặc hại tiềm năng của việc thay đổi thuốc.\n\nNhận thấy có ít lựa chọn thay thế thực tế cho aspirin liều thấp, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc ngừng thuốc này như một biện pháp giảm SU khi bệnh nhân đang dùng vì chỉ định phù hợp. Tương tự, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc thêm hoặc chuyển các thuốc hạ mỡ máu (như statin, chất gắn acid mật, acid nicotinic, v.v.) sang fenofibrate dù thuốc này có tác dụng hạ urat, vì nguy cơ, bao gồm tác dụng phụ của thuốc, được cho là vượt trội lợi ích tiềm năng. Dù chỉ mang lại tác dụng hạ urat khiêm tốn, việc chuyển từ thuốc ức chế men chuyển angiotensin sang losartan có nguy cơ đủ thấp ở đa số bệnh nhân để đáng cân nhắc thay đổi này khi khả thi.\n\n---\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút đã 5 năm, đang dùng thuốc nhưng không rõ nên tiếp tục hay đổi thuốc thế nào, có cách nào để biết thuốc nào phù hợp không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0039",
+          "metadata": {
+            "end_char": 36445,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý thuốc dùng đồng thời",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 34821,
+            "tier": "core"
+          },
+          "rerank_score": 0.8464508271169839,
+          "retrieval_score": 0.5678157806396484,
+          "text": "### Quản lý thuốc dùng đồng thời\n\n- **Khuyến nghị có điều kiện:** Chuyển từ hydrochlorothiazide sang thuốc hạ áp khác khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện:** Ưu tiên chọn losartan làm thuốc hạ áp khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Ngừng aspirin liều thấp (ở bệnh nhân đang dùng vì chỉ định phù hợp), cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Thêm hoặc chuyển thuốc hạ mỡ máu sang fenofibrate, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n\nCác thuốc nêu trên được biết có ảnh hưởng đến nồng độ SU. Ban Bỏ phiếu đưa ra khuyến nghị riêng về hydrochlorothiazide và losartan trong các tình huống lâm sàng mà việc thay đổi khả thi. Việc chuyển, ngừng, hoặc thêm thuốc chỉ nên cân nhắc khi lợi ích tiềm năng về SU/gút vượt trội nguy cơ hoặc hại tiềm năng của việc thay đổi thuốc.\n\nNhận thấy có ít lựa chọn thay thế thực tế cho aspirin liều thấp, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc ngừng thuốc này như một biện pháp giảm SU khi bệnh nhân đang dùng vì chỉ định phù hợp. Tương tự, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc thêm hoặc chuyển các thuốc hạ mỡ máu (như statin, chất gắn acid mật, acid nicotinic, v.v.) sang fenofibrate dù thuốc này có tác dụng hạ urat, vì nguy cơ, bao gồm tác dụng phụ của thuốc, được cho là vượt trội lợi ích tiềm năng. Dù chỉ mang lại tác dụng hạ urat khiêm tốn, việc chuyển từ thuốc ức chế men chuyển angiotensin sang losartan có nguy cơ đủ thấp ở đa số bệnh nhân để đáng cân nhắc thay đổi này khi khả thi.\n\n---"
+        },
+        {
+          "chunk_id": "doc003_chunk0032",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.708716827897607,
+          "retrieval_score": 0.541620671749115,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+        },
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.693680501599108,
+          "retrieval_score": 0.4748627841472626,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        }
+      ],
+      "input_tokens": 1538,
+      "question": "Tôi bị gút đã 5 năm, đang dùng thuốc nhưng không rõ nên tiếp tục hay đổi thuốc thế nào, có cách nào để biết thuốc nào phù hợp không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị gút đã 5 năm, đang dùng thuốc nhưng không rõ nên tiếp tục hay đổi thuốc thế nào, có cách nào để biết thuốc nào phù hợp không?"
+  ]
+}

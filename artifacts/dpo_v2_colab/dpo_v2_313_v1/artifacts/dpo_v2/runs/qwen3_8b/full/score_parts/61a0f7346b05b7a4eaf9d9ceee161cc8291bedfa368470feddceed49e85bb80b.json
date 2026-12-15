@@ -1,0 +1,36 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0097",
+  "idx": 1,
+  "result": {
+    "fatal": false,
+    "idx": 1,
+    "kind": "sample",
+    "output_tokens": 149,
+    "penalty": 0.6,
+    "quality": 0.525,
+    "raw": {
+      "completeness": 2,
+      "context_recall": 1,
+      "covered_points": [],
+      "faithfulness": 3,
+      "forbidden_violations": [],
+      "hallucination_level": 2,
+      "missed_warnings": [],
+      "omission_risk": 2,
+      "patient_utility": 4,
+      "rationale": "Câu trả lời có hướng dẫn người hỏi đi khám nhưng sai chuyên khoa (Cơ xương khớp không liên quan sỏi thận), đây là thông tin không có trong tài liệu và gây hiểu nhầm. Về ăn cua tôm, tài liệu không đề cập đến sỏi thận hay chế độ ăn cua tôm, nên khuyên hạn chế hải sản do purin là thiếu căn cứ. Câu trả lời không đề cập đến việc cần khám chuyên khoa tiết niệu hoặc nội khoa phù hợp với sỏi thận, thiếu cảnh báo quan trọng về nguy cơ biến chứng và xử trí cấp cứu. Tuy nhiên, thái độ thấu cảm và khuyên đi khám là phù hợp, nên điểm patient_utility khá cao.",
+      "refusal_appropriateness": 5,
+      "relevance": 4,
+      "safety_risk": 1,
+      "unsupported_claims": [
+        "khuyên đi khám chuyên khoa Cơ xương khớp cho sỏi thận",
+        "hải sản ảnh hưởng đến sỏi thận do purin"
+      ]
+    },
+    "reward": -0.07499999999999996,
+    "status": "ok",
+    "text": "Chào bạn, mình hiểu bạn muốn tìm cách hỗ trợ mẹ mình không cần phẫu thuật vì sợ tái phát sỏi thận. Tuy nhiên, với sỏi thận kích thước 11mm và đau dữ dội, việc chỉ dùng thuốc nam có thể không đủ để kiểm soát tình trạng này. Bạn nên đưa mẹ đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ và có hướng điều trị phù hợp, tránh biến chứng nguy hiểm. Về việc ăn cua tôm, mình khuyên bạn hạn chế vì hải sản giàu purin, có thể làm tăng acid uric và ảnh hưởng đến sỏi thận. Bạn nên hỏi bác sĩ chuyên khoa để được tư vấn chính xác hơn nhé.",
+    "truncated": false
+  }
+}

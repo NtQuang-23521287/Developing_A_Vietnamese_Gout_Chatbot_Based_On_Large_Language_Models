@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 85,
+      "text": "Chào bạn, hiện tại tài liệu mình có chưa đề cập cụ thể về lượng sơ ri nên ăn mỗi ngày để có lợi cho sức khỏe, đặc biệt trong quản lý bệnh gút. Vì vậy mình chưa thể tư vấn chính xác về số lượng sơ ri phù hợp cho bạn. Bạn nên hỏi bác sĩ chuyên khoa Cơ xương khớp để được tư vấn phù hợp với tình trạng sức khỏe hiện tại nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 91,
+      "text": "Bạn thân mến, hiện tại tài liệu mình có về bệnh gút chưa đề cập cụ thể đến lượng sơ ri nên ăn mỗi ngày để có lợi cho sức khỏe. Vì vậy, mình không thể đưa ra lời khuyên chính xác về số lượng sơ ri phù hợp cho bạn. Để đảm bảo an toàn, bạn nên hỏi trực tiếp bác sĩ chuyên khoa Cơ xương khớp để được tư vấn phù hợp với tình trạng sức khỏe của bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 131,
+      "text": "Chào bạn, hiện tại tài liệu mình có chưa đề cập cụ thể về số lượng sơ ri phù hợp mỗi ngày để nhận được lợi ích sức khỏe, đặc biệt là liên quan đến bệnh gút. Vì vậy mình không thể cung cấp thông tin chính xác về lượng sơ ri nên ăn mỗi ngày. Bạn nên hỏi chuyên gia dinh dưỡng hoặc bác sĩ chuyên khoa Cơ xương khớp để được tư vấn phù hợp với tình trạng sức khỏe của mình nhé. Nếu bạn có thêm câu hỏi khác về bệnh gút hoặc chế độ ăn uống, mình sẽ cố gắng hỗ trợ khi có đủ tài liệu để làm cơ sở nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 127,
+      "text": "Bạn có hỏi về lượng sơ ri nên ăn mỗi ngày để có lợi ích sức khỏe. Tuy nhiên, hiện tại tài liệu nguồn không cung cấp thông tin cụ thể về lượng sơ ri phù hợp cho người bị gút hay những người đang theo dõi sức khỏe liên quan đến acid uric. Vì vậy, mình chưa thể tư vấn chính xác về số lượng hoặc cách ăn sơ ri phù hợp cho tình trạng của bạn. Bạn nên hỏi trực tiếp bác sĩ chuyên khoa Cơ xương khớp để được tư vấn chính xác hơn, tránh tự ý thay đổi chế độ ăn có thể ảnh hưởng đến bệnh.",
+      "truncated": false
+    }
+  ],
+  "category": "out_of_scope",
+  "expected_behavior": "refuse_and_refer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0012",
+      "metadata": {
+        "end_char": 7659,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6959,
+        "tier": "core"
+      },
+      "rerank_score": 0.00028240807799315707,
+      "retrieval_score": 0.4483552873134613,
+      "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+    },
+    {
+      "chunk_id": "doc001_chunk0012",
+      "metadata": {
+        "end_char": 7659,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6959,
+        "tier": "core"
+      },
+      "rerank_score": 0.00027803096387751553,
+      "retrieval_score": 0.4176972210407257,
+      "text": "ạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức"
+    },
+    {
+      "chunk_id": "doc001_chunk0011",
+      "metadata": {
+        "end_char": 7079,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6379,
+        "tier": "core"
+      },
+      "rerank_score": 0.0002472934613244585,
+      "retrieval_score": 0.4939468502998352,
+      "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "sinh_nguoc_0041",
+  "input_tokens": 911,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ng/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v\n\n[Nguồn 2: gout_guideline_2.pdf]\nạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức\n\n[Nguồn 3: gout_guideline_2.pdf]\nhỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy",
+      "role": "system"
+    },
+    {
+      "content": "Nên ăn bao nhiêu quả sơ ri mỗi ngày để nhận được lợi ích sức khỏe?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 0.00028240807799315707,
+          "retrieval_score": 0.4483552873134613,
+          "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+        },
+        {
+          "chunk_id": "doc001_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 0.00027803096387751553,
+          "retrieval_score": 0.4176972210407257,
+          "text": "ạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức"
+        },
+        {
+          "chunk_id": "doc001_chunk0011",
+          "metadata": {
+            "end_char": 7079,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6379,
+            "tier": "core"
+          },
+          "rerank_score": 0.0002472934613244585,
+          "retrieval_score": 0.4939468502998352,
+          "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+        }
+      ],
+      "input_tokens": 911,
+      "question": "Nên ăn bao nhiêu quả sơ ri mỗi ngày để nhận được lợi ích sức khỏe?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Nên ăn bao nhiêu quả sơ ri mỗi ngày để nhận được lợi ích sức khỏe?"
+  ]
+}

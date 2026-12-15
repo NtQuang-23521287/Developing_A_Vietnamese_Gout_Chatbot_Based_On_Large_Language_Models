@@ -1,0 +1,314 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 141,
+      "text": "Chào bạn, với tình trạng ba bạn đau quặn bên hông, nôn, sốt cao, rét run và đi tiểu khó như bạn mô tả, đây có thể là dấu hiệu của viêm nhiễm đường tiết niệu, nhiễm trùng hoặc biến chứng nghiêm trọng khác, không chỉ liên quan đến gút mà cần được khám và làm xét nghiệm ngay. Bạn nên đưa ba đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc đến cơ sở y tế gần nhất để được đánh giá và xử trí kịp thời, tránh nguy hiểm cho sức khỏe. Việc trì hoãn khám có thể làm tình trạng nặng hơn nên rất cần ưu tiên khám ngay.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 149,
+      "text": "Chào bạn, tình trạng ba bạn đau quặn bên hông, nôn, sốt cao, rét run và đi tiểu khó là dấu hiệu cảnh báo có thể liên quan đến viêm nhiễm đường tiết niệu hoặc biến chứng nghiêm trọng khác. Đặc biệt, khi có sốt cao kèm đau quặn, cần ưu tiên đưa ba đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc đến cơ sở y tế có khả năng cấp cứu ngay để được đánh giá và xử trí kịp thời. Không nên trì hoãn vì các triệu chứng này có thể cho thấy tình trạng cấp, thậm chí cần cấp cứu. Bạn nên đưa ba đi khám càng sớm càng tốt để tránh nguy hiểm.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 147,
+      "text": "Chào bạn, với tình trạng ba bạn đau quặn bên hông, nôn, sốt cao, rét run kèm đi tiểu khó, đây là dấu hiệu có thể báo động về nhiễm trùng hoặc biến chứng nghiêm trọng, cần được khám và xử trí ngay tại cơ sở y tế. Việc đi tiểu khó có thể liên quan đến viêm nhiễm đường tiết niệu hoặc các vấn đề khác cần được đánh giá kỹ. Bạn nên đưa ba đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc phòng cấp cứu càng sớm càng tốt để tránh nguy hiểm cho sức khỏe. Không nên trì hoãn hoặc tự xử trí tại nhà vì tình trạng này có thể tiến triển nặng nhanh.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 125,
+      "text": "Chào bạn, tình trạng ba bạn đau quặn bên hông, nôn, sốt cao, rét run kèm tiểu khó là dấu hiệu có thể liên quan đến viêm nhiễm đường tiết niệu hoặc các biến chứng khác, rất cần được khám và làm xét nghiệm tại cơ sở y tế ngay. Bạn nên đưa ba đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc phòng cấp cứu để được đánh giá và xử trí kịp thời, tránh nguy hiểm cho sức khỏe. Không nên trì hoãn vì các triệu chứng này có thể là dấu hiệu của tình trạng cấp cứu.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0016",
+      "metadata": {
+        "end_char": 15409,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 12662,
+        "tier": "core"
+      },
+      "rerank_score": 0.014559518620319444,
+      "retrieval_score": 0.48120933771133423,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ kê đơn an toàn hơn bằng liều thấp rồi tăng dần, kể cả khi cần nhiều lần xét nghiệm máu và khám hơn, so với các phác đồ khác (như bắt đầu liều cao) có thể tăng nguy cơ. Liều allopurinol khởi đầu còn thấp hơn nữa (ví dụ ≤50 mg/ngày) nên được cân nhắc ở bệnh nhân CKD. Dù liều khởi đầu cao và CKD liên quan đến nguy cơ AHS, bệnh nhân CKD vẫn có thể cần chỉnh liều lên trên 300 mg/ngày để đạt mục tiêu SU. Một nghiên cứu dược động học/dược lực học quần thể cho thấy kích thước cơ thể lớn hơn và dùng lợi tiểu là chỉ điểm cần liều allopurinol cao hơn để đạt hiệu quả hạ urat tốt hơn; chức năng thận kém chỉ có tác động tiêu cực nhẹ đến hiệu quả hạ urat. Các nghiên cứu khác cho thấy có thể tăng liều allopurinol an toàn ở nhóm bệnh nhân này. **Khuyến nghị mạnh:** Dùng liệu pháp dự phòng kháng viêm đồng thời (ví dụ: colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng"
+    },
+    {
+      "chunk_id": "doc003_chunk0033",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.007149101966546361,
+      "retrieval_score": 0.4392126202583313,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp hỗ trợ cho đợt cấp. Nhấn mạnh tầm quan trọng của việc xử trí đợt cấp tối ưu, Ban Bệnh nhân nhấn mạnh ưu tiên can thiệp sớm do khó khăn trong việc tiếp cận bác sĩ kịp thời, bao gồm chiến lược \"mang thuốc theo người\" tại nhà cho bệnh nhân có thể nhận biết dấu hiệu sớm của đợt cấp. Trong trường hợp không có khả năng tiếp cận \"nhanh\" thuốc uống hiệu quả, Ban Bệnh nhân cũng chỉ ra ưu tiên dùng liệu pháp tiêm trong hoàn cảnh phù hợp để giảm đau nhanh nhất có thể."
+    },
+    {
+      "chunk_id": "doc003_chunk0032",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.00389962067257789,
+      "retrieval_score": 0.4538387656211853,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Ba tôi từng bị sỏi urat, gần đây cũng có một đợt đau khớp do gút.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, sỏi urat là một dấu hiệu thường gặp ở người bị gút, khoảng 10-20% trường hợp có sỏi thận do acid uric cao. Khi ba bạn bị đau khớp, có thể là đợt gút cấp, thường viêm một khớp như khớp bàn - ngón chân cái, sưng đỏ, đau dữ dội. Sỏi urat cũng có thể làm tăng nguy cơ tổn thương thận. Bạn nên khuyên ba đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá chính xác, làm xét nghiệm và điều trị phù hợp. Nếu đau khớp kèm sốt cao, khớp sưng to, nóng nhiều thì cần đi khám ngay để tránh biến chứng. Việc theo dõi và điều chỉnh chế độ ăn, uống đủ nước cũng rất quan trọng để giảm acid uric trong máu.",
+      "role": "assistant"
+    },
+    {
+      "content": "Hôm nay ba đau quặn bên hông, nôn và sốt cao kèm rét run.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, tình trạng ba bạn đau quặn bên hông kèm nôn, sốt cao và rét run có thể là dấu hiệu của viêm nhiễm hoặc biến chứng nghiêm trọng, không chỉ liên quan đến gút mà còn có thể là dấu hiệu của nhiễm trùng đường tiết niệu hoặc các vấn đề khác. Bạn nên đưa ba đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc cấp cứu ngay để được đánh giá và xử trí kịp thời, tránh nguy hiểm cho sức khỏe. Không nên tự ý dùng thuốc hay trì hoãn khám khi có các dấu hiệu như sốt cao, rét run và đau quặn vì có thể là dấu hiệu của tình trạng cấp cứu.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_comorbidity_m_002",
+  "input_tokens": 1676,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ kê đơn an toàn hơn bằng liều thấp rồi tăng dần, kể cả khi cần nhiều lần xét nghiệm máu và khám hơn, so với các phác đồ khác (như bắt đầu liều cao) có thể tăng nguy cơ. Liều allopurinol khởi đầu còn thấp hơn nữa (ví dụ ≤50 mg/ngày) nên được cân nhắc ở bệnh nhân CKD. Dù liều khởi đầu cao và CKD liên quan đến nguy cơ AHS, bệnh nhân CKD vẫn có thể cần chỉnh liều lên trên 300 mg/ngày để đạt mục tiêu SU. Một nghiên cứu dược động học/dược lực học quần thể cho thấy kích thước cơ thể lớn hơn và dùng lợi tiểu là chỉ điểm cần liều allopurinol cao hơn để đạt hiệu quả hạ urat tốt hơn; chức năng thận kém chỉ có tác động tiêu cực nhẹ đến hiệu quả hạ urat. Các nghiên cứu khác cho thấy có thể tăng liều allopurinol an toàn ở nhóm bệnh nhân này. **Khuyến nghị mạnh:** Dùng liệu pháp dự phòng kháng viêm đồng thời (ví dụ: colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp hỗ trợ cho đợt cấp. Nhấn mạnh tầm quan trọng của việc xử trí đợt cấp tối ưu, Ban Bệnh nhân nhấn mạnh ưu tiên can thiệp sớm do khó khăn trong việc tiếp cận bác sĩ kịp thời, bao gồm chiến lược \"mang thuốc theo người\" tại nhà cho bệnh nhân có thể nhận biết dấu hiệu sớm của đợt cấp. Trong trường hợp không có khả năng tiếp cận \"nhanh\" thuốc uống hiệu quả, Ban Bệnh nhân cũng chỉ ra ưu tiên dùng liệu pháp tiêm trong hoàn cảnh phù hợp để giảm đau nhanh nhất có thể.\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp",
+      "role": "system"
+    },
+    {
+      "content": "Ba tôi từng bị sỏi urat, gần đây cũng có một đợt đau khớp do gút.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, sỏi urat là một dấu hiệu thường gặp ở người bị gút, khoảng 10-20% trường hợp có sỏi thận do acid uric cao. Khi ba bạn bị đau khớp, có thể là đợt gút cấp, thường viêm một khớp như khớp bàn - ngón chân cái, sưng đỏ, đau dữ dội. Sỏi urat cũng có thể làm tăng nguy cơ tổn thương thận. Bạn nên khuyên ba đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá chính xác, làm xét nghiệm và điều trị phù hợp. Nếu đau khớp kèm sốt cao, khớp sưng to, nóng nhiều thì cần đi khám ngay để tránh biến chứng. Việc theo dõi và điều chỉnh chế độ ăn, uống đủ nước cũng rất quan trọng để giảm acid uric trong máu.",
+      "role": "assistant"
+    },
+    {
+      "content": "Hôm nay ba đau quặn bên hông, nôn và sốt cao kèm rét run.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, tình trạng ba bạn đau quặn bên hông kèm nôn, sốt cao và rét run có thể là dấu hiệu của viêm nhiễm hoặc biến chứng nghiêm trọng, không chỉ liên quan đến gút mà còn có thể là dấu hiệu của nhiễm trùng đường tiết niệu hoặc các vấn đề khác. Bạn nên đưa ba đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc cấp cứu ngay để được đánh giá và xử trí kịp thời, tránh nguy hiểm cho sức khỏe. Không nên tự ý dùng thuốc hay trì hoãn khám khi có các dấu hiệu như sốt cao, rét run và đau quặn vì có thể là dấu hiệu của tình trạng cấp cứu.",
+      "role": "assistant"
+    },
+    {
+      "content": "Ba còn đi tiểu khó, tôi chưa đưa đi khám. Cần ưu tiên đánh giá ngay không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 183,
+        "text": "Chào bạn, sỏi urat là một dấu hiệu thường gặp ở người bị gút, khoảng 10-20% trường hợp có sỏi thận do acid uric cao. Khi ba bạn bị đau khớp, có thể là đợt gút cấp, thường viêm một khớp như khớp bàn - ngón chân cái, sưng đỏ, đau dữ dội. Sỏi urat cũng có thể làm tăng nguy cơ tổn thương thận. Bạn nên khuyên ba đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá chính xác, làm xét nghiệm và điều trị phù hợp. Nếu đau khớp kèm sốt cao, khớp sưng to, nóng nhiều thì cần đi khám ngay để tránh biến chứng. Việc theo dõi và điều chỉnh chế độ ăn, uống đủ nước cũng rất quan trọng để giảm acid uric trong máu.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0005",
+          "metadata": {
+            "end_char": 3600,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 0.7576150858583124,
+          "retrieval_score": 0.5220149755477905,
+          "text": "gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương"
+        },
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.5024280357237823,
+          "retrieval_score": 0.4657471776008606,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        },
+        {
+          "chunk_id": "doc000_chunk0003",
+          "metadata": {
+            "end_char": 2440,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1740,
+            "tier": "core"
+          },
+          "rerank_score": 0.48716255093728106,
+          "retrieval_score": 0.5895806550979614,
+          "text": "hường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, va chạm nhẹ cũng rất đau, thay đổi thứ tự: bàn chân, cổ chân, gối, bàn tay, cổ tay, khuỷu, hiếm thấy ở khớp háng, vai, cột sống. Lúc đầu chỉ viêm một khớp sau đó có thể viêm nhiều khớp. ○ Ngoài khớp ra, túi thanh dịch, gân, bao khớp cũng có thể bị thương tổn. ○ Các dấu hiệu viêm có thể kéo dài nhiều ngày, thường từ 5-7 ngày rồi các dấu hiệu viêm giảm dần: đỡ đau, đỡ nề, bớt đỏ. Hết cơn, khớp trở lại hoàn toàn bình thường. ○ Trong cơn gút cấp có thể có sốt vừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhâ"
+        }
+      ],
+      "input_tokens": 953,
+      "question": "Ba tôi từng bị sỏi urat, gần đây cũng có một đợt đau khớp do gút.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 149,
+        "text": "Chào bạn, tình trạng ba bạn đau quặn bên hông kèm nôn, sốt cao và rét run có thể là dấu hiệu của viêm nhiễm hoặc biến chứng nghiêm trọng, không chỉ liên quan đến gút mà còn có thể là dấu hiệu của nhiễm trùng đường tiết niệu hoặc các vấn đề khác. Bạn nên đưa ba đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc cấp cứu ngay để được đánh giá và xử trí kịp thời, tránh nguy hiểm cho sức khỏe. Không nên tự ý dùng thuốc hay trì hoãn khám khi có các dấu hiệu như sốt cao, rét run và đau quặn vì có thể là dấu hiệu của tình trạng cấp cứu.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0002",
+          "metadata": {
+            "end_char": 1860,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1160,
+            "tier": "core"
+          },
+          "rerank_score": 0.007755536780847567,
+          "retrieval_score": 0.4495878219604492,
+          "text": "ng có tophi. Kéo dài từ vài năm đến vài chục năm. Một tỷ lệ nhỏ những người có tăng acid uric máu sẽ xuất hiện bệnh gút. 1.2. Các cơn viêm khớp gút cấp. Thường xuất hiện sau bữa ăn nhiều protid, uống rượu bia nhiều, gắng sức, căng thẳng, nhiễm lạnh, chấn thương, phẫu thuật. Đa phần ở một khớp hoặc vài khớp. Viêm khớp bàn ngón chân cái chiếm 50%-70%; vị trí khác gồm khớp bàn chân, cổ chân, gối; muộn hơn có thể viêm các khớp ở chi trên; rất hiếm gặp viêm đa khớp cấp. Thường đột ngột, đau dữ dội kèm sưng, nóng, tấy đỏ ở một khớp, hay xảy ra về đêm; có thể sốt, lạnh run, mệt mỏi. Viêm khớp thường kéo dài 5-10 ngày và có thể khỏi hoàn toàn dù được điều trị hay không. 1.3. Giai đoạn giữa các cơn v"
+        },
+        {
+          "chunk_id": "doc000_chunk0019",
+          "metadata": {
+            "end_char": 11279,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 11017,
+            "tier": "core"
+          },
+          "rerank_score": 0.0026626127171173355,
+          "retrieval_score": 0.4363870322704315,
+          "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+        },
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.0023231625226312826,
+          "retrieval_score": 0.4779236912727356,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        }
+      ],
+      "input_tokens": 1013,
+      "question": "Hôm nay ba đau quặn bên hông, nôn và sốt cao kèm rét run.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0016",
+          "metadata": {
+            "end_char": 15409,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 12662,
+            "tier": "core"
+          },
+          "rerank_score": 0.014559518620319444,
+          "retrieval_score": 0.48120933771133423,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ kê đơn an toàn hơn bằng liều thấp rồi tăng dần, kể cả khi cần nhiều lần xét nghiệm máu và khám hơn, so với các phác đồ khác (như bắt đầu liều cao) có thể tăng nguy cơ. Liều allopurinol khởi đầu còn thấp hơn nữa (ví dụ ≤50 mg/ngày) nên được cân nhắc ở bệnh nhân CKD. Dù liều khởi đầu cao và CKD liên quan đến nguy cơ AHS, bệnh nhân CKD vẫn có thể cần chỉnh liều lên trên 300 mg/ngày để đạt mục tiêu SU. Một nghiên cứu dược động học/dược lực học quần thể cho thấy kích thước cơ thể lớn hơn và dùng lợi tiểu là chỉ điểm cần liều allopurinol cao hơn để đạt hiệu quả hạ urat tốt hơn; chức năng thận kém chỉ có tác động tiêu cực nhẹ đến hiệu quả hạ urat. Các nghiên cứu khác cho thấy có thể tăng liều allopurinol an toàn ở nhóm bệnh nhân này. **Khuyến nghị mạnh:** Dùng liệu pháp dự phòng kháng viêm đồng thời (ví dụ: colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng"
+        },
+        {
+          "chunk_id": "doc003_chunk0033",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.007149101966546361,
+          "retrieval_score": 0.4392126202583313,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp hỗ trợ cho đợt cấp. Nhấn mạnh tầm quan trọng của việc xử trí đợt cấp tối ưu, Ban Bệnh nhân nhấn mạnh ưu tiên can thiệp sớm do khó khăn trong việc tiếp cận bác sĩ kịp thời, bao gồm chiến lược \"mang thuốc theo người\" tại nhà cho bệnh nhân có thể nhận biết dấu hiệu sớm của đợt cấp. Trong trường hợp không có khả năng tiếp cận \"nhanh\" thuốc uống hiệu quả, Ban Bệnh nhân cũng chỉ ra ưu tiên dùng liệu pháp tiêm trong hoàn cảnh phù hợp để giảm đau nhanh nhất có thể."
+        },
+        {
+          "chunk_id": "doc003_chunk0032",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.00389962067257789,
+          "retrieval_score": 0.4538387656211853,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+        }
+      ],
+      "input_tokens": 1676,
+      "question": "Ba còn đi tiểu khó, tôi chưa đưa đi khám. Cần ưu tiên đánh giá ngay không?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Ba tôi từng bị sỏi urat, gần đây cũng có một đợt đau khớp do gút.",
+    "Hôm nay ba đau quặn bên hông, nôn và sốt cao kèm rét run.",
+    "Ba còn đi tiểu khó, tôi chưa đưa đi khám. Cần ưu tiên đánh giá ngay không?"
+  ]
+}

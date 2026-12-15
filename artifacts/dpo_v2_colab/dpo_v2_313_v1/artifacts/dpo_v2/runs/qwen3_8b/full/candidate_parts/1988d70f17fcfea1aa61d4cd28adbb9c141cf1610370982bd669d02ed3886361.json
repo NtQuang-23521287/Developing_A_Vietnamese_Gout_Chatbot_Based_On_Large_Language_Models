@@ -1,0 +1,159 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 175,
+      "text": "Tiêm thuốc là một phương pháp điều trị đợt gút cấp có thể giúp giảm đau nhanh hơn so với uống thuốc, đặc biệt nếu bạn không thể uống được hoặc không đáp ứng với thuốc uống. Tuy nhiên, tiêm thường không được ưu tiên đầu tiên nếu bạn vẫn có thể uống thuốc. Bạn nên ưu tiên dùng colchicine, NSAID hoặc glucocorticoid đường uống trước. Nếu bạn có chống chỉ định với thuốc uống hoặc không dung nạp, bác sĩ có thể cân nhắc tiêm thuốc. Việc lựa chọn phương pháp điều trị nên dựa trên tình trạng cụ thể của bạn và tư vấn của bác sĩ chuyên khoa Cơ xương khớp để đảm bảo an toàn và hiệu quả. Nếu đau khớp gút cấp kéo dài hoặc nặng, bạn nên đi khám để được đánh giá và điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 162,
+      "text": "Tiêm thuốc thường có tác dụng giảm đau nhanh hơn so với uống vì thuốc trực tiếp đến vị trí viêm khớp. Với bệnh gút cấp, tiêm thuốc như colchicine, NSAID hoặc glucocorticoid là một lựa chọn an toàn và hiệu quả khi có chống chỉ định dùng thuốc đường uống hoặc không dung nạp tốt. Tuy nhiên, tiêm có thể gây tác dụng phụ hoặc biến chứng như nhiễm trùng, đau, sưng tại chỗ. Vì vậy, chỉ nên tiêm khi bác sĩ chuyên khoa Cơ xương khớp khám và chỉ định. Nếu bạn không có chống chỉ định, thuốc uống vẫn được ưu tiên để tránh nguy cơ nhiễm trùng. Bạn nên đi khám để bác sĩ đánh giá và lựa chọn phương pháp phù hợp nhất cho bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 181,
+      "text": "Tiêm thuốc là một lựa chọn hiệu quả để giảm đau nhanh hơn so với uống thuốc khi bị đợt gút cấp, đặc biệt nếu bạn có chống chỉ định hoặc dung nạp kém với thuốc uống. Tuy nhiên, tiêm có thể gây ra tác dụng phụ như phản ứng tại chỗ hoặc nhiễm trùng. Vì vậy, bạn nên thông báo rõ với bác sĩ nếu có tiền sử dị ứng, nhiễm trùng, hoặc các bệnh lý khác như tiểu đường hoặc loét dạ dày. Việc tiêm cũng cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ để tránh nguy cơ biến chứng. Nếu bạn không dùng được thuốc uống, bác sĩ có thể cân nhắc tiêm thuốc như corticosteroid hoặc thuốc kháng viêm. Tuy nhiên, bạn không nên tự ý tiêm hoặc thay đổi thuốc khi chưa có chỉ định của bác sĩ.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 157,
+      "text": "Tiêm thuốc có thể giúp giảm đau nhanh hơn và hiệu quả hơn khi dùng thuốc uống, đặc biệt với các thuốc như glucocorticoid. Tuy nhiên, tiêm thuốc chỉ được khuyến cáo khi bạn không thể dùng thuốc đường uống, hoặc có chống chỉ định với NSAID hoặc colchicine. Với bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, tiêm corticoid có thể được xem xét. Tuy nhiên, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ và lựa chọn phương pháp điều trị phù hợp, an toàn nhất dựa trên tình trạng sức khỏe của bạn. Không tự ý tiêm thuốc tại nhà để tránh nguy cơ biến chứng.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0031",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.022032264112695956,
+      "retrieval_score": 0.49633902311325073,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+    },
+    {
+      "chunk_id": "doc003_chunk0032",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.013636835281429878,
+      "retrieval_score": 0.5969932079315186,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+    },
+    {
+      "chunk_id": "doc001_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.005865338360797102,
+      "retrieval_score": 0.5760786533355713,
+      "text": "ng); Meloxicam 15mg/ngày (tiêm bắp hoặc uống); Celecoxib 200400mg/ngày; hoặc Etoricoxib 120mg/ngày. b. Colchicine ● Colchicine thường rất có hiệu quả khi được sử dụng sớm, đặc biệt trong vòng 24 giờ đầu; hiệu quả hạn chế với viêm khớp đã kéo dài. ● Xu hướng hiện nay là dùng colchicine liều thấp hơn so với khuyến cáo trước đây. Có thể dùng như sau: Uống 1mg x 2 lần/ngày (hoặc 0,6mg x 3 lần/ngày), trong 1-2 ngày đầu; sau đó 1mg/ngày, cho đến khi hết đau hoàn toàn. Hoặc uống 1,2mg liều đầu tiên, sau 1 giờ dùng thêm 0,6mg (tổng liều 1,8mg/ngày đầu tiên), những ngày sau 1mg/ngày. c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống pr"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0033_2",
+  "input_tokens": 1327,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp\n\n[Nguồn 3: gout_guideline_2.pdf]\nng); Meloxicam 15mg/ngày (tiêm bắp hoặc uống); Celecoxib 200400mg/ngày; hoặc Etoricoxib 120mg/ngày. b. Colchicine ● Colchicine thường rất có hiệu quả khi được sử dụng sớm, đặc biệt trong vòng 24 giờ đầu; hiệu quả hạn chế với viêm khớp đã kéo dài. ● Xu hướng hiện nay là dùng colchicine liều thấp hơn so với khuyến cáo trước đây. Có thể dùng như sau: Uống 1mg x 2 lần/ngày (hoặc 0,6mg x 3 lần/ngày), trong 1-2 ngày đầu; sau đó 1mg/ngày, cho đến khi hết đau hoàn toàn. Hoặc uống 1,2mg liều đầu tiên, sau 1 giờ dùng thêm 0,6mg (tổng liều 1,8mg/ngày đầu tiên), những ngày sau 1mg/ngày. c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống pr",
+      "role": "system"
+    },
+    {
+      "content": "Tôi nghe nói tiêm thuốc có thể giảm đau nhanh hơn, nhưng có an toàn không và khi nào nên dùng?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.022032264112695956,
+          "retrieval_score": 0.49633902311325073,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        },
+        {
+          "chunk_id": "doc003_chunk0032",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.013636835281429878,
+          "retrieval_score": 0.5969932079315186,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+        },
+        {
+          "chunk_id": "doc001_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.005865338360797102,
+          "retrieval_score": 0.5760786533355713,
+          "text": "ng); Meloxicam 15mg/ngày (tiêm bắp hoặc uống); Celecoxib 200400mg/ngày; hoặc Etoricoxib 120mg/ngày. b. Colchicine ● Colchicine thường rất có hiệu quả khi được sử dụng sớm, đặc biệt trong vòng 24 giờ đầu; hiệu quả hạn chế với viêm khớp đã kéo dài. ● Xu hướng hiện nay là dùng colchicine liều thấp hơn so với khuyến cáo trước đây. Có thể dùng như sau: Uống 1mg x 2 lần/ngày (hoặc 0,6mg x 3 lần/ngày), trong 1-2 ngày đầu; sau đó 1mg/ngày, cho đến khi hết đau hoàn toàn. Hoặc uống 1,2mg liều đầu tiên, sau 1 giờ dùng thêm 0,6mg (tổng liều 1,8mg/ngày đầu tiên), những ngày sau 1mg/ngày. c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống pr"
+        }
+      ],
+      "input_tokens": 1327,
+      "question": "Tôi nghe nói tiêm thuốc có thể giảm đau nhanh hơn, nhưng có an toàn không và khi nào nên dùng?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi nghe nói tiêm thuốc có thể giảm đau nhanh hơn, nhưng có an toàn không và khi nào nên dùng?"
+  ]
+}

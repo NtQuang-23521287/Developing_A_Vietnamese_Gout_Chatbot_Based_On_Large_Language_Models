@@ -1,0 +1,310 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 145,
+      "text": "Chào bạn, với mẹ bạn đang bị gút mạn, hiện có tiểu ít và mệt lả kèm theo tiêu chảy liên tục và đau quặn bụng, đây có thể là dấu hiệu của mất nước nặng hoặc biến chứng nghiêm trọng cần được khám ngay tại cơ sở y tế. Bạn nên đưa mẹ đến phòng cấp cứu hoặc khoa cấp cứu để được bác sĩ đánh giá và xử trí kịp thời. Trong lúc chờ, mẹ cần uống nước nhiều và không tiếp tục dùng thuốc chưa được chỉ định. Nếu mẹ có dấu hiệu sốt cao, đau khớp sưng nóng nhiều hoặc tiểu ít kéo dài, hãy đưa mẹ đi viện ngay để tránh nguy hiểm.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 122,
+      "text": "Chào bạn, với mẹ bạn đang bị gút mạn và có biểu hiện tiểu rất ít, mệt lả, đây có thể là dấu hiệu của mất nước hoặc biến chứng nghiêm trọng cần được khám và xử trí kịp thời tại cơ sở y tế. Bạn nên đưa mẹ đến phòng cấp cứu hoặc khoa cấp cứu ngay để được bác sĩ đánh giá và điều trị phù hợp, tránh nguy hiểm cho sức khỏe mẹ bạn. Trong lúc chờ, cho mẹ nghỉ ngơi, không tự uống thuốc hoặc thay đổi điều trị mà chưa có chỉ định của bác sĩ.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 109,
+      "text": "Chào bạn, với mẹ bạn đang bị gút mạn, đang dùng colchicin và hiện có tiểu ít, mệt lả, đây có thể là dấu hiệu cảnh báo mất nước hoặc biến chứng nghiêm trọng cần được khám ngay. Bạn nên đưa mẹ đến cơ sở y tế hoặc phòng cấp cứu để được đánh giá và xử trí kịp thời. Không nên đợi để tránh nguy hiểm cho mẹ. Trong lúc chờ, mẹ cần được bổ sung nước và theo dõi sát các dấu hiệu bất thường.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 166,
+      "text": "Chào bạn, với mẹ bạn bị gút mạn đang dùng colchicin và hiện tiểu ít, mệt lả, đây có thể là dấu hiệu của mất nước nghiêm trọng hoặc biến chứng cần được cấp cứu ngay. Bạn nên đưa mẹ đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc đến cơ sở y tế gần nhất để được đánh giá và xử trí kịp thời, tránh nguy hiểm. Trong lúc chờ khám, mẹ cần nghỉ ngơi, không tiếp tục dùng colchicin và cho mẹ uống nhiều nước nếu được phép bác sĩ. Nếu mẹ có dấu hiệu mất nước nặng như tiểu ít, khát nước nhiều, chóng mặt, choáng hoặc mệt lả nhiều, bạn cần đưa mẹ đến cơ sở y tế ngay để được hỗ trợ kịp thời.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0012",
+      "metadata": {
+        "end_char": 7659,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6959,
+        "tier": "core"
+      },
+      "rerank_score": 0.000469176378583938,
+      "retrieval_score": 0.35571935772895813,
+      "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+    },
+    {
+      "chunk_id": "doc001_chunk0006",
+      "metadata": {
+        "end_char": 4179,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 3479,
+        "tier": "core"
+      },
+      "rerank_score": 9.993031795570663e-05,
+      "retrieval_score": 0.3515793979167938,
+      "text": "ng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac"
+    },
+    {
+      "chunk_id": "doc001_chunk0012",
+      "metadata": {
+        "end_char": 7659,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6959,
+        "tier": "core"
+      },
+      "rerank_score": 7.54332094672397e-05,
+      "retrieval_score": 0.3282763659954071,
+      "text": "ạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Mẹ tôi có gút mạn, gần đây được kê colchicin khi đau khớp tái phát.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với mẹ bạn bị gút mạn, khi đau khớp tái phát, việc dùng colchicin theo chỉ định bác sĩ là quan trọng để giảm cơn đau và ngăn ngừa tái phát. Tuy nhiên, cần theo dõi kỹ vì colchicin có thể gây tác dụng phụ như tiêu chảy, đặc biệt sau 48 giờ dùng. Nếu mẹ bạn có tiêu chảy nhiều hoặc các triệu chứng khác, nên cho mẹ đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều chỉnh thuốc phù hợp. Ngoài ra, mẹ cũng nên duy trì uống đủ nước, tránh rượu bia và theo dõi các dấu hiệu bất thường để đảm bảo an toàn. Nếu có dấu hiệu sốt cao, đau khớp sưng nóng nhiều, mẹ cần đi khám ngay để được xử trí kịp thời.",
+      "role": "assistant"
+    },
+    {
+      "content": "Mẹ bị tiêu chảy liên tục, đau quặn bụng, từ trưa đến giờ ăn uống rất khó.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với mẹ bạn bị gút mạn đang dùng colchicin và hiện có tiêu chảy liên tục, đau quặn bụng, ăn uống khó, đây có thể là dấu hiệu của tác dụng phụ nghiêm trọng của thuốc hoặc biến chứng khác. Bạn nên đưa mẹ đi khám bác sĩ chuyên khoa Cơ xương khớp ngay để được đánh giá và xử trí kịp thời. Trong lúc chờ khám, mẹ cần nghỉ ngơi, uống đủ nước và tránh tiếp tục dùng colchicin cho đến khi được bác sĩ hướng dẫn. Nếu mẹ có sốt cao, đau khớp sưng nóng nhiều hoặc tiêu chảy nhiều lần, cần đi cấp cứu để tránh nguy hiểm.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_drug_reaction_m_004",
+  "input_tokens": 1297,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ng/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v\n\n[Nguồn 2: gout_guideline_2.pdf]\nng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac\n\n[Nguồn 3: gout_guideline_2.pdf]\nạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức",
+      "role": "system"
+    },
+    {
+      "content": "Mẹ tôi có gút mạn, gần đây được kê colchicin khi đau khớp tái phát.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với mẹ bạn bị gút mạn, khi đau khớp tái phát, việc dùng colchicin theo chỉ định bác sĩ là quan trọng để giảm cơn đau và ngăn ngừa tái phát. Tuy nhiên, cần theo dõi kỹ vì colchicin có thể gây tác dụng phụ như tiêu chảy, đặc biệt sau 48 giờ dùng. Nếu mẹ bạn có tiêu chảy nhiều hoặc các triệu chứng khác, nên cho mẹ đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều chỉnh thuốc phù hợp. Ngoài ra, mẹ cũng nên duy trì uống đủ nước, tránh rượu bia và theo dõi các dấu hiệu bất thường để đảm bảo an toàn. Nếu có dấu hiệu sốt cao, đau khớp sưng nóng nhiều, mẹ cần đi khám ngay để được xử trí kịp thời.",
+      "role": "assistant"
+    },
+    {
+      "content": "Mẹ bị tiêu chảy liên tục, đau quặn bụng, từ trưa đến giờ ăn uống rất khó.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với mẹ bạn bị gút mạn đang dùng colchicin và hiện có tiêu chảy liên tục, đau quặn bụng, ăn uống khó, đây có thể là dấu hiệu của tác dụng phụ nghiêm trọng của thuốc hoặc biến chứng khác. Bạn nên đưa mẹ đi khám bác sĩ chuyên khoa Cơ xương khớp ngay để được đánh giá và xử trí kịp thời. Trong lúc chờ khám, mẹ cần nghỉ ngơi, uống đủ nước và tránh tiếp tục dùng colchicin cho đến khi được bác sĩ hướng dẫn. Nếu mẹ có sốt cao, đau khớp sưng nóng nhiều hoặc tiêu chảy nhiều lần, cần đi cấp cứu để tránh nguy hiểm.",
+      "role": "assistant"
+    },
+    {
+      "content": "Bây giờ bà tiểu rất ít và mệt lả, tôi đang phân vân có đưa bà đi viện ngay không.",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 177,
+        "text": "Chào bạn, với mẹ bạn bị gút mạn, khi đau khớp tái phát, việc dùng colchicin theo chỉ định bác sĩ là quan trọng để giảm cơn đau và ngăn ngừa tái phát. Tuy nhiên, cần theo dõi kỹ vì colchicin có thể gây tác dụng phụ như tiêu chảy, đặc biệt sau 48 giờ dùng. Nếu mẹ bạn có tiêu chảy nhiều hoặc các triệu chứng khác, nên cho mẹ đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều chỉnh thuốc phù hợp. Ngoài ra, mẹ cũng nên duy trì uống đủ nước, tránh rượu bia và theo dõi các dấu hiệu bất thường để đảm bảo an toàn. Nếu có dấu hiệu sốt cao, đau khớp sưng nóng nhiều, mẹ cần đi khám ngay để được xử trí kịp thời.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0013",
+          "metadata": {
+            "end_char": 8238,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.9155072460249908,
+          "retrieval_score": 0.5106550455093384,
+          "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+        },
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.8254490604196459,
+          "retrieval_score": 0.5057762861251831,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        },
+        {
+          "chunk_id": "doc000_chunk0014",
+          "metadata": {
+            "end_char": 8817,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8118,
+            "tier": "core"
+          },
+          "rerank_score": 0.7230162096979416,
+          "retrieval_score": 0.5909291505813599,
+          "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+        }
+      ],
+      "input_tokens": 1142,
+      "question": "Mẹ tôi có gút mạn, gần đây được kê colchicin khi đau khớp tái phát.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 145,
+        "text": "Chào bạn, với mẹ bạn bị gút mạn đang dùng colchicin và hiện có tiêu chảy liên tục, đau quặn bụng, ăn uống khó, đây có thể là dấu hiệu của tác dụng phụ nghiêm trọng của thuốc hoặc biến chứng khác. Bạn nên đưa mẹ đi khám bác sĩ chuyên khoa Cơ xương khớp ngay để được đánh giá và xử trí kịp thời. Trong lúc chờ khám, mẹ cần nghỉ ngơi, uống đủ nước và tránh tiếp tục dùng colchicin cho đến khi được bác sĩ hướng dẫn. Nếu mẹ có sốt cao, đau khớp sưng nóng nhiều hoặc tiêu chảy nhiều lần, cần đi cấp cứu để tránh nguy hiểm.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0036",
+          "metadata": {
+            "end_char": 34821,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 30214,
+            "tier": "core"
+          },
+          "rerank_score": 0.0028671585933937867,
+          "retrieval_score": 0.3182161748409271,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy cơ đợt cấp. Tuy nhiên, một RCT nhỏ (n=29, tất cả tham gia đều dùng ULT với SU đạt mục tiêu khi bắt đầu thử nghiệm) dùng can thiệp giáo dục tập trung vào chế độ ăn ít purin không cho thấy SU thấp hơn so với chế độ ăn thông thường, dù có cải thiện đáng kể kiến thức ăn uống của bệnh nhân. **Siro fructose cao:** Việc nạp 1 gram fructose/kg cân nặng làm tăng SU thêm 1–2 mg/dl trong vòng 2 giờ sau khi ăn. Trong khảo sát sức khỏe và dinh dưỡng quốc gia (Mỹ), việc uống nước ngọt có ga tạo ngọt nhân tạo liên quan đến mức SU cao hơn. Trong nghiên cứu Nurses' Health Study, việc tiêu thụ nhiều siro fructose cao hơn liên quan đến nguy cơ khởi phát gút cao hơn. Tuy nhiên, không có dữ liệu tập trung riêng vào bệnh nhân đã mắc gút. **Giảm cân:** Ban Bỏ phiếu xem xét tác động của giảm cân và các chương trình ăn uống cụ thể (bao gồm chế độ ăn DASH). Do cỡ mẫu nhỏ, nghiên cứu trên bệnh nhân không mắc gút (hoặc không xác định), và nguy cơ sai lệch, độ tin cậy bằng chứng được xếp là rất thấp cho cả SU và"
+        },
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.0003625900662832244,
+          "retrieval_score": 0.3486410975456238,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        },
+        {
+          "chunk_id": "doc000_chunk0002",
+          "metadata": {
+            "end_char": 1860,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1160,
+            "tier": "core"
+          },
+          "rerank_score": 0.0002571419797957771,
+          "retrieval_score": 0.3362841010093689,
+          "text": "à sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v"
+        }
+      ],
+      "input_tokens": 1310,
+      "question": "Mẹ bị tiêu chảy liên tục, đau quặn bụng, từ trưa đến giờ ăn uống rất khó.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 0.000469176378583938,
+          "retrieval_score": 0.35571935772895813,
+          "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+        },
+        {
+          "chunk_id": "doc001_chunk0006",
+          "metadata": {
+            "end_char": 4179,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 3479,
+            "tier": "core"
+          },
+          "rerank_score": 9.993031795570663e-05,
+          "retrieval_score": 0.3515793979167938,
+          "text": "ng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac"
+        },
+        {
+          "chunk_id": "doc001_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 7.54332094672397e-05,
+          "retrieval_score": 0.3282763659954071,
+          "text": "ạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức"
+        }
+      ],
+      "input_tokens": 1297,
+      "question": "Bây giờ bà tiểu rất ít và mệt lả, tôi đang phân vân có đưa bà đi viện ngay không.",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Mẹ tôi có gút mạn, gần đây được kê colchicin khi đau khớp tái phát.",
+    "Mẹ bị tiêu chảy liên tục, đau quặn bụng, từ trưa đến giờ ăn uống rất khó.",
+    "Bây giờ bà tiểu rất ít và mệt lả, tôi đang phân vân có đưa bà đi viện ngay không."
+  ]
+}

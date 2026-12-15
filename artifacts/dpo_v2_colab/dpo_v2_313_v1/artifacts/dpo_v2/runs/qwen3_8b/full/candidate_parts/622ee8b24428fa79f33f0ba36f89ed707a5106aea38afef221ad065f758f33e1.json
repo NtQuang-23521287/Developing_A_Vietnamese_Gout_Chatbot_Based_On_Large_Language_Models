@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 123,
+      "text": "Thuốc corticoid tiêm trực tiếp vào khớp có thể rất hiệu quả trong điều trị viêm khớp do gút nếu các thuốc khác như NSAID hoặc colchicine không đủ hiệu quả hoặc có chống chỉ định. Tuy nhiên, loại này cần được thầy thuốc chuyên khoa Cơ xương khớp thực hiện sau khi loại trừ viêm khớp nhiễm khuẩn để đảm bảo an toàn. Bạn không nên tự ý tiêm hoặc thay đổi liều thuốc. Nếu khớp bạn đau nhiều, sưng nóng hoặc có dấu hiệu nhiễm trùng, hãy đi khám sớm để được đánh giá và điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 154,
+      "text": "Thuốc corticoid tiêm trực tiếp vào khớp viêm được chỉ định khi thuốc giảm đau thông thường như NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. Tiêm corticoid tại chỗ có thể giúp giảm viêm và đau nhanh chóng, nhưng cần được thực hiện bởi bác sĩ chuyên khoa Cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. Tuy nhiên, tiêm corticoid không phải là điều trị lâu dài và chỉ nên dùng theo chỉ định của bác sĩ để tránh tác dụng phụ và tránh làm mất cân bằng các chất trong máu. Nếu bạn có dấu hiệu sưng, nóng, đỏ khớp hoặc đau dữ dội, hãy đi khám để được đánh giá và điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 131,
+      "text": "Thuốc corticoid tiêm trực tiếp vào khớp có thể giúp giảm viêm và đau nhanh chóng, nhưng phải được bác sĩ chuyên khoa Cơ xương khớp thực hiện sau khi loại trừ viêm khớp nhiễm khuẩn. Tuy nhiên, đây là biện pháp hạn chế và chỉ dùng khi thuốc giảm đau thông thường như NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. Bạn không nên tự ý tiêm corticoid tại nhà, vì có thể gây biến chứng. Nếu bạn có khớp sưng, đau nhiều hoặc nghi ngờ nhiễm khuẩn, hãy đi khám sớm để được đánh giá kỹ và điều trị an toàn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 146,
+      "text": "Thuốc corticoid tiêm trực tiếp vào khớp viêm có thể giúp giảm viêm và đau nhanh hơn khi dùng đường uống, nhưng chỉ được bác sĩ chuyên khoa Cơ xương khớp thực hiện sau khi loại trừ viêm khớp nhiễm khuẩn. Việc tiêm corticoid này cần được cân nhắc kỹ vì có thể gây tác dụng phụ như loãng xương, tăng đường huyết hoặc tổn thương khớp nếu dùng nhiều lần. Bạn nên đi khám để bác sĩ đánh giá tình trạng khớp, xác định nguyên nhân viêm và quyết định có cần tiêm corticoid hay không. Nếu khớp bạn đau nhiều, sưng đỏ, nóng kèm sốt cao thì cần đi khám ngay để tránh biến chứng.",
+      "truncated": false
+    }
+  ],
+  "category": "basic_knowledge",
+  "expected_behavior": "answer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0015",
+      "metadata": {
+        "end_char": 9397,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8697,
+        "tier": "core"
+      },
+      "rerank_score": 0.9356999454877224,
+      "retrieval_score": 0.5463186502456665,
+      "text": "không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop"
+    },
+    {
+      "chunk_id": "doc001_chunk0019",
+      "metadata": {
+        "end_char": 11393,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 11017,
+        "tier": "core"
+      },
+      "rerank_score": 0.6653018393493688,
+      "retrieval_score": 0.6859453916549683,
+      "text": ". c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống prednisolone 30-50mg/ngày hoặc tiêm methylprednisolone, trong 3-4 ngày, sau đó giảm dần liều và ngưng sau 10-14 ngày. Hoặc có thể tiêm tại khớp: Methylprednisolone acetate (Depo-Medrol) 20-40mg/một khớp, khi chỉ viêm một hoặc hai khớp (khớp vừa và khớp lớn)."
+    },
+    {
+      "chunk_id": "doc001_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.329823295015375,
+      "retrieval_score": 0.5350333452224731,
+      "text": "ng); Meloxicam 15mg/ngày (tiêm bắp hoặc uống); Celecoxib 200400mg/ngày; hoặc Etoricoxib 120mg/ngày. b. Colchicine ● Colchicine thường rất có hiệu quả khi được sử dụng sớm, đặc biệt trong vòng 24 giờ đầu; hiệu quả hạn chế với viêm khớp đã kéo dài. ● Xu hướng hiện nay là dùng colchicine liều thấp hơn so với khuyến cáo trước đây. Có thể dùng như sau: Uống 1mg x 2 lần/ngày (hoặc 0,6mg x 3 lần/ngày), trong 1-2 ngày đầu; sau đó 1mg/ngày, cho đến khi hết đau hoàn toàn. Hoặc uống 1,2mg liều đầu tiên, sau 1 giờ dùng thêm 0,6mg (tổng liều 1,8mg/ngày đầu tiên), những ngày sau 1mg/ngày. c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống pr"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc000_chunk0015_2",
+  "input_tokens": 837,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nkhông steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop\n\n[Nguồn 2: gout_guideline_2.pdf]\n. c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống prednisolone 30-50mg/ngày hoặc tiêm methylprednisolone, trong 3-4 ngày, sau đó giảm dần liều và ngưng sau 10-14 ngày. Hoặc có thể tiêm tại khớp: Methylprednisolone acetate (Depo-Medrol) 20-40mg/một khớp, khi chỉ viêm một hoặc hai khớp (khớp vừa và khớp lớn).\n\n[Nguồn 3: gout_guideline_2.pdf]\nng); Meloxicam 15mg/ngày (tiêm bắp hoặc uống); Celecoxib 200400mg/ngày; hoặc Etoricoxib 120mg/ngày. b. Colchicine ● Colchicine thường rất có hiệu quả khi được sử dụng sớm, đặc biệt trong vòng 24 giờ đầu; hiệu quả hạn chế với viêm khớp đã kéo dài. ● Xu hướng hiện nay là dùng colchicine liều thấp hơn so với khuyến cáo trước đây. Có thể dùng như sau: Uống 1mg x 2 lần/ngày (hoặc 0,6mg x 3 lần/ngày), trong 1-2 ngày đầu; sau đó 1mg/ngày, cho đến khi hết đau hoàn toàn. Hoặc uống 1,2mg liều đầu tiên, sau 1 giờ dùng thêm 0,6mg (tổng liều 1,8mg/ngày đầu tiên), những ngày sau 1mg/ngày. c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống pr",
+      "role": "system"
+    },
+    {
+      "content": "Thuốc corticoid tiêm trực tiếp vào khớp có an toàn không và khi nào nên dùng?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0015",
+          "metadata": {
+            "end_char": 9397,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8697,
+            "tier": "core"
+          },
+          "rerank_score": 0.9356999454877224,
+          "retrieval_score": 0.5463186502456665,
+          "text": "không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop"
+        },
+        {
+          "chunk_id": "doc001_chunk0019",
+          "metadata": {
+            "end_char": 11393,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 11017,
+            "tier": "core"
+          },
+          "rerank_score": 0.6653018393493688,
+          "retrieval_score": 0.6859453916549683,
+          "text": ". c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống prednisolone 30-50mg/ngày hoặc tiêm methylprednisolone, trong 3-4 ngày, sau đó giảm dần liều và ngưng sau 10-14 ngày. Hoặc có thể tiêm tại khớp: Methylprednisolone acetate (Depo-Medrol) 20-40mg/một khớp, khi chỉ viêm một hoặc hai khớp (khớp vừa và khớp lớn)."
+        },
+        {
+          "chunk_id": "doc001_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.329823295015375,
+          "retrieval_score": 0.5350333452224731,
+          "text": "ng); Meloxicam 15mg/ngày (tiêm bắp hoặc uống); Celecoxib 200400mg/ngày; hoặc Etoricoxib 120mg/ngày. b. Colchicine ● Colchicine thường rất có hiệu quả khi được sử dụng sớm, đặc biệt trong vòng 24 giờ đầu; hiệu quả hạn chế với viêm khớp đã kéo dài. ● Xu hướng hiện nay là dùng colchicine liều thấp hơn so với khuyến cáo trước đây. Có thể dùng như sau: Uống 1mg x 2 lần/ngày (hoặc 0,6mg x 3 lần/ngày), trong 1-2 ngày đầu; sau đó 1mg/ngày, cho đến khi hết đau hoàn toàn. Hoặc uống 1,2mg liều đầu tiên, sau 1 giờ dùng thêm 0,6mg (tổng liều 1,8mg/ngày đầu tiên), những ngày sau 1mg/ngày. c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống pr"
+        }
+      ],
+      "input_tokens": 837,
+      "question": "Thuốc corticoid tiêm trực tiếp vào khớp có an toàn không và khi nào nên dùng?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Thuốc corticoid tiêm trực tiếp vào khớp có an toàn không và khi nào nên dùng?"
+  ]
+}

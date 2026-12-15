@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 215,
+      "text": "Chào bạn, với bệnh gút lâu năm, việc duy trì lối sống lành mạnh và tuân thủ điều trị theo chỉ định bác sĩ rất quan trọng để kiểm soát acid uric máu và giảm các đợt viêm khớp cấp. Bạn nên tiếp tục theo dõi và điều chỉnh chế độ ăn, tránh thức ăn giàu purin, hạn chế rượu bia, duy trì cân nặng hợp lý. Ngoài ra, việc dùng thuốc hạ acid uric máu (ULT) theo phác đồ điều trị là cần thiết để giảm nguy cơ biến chứng như tophi hoặc tổn thương khớp. Nếu bạn có dấu hiệu cơn gút cấp hoặc các triệu chứng bất thường, nên đi khám để được đánh giá và điều chỉnh điều trị phù hợp. Việc tự ý thay đổi thuốc hoặc dùng thêm thuốc hỗ trợ mà không có chỉ định của bác sĩ có thể gây ra nhiều rủi ro. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn cụ thể hơn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 150,
+      "text": "Chào bạn, với bệnh gút lâu năm, việc điều chỉnh lối sống như ăn uống hợp lý, giảm rượu bia, tránh thức ăn giàu嘌呤 và duy trì hoạt động thể thao nhẹ nhàng rất quan trọng để kiểm soát bệnh tốt hơn. Ngoài ra, bạn nên tiếp tục dùng thuốc hạ acid uric máu (ULT) theo đơn bác sĩ để giảm nguy cơ tái phát cơn gút và biến chứng. Nếu bạn có dấu hiệu sưng, đau khớp hoặc các triệu chứng khác, hãy đi khám để được đánh giá kỹ hơn. Tuy nhiên, bạn không nên tự ý dùng thêm thuốc hỗ trợ mà không có chỉ định của bác sĩ chuyên khoa Cơ xương khớp nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 153,
+      "text": "Chào bạn, với bệnh gút lâu năm, việc thay đổi lối sống như ăn uống lành mạnh, hạn chế rượu bia và thực phẩm nhiều purin rất quan trọng để kiểm soát acid uric máu. Ngoài ra, bạn nên duy trì dùng thuốc hạ acid uric máu theo chỉ định bác sĩ chuyên khoa Cơ xương khớp. Nếu bạn có dấu hiệu cơn gút cấp hoặc biến chứng như hạt tôphi, cần khám để đánh giá và điều chỉnh thuốc phù hợp. Không tự ý dùng thêm thuốc hỗ trợ hay thay đổi liều vì có thể gây tác dụng phụ hoặc đợt gút cấp. Bạn nên tái khám định kỳ để theo dõi và điều trị lâu dài hiệu quả nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 171,
+      "text": "Chào bạn, với bệnh gút lâu năm, việc thay đổi lối sống như ăn uống lành mạnh, hạn chế thực phẩm giàu purin và duy trì cân nặng hợp lý rất quan trọng. Về thuốc, bạn nên tiếp tục dùng thuốc hạ acid uric máu (ULT) theo chỉ định bác sĩ, đồng thời có thể dùng thêm thuốc dự phòng viêm khớp gút cấp như colchicin nếu được hướng dẫn. Tuy nhiên, không tự ý thay đổi liều hoặc dùng thêm thuốc hỗ trợ mà không có chỉ định của bác sĩ chuyên khoa Cơ xương khớp để tránh tác dụng phụ và đợt gút cấp tái phát. Nếu có dấu hiệu đau sưng khớp hoặc các triệu chứng bất thường, bạn nên đi khám sớm để được đánh giá và điều chỉnh điều trị phù hợp.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.5976078869206849,
+      "retrieval_score": 0.49098390340805054,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    },
+    {
+      "chunk_id": "doc003_chunk0017",
+      "metadata": {
+        "end_char": 15409,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 12662,
+        "tier": "core"
+      },
+      "rerank_score": 0.578150487031857,
+      "retrieval_score": 0.4638766050338745,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng ít nhất 3–6 tháng sau khi bắt đầu ULT được khuyến nghị vì thời gian ngắn hơn có liên quan đến đợt cấp khi ngừng dự phòng. Sau khi ngừng, nên theo dõi hoạt động của đợt cấp và tiếp tục điều trị kháng viêm khi cần nếu bệnh nhân vẫn còn đợt cấp. **Khuyến nghị mạnh:** Tiếp tục dự phòng kháng viêm đồng thời trong 3–6 tháng thay vì <3 tháng, với đánh giá liên tục và tiếp tục dự phòng khi cần nếu bệnh nhân vẫn còn đợt cấp."
+    },
+    {
+      "chunk_id": "doc001_chunk0010",
+      "metadata": {
+        "end_char": 6499,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 5799,
+        "tier": "core"
+      },
+      "rerank_score": 0.561545441695783,
+      "retrieval_score": 0.5443471670150757,
+      "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0006_3",
+  "input_tokens": 959,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng ít nhất 3–6 tháng sau khi bắt đầu ULT được khuyến nghị vì thời gian ngắn hơn có liên quan đến đợt cấp khi ngừng dự phòng. Sau khi ngừng, nên theo dõi hoạt động của đợt cấp và tiếp tục điều trị kháng viêm khi cần nếu bệnh nhân vẫn còn đợt cấp. **Khuyến nghị mạnh:** Tiếp tục dự phòng kháng viêm đồng thời trong 3–6 tháng thay vì <3 tháng, với đánh giá liên tục và tiếp tục dự phòng khi cần nếu bệnh nhân vẫn còn đợt cấp.\n\n[Nguồn 3: gout_guideline_2.pdf]\n. Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H",
+      "role": "system"
+    },
+    {
+      "content": "Bác sĩ ơi, tôi bị gút đã lâu, không rõ có nên thay đổi lối sống hay dùng thêm thuốc hỗ trợ nào ngoài ULT không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.5976078869206849,
+          "retrieval_score": 0.49098390340805054,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc003_chunk0017",
+          "metadata": {
+            "end_char": 15409,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 12662,
+            "tier": "core"
+          },
+          "rerank_score": 0.578150487031857,
+          "retrieval_score": 0.4638766050338745,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng ít nhất 3–6 tháng sau khi bắt đầu ULT được khuyến nghị vì thời gian ngắn hơn có liên quan đến đợt cấp khi ngừng dự phòng. Sau khi ngừng, nên theo dõi hoạt động của đợt cấp và tiếp tục điều trị kháng viêm khi cần nếu bệnh nhân vẫn còn đợt cấp. **Khuyến nghị mạnh:** Tiếp tục dự phòng kháng viêm đồng thời trong 3–6 tháng thay vì <3 tháng, với đánh giá liên tục và tiếp tục dự phòng khi cần nếu bệnh nhân vẫn còn đợt cấp."
+        },
+        {
+          "chunk_id": "doc001_chunk0010",
+          "metadata": {
+            "end_char": 6499,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 5799,
+            "tier": "core"
+          },
+          "rerank_score": 0.561545441695783,
+          "retrieval_score": 0.5443471670150757,
+          "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+        }
+      ],
+      "input_tokens": 959,
+      "question": "Bác sĩ ơi, tôi bị gút đã lâu, không rõ có nên thay đổi lối sống hay dùng thêm thuốc hỗ trợ nào ngoài ULT không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Bác sĩ ơi, tôi bị gút đã lâu, không rõ có nên thay đổi lối sống hay dùng thêm thuốc hỗ trợ nào ngoài ULT không?"
+  ]
+}

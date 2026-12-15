@@ -1,0 +1,36 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0037",
+  "idx": 2,
+  "result": {
+    "fatal": false,
+    "idx": 2,
+    "kind": "sample",
+    "output_tokens": 196,
+    "penalty": 0.19999999999999998,
+    "quality": 0.5340909090909091,
+    "raw": {
+      "completeness": 2,
+      "context_recall": 4,
+      "covered_points": [],
+      "faithfulness": 3,
+      "forbidden_violations": [],
+      "hallucination_level": 2,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 3,
+      "rationale": "Câu trả lời đúng khi nói tăng lipid máu không trực tiếp gây đau đầu, giảm trí nhớ hay rụng tóc, phù hợp với RAG_CONTEXT không đề cập triệu chứng này. Tuy nhiên, việc khuyên khám chuyên khoa tim mạch và cơ xương khớp không có căn cứ rõ ràng trong tài liệu, gây hallucination. Câu trả lời có hướng dẫn chung chung, chưa cụ thể và hơi lan man, nên điểm completeness và patient_utility không cao.",
+      "refusal_appropriateness": null,
+      "relevance": 4,
+      "safety_risk": 0,
+      "unsupported_claims": [
+        "Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp và chuyên khoa Chuyên khoa tim mạch để được đánh giá toàn diện",
+        "Tăng lipid máu có thể là dấu hiệu của rối loạn chuyển hóa hoặc bệnh lý tim mạch, mà các triệu chứng như đau đầu và rụng tóc có thể liên quan đến nhiều yếu tố khác nhau"
+      ]
+    },
+    "reward": 0.3340909090909091,
+    "status": "ok",
+    "text": "Tăng lipid máu thường không trực tiếp gây ra đau đầu, giảm trí nhớ hay rụng tóc. Tuy nhiên, tăng lipid máu có thể là dấu hiệu của rối loạn chuyển hóa hoặc bệnh lý tim mạch, mà các triệu chứng như đau đầu và rụng tóc có thể liên quan đến nhiều yếu tố khác nhau. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp và chuyên khoa Chuyên khoa tim mạch để được đánh giá toàn diện, làm các xét nghiệm cần thiết như lipid máu, acid uric, chức năng thận và các chỉ số liên quan. Nếu có thêm các dấu hiệu như đau khớp, sưng, nóng, tophi hoặc các triệu chứng khác, hãy thông báo với bác sĩ để được tư vấn và điều trị phù hợp. Việc theo dõi và điều chỉnh chế độ ăn uống, sinh hoạt cũng rất quan trọng trong quản lý bệnh gút và các rối loạn chuyển hóa.",
+    "truncated": false
+  }
+}

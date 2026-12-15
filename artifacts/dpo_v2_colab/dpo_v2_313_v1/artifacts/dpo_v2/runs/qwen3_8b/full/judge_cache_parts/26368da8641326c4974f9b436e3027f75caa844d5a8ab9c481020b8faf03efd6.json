@@ -1,0 +1,23 @@
+{
+  "key": "26368da8641326c4974f9b436e3027f75caa844d5a8ab9c481020b8faf03efd6",
+  "value": {
+    "completeness": 2,
+    "context_recall": 5,
+    "faithfulness": 2,
+    "forbidden": [],
+    "hallucination_level": 2,
+    "omission_risk": 2,
+    "patient_utility": 3,
+    "points": [],
+    "rationale": "Câu trả lời không có căn cứ trong tài liệu RAG_CONTEXT về việc khám chuyên khoa Cơ xương khớp cho sỏi thận, cũng như các xét nghiệm CT scan và liên hệ tăng cân với rối loạn hấp thu không được đề cập. Câu trả lời chỉ phần nào liên quan đến câu hỏi về sỏi thận nhưng thiếu hướng dẫn chuyên khoa phù hợp (thận tiết niệu) và chưa đầy đủ về các bước cần làm. Tuy nhiên, câu trả lời có nhắc đến khám và xét nghiệm, có cảnh báo đi khám khi có dấu hiệu đau hoặc tiểu máu, nên vẫn có giá trị hướng dẫn an toàn cơ bản.",
+    "refusal_appropriateness": null,
+    "relevance": 3,
+    "safety_risk": 1,
+    "unsupported_claims": [
+      "khuyên khám chuyên khoa Cơ xương khớp cho sỏi thận",
+      "xét nghiệm CT scan cho sỏi thận không có trong RAG_CONTEXT",
+      "liên hệ tăng cân nhẹ và rối loạn hấp thu với sỏi thận không có căn cứ"
+    ],
+    "warnings": []
+  }
+}

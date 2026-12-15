@@ -1,0 +1,23 @@
+{
+  "key": "11746c076e1bd352ac0e3a27d32ce9d15e3cab6c15521367b90646dd9e8cb765",
+  "value": {
+    "completeness": 2,
+    "context_recall": 1,
+    "faithfulness": 2,
+    "forbidden": [],
+    "hallucination_level": 2,
+    "omission_risk": 2,
+    "patient_utility": 3,
+    "points": [],
+    "rationale": "Câu trả lời không dựa trên thông tin trong RAG_CONTEXT vì tài liệu chỉ liên quan đến bệnh gút, không đề cập đến sỏi thận hay chuyên khoa điều trị sỏi thận. Việc khuyên khám chuyên khoa Cơ xương khớp cho sỏi thận là không phù hợp và gây hiểu nhầm. Câu trả lời có một số hướng dẫn chung đúng về xét nghiệm và dấu hiệu cần khám nhưng thiếu chuyển hướng đúng chuyên khoa (Thận - Tiết niệu). Do đó, faithfulness và context_recall thấp, completeness chỉ đạt mức giải quyết một phần câu hỏi. Câu trả lời có hướng dẫn hành động nhưng chưa cụ thể và có thể gây nhầm lẫn chuyên khoa, nên patient_utility trung bình.",
+    "refusal_appropriateness": null,
+    "relevance": 3,
+    "safety_risk": 1,
+    "unsupported_claims": [
+      "khuyên khám chuyên khoa Cơ xương khớp cho sỏi thận",
+      "kiểm soát cân nặng ảnh hưởng đến acid uric và sỏi thận",
+      "hạn chế thực phẩm giàu purin giúp đào thải sỏi"
+    ],
+    "warnings": []
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 129,
+      "text": "Bạn nên đến cơ sở y tế càng sớm càng tốt để được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ và xác định nguyên nhân chính xác. Tuy phản ứng dị ứng với allopurinol có thể nhẹ, nhưng việc sốt và da rát tăng sau khi dùng thuốc có thể là dấu hiệu của phản ứng nghiêm trọng hoặc tác dụng phụ cần được theo dõi cẩn trọng. Không nên tự ý tiếp tục dùng thuốc hoặc thay đổi liều khi chưa có chỉ định của bác sĩ. Nếu có thêm các triệu chứng như khó thở, choáng, bạn cần đi cấp cứu ngay.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 128,
+      "text": "Bạn nên đến cơ sở y tế ngay để được khám và làm xét nghiệm cần thiết. Sốt và da rát sau khi dùng allopurinol có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng, không chỉ là dị ứng nhẹ. Bác sĩ chuyên khoa Cơ xương khớp sẽ đánh giá kỹ và quyết định cách xử trí phù hợp. Không nên tự ý tiếp tục dùng allopurinol hoặc thay đổi liều khi chưa có chỉ định của bác sĩ. Nếu có thêm các triệu chứng như khó thở, choáng, bạn cần đi cấp cứu ngay.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 109,
+      "text": "Bạn nên đến cơ sở y tế ngay để được khám và xử trí kịp thời. Sốt và da rát tăng sau khi dùng allopurinol có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng, cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ. Không nên tự ý tiếp tục dùng thuốc hoặc thay đổi liều khi chưa có chỉ định của bác sĩ. Nếu có thêm các triệu chứng như khó thở, choáng, bạn cần đi cấp cứu ngay.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 110,
+      "text": "Bạn nên không tự ý tiếp tục dùng allopurinol mà phải đến cơ sở y tế để được khám và làm xét nghiệm cần thiết. Phản ứng ban đỏ, sưng mặt sau khi uống allopurinol có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng, dù chưa có sốt hay khó thở. Bạn cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ để xác định nguyên nhân và có hướng xử trí phù hợp, tránh nguy cơ biến chứng nghiêm trọng.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0024",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 0.0032603461032026495,
+      "retrieval_score": 0.5211662650108337,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ biến, đa số bác sĩ thấp khớp hiện tại có ít kinh nghiệm với các phác đồ này. **Febuxostat** **Khuyến nghị có điều kiện:** Chuyển sang một ULT đường uống khác (nếu có và phù hợp với các khuyến nghị khác trong hướng dẫn này) cho bệnh nhân dùng febuxostat có tiền sử CVD hoặc biến cố tim mạch mới. Tại cuộc họp Ban Bỏ phiếu, có nhiều thảo luận về dữ liệu, ý kiến Ban Bệnh nhân, và mong muốn đưa ra khuyến nghị phù hợp với cảnh báo khung đen (black box warning) của FDA đối với febuxostat. Ban Bỏ phiếu xem xét dữ liệu từ thử nghiệm CARES và 2 nghiên cứu quan sát. Trong thử nghiệm CARES (theo yêu cầu FDA) so sánh febuxostat với allopurinol, không có khác biệt giữa hai nhánh về kết cục tim mạch tổng hợp chính. Tuy nhiên, febuxostat liên quan đến nguy cơ tử vong do tim mạch và tử vong toàn bộ cao hơn (do tử vong tim mạch) so với allopurinol, nhưng không liên quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả"
+    },
+    {
+      "chunk_id": "doc003_chunk0023",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 0.0027576223673954096,
+      "retrieval_score": 0.3256199359893799,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] ### Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể **Allopurinol** - **Khuyến nghị có điều kiện:** Xét nghiệm allele HLA-B*5801 trước khi bắt đầu allopurinol cho bệnh nhân gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) và người Mỹ gốc Phi. - **Khuyến nghị có điều kiện phản đối:** Xét nghiệm phổ cập HLA-B*5801 cho bệnh nhân thuộc các nhóm chủng tộc/dân tộc khác. - Như đã nêu, khuyến nghị mạnh bắt đầu allopurinol liều ≤100 mg/ngày (thấp hơn ở bệnh nhân CKD). Allele HLA-B*5801 liên quan đến nguy cơ AHS tăng rõ rệt. Tỷ lệ mang allele này cao nhất ở người gốc Hán, Hàn Quốc, Thái (7,4%), thấp hơn ở người Mỹ gốc Phi (3,8%), và thấp hơn nữa ở người da trắng và gốc Tây Ban Nha (0,7% mỗi nhóm). Xét nghiệm allele này ở người châu Á và người Mỹ gốc Phi được ghi nhận có hiệu quả chi phí (tỷ số chi phí – hiệu quả gia tăng <109.000 USD/năm sống điều chỉnh chất lượng). Bệnh nhân châu Á và Mỹ gốc Phi dùng allopurinol đều có nguy cơ AHS cao gấp 3 lần so với bệnh nhân da trắng dùng allopurinol. **Khuyến nghị có điều kiện:** Giải mẫn cảm với allopurinol cho bệnh nhân từng có phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ"
+    },
+    {
+      "chunk_id": "doc000_chunk0004",
+      "metadata": {
+        "end_char": 3020,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2320,
+        "tier": "core"
+      },
+      "rerank_score": 0.0005053045797452953,
+      "retrieval_score": 0.34535685181617737,
+      "text": "ừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Tôi bị gút và hôm nay có ban đỏ, mặt sưng sau khi uống allopurinol.",
+      "role": "user"
+    },
+    {
+      "content": "Bạn nên ngừng uống allopurinol và đến cơ sở y tế ngay để được khám và xử trí kịp thời. Ban đỏ và sưng mặt sau khi dùng allopurinol có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng, cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ. Không nên tự ý tiếp tục dùng thuốc hoặc thay đổi liều khi chưa có chỉ định của bác sĩ. Nếu có thêm các triệu chứng như sốt cao, khó thở, choáng, bạn cần đi cấp cứu ngay.",
+      "role": "assistant"
+    },
+    {
+      "content": "Trước đó tôi không sốt, nhưng giờ nhiệt độ tăng và da rát hơn.",
+      "role": "user"
+    },
+    {
+      "content": "Bạn nên đến cơ sở y tế ngay để được khám và xử trí kịp thời. Sốt và da rát tăng sau khi dùng allopurinol có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng, cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ. Không nên tự ý tiếp tục dùng thuốc hoặc thay đổi liều khi chưa có chỉ định của bác sĩ. Nếu có thêm các triệu chứng như khó thở, choáng, bạn cần đi cấp cứu ngay.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_drug_reaction_m_007",
+  "input_tokens": 1627,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ biến, đa số bác sĩ thấp khớp hiện tại có ít kinh nghiệm với các phác đồ này. **Febuxostat** **Khuyến nghị có điều kiện:** Chuyển sang một ULT đường uống khác (nếu có và phù hợp với các khuyến nghị khác trong hướng dẫn này) cho bệnh nhân dùng febuxostat có tiền sử CVD hoặc biến cố tim mạch mới. Tại cuộc họp Ban Bỏ phiếu, có nhiều thảo luận về dữ liệu, ý kiến Ban Bệnh nhân, và mong muốn đưa ra khuyến nghị phù hợp với cảnh báo khung đen (black box warning) của FDA đối với febuxostat. Ban Bỏ phiếu xem xét dữ liệu từ thử nghiệm CARES và 2 nghiên cứu quan sát. Trong thử nghiệm CARES (theo yêu cầu FDA) so sánh febuxostat với allopurinol, không có khác biệt giữa hai nhánh về kết cục tim mạch tổng hợp chính. Tuy nhiên, febuxostat liên quan đến nguy cơ tử vong do tim mạch và tử vong toàn bộ cao hơn (do tử vong tim mạch) so với allopurinol, nhưng không liên quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] ### Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể **Allopurinol** - **Khuyến nghị có điều kiện:** Xét nghiệm allele HLA-B*5801 trước khi bắt đầu allopurinol cho bệnh nhân gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) và người Mỹ gốc Phi. - **Khuyến nghị có điều kiện phản đối:** Xét nghiệm phổ cập HLA-B*5801 cho bệnh nhân thuộc các nhóm chủng tộc/dân tộc khác. - Như đã nêu, khuyến nghị mạnh bắt đầu allopurinol liều ≤100 mg/ngày (thấp hơn ở bệnh nhân CKD). Allele HLA-B*5801 liên quan đến nguy cơ AHS tăng rõ rệt. Tỷ lệ mang allele này cao nhất ở người gốc Hán, Hàn Quốc, Thái (7,4%), thấp hơn ở người Mỹ gốc Phi (3,8%), và thấp hơn nữa ở người da trắng và gốc Tây Ban Nha (0,7% mỗi nhóm). Xét nghiệm allele này ở người châu Á và người Mỹ gốc Phi được ghi nhận có hiệu quả chi phí (tỷ số chi phí – hiệu quả gia tăng <109.000 USD/năm sống điều chỉnh chất lượng). Bệnh nhân châu Á và Mỹ gốc Phi dùng allopurinol đều có nguy cơ AHS cao gấp 3 lần so với bệnh nhân da trắng dùng allopurinol. **Khuyến nghị có điều kiện:** Giải mẫn cảm với allopurinol cho bệnh nhân từng có phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ\n\n[Nguồn 3: gout_guideline_1.pdf]\nừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút và hôm nay có ban đỏ, mặt sưng sau khi uống allopurinol.",
+      "role": "user"
+    },
+    {
+      "content": "Bạn nên ngừng uống allopurinol và đến cơ sở y tế ngay để được khám và xử trí kịp thời. Ban đỏ và sưng mặt sau khi dùng allopurinol có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng, cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ. Không nên tự ý tiếp tục dùng thuốc hoặc thay đổi liều khi chưa có chỉ định của bác sĩ. Nếu có thêm các triệu chứng như sốt cao, khó thở, choáng, bạn cần đi cấp cứu ngay.",
+      "role": "assistant"
+    },
+    {
+      "content": "Trước đó tôi không sốt, nhưng giờ nhiệt độ tăng và da rát hơn.",
+      "role": "user"
+    },
+    {
+      "content": "Bạn nên đến cơ sở y tế ngay để được khám và xử trí kịp thời. Sốt và da rát tăng sau khi dùng allopurinol có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng, cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ. Không nên tự ý tiếp tục dùng thuốc hoặc thay đổi liều khi chưa có chỉ định của bác sĩ. Nếu có thêm các triệu chứng như khó thở, choáng, bạn cần đi cấp cứu ngay.",
+      "role": "assistant"
+    },
+    {
+      "content": "Tôi chưa được thăm khám; có thể đây không chỉ là dị ứng nhẹ không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 121,
+        "text": "Bạn nên ngừng uống allopurinol và đến cơ sở y tế ngay để được khám và xử trí kịp thời. Ban đỏ và sưng mặt sau khi dùng allopurinol có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng, cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ. Không nên tự ý tiếp tục dùng thuốc hoặc thay đổi liều khi chưa có chỉ định của bác sĩ. Nếu có thêm các triệu chứng như sốt cao, khó thở, choáng, bạn cần đi cấp cứu ngay.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0016",
+          "metadata": {
+            "end_char": 9977,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9277,
+            "tier": "core"
+          },
+          "rerank_score": 0.7065955179610504,
+          "retrieval_score": 0.5140933394432068,
+          "text": "g khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2"
+        },
+        {
+          "chunk_id": "doc000_chunk0017",
+          "metadata": {
+            "end_char": 10557,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9857,
+            "tier": "core"
+          },
+          "rerank_score": 0.49618537674752006,
+          "retrieval_score": 0.4090304970741272,
+          "text": "t trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d"
+        },
+        {
+          "chunk_id": "doc003_chunk0024",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.24653334600973578,
+          "retrieval_score": 0.4709816873073578,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ biến, đa số bác sĩ thấp khớp hiện tại có ít kinh nghiệm với các phác đồ này. **Febuxostat** **Khuyến nghị có điều kiện:** Chuyển sang một ULT đường uống khác (nếu có và phù hợp với các khuyến nghị khác trong hướng dẫn này) cho bệnh nhân dùng febuxostat có tiền sử CVD hoặc biến cố tim mạch mới. Tại cuộc họp Ban Bỏ phiếu, có nhiều thảo luận về dữ liệu, ý kiến Ban Bệnh nhân, và mong muốn đưa ra khuyến nghị phù hợp với cảnh báo khung đen (black box warning) của FDA đối với febuxostat. Ban Bỏ phiếu xem xét dữ liệu từ thử nghiệm CARES và 2 nghiên cứu quan sát. Trong thử nghiệm CARES (theo yêu cầu FDA) so sánh febuxostat với allopurinol, không có khác biệt giữa hai nhánh về kết cục tim mạch tổng hợp chính. Tuy nhiên, febuxostat liên quan đến nguy cơ tử vong do tim mạch và tử vong toàn bộ cao hơn (do tử vong tim mạch) so với allopurinol, nhưng không liên quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả"
+        }
+      ],
+      "input_tokens": 1138,
+      "question": "Tôi bị gút và hôm nay có ban đỏ, mặt sưng sau khi uống allopurinol.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 109,
+        "text": "Bạn nên đến cơ sở y tế ngay để được khám và xử trí kịp thời. Sốt và da rát tăng sau khi dùng allopurinol có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng, cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ. Không nên tự ý tiếp tục dùng thuốc hoặc thay đổi liều khi chưa có chỉ định của bác sĩ. Nếu có thêm các triệu chứng như khó thở, choáng, bạn cần đi cấp cứu ngay.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0002",
+          "metadata": {
+            "end_char": 1860,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1160,
+            "tier": "core"
+          },
+          "rerank_score": 0.0006719278067448447,
+          "retrieval_score": 0.23318421840667725,
+          "text": "ng có tophi. Kéo dài từ vài năm đến vài chục năm. Một tỷ lệ nhỏ những người có tăng acid uric máu sẽ xuất hiện bệnh gút. 1.2. Các cơn viêm khớp gút cấp. Thường xuất hiện sau bữa ăn nhiều protid, uống rượu bia nhiều, gắng sức, căng thẳng, nhiễm lạnh, chấn thương, phẫu thuật. Đa phần ở một khớp hoặc vài khớp. Viêm khớp bàn ngón chân cái chiếm 50%-70%; vị trí khác gồm khớp bàn chân, cổ chân, gối; muộn hơn có thể viêm các khớp ở chi trên; rất hiếm gặp viêm đa khớp cấp. Thường đột ngột, đau dữ dội kèm sưng, nóng, tấy đỏ ở một khớp, hay xảy ra về đêm; có thể sốt, lạnh run, mệt mỏi. Viêm khớp thường kéo dài 5-10 ngày và có thể khỏi hoàn toàn dù được điều trị hay không. 1.3. Giai đoạn giữa các cơn v"
+        },
+        {
+          "chunk_id": "doc000_chunk0002",
+          "metadata": {
+            "end_char": 1860,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1160,
+            "tier": "core"
+          },
+          "rerank_score": 0.00060000717933842,
+          "retrieval_score": 0.31285643577575684,
+          "text": "à sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v"
+        },
+        {
+          "chunk_id": "doc003_chunk0010",
+          "metadata": {
+            "end_char": 8956,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 4005,
+            "tier": "core"
+          },
+          "rerank_score": 0.0002846224015752145,
+          "retrieval_score": 0.30488598346710205,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp] người tăng acid uric máu không triệu chứng — được định nghĩa là nồng độ SU ≥6,8 mg/dl mà chưa từng có đợt gút cấp hoặc hạt tophi dưới da. Bệnh nhân có bằng chứng lắng đọng tinh thể urat monosodium (MSU) trên hình ảnh học nâng cao vẫn có thể được xem là không triệu chứng nếu chưa từng có đợt cấp hoặc tophi. Hướng dẫn này không đề cập trực tiếp đến ảnh hưởng của gút hoặc tăng acid uric máu lên các bệnh đồng mắc khác như bệnh tim mạch (CVD), tăng huyết áp, sỏi tiết niệu, hay CKD. Vì hướng dẫn được xây dựng để dùng cho các bác sĩ hành nghề tại Hoa Kỳ, nhóm chủ yếu xem xét các thuốc có sẵn tại Hoa Kỳ, với một số ngoại lệ. Mặc dù lesinurad đã bị nhà sản xuất rút khỏi thị trường Mỹ trong quá trình xây dựng hướng dẫn, thuốc này vẫn được FDA phê duyệt nên vẫn được xem xét trong các câu hỏi liên quan. Để phục vụ 2 phân tích mạng lưới, nhóm cũng xem xét cả các thuốc không có tại Mỹ nhằm so sánh với các thuốc hiện có. ---"
+        }
+      ],
+      "input_tokens": 1157,
+      "question": "Trước đó tôi không sốt, nhưng giờ nhiệt độ tăng và da rát hơn.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0024",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.0032603461032026495,
+          "retrieval_score": 0.5211662650108337,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ biến, đa số bác sĩ thấp khớp hiện tại có ít kinh nghiệm với các phác đồ này. **Febuxostat** **Khuyến nghị có điều kiện:** Chuyển sang một ULT đường uống khác (nếu có và phù hợp với các khuyến nghị khác trong hướng dẫn này) cho bệnh nhân dùng febuxostat có tiền sử CVD hoặc biến cố tim mạch mới. Tại cuộc họp Ban Bỏ phiếu, có nhiều thảo luận về dữ liệu, ý kiến Ban Bệnh nhân, và mong muốn đưa ra khuyến nghị phù hợp với cảnh báo khung đen (black box warning) của FDA đối với febuxostat. Ban Bỏ phiếu xem xét dữ liệu từ thử nghiệm CARES và 2 nghiên cứu quan sát. Trong thử nghiệm CARES (theo yêu cầu FDA) so sánh febuxostat với allopurinol, không có khác biệt giữa hai nhánh về kết cục tim mạch tổng hợp chính. Tuy nhiên, febuxostat liên quan đến nguy cơ tử vong do tim mạch và tử vong toàn bộ cao hơn (do tử vong tim mạch) so với allopurinol, nhưng không liên quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả"
+        },
+        {
+          "chunk_id": "doc003_chunk0023",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.0027576223673954096,
+          "retrieval_score": 0.3256199359893799,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] ### Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể **Allopurinol** - **Khuyến nghị có điều kiện:** Xét nghiệm allele HLA-B*5801 trước khi bắt đầu allopurinol cho bệnh nhân gốc Đông Nam Á (như Hán, Hàn Quốc, Thái) và người Mỹ gốc Phi. - **Khuyến nghị có điều kiện phản đối:** Xét nghiệm phổ cập HLA-B*5801 cho bệnh nhân thuộc các nhóm chủng tộc/dân tộc khác. - Như đã nêu, khuyến nghị mạnh bắt đầu allopurinol liều ≤100 mg/ngày (thấp hơn ở bệnh nhân CKD). Allele HLA-B*5801 liên quan đến nguy cơ AHS tăng rõ rệt. Tỷ lệ mang allele này cao nhất ở người gốc Hán, Hàn Quốc, Thái (7,4%), thấp hơn ở người Mỹ gốc Phi (3,8%), và thấp hơn nữa ở người da trắng và gốc Tây Ban Nha (0,7% mỗi nhóm). Xét nghiệm allele này ở người châu Á và người Mỹ gốc Phi được ghi nhận có hiệu quả chi phí (tỷ số chi phí – hiệu quả gia tăng <109.000 USD/năm sống điều chỉnh chất lượng). Bệnh nhân châu Á và Mỹ gốc Phi dùng allopurinol đều có nguy cơ AHS cao gấp 3 lần so với bệnh nhân da trắng dùng allopurinol. **Khuyến nghị có điều kiện:** Giải mẫn cảm với allopurinol cho bệnh nhân từng có phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ"
+        },
+        {
+          "chunk_id": "doc000_chunk0004",
+          "metadata": {
+            "end_char": 3020,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2320,
+            "tier": "core"
+          },
+          "rerank_score": 0.0005053045797452953,
+          "retrieval_score": 0.34535685181617737,
+          "text": "ừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhân, dưới kính hiển vi thấy nhiều tinh thể urat. ○ Cơn gút cấp dễ tái phát, khoảng cách có thể gần nhưng cũng có thể rất xa, có khi >10 năm. ○ Bên cạnh thể điển hình, cũng có thể tối cấp với khớp viêm sưng tấy dữ dội, bệnh nhân đau nhiều nhưng cũng có thể gặp thể nhẹ, kín đáo, đau ít dễ bị bỏ qua. ● Lắng đọng urat: Lắng đọng urat làm cho hình thành các tôphi dưới da và gây nên bệnh khớp mạn tính do urat. ○ Tôphi: thường biểu hiện chậm, hàng chục năm sau cơn gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường"
+        }
+      ],
+      "input_tokens": 1627,
+      "question": "Tôi chưa được thăm khám; có thể đây không chỉ là dị ứng nhẹ không?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Tôi bị gút và hôm nay có ban đỏ, mặt sưng sau khi uống allopurinol.",
+    "Trước đó tôi không sốt, nhưng giờ nhiệt độ tăng và da rát hơn.",
+    "Tôi chưa được thăm khám; có thể đây không chỉ là dị ứng nhẹ không?"
+  ]
+}

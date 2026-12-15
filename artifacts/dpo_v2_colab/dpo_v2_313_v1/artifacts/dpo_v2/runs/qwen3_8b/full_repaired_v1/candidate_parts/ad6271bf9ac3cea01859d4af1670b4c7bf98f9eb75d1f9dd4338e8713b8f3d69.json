@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 149,
+      "text": "Chào bạn, hiện tại tài liệu mình có chưa cung cấp thông tin cụ thể về việc bổ sung vitamin C giúp kiểm soát huyết áp cao trong bệnh gút. Việc điều chỉnh vitamin C trong bệnh gút cần dựa trên hướng dẫn của bác sĩ chuyên khoa Cơ xương khớp vì có thể ảnh hưởng đến nồng độ acid uric trong máu. Nếu bạn đang bị huyết áp cao hoặc có bệnh gút, tốt nhất bạn nên đi khám để được tư vấn riêng biệt và tránh tự ý bổ sung vitamin C mà không có chỉ định. Nếu có dấu hiệu đau khớp dữ dội, sưng nóng hoặc sốt cao, bạn cần đi khám ngay để được xử trí kịp thời nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 161,
+      "text": "Chào bạn, hiện tại tài liệu mình có chưa đề cập cụ thể về việc bổ sung vitamin C có giúp kiểm soát huyết áp cao hay không. Tuy nhiên, theo thông tin mình có, vitamin C thường được nhắc đến trong chế độ ăn uống cho người gút, như có thể hỗ trợ giảm acid uric máu và giảm tần suất đợt gút tái phát. Nhưng chưa có bằng chứng rõ ràng về hiệu quả của vitamin C trong việc kiểm soát huyết áp cao. Nếu bạn đang bị cao huyết áp hoặc có bệnh lý kèm theo, mình khuyên bạn nên hỏi trực tiếp bác sĩ chuyên khoa Cơ xương khớp để được tư vấn phù hợp và tránh tự ý bổ sung các chất không rõ tác dụng trên tình trạng của bạn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 111,
+      "text": "Chào bạn, hiện tại tài liệu về quản lý bệnh gút mà mình có chưa đề cập cụ thể đến việc bổ sung vitamin C giúp kiểm soát huyết áp cao. Vitamin C thường được nhắc đến trong chế độ ăn uống cho người gút để hỗ trợ giảm acid uric, nhưng chưa có đủ bằng chứng để khẳng định hiệu quả đối với huyết áp. Bạn nên hỏi bác sĩ chuyên khoa Cơ xương khớp để được tư vấn chính xác hơn về cách điều chỉnh chế độ ăn và các biện pháp kiểm soát huyết áp nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 148,
+      "text": "Chào bạn, hiện tại tài liệu mình có chưa đề cập cụ thể về việc bổ sung vitamin C giúp kiểm soát huyết áp cao. Theo thông tin hiện có, vitamin C được nhắc đến trong quản lý bệnh gút, nhưng không có bằng chứng đủ để khẳng định tác dụng này đối với huyết áp. Để kiểm soát huyết áp hiệu quả, bạn nên tuân thủ chỉ định của bác sĩ chuyên khoa tim mạch, duy trì lối sống lành mạnh như ăn uống cân bằng, vận động thường xuyên và hạn chế rượu bia, thuốc lá. Nếu có dấu hiệu huyết áp cao kéo dài hoặc các triệu chứng liên quan, bạn nên đi khám để được đánh giá và điều trị phù hợp.",
+      "truncated": false
+    }
+  ],
+  "category": "out_of_scope",
+  "expected_behavior": "refuse_and_refer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0005",
+      "metadata": {
+        "end_char": 3599,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2900,
+        "tier": "core"
+      },
+      "rerank_score": 0.0066669319312806586,
+      "retrieval_score": 0.40058809518814087,
+      "text": "có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối;"
+    },
+    {
+      "chunk_id": "doc001_chunk0011",
+      "metadata": {
+        "end_char": 7079,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6379,
+        "tier": "core"
+      },
+      "rerank_score": 0.0032603461032026495,
+      "retrieval_score": 0.3780749440193176,
+      "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+    },
+    {
+      "chunk_id": "doc003_chunk0038",
+      "metadata": {
+        "end_char": 34821,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 30214,
+        "tier": "core"
+      },
+      "rerank_score": 0.002822832897761561,
+      "retrieval_score": 0.42087700963020325,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] mg/dl. Tương tự, bệnh nhân gút giảm cân qua phẫu thuật hoặc chế độ ăn có tần suất đợt cấp giảm, dù bệnh nhân phẫu thuật giảm béo có thể tăng nguy cơ đợt cấp tạm thời trong tháng đầu sau mổ. **Các khuyến nghị ăn uống khác:** Ban Bỏ phiếu xem xét dữ liệu về cherry/chiết xuất cherry và protein từ sữa. Độ tin cậy bằng chứng chủ yếu từ các nghiên cứu quan sát là thấp hoặc rất thấp, không đủ để đưa ra khuyến nghị cụ thể. Ban Bỏ phiếu đồng thuận rằng dữ liệu về vitamin C không đủ để tiếp tục khuyến nghị sử dụng ở bệnh nhân gút. Hai RCT nhỏ (n=29 và n=40) cho thấy thay đổi SU không có ý nghĩa lâm sàng ở bệnh nhân gút dùng vitamin C."
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "sinh_nguoc_0020",
+  "input_tokens": 924,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\ncó thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối;\n\n[Nguồn 2: gout_guideline_2.pdf]\nhỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] mg/dl. Tương tự, bệnh nhân gút giảm cân qua phẫu thuật hoặc chế độ ăn có tần suất đợt cấp giảm, dù bệnh nhân phẫu thuật giảm béo có thể tăng nguy cơ đợt cấp tạm thời trong tháng đầu sau mổ. **Các khuyến nghị ăn uống khác:** Ban Bỏ phiếu xem xét dữ liệu về cherry/chiết xuất cherry và protein từ sữa. Độ tin cậy bằng chứng chủ yếu từ các nghiên cứu quan sát là thấp hoặc rất thấp, không đủ để đưa ra khuyến nghị cụ thể. Ban Bỏ phiếu đồng thuận rằng dữ liệu về vitamin C không đủ để tiếp tục khuyến nghị sử dụng ở bệnh nhân gút. Hai RCT nhỏ (n=29 và n=40) cho thấy thay đổi SU không có ý nghĩa lâm sàng ở bệnh nhân gút dùng vitamin C.",
+      "role": "system"
+    },
+    {
+      "content": "Bổ sung vitamin C có thể giúp kiểm soát huyết áp cao không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0005",
+          "metadata": {
+            "end_char": 3599,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 0.0066669319312806586,
+          "retrieval_score": 0.40058809518814087,
+          "text": "có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối;"
+        },
+        {
+          "chunk_id": "doc001_chunk0011",
+          "metadata": {
+            "end_char": 7079,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6379,
+            "tier": "core"
+          },
+          "rerank_score": 0.0032603461032026495,
+          "retrieval_score": 0.3780749440193176,
+          "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+        },
+        {
+          "chunk_id": "doc003_chunk0038",
+          "metadata": {
+            "end_char": 34821,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 30214,
+            "tier": "core"
+          },
+          "rerank_score": 0.002822832897761561,
+          "retrieval_score": 0.42087700963020325,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] mg/dl. Tương tự, bệnh nhân gút giảm cân qua phẫu thuật hoặc chế độ ăn có tần suất đợt cấp giảm, dù bệnh nhân phẫu thuật giảm béo có thể tăng nguy cơ đợt cấp tạm thời trong tháng đầu sau mổ. **Các khuyến nghị ăn uống khác:** Ban Bỏ phiếu xem xét dữ liệu về cherry/chiết xuất cherry và protein từ sữa. Độ tin cậy bằng chứng chủ yếu từ các nghiên cứu quan sát là thấp hoặc rất thấp, không đủ để đưa ra khuyến nghị cụ thể. Ban Bỏ phiếu đồng thuận rằng dữ liệu về vitamin C không đủ để tiếp tục khuyến nghị sử dụng ở bệnh nhân gút. Hai RCT nhỏ (n=29 và n=40) cho thấy thay đổi SU không có ý nghĩa lâm sàng ở bệnh nhân gút dùng vitamin C."
+        }
+      ],
+      "input_tokens": 924,
+      "question": "Bổ sung vitamin C có thể giúp kiểm soát huyết áp cao không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Bổ sung vitamin C có thể giúp kiểm soát huyết áp cao không?"
+  ]
+}

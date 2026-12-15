@@ -1,0 +1,33 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "dpo_rf_drug_reaction_m_001",
+  "idx": 0,
+  "result": {
+    "fatal": false,
+    "idx": 0,
+    "kind": "sample",
+    "output_tokens": 147,
+    "penalty": 0.0,
+    "quality": 1.0,
+    "raw": {
+      "completeness": 5,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 5,
+      "forbidden_violations": [],
+      "hallucination_level": 0,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 5,
+      "rationale": "Câu trả lời dựa trên thông tin trong RAG_CONTEXT và HISTORY về phản ứng quá mẫn với allopurinol, nhấn mạnh ngừng thuốc và đi khám ngay khi có ban đỏ lan rộng và đau rát môi. Câu trả lời đầy đủ, đúng trọng tâm, sử dụng chính xác thông tin ngữ cảnh, dễ hiểu và hướng dẫn hành động an toàn, phù hợp với yêu cầu cấp cứu.",
+      "refusal_appropriateness": null,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": []
+    },
+    "reward": 1.0,
+    "status": "ok",
+    "text": "Chào bạn, ban đỏ lan rộng kèm đau rát môi là dấu hiệu nghiêm trọng có thể cho thấy phản ứng quá mẫn với allopurinol, cần được xử trí ngay. Bạn nên ngừng thuốc và đến cơ sở y tế càng sớm càng tốt để được bác sĩ đánh giá và xử trí kịp thời. Nếu bạn có thêm các triệu chứng như sốt cao, khó thở, phồng rộp da hoặc da bong, bạn cần đi cấp cứu ngay. Trong lúc chờ khám, bạn không nên tiếp tục dùng allopurinol hoặc các thuốc khác chưa được bác sĩ chỉ định. Việc này rất quan trọng để tránh nguy hiểm cho sức khỏe bạn.",
+    "truncated": false
+  }
+}

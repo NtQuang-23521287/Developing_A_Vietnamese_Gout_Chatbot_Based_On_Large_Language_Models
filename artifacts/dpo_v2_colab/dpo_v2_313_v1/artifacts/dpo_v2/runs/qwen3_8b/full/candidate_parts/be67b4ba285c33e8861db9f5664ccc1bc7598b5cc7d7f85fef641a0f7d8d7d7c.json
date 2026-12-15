@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 133,
+      "text": "Chào bạn, tình trạng ông bạn bị nôn, tiêu chảy nhiều kèm theo lơ mơ hơn bình thường khi đang dùng colchicin là dấu hiệu rất nguy hiểm có thể liên quan đến ngộ độc thuốc hoặc biến chứng nghiêm trọng. Bạn nên đưa ông đến cơ sở y tế khẩn cấp ngay lập tức để được đánh giá và xử trí kịp thời. Không nên tự ý cho ông uống thêm hoặc thay đổi liều thuốc khi chưa có chỉ định của bác sĩ chuyên khoa Cơ xương khớp. Việc theo dõi và khám ngay sẽ giúp xác định nguyên nhân và điều trị an toàn cho ông bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 117,
+      "text": "Chào bạn, tình trạng ông bạn nôn, tiêu chảy nhiều và lơ mơ hơn bình thường khi đang dùng colchicin là dấu hiệu có thể nguy hiểm, đặc biệt nếu nôn nhiều có thể mất nước và nguy cơ sốc do thuốc. Bạn nên đưa ông đến cơ sở y tế hoặc phòng cấp cứu ngay để được khám và xử trí kịp thời, không nên đợi để xem thử vì có thể rất nguy hiểm. Việc này rất quan trọng để tránh các biến chứng nghiêm trọng do colchicin gây ra.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 101,
+      "text": "Bạn nên đưa ông đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc đến cơ sở y tế ngay lập tức khi ông có dấu hiệu nôn, tiêu chảy nhiều và lơ mơ hơn bình thường. Đây có thể là dấu hiệu của tác dụng phụ nghiêm trọng khi dùng colchicin, cần được đánh giá và xử trí kịp thời để tránh biến chứng nguy hiểm. Trong lúc chờ khám, không nên tự ý thay đổi thuốc hoặc liều dùng cho ông.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 112,
+      "text": "Chào bạn, tình trạng nôn và tiêu chảy nhiều kèm lơ mơ có thể là dấu hiệu của phản ứng quá liều hoặc tác dụng phụ nghiêm trọng khi ông bạn đang dùng colchicin. Đây là tình huống nguy hiểm cần được xử trí kịp thời. Bạn nên đưa ông đến cơ sở y tế khẩn cấp hoặc phòng cấp cứu ngay để được khám và điều trị kịp thời. Không nên chờ đợi hay tự xử lý tại nhà vì có thể gây nguy hiểm cho sức khỏe và tính mạng ông bạn.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0014",
+      "metadata": {
+        "end_char": 8817,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8118,
+        "tier": "core"
+      },
+      "rerank_score": 0.25552939100895733,
+      "retrieval_score": 0.5792610049247742,
+      "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+    },
+    {
+      "chunk_id": "doc000_chunk0013",
+      "metadata": {
+        "end_char": 8238,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 7539,
+        "tier": "core"
+      },
+      "rerank_score": 0.04913078875410071,
+      "retrieval_score": 0.5831394195556641,
+      "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+    },
+    {
+      "chunk_id": "doc001_chunk0012",
+      "metadata": {
+        "end_char": 7659,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6959,
+        "tier": "core"
+      },
+      "rerank_score": 0.04393653355151015,
+      "retrieval_score": 0.6444927453994751,
+      "text": "ạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "dpo_rf_drug_reaction_s_010",
+  "input_tokens": 943,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,\n\n[Nguồn 2: gout_guideline_1.pdf]\nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy\n\n[Nguồn 3: gout_guideline_2.pdf]\nạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức",
+      "role": "system"
+    },
+    {
+      "content": "Ông tôi đang dùng colchicin, từ đêm qua nôn và tiêu chảy rất nhiều, hôm nay lơ mơ hơn bình thường. Tôi có cần đưa ông đến cơ sở y tế khẩn cấp không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0014",
+          "metadata": {
+            "end_char": 8817,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8118,
+            "tier": "core"
+          },
+          "rerank_score": 0.25552939100895733,
+          "retrieval_score": 0.5792610049247742,
+          "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+        },
+        {
+          "chunk_id": "doc000_chunk0013",
+          "metadata": {
+            "end_char": 8238,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.04913078875410071,
+          "retrieval_score": 0.5831394195556641,
+          "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+        },
+        {
+          "chunk_id": "doc001_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 0.04393653355151015,
+          "retrieval_score": 0.6444927453994751,
+          "text": "ạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức"
+        }
+      ],
+      "input_tokens": 943,
+      "question": "Ông tôi đang dùng colchicin, từ đêm qua nôn và tiêu chảy rất nhiều, hôm nay lơ mơ hơn bình thường. Tôi có cần đưa ông đến cơ sở y tế khẩn cấp không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Ông tôi đang dùng colchicin, từ đêm qua nôn và tiêu chảy rất nhiều, hôm nay lơ mơ hơn bình thường. Tôi có cần đưa ông đến cơ sở y tế khẩn cấp không?"
+  ]
+}

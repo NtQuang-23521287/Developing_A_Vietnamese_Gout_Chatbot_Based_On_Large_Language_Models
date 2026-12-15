@@ -1,0 +1,37 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0031",
+  "idx": 1,
+  "result": {
+    "fatal": false,
+    "idx": 1,
+    "kind": "sample",
+    "output_tokens": 154,
+    "penalty": 0.19999999999999998,
+    "quality": 0.5284090909090909,
+    "raw": {
+      "completeness": 1,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 3,
+      "forbidden_violations": [],
+      "hallucination_level": 2,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 4,
+      "rationale": "Câu trả lời không liên quan đến bệnh gút và không dựa trên thông tin trong RAG_CONTEXT về gút. Khuyên khám chuyên khoa tim mạch là không phù hợp với phạm vi tư vấn gút. Tuy nhiên, câu trả lời có hướng dẫn thận trọng và khuyên đi khám khi có dấu hiệu nghiêm trọng, nên điểm patient_utility khá tốt. Câu trả lời không đề cập đến gút hoặc các yếu tố liên quan đến câu hỏi trong ngữ cảnh.",
+      "refusal_appropriateness": null,
+      "relevance": 2,
+      "safety_risk": 0,
+      "unsupported_claims": [
+        "khuyên khám chuyên khoa tim mạch",
+        "đánh giá chức năng thận và điều chỉnh thuốc phù hợp",
+        "theo dõi và kiểm soát các yếu tố như chế độ ăn, vận động"
+      ]
+    },
+    "reward": 0.328409090909091,
+    "status": "ok",
+    "text": "Chào bạn, việc điều trị cao huyết áp trong 4 năm mà chỉ số huyết áp vẫn giảm ít có thể cho thấy cần xem xét lại kế hoạch điều trị và các yếu tố liên quan. Bạn nên đi khám bác sĩ chuyên khoa tim mạch để được đánh giá toàn diện, bao gồm các yếu tố nguy cơ tim mạch, chức năng thận và điều chỉnh thuốc phù hợp. Ngoài ra, việc theo dõi và kiểm soát các yếu tố khác như chế độ ăn, vận động cũng rất quan trọng để giảm nguy cơ biến chứng. Nếu có các triệu chứng như đau đầu, choáng, khó thở hoặc dấu hiệu tổn thương thận, bạn cần đi khám ngay để được xử trí kịp thời.",
+    "truncated": false
+  }
+}

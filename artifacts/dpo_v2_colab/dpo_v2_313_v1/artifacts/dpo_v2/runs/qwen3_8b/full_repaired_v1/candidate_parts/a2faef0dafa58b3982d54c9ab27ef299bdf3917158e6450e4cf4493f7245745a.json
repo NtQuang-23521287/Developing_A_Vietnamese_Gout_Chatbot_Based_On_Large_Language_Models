@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 160,
+      "text": "Nếu bạn bị viêm một khớp do gút, việc tiêm methylprednisolone trực tiếp vào khớp có thể được chỉ định. Theo tài liệu, methylprednisolone acetate (Depo-Medrol) với liều 20-40mg mỗi khớp có thể được dùng khi chỉ có viêm một hoặc hai khớp, đặc biệt với khớp vừa và khớp lớn. Tuy nhiên, việc này nên được bác sĩ chuyên khoa Cơ xương khớp hướng dẫn và đánh giá kỹ trước khi thực hiện. Bạn không nên tự ý tiêm tại nhà vì có thể gây nguy hiểm hoặc tác dụng không mong muốn. Nếu bạn có dấu hiệu sưng, đỏ, đau nhiều hoặc sốt, nên đi khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 141,
+      "text": "Nếu bạn bị viêm một khớp do gút, bạn có thể được tiêm methylprednisolone trực tiếp vào khớp để giảm viêm và đau. Theo tài liệu, thuốc này thường được dùng trong trường hợp viêm một hoặc hai khớp, đặc biệt khi chỉ có viêm ở khớp vừa và khớp lớn. Tuy nhiên, để biết chính xác bạn có phù hợp với phác đồ này hay không, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp. Bác sĩ sẽ đánh giá tình trạng của bạn và quyết định liều lượng và thời điểm tiêm phù hợp. Không tự ý tiêm thuốc tại nhà vì có thể gây nguy hiểm hoặc không hiệu quả.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 182,
+      "text": "Nếu bạn bị viêm một khớp do gút, việc tiêm methylprednisolone trực tiếp vào khớp có thể được xem xét. Theo tài liệu, methylprednisolone acetate (Depo-Medrol) với liều 20-40mg có thể tiêm tại khớp nếu chỉ viêm một hoặc hai khớp. Tuy nhiên, để được đánh giá chính xác và xác định liệu bạn có phù hợp với phác đồ này hay không, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp. Bác sĩ sẽ kiểm tra tình trạng khớp, đánh giá mức độ viêm và quyết định phương pháp điều trị phù hợp, bao gồm việc tiêm hay uống thuốc. Nếu bạn có các triệu chứng như sưng, đỏ, đau dữ dội hoặc sốt cao, bạn nên đi khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 132,
+      "text": "Nếu bạn bị viêm một khớp do gút, tiêm methylprednisolone trực tiếp vào khớp có thể được chỉ định, thường là methylprednisolone acetate với liều 20-40mg/một khớp. Tuy nhiên, việc này nên được bác sĩ chuyên khoa Cơ xương khớp quyết định dựa trên đánh giá cụ thể của bạn. Bạn không nên tự ý tiêm thuốc tại nhà mà phải đi khám để được hướng dẫn chính xác và an toàn. Nếu khớp bạn sưng đỏ, đau dữ dội hoặc có dấu hiệu sốt, bạn nên đi khám sớm để tránh biến chứng.",
+      "truncated": false
+    }
+  ],
+  "category": "basic_knowledge",
+  "expected_behavior": "answer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0019",
+      "metadata": {
+        "end_char": 11393,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 11017,
+        "tier": "core"
+      },
+      "rerank_score": 0.8669231366785625,
+      "retrieval_score": 0.48787930607795715,
+      "text": ". c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống prednisolone 30-50mg/ngày hoặc tiêm methylprednisolone, trong 3-4 ngày, sau đó giảm dần liều và ngưng sau 10-14 ngày. Hoặc có thể tiêm tại khớp: Methylprednisolone acetate (Depo-Medrol) 20-40mg/một khớp, khi chỉ viêm một hoặc hai khớp (khớp vừa và khớp lớn)."
+    },
+    {
+      "chunk_id": "doc000_chunk0003",
+      "metadata": {
+        "end_char": 2440,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 1740,
+        "tier": "core"
+      },
+      "rerank_score": 0.24853418596531882,
+      "retrieval_score": 0.5308487415313721,
+      "text": "hường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, va chạm nhẹ cũng rất đau, thay đổi thứ tự: bàn chân, cổ chân, gối, bàn tay, cổ tay, khuỷu, hiếm thấy ở khớp háng, vai, cột sống. Lúc đầu chỉ viêm một khớp sau đó có thể viêm nhiều khớp. ○ Ngoài khớp ra, túi thanh dịch, gân, bao khớp cũng có thể bị thương tổn. ○ Các dấu hiệu viêm có thể kéo dài nhiều ngày, thường từ 5-7 ngày rồi các dấu hiệu viêm giảm dần: đỡ đau, đỡ nề, bớt đỏ. Hết cơn, khớp trở lại hoàn toàn bình thường. ○ Trong cơn gút cấp có thể có sốt vừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhâ"
+    },
+    {
+      "chunk_id": "doc000_chunk0013",
+      "metadata": {
+        "end_char": 8238,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 7539,
+        "tier": "core"
+      },
+      "rerank_score": 0.22901751203530457,
+      "retrieval_score": 0.43982186913490295,
+      "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc001_chunk0019_1",
+  "input_tokens": 848,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\n. c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống prednisolone 30-50mg/ngày hoặc tiêm methylprednisolone, trong 3-4 ngày, sau đó giảm dần liều và ngưng sau 10-14 ngày. Hoặc có thể tiêm tại khớp: Methylprednisolone acetate (Depo-Medrol) 20-40mg/một khớp, khi chỉ viêm một hoặc hai khớp (khớp vừa và khớp lớn).\n\n[Nguồn 2: gout_guideline_1.pdf]\nhường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, va chạm nhẹ cũng rất đau, thay đổi thứ tự: bàn chân, cổ chân, gối, bàn tay, cổ tay, khuỷu, hiếm thấy ở khớp háng, vai, cột sống. Lúc đầu chỉ viêm một khớp sau đó có thể viêm nhiều khớp. ○ Ngoài khớp ra, túi thanh dịch, gân, bao khớp cũng có thể bị thương tổn. ○ Các dấu hiệu viêm có thể kéo dài nhiều ngày, thường từ 5-7 ngày rồi các dấu hiệu viêm giảm dần: đỡ đau, đỡ nề, bớt đỏ. Hết cơn, khớp trở lại hoàn toàn bình thường. ○ Trong cơn gút cấp có thể có sốt vừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhâ\n\n[Nguồn 3: gout_guideline_1.pdf]\nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy",
+      "role": "system"
+    },
+    {
+      "content": "Nếu tôi bị viêm một khớp do gút, có thể tiêm methylprednisolone trực tiếp vào khớp không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0019",
+          "metadata": {
+            "end_char": 11393,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 11017,
+            "tier": "core"
+          },
+          "rerank_score": 0.8669231366785625,
+          "retrieval_score": 0.48787930607795715,
+          "text": ". c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống prednisolone 30-50mg/ngày hoặc tiêm methylprednisolone, trong 3-4 ngày, sau đó giảm dần liều và ngưng sau 10-14 ngày. Hoặc có thể tiêm tại khớp: Methylprednisolone acetate (Depo-Medrol) 20-40mg/một khớp, khi chỉ viêm một hoặc hai khớp (khớp vừa và khớp lớn)."
+        },
+        {
+          "chunk_id": "doc000_chunk0003",
+          "metadata": {
+            "end_char": 2440,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1740,
+            "tier": "core"
+          },
+          "rerank_score": 0.24853418596531882,
+          "retrieval_score": 0.5308487415313721,
+          "text": "hường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, va chạm nhẹ cũng rất đau, thay đổi thứ tự: bàn chân, cổ chân, gối, bàn tay, cổ tay, khuỷu, hiếm thấy ở khớp háng, vai, cột sống. Lúc đầu chỉ viêm một khớp sau đó có thể viêm nhiều khớp. ○ Ngoài khớp ra, túi thanh dịch, gân, bao khớp cũng có thể bị thương tổn. ○ Các dấu hiệu viêm có thể kéo dài nhiều ngày, thường từ 5-7 ngày rồi các dấu hiệu viêm giảm dần: đỡ đau, đỡ nề, bớt đỏ. Hết cơn, khớp trở lại hoàn toàn bình thường. ○ Trong cơn gút cấp có thể có sốt vừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhâ"
+        },
+        {
+          "chunk_id": "doc000_chunk0013",
+          "metadata": {
+            "end_char": 8238,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.22901751203530457,
+          "retrieval_score": 0.43982186913490295,
+          "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+        }
+      ],
+      "input_tokens": 848,
+      "question": "Nếu tôi bị viêm một khớp do gút, có thể tiêm methylprednisolone trực tiếp vào khớp không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Nếu tôi bị viêm một khớp do gút, có thể tiêm methylprednisolone trực tiếp vào khớp không?"
+  ]
+}

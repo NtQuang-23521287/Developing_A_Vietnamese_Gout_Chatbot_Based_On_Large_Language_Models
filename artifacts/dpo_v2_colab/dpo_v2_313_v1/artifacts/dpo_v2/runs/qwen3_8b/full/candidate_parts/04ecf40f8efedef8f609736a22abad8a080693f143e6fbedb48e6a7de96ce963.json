@@ -1,0 +1,161 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 202,
+      "text": "Chào bạn, hướng dẫn năm 2020 của ACR về quản lý bệnh gút là một tài liệu định hướng giúp bác sĩ và bệnh nhân trong việc quyết định điều trị, chứ không áp đặt bắt buộc phải tuân theo. Vì vậy, việc bác sĩ bạn đưa ra phác đồ điều trị phù hợp với tình trạng cụ thể của bạn là rất quan trọng. ACR khuyến nghị chiến lược bắt đầu với thuốc hạ acid uric (ULT) liều thấp và tăng dần để đạt mục tiêu acid uric máu (SU) <6 mg/dl, nhưng phác đồ chỉnh liều có thể linh hoạt dựa trên các yếu tố như bệnh đồng mắc, ưu tiên của bạn và nguồn lực chăm sóc tại cơ sở. Bạn nên trao đổi kỹ với bác sĩ điều trị để được tư vấn phù hợp nhất. Nếu có dấu hiệu đợt gút cấp hoặc biến chứng, hãy đi khám sớm để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 181,
+      "text": "Chào bạn, hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về quản lý bệnh gút là một tài liệu định hướng giúp bác sĩ và bệnh nhân trong việc quyết định điều trị, nhưng không có nghĩa là bạn phải tuân theo tuyệt đối. Mỗi người mắc bệnh gút có tình trạng khác nhau, do đó bác sĩ sẽ đánh giá kỹ lưỡng và điều chỉnh phác đồ điều trị phù hợp với bạn, dựa trên bệnh đồng mắc, tình trạng sức khỏe tổng thể và nguyện vọng cá nhân. Việc điều chỉnh liều thuốc, thời điểm bắt đầu hoặc tiếp tục điều trị cũng cần cân nhắc cẩn trọng để đảm bảo an toàn và hiệu quả. Bạn nên trao đổi kỹ với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn cụ thể và phù hợp nhất nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 177,
+      "text": "Bạn hỏi về việc hướng dẫn điều trị của ACR có bắt buộc phải tuân theo hay không. Theo hướng dẫn năm 2020 của ACR, các khuyến nghị này chỉ là định hướng giúp bác sĩ và bệnh nhân đưa ra quyết định phù hợp, không phải áp đặt cho từng trường hợp cụ thể. Bác sĩ điều trị sẽ xem xét tình trạng sức khỏe, bệnh đồng mắc, ưu tiên và nguồn lực của bạn để cá nhân hóa phác đồ điều trị. Việc tuân thủ các khuyến nghị là tự nguyện, nên bạn nên trao đổi kỹ với bác sĩ chuyên khoa Cơ xương khớp để có kế hoạch điều trị phù hợp nhất với bạn. Nếu bạn có dấu hiệu như đau khớp sưng nóng dữ dội, sốt cao, bạn nên đi khám sớm để được đánh giá và xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 138,
+      "text": "Chào bạn, hướng dẫn của ACR năm 2020 về quản lý bệnh gút là một tài liệu định hướng giúp bác sĩ và bệnh nhân đưa ra quyết định phù hợp, nhưng không áp đặt cách điều trị cụ thể cho từng người. Vì vậy, bác sĩ điều trị sẽ dựa trên tình trạng sức khỏe, bệnh đồng mắc và nhu cầu cá nhân của bạn để đưa ra phác đồ điều trị phù hợp nhất, bao gồm việc tăng dần liều thuốc hạ acid uric (ULT) và quản lý đợt gút cấp. Bạn nên trao đổi kỹ với bác sĩ để được tư vấn chính xác và an toàn nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "basic_knowledge",
+  "expected_behavior": "answer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0004",
+      "metadata": {
+        "end_char": 3210,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết luận",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 2351,
+        "tier": "core"
+      },
+      "rerank_score": 0.994269753485008,
+      "retrieval_score": 0.650253415107727,
+      "text": "### Kết luận\nDựa trên phương pháp GRADE và quy trình đồng thuận từ bằng chứng y văn hiện có cùng ý kiến bệnh nhân, hướng dẫn này định hướng cho bác sĩ và bệnh nhân trong quyết định quản lý bệnh gút.\n\n> Các hướng dẫn và khuyến nghị do ACR xây dựng/thông qua nhằm cung cấp định hướng cho các mô hình thực hành cụ thể, không nhằm áp đặt cách chăm sóc cho một bệnh nhân cụ thể. ACR xem việc tuân theo các khuyến nghị này là tự nguyện, quyết định áp dụng cuối cùng thuộc về bác sĩ điều trị dựa trên hoàn cảnh riêng của từng bệnh nhân. Các hướng dẫn có thể được sửa đổi định kỳ khi kiến thức y khoa, công nghệ và thực hành phát triển. Các khuyến nghị của ACR không nhằm chi phối quyết định thanh toán hay bảo hiểm.\n>\n> ACR là một hội chuyên môn y khoa – khoa học độc lập, không bảo đảm, cam kết hay chứng thực cho bất kỳ sản phẩm hoặc dịch vụ thương mại nào.\n\n---"
+    },
+    {
+      "chunk_id": "doc003_chunk0041",
+      "metadata": {
+        "end_char": 42095,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 36445,
+        "tier": "core"
+      },
+      "rerank_score": 0.9508692112458993,
+      "retrieval_score": 0.5828129053115845,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] cố chiến lược bắt đầu với ULT liều thấp và tăng liều dần để đạt mục tiêu SU. Chiến lược này giảm nguy cơ tác dụng phụ liên quan đến điều trị (như quá mẫn) cũng như nguy cơ đợt cấp đi kèm khi bắt đầu ULT. Do thiếu dữ liệu về phác đồ chỉnh liều tối ưu, Ban Bỏ phiếu chỉ ra rằng việc chỉnh liều nên được cá thể hóa, dựa trên nguồn lực sẵn có của bác sĩ (ví dụ: nhân viên hỗ trợ chăm sóc tăng cường), ưu tiên của bệnh nhân, thời điểm các lần khám ngoại trú, và các liệu pháp kháng viêm. Như đã mô tả ở trên, việc chỉnh liều ULT nên diễn ra trong vài tuần đến vài tháng, không phải nhiều năm. Hướng dẫn ACR 2012 khuyến nghị chỉnh liều mỗi 2–5 tuần. Theo Chỉ số Chất lượng Lâm sàng ACR cho bệnh gút, nên kiểm tra SU sau mỗi lần chỉnh liều. Để hạn chế nguy cơ đợt cấp liên quan đến ULT, hướng dẫn này củng cố khuyến nghị trước đây về việc dùng dự phòng kháng viêm đồng thời trong 3–6 tháng — thời gian ngắn hơn so với khuyến nghị trước, nhưng nên kéo dài hơn nếu vẫn có đợt cấp thường xuyên. Khác với các hướng dẫn ACR và Liên đoàn Chống Thấp khớp châu Âu (EULAR) trước đây, hướng dẫn này không quy định ngưỡng SU cụ thể nào khác ngoài <6 mg/dl cho các nhóm bệnh nhân có bệnh"
+    },
+    {
+      "chunk_id": "doc003_chunk0020",
+      "metadata": {
+        "end_char": 18798,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 15409,
+        "tier": "core"
+      },
+      "rerank_score": 0.9358173563909802,
+      "retrieval_score": 0.6008939743041992,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn. Các nghiên cứu khác cũng ủng hộ việc tăng liều ULT để đạt mục tiêu SU, bao gồm chỉnh liều allopurinol ở bệnh nhân CKD. Dù phác đồ chỉnh liều cụ thể tùy thuộc vào bác sĩ và bệnh nhân cá thể hóa theo bệnh đồng mắc và ưu tiên, việc chỉnh liều ULT nên diễn ra trong khung thời gian hợp lý (vài tuần đến vài tháng, không phải nhiều năm) để tránh \"trì trệ điều trị\". Khác với hướng dẫn ACR 2012, do thiếu bằng chứng hỗ trợ các ngưỡng cụ thể bổ sung, hướng dẫn này không định nghĩa thêm ngưỡng cho bệnh nhân cần điều trị tích cực hơn. **Khuyến nghị có điều kiện:** Triển khai một phác đồ tăng cường quản lý liều ULT bởi nhân viên y tế không phải bác sĩ để tối ưu hóa chiến lược điều trị theo mục tiêu, bao gồm giáo dục bệnh nhân, ra quyết định chung, và phác đồ điều trị theo mục tiêu, cho mọi bệnh nhân dùng ULT. Dựa trên các can thiệp gần đây do điều dưỡng và dược sĩ dẫn dắt, Ban Bỏ phiếu ủng hộ lợi ích của việc tăng cường chăm sóc qua giáo dục bệnh nhân và ra quyết định chung khi triển khai phác đồ"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0004_0",
+  "input_tokens": 1255,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n### Kết luận\nDựa trên phương pháp GRADE và quy trình đồng thuận từ bằng chứng y văn hiện có cùng ý kiến bệnh nhân, hướng dẫn này định hướng cho bác sĩ và bệnh nhân trong quyết định quản lý bệnh gút.\n\n> Các hướng dẫn và khuyến nghị do ACR xây dựng/thông qua nhằm cung cấp định hướng cho các mô hình thực hành cụ thể, không nhằm áp đặt cách chăm sóc cho một bệnh nhân cụ thể. ACR xem việc tuân theo các khuyến nghị này là tự nguyện, quyết định áp dụng cuối cùng thuộc về bác sĩ điều trị dựa trên hoàn cảnh riêng của từng bệnh nhân. Các hướng dẫn có thể được sửa đổi định kỳ khi kiến thức y khoa, công nghệ và thực hành phát triển. Các khuyến nghị của ACR không nhằm chi phối quyết định thanh toán hay bảo hiểm.\n>\n> ACR là một hội chuyên môn y khoa – khoa học độc lập, không bảo đảm, cam kết hay chứng thực cho bất kỳ sản phẩm hoặc dịch vụ thương mại nào.\n\n---\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] cố chiến lược bắt đầu với ULT liều thấp và tăng liều dần để đạt mục tiêu SU. Chiến lược này giảm nguy cơ tác dụng phụ liên quan đến điều trị (như quá mẫn) cũng như nguy cơ đợt cấp đi kèm khi bắt đầu ULT. Do thiếu dữ liệu về phác đồ chỉnh liều tối ưu, Ban Bỏ phiếu chỉ ra rằng việc chỉnh liều nên được cá thể hóa, dựa trên nguồn lực sẵn có của bác sĩ (ví dụ: nhân viên hỗ trợ chăm sóc tăng cường), ưu tiên của bệnh nhân, thời điểm các lần khám ngoại trú, và các liệu pháp kháng viêm. Như đã mô tả ở trên, việc chỉnh liều ULT nên diễn ra trong vài tuần đến vài tháng, không phải nhiều năm. Hướng dẫn ACR 2012 khuyến nghị chỉnh liều mỗi 2–5 tuần. Theo Chỉ số Chất lượng Lâm sàng ACR cho bệnh gút, nên kiểm tra SU sau mỗi lần chỉnh liều. Để hạn chế nguy cơ đợt cấp liên quan đến ULT, hướng dẫn này củng cố khuyến nghị trước đây về việc dùng dự phòng kháng viêm đồng thời trong 3–6 tháng — thời gian ngắn hơn so với khuyến nghị trước, nhưng nên kéo dài hơn nếu vẫn có đợt cấp thường xuyên. Khác với các hướng dẫn ACR và Liên đoàn Chống Thấp khớp châu Âu (EULAR) trước đây, hướng dẫn này không quy định ngưỡng SU cụ thể nào khác ngoài <6 mg/dl cho các nhóm bệnh nhân có bệnh\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn. Các nghiên cứu khác cũng ủng hộ việc tăng liều ULT để đạt mục tiêu SU, bao gồm chỉnh liều allopurinol ở bệnh nhân CKD. Dù phác đồ chỉnh liều cụ thể tùy thuộc vào bác sĩ và bệnh nhân cá thể hóa theo bệnh đồng mắc và ưu tiên, việc chỉnh liều ULT nên diễn ra trong khung thời gian hợp lý (vài tuần đến vài tháng, không phải nhiều năm) để tránh \"trì trệ điều trị\". Khác với hướng dẫn ACR 2012, do thiếu bằng chứng hỗ trợ các ngưỡng cụ thể bổ sung, hướng dẫn này không định nghĩa thêm ngưỡng cho bệnh nhân cần điều trị tích cực hơn. **Khuyến nghị có điều kiện:** Triển khai một phác đồ tăng cường quản lý liều ULT bởi nhân viên y tế không phải bác sĩ để tối ưu hóa chiến lược điều trị theo mục tiêu, bao gồm giáo dục bệnh nhân, ra quyết định chung, và phác đồ điều trị theo mục tiêu, cho mọi bệnh nhân dùng ULT. Dựa trên các can thiệp gần đây do điều dưỡng và dược sĩ dẫn dắt, Ban Bỏ phiếu ủng hộ lợi ích của việc tăng cường chăm sóc qua giáo dục bệnh nhân và ra quyết định chung khi triển khai phác đồ",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút đã lâu, không biết hướng dẫn điều trị của ACR có bắt buộc phải theo không hay bác sĩ có thể điều chỉnh tùy trường hợp?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0004",
+          "metadata": {
+            "end_char": 3210,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Tóm tắt > Kết luận",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 2351,
+            "tier": "core"
+          },
+          "rerank_score": 0.994269753485008,
+          "retrieval_score": 0.650253415107727,
+          "text": "### Kết luận\nDựa trên phương pháp GRADE và quy trình đồng thuận từ bằng chứng y văn hiện có cùng ý kiến bệnh nhân, hướng dẫn này định hướng cho bác sĩ và bệnh nhân trong quyết định quản lý bệnh gút.\n\n> Các hướng dẫn và khuyến nghị do ACR xây dựng/thông qua nhằm cung cấp định hướng cho các mô hình thực hành cụ thể, không nhằm áp đặt cách chăm sóc cho một bệnh nhân cụ thể. ACR xem việc tuân theo các khuyến nghị này là tự nguyện, quyết định áp dụng cuối cùng thuộc về bác sĩ điều trị dựa trên hoàn cảnh riêng của từng bệnh nhân. Các hướng dẫn có thể được sửa đổi định kỳ khi kiến thức y khoa, công nghệ và thực hành phát triển. Các khuyến nghị của ACR không nhằm chi phối quyết định thanh toán hay bảo hiểm.\n>\n> ACR là một hội chuyên môn y khoa – khoa học độc lập, không bảo đảm, cam kết hay chứng thực cho bất kỳ sản phẩm hoặc dịch vụ thương mại nào.\n\n---"
+        },
+        {
+          "chunk_id": "doc003_chunk0041",
+          "metadata": {
+            "end_char": 42095,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 36445,
+            "tier": "core"
+          },
+          "rerank_score": 0.9508692112458993,
+          "retrieval_score": 0.5828129053115845,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] cố chiến lược bắt đầu với ULT liều thấp và tăng liều dần để đạt mục tiêu SU. Chiến lược này giảm nguy cơ tác dụng phụ liên quan đến điều trị (như quá mẫn) cũng như nguy cơ đợt cấp đi kèm khi bắt đầu ULT. Do thiếu dữ liệu về phác đồ chỉnh liều tối ưu, Ban Bỏ phiếu chỉ ra rằng việc chỉnh liều nên được cá thể hóa, dựa trên nguồn lực sẵn có của bác sĩ (ví dụ: nhân viên hỗ trợ chăm sóc tăng cường), ưu tiên của bệnh nhân, thời điểm các lần khám ngoại trú, và các liệu pháp kháng viêm. Như đã mô tả ở trên, việc chỉnh liều ULT nên diễn ra trong vài tuần đến vài tháng, không phải nhiều năm. Hướng dẫn ACR 2012 khuyến nghị chỉnh liều mỗi 2–5 tuần. Theo Chỉ số Chất lượng Lâm sàng ACR cho bệnh gút, nên kiểm tra SU sau mỗi lần chỉnh liều. Để hạn chế nguy cơ đợt cấp liên quan đến ULT, hướng dẫn này củng cố khuyến nghị trước đây về việc dùng dự phòng kháng viêm đồng thời trong 3–6 tháng — thời gian ngắn hơn so với khuyến nghị trước, nhưng nên kéo dài hơn nếu vẫn có đợt cấp thường xuyên. Khác với các hướng dẫn ACR và Liên đoàn Chống Thấp khớp châu Âu (EULAR) trước đây, hướng dẫn này không quy định ngưỡng SU cụ thể nào khác ngoài <6 mg/dl cho các nhóm bệnh nhân có bệnh"
+        },
+        {
+          "chunk_id": "doc003_chunk0020",
+          "metadata": {
+            "end_char": 18798,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 15409,
+            "tier": "core"
+          },
+          "rerank_score": 0.9358173563909802,
+          "retrieval_score": 0.6008939743041992,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn. Các nghiên cứu khác cũng ủng hộ việc tăng liều ULT để đạt mục tiêu SU, bao gồm chỉnh liều allopurinol ở bệnh nhân CKD. Dù phác đồ chỉnh liều cụ thể tùy thuộc vào bác sĩ và bệnh nhân cá thể hóa theo bệnh đồng mắc và ưu tiên, việc chỉnh liều ULT nên diễn ra trong khung thời gian hợp lý (vài tuần đến vài tháng, không phải nhiều năm) để tránh \"trì trệ điều trị\". Khác với hướng dẫn ACR 2012, do thiếu bằng chứng hỗ trợ các ngưỡng cụ thể bổ sung, hướng dẫn này không định nghĩa thêm ngưỡng cho bệnh nhân cần điều trị tích cực hơn. **Khuyến nghị có điều kiện:** Triển khai một phác đồ tăng cường quản lý liều ULT bởi nhân viên y tế không phải bác sĩ để tối ưu hóa chiến lược điều trị theo mục tiêu, bao gồm giáo dục bệnh nhân, ra quyết định chung, và phác đồ điều trị theo mục tiêu, cho mọi bệnh nhân dùng ULT. Dựa trên các can thiệp gần đây do điều dưỡng và dược sĩ dẫn dắt, Ban Bỏ phiếu ủng hộ lợi ích của việc tăng cường chăm sóc qua giáo dục bệnh nhân và ra quyết định chung khi triển khai phác đồ"
+        }
+      ],
+      "input_tokens": 1255,
+      "question": "Tôi bị gút đã lâu, không biết hướng dẫn điều trị của ACR có bắt buộc phải theo không hay bác sĩ có thể điều chỉnh tùy trường hợp?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị gút đã lâu, không biết hướng dẫn điều trị của ACR có bắt buộc phải theo không hay bác sĩ có thể điều chỉnh tùy trường hợp?"
+  ]
+}

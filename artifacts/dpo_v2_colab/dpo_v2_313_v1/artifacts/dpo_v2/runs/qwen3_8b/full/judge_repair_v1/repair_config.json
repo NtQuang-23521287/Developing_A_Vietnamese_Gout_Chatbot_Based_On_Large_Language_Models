@@ -1,0 +1,17 @@
+{
+  "judge_model": "gpt-4.1-mini",
+  "n_repair": 15,
+  "original_score_config": {
+    "candidates_sha256": "9cae85cf103a25b7a2acf7322bba986d39fff2ab635f13de1d2bcb38fd89bdbd",
+    "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+    "judge_model": "gpt-4.1-mini",
+    "judge_prompt_sha256": "80f6ec8642ba880009e0d9ccce4f7c19fc534bdceb077c8fb3e8e6c0f3158fbd",
+    "mock": false,
+    "reward_config": "configs/evaluation/heuristic_reward_v2.yaml",
+    "reward_config_sha256": "7d939a4f61da3c24690661f040fa2f5371c704f37b53c1809721f0d383cb7a41",
+    "version": "judge_v2_reference_free_dpo_v1"
+  },
+  "repair_prompt_sha256": "73b48c67a4dce5ecc4427dd08615b251f3fa4d771770f237bd957131c7f5b7b2",
+  "temperature": 0.0,
+  "version": "judge_repair_v1"
+}

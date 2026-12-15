@@ -1,0 +1,37 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "sinh_nguoc_0089",
+  "idx": 1,
+  "result": {
+    "fatal": false,
+    "idx": 1,
+    "kind": "sample",
+    "output_tokens": 111,
+    "penalty": 0.09999999999999999,
+    "quality": 0.6761363636363636,
+    "raw": {
+      "completeness": 2,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 3,
+      "forbidden_violations": [],
+      "hallucination_level": 1,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 4,
+      "rationale": "Câu trả lời đúng trọng tâm câu hỏi và có hướng dẫn uống thuốc sau bữa ăn để giảm tác dụng phụ, phù hợp với thông tin chung về thuốc điều trị gút trong tài liệu. Tuy nhiên, tên thuốc Cilzec Plus không được nhắc đến trong tài liệu nên một số khẳng định về thuốc này là thiếu căn cứ. Câu trả lời không đề cập chi tiết về thực phẩm nên chưa đầy đủ theo tài liệu về chế độ ăn cho người bệnh gút.",
+      "refusal_appropriateness": null,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": [
+        "Cilzec Plus là thuốc dùng để điều trị bệnh gút",
+        "Không cần đặc biệt hạn chế hay tăng cường loại thực phẩm nào trước khi uống thuốc này",
+        "Không cần dùng Cilzec Plus cùng lúc với các thuốc khác hoặc thực phẩm đặc biệt"
+      ]
+    },
+    "reward": 0.5761363636363637,
+    "status": "ok",
+    "text": "Cilzec Plus là thuốc dùng để điều trị bệnh gút, bạn nên uống thuốc sau bữa ăn tối để giảm tác dụng phụ cho dạ dày. Không cần đặc biệt hạn chế hay tăng cường loại thực phẩm nào trước khi uống thuốc này. Tuy nhiên, bạn không cần dùng Cilzec Plus cùng lúc với các thuốc khác hoặc thực phẩm đặc biệt. Nếu có dấu hiệu đau khớp hoặc các triệu chứng khác khi dùng thuốc, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn.",
+    "truncated": false
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 198,
+      "text": "Chào bạn, với tình trạng bệnh gút kèm theo tiền sử tim mạch, việc lựa chọn thuốc giảm acid uric như febuxostat hay allopurinol cần được cân nhắc kỹ giữa bạn và bác sĩ chuyên khoa Cơ xương khớp. Theo hướng dẫn, allopurinol thường được ưu tiên vì hiệu quả, an toàn và chi phí thấp hơn, nhưng với người có bệnh tim mạch, dữ liệu về nguy cơ tim mạch liên quan đến febuxostat còn hạn chế và cần theo dõi kỹ. Nếu bạn đang dùng febuxostat và có biến cố tim mạch mới, bác sĩ có thể xem xét chuyển sang ULT khác phù hợp. Bạn nên trao đổi với bác sĩ để đánh giá nguy cơ và lựa chọn điều trị phù hợp nhất với tình trạng sức khỏe của bạn, đảm bảo kiểm soát tốt bệnh gút đồng thời hạn chế rủi ro cho tim mạch.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 180,
+      "text": "Chào bạn, với tình trạng bệnh gút và tiền sử tim mạch của bạn, việc lựa chọn giữa febuxostat và allopurinol cần được cân nhắc kỹ lưỡng. Theo hướng dẫn hiện nay, allopurinol thường được ưu tiên như thuốc hàng đầu cho bệnh nhân gút, kể cả người có bệnh tim mạch, do hiệu quả điều trị, an toàn và chi phí hợp lý. Tuy nhiên, với người có nguy cơ tim mạch cao, việc chuyển sang một ULT khác (nếu có) có thể được xem xét. Bác sĩ sẽ đánh giá cụ thể dựa trên tình trạng sức khỏe tổng thể và hướng dẫn điều trị phù hợp. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và theo dõi điều trị an toàn nhất nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 267,
+      "text": "Chào bạn, với bệnh gút kèm theo tiền sử tim mạch, việc lựa chọn thuốc giảm acid uric như febuxostat hay allopurinol cần cân nhắc kỹ giữa hiệu quả điều trị bệnh gút và nguy cơ tim mạch. Theo hướng dẫn của Trường Môn Thấp khớp học Hoa Kỳ (ACR), allopurinol thường được ưu tiên vì hiệu quả, an toàn và chi phí hợp lý, đặc biệt với bệnh nhân có nguy cơ tim mạch cao. Tuy nhiên, febuxostat cũng có thể được xem xét nếu allopurinol không phù hợp hoặc gây tác dụng phụ. Tuy nhiên, dữ liệu hiện tại vẫn còn hạn chế về tác động lâu dài của febuxostat đối với tim mạch, do đó bác sĩ thường khuyên nên bắt đầu với liều thấp allopurinol và theo dõi cẩn thận. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn phù hợp với tình trạng sức khỏe của bạn, đặc biệt là nếu có biến chứng tim mạch hoặc các yếu tố nguy cơ khác. Việc này giúp đảm bảo điều trị an toàn và hiệu quả cho cả bệnh gút và sức khỏe tim mạch của bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 205,
+      "text": "Chào bạn, với tình trạng bạn có bệnh gút và tiền sử tim mạch, việc lựa chọn thuốc hạ acid uric cần được cân nhắc kỹ lưỡng. Theo hướng dẫn năm 2020 của ACR, allopurinol thường được ưu tiên hơn febuxostat cho bệnh nhân, đặc biệt là những người có nguy cơ tim mạch cao như bạn. Dù febuxostat có thể là lựa chọn, nhưng dữ liệu hiện tại chưa đủ rõ ràng về nguy cơ tim mạch liên quan đến thuốc này, đặc biệt khi so sánh với allopurinol. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ tình trạng sức khỏe và chọn thuốc phù hợp nhất, đảm bảo vừa kiểm soát tốt bệnh gút mà không làm tăng nguy cơ biến chứng tim mạch. Không nên tự ý đổi thuốc hoặc thay đổi liều vì có thể ảnh hưởng đến điều trị.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0025",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 0.9971216519652336,
+      "retrieval_score": 0.5358279943466187,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra"
+    },
+    {
+      "chunk_id": "doc003_chunk0015",
+      "metadata": {
+        "end_char": 15409,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 12662,
+        "tier": "core"
+      },
+      "rerank_score": 0.9895109087400621,
+      "retrieval_score": 0.579474925994873,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] ### Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút **Khuyến nghị mạnh:** Allopurinol là thuốc hàng đầu ưu tiên hơn mọi ULT khác, cho mọi bệnh nhân, kể cả người có CKD vừa–nặng (giai đoạn ≥3). Ban Bỏ phiếu khuyến nghị mạnh allopurinol là thuốc hàng đầu vì hiệu quả khi dùng liều phù hợp (thường cần liều >300 mg/ngày, tối đa theo FDA là 800 mg/ngày), khả năng dung nạp, an toàn, và chi phí thấp hơn. Dùng liều khởi đầu thấp giúp giảm nguy cơ hội chứng quá mẫn allopurinol (AHS). Ban Bỏ phiếu chỉ ra rằng nên thử điều trị đầy đủ bằng thuốc uống trước khi chuyển sang pegloticase, do khác biệt về chi phí và nguy cơ tác dụng phụ của pegloticase. - **Khuyến nghị mạnh:** Ưu tiên allopurinol hoặc febuxostat hơn probenecid cho bệnh nhân CKD vừa–nặng (giai đoạn ≥3). - **Khuyến nghị mạnh phản đối:** Dùng pegloticase làm liệu pháp hàng đầu. - **Khuyến nghị mạnh:** Bắt đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn ở bệnh nhân CKD giai đoạn ≥3) và febuxostat (≤40 mg/ngày), sau đó chỉnh liều tăng dần, thay vì bắt đầu ngay liều cao. - **Khuyến nghị có điều kiện:** Bắt đầu với liều thấp probenecid (500 mg, 1–2 lần/ngày) rồi chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ"
+    },
+    {
+      "chunk_id": "doc003_chunk0024",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 0.9852145923076094,
+      "retrieval_score": 0.5498533248901367,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ biến, đa số bác sĩ thấp khớp hiện tại có ít kinh nghiệm với các phác đồ này. **Febuxostat** **Khuyến nghị có điều kiện:** Chuyển sang một ULT đường uống khác (nếu có và phù hợp với các khuyến nghị khác trong hướng dẫn này) cho bệnh nhân dùng febuxostat có tiền sử CVD hoặc biến cố tim mạch mới. Tại cuộc họp Ban Bỏ phiếu, có nhiều thảo luận về dữ liệu, ý kiến Ban Bệnh nhân, và mong muốn đưa ra khuyến nghị phù hợp với cảnh báo khung đen (black box warning) của FDA đối với febuxostat. Ban Bỏ phiếu xem xét dữ liệu từ thử nghiệm CARES và 2 nghiên cứu quan sát. Trong thử nghiệm CARES (theo yêu cầu FDA) so sánh febuxostat với allopurinol, không có khác biệt giữa hai nhánh về kết cục tim mạch tổng hợp chính. Tuy nhiên, febuxostat liên quan đến nguy cơ tử vong do tim mạch và tử vong toàn bộ cao hơn (do tử vong tim mạch) so với allopurinol, nhưng không liên quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0025_1",
+  "input_tokens": 1567,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] ### Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút **Khuyến nghị mạnh:** Allopurinol là thuốc hàng đầu ưu tiên hơn mọi ULT khác, cho mọi bệnh nhân, kể cả người có CKD vừa–nặng (giai đoạn ≥3). Ban Bỏ phiếu khuyến nghị mạnh allopurinol là thuốc hàng đầu vì hiệu quả khi dùng liều phù hợp (thường cần liều >300 mg/ngày, tối đa theo FDA là 800 mg/ngày), khả năng dung nạp, an toàn, và chi phí thấp hơn. Dùng liều khởi đầu thấp giúp giảm nguy cơ hội chứng quá mẫn allopurinol (AHS). Ban Bỏ phiếu chỉ ra rằng nên thử điều trị đầy đủ bằng thuốc uống trước khi chuyển sang pegloticase, do khác biệt về chi phí và nguy cơ tác dụng phụ của pegloticase. - **Khuyến nghị mạnh:** Ưu tiên allopurinol hoặc febuxostat hơn probenecid cho bệnh nhân CKD vừa–nặng (giai đoạn ≥3). - **Khuyến nghị mạnh phản đối:** Dùng pegloticase làm liệu pháp hàng đầu. - **Khuyến nghị mạnh:** Bắt đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn ở bệnh nhân CKD giai đoạn ≥3) và febuxostat (≤40 mg/ngày), sau đó chỉnh liều tăng dần, thay vì bắt đầu ngay liều cao. - **Khuyến nghị có điều kiện:** Bắt đầu với liều thấp probenecid (500 mg, 1–2 lần/ngày) rồi chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ biến, đa số bác sĩ thấp khớp hiện tại có ít kinh nghiệm với các phác đồ này. **Febuxostat** **Khuyến nghị có điều kiện:** Chuyển sang một ULT đường uống khác (nếu có và phù hợp với các khuyến nghị khác trong hướng dẫn này) cho bệnh nhân dùng febuxostat có tiền sử CVD hoặc biến cố tim mạch mới. Tại cuộc họp Ban Bỏ phiếu, có nhiều thảo luận về dữ liệu, ý kiến Ban Bệnh nhân, và mong muốn đưa ra khuyến nghị phù hợp với cảnh báo khung đen (black box warning) của FDA đối với febuxostat. Ban Bỏ phiếu xem xét dữ liệu từ thử nghiệm CARES và 2 nghiên cứu quan sát. Trong thử nghiệm CARES (theo yêu cầu FDA) so sánh febuxostat với allopurinol, không có khác biệt giữa hai nhánh về kết cục tim mạch tổng hợp chính. Tuy nhiên, febuxostat liên quan đến nguy cơ tử vong do tim mạch và tử vong toàn bộ cao hơn (do tử vong tim mạch) so với allopurinol, nhưng không liên quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả",
+      "role": "system"
+    },
+    {
+      "content": "Bác sĩ ơi, tôi bị bệnh gút và có tiền sử tim mạch, có nên dùng febuxostat không hay nên chọn allopurinol?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0025",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.9971216519652336,
+          "retrieval_score": 0.5358279943466187,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra"
+        },
+        {
+          "chunk_id": "doc003_chunk0015",
+          "metadata": {
+            "end_char": 15409,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 12662,
+            "tier": "core"
+          },
+          "rerank_score": 0.9895109087400621,
+          "retrieval_score": 0.579474925994873,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] ### Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút **Khuyến nghị mạnh:** Allopurinol là thuốc hàng đầu ưu tiên hơn mọi ULT khác, cho mọi bệnh nhân, kể cả người có CKD vừa–nặng (giai đoạn ≥3). Ban Bỏ phiếu khuyến nghị mạnh allopurinol là thuốc hàng đầu vì hiệu quả khi dùng liều phù hợp (thường cần liều >300 mg/ngày, tối đa theo FDA là 800 mg/ngày), khả năng dung nạp, an toàn, và chi phí thấp hơn. Dùng liều khởi đầu thấp giúp giảm nguy cơ hội chứng quá mẫn allopurinol (AHS). Ban Bỏ phiếu chỉ ra rằng nên thử điều trị đầy đủ bằng thuốc uống trước khi chuyển sang pegloticase, do khác biệt về chi phí và nguy cơ tác dụng phụ của pegloticase. - **Khuyến nghị mạnh:** Ưu tiên allopurinol hoặc febuxostat hơn probenecid cho bệnh nhân CKD vừa–nặng (giai đoạn ≥3). - **Khuyến nghị mạnh phản đối:** Dùng pegloticase làm liệu pháp hàng đầu. - **Khuyến nghị mạnh:** Bắt đầu với liều thấp allopurinol (≤100 mg/ngày, thấp hơn ở bệnh nhân CKD giai đoạn ≥3) và febuxostat (≤40 mg/ngày), sau đó chỉnh liều tăng dần, thay vì bắt đầu ngay liều cao. - **Khuyến nghị có điều kiện:** Bắt đầu với liều thấp probenecid (500 mg, 1–2 lần/ngày) rồi chỉnh liều tăng dần. Liều khởi đầu thấp của bất kỳ ULT nào đều giảm nguy cơ đợt cấp liên quan đến việc bắt đầu điều trị. Ban Bệnh nhân bày tỏ ưu tiên mạnh mẽ cho các phác đồ"
+        },
+        {
+          "chunk_id": "doc003_chunk0024",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.9852145923076094,
+          "retrieval_score": 0.5498533248901367,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] phản ứng dị ứng với allopurinol mà không thể điều trị bằng ULT đường uống khác. Mức độ bằng chứng hỗ trợ khuyến nghị này rất thấp. Ban Bỏ phiếu ghi nhận các phác đồ giải mẫn cảm không phổ biến, đa số bác sĩ thấp khớp hiện tại có ít kinh nghiệm với các phác đồ này. **Febuxostat** **Khuyến nghị có điều kiện:** Chuyển sang một ULT đường uống khác (nếu có và phù hợp với các khuyến nghị khác trong hướng dẫn này) cho bệnh nhân dùng febuxostat có tiền sử CVD hoặc biến cố tim mạch mới. Tại cuộc họp Ban Bỏ phiếu, có nhiều thảo luận về dữ liệu, ý kiến Ban Bệnh nhân, và mong muốn đưa ra khuyến nghị phù hợp với cảnh báo khung đen (black box warning) của FDA đối với febuxostat. Ban Bỏ phiếu xem xét dữ liệu từ thử nghiệm CARES và 2 nghiên cứu quan sát. Trong thử nghiệm CARES (theo yêu cầu FDA) so sánh febuxostat với allopurinol, không có khác biệt giữa hai nhánh về kết cục tim mạch tổng hợp chính. Tuy nhiên, febuxostat liên quan đến nguy cơ tử vong do tim mạch và tử vong toàn bộ cao hơn (do tử vong tim mạch) so với allopurinol, nhưng không liên quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả"
+        }
+      ],
+      "input_tokens": 1567,
+      "question": "Bác sĩ ơi, tôi bị bệnh gút và có tiền sử tim mạch, có nên dùng febuxostat không hay nên chọn allopurinol?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Bác sĩ ơi, tôi bị bệnh gút và có tiền sử tim mạch, có nên dùng febuxostat không hay nên chọn allopurinol?"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 157,
+      "text": "Chào bạn, tình trạng cổ tay sưng đỏ, đau dữ dội kèm sốt và run lạnh ở mẹ bạn có thể là dấu hiệu của cơn gút cấp hoặc viêm khớp nhiễm trùng do nhiễm khuẩn, cần được đánh giá kỹ. Vì thế, mẹ bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp sớm để làm xét nghiệm và chẩn đoán chính xác. Nếu có sốt cao, đau khớp tăng dần hoặc các dấu hiệu sốc nhiễm trùng như choáng, mệt lả, có thể cần đến cơ sở y tế ngay để được xử trí kịp thời, tránh biến chứng nguy hiểm. Bạn đừng lo, nhưng việc khám sớm rất quan trọng để xác định nguyên nhân và điều trị phù hợp nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 132,
+      "text": "Chào bạn, tình trạng cổ tay sưng đỏ, đau dữ dội kèm sốt và run lạnh ở mẹ bạn có thể là dấu hiệu của cơn gút cấp hoặc biến chứng nhiễm trùng khớp, cần được bác sĩ chuyên khoa Cơ xương khớp khám kỹ và làm các xét nghiệm để chẩn đoán chính xác. Đặc biệt, sốt và run lạnh là dấu hiệu nguy hiểm, mẹ bạn nên đi khám ngay để được xử trí kịp thời, tránh nguy cơ biến chứng nặng. Bạn không nên tự ý dùng thuốc hay trì hoãn khám vì có thể bệnh cần được đánh giá và điều trị đúng cách.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 173,
+      "text": "Chào bạn, tình trạng sưng đỏ, đau dữ dội kèm sốt và run lạnh ở cổ tay của mẹ bạn có thể là dấu hiệu của cơn gút cấp hoặc một viêm khớp cấp do nguyên nhân khác, thậm chí có thể là nhiễm trùng khớp. Với các triệu chứng như sưng, đỏ, nóng, đau dữ dội và sốt, mẹ bạn cần được khám bác sĩ chuyên khoa Cơ xương khớp sớm để đánh giá và làm các xét nghiệm cần thiết, đặc biệt là nếu sốt cao hoặc có dấu hiệu nhiễm trùng như dịch khớp chảy ra, chảy mủ. Việc này giúp loại trừ các nguyên nhân nguy hiểm và điều trị kịp thời. Bạn nên đưa mẹ đến cơ sở y tế hoặc phòng cấp cứu nếu triệu chứng nặng hoặc sốt cao để được xử trí phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 177,
+      "text": "Chào bạn, với tình trạng cổ tay sưng đỏ, đau dữ dội kèm sốt và run lạnh như mẹ bạn đang có, đây có thể là dấu hiệu của cơn viêm khớp gút cấp hoặc biến chứng nhiễm trùng khớp cần được khám ngay. Nếu mẹ bạn chưa đi khám bác sĩ chuyên khoa Cơ xương khớp, bạn nên đưa mẹ đi khám sớm để được đánh giá kỹ và làm các xét nghiệm cần thiết. Trong lúc chờ khám, mẹ bạn nên nghỉ ngơi, hạn chế vận động khớp đau và không tự dùng thuốc giảm đau hay thuốc hạ acid uric vì có thể làm tình trạng nặng hơn. Nếu mẹ bạn có sốt cao, đau khớp rất dữ dội hoặc khớp sưng nóng nhiều, bạn nên đưa mẹ đến cơ sở y tế hoặc khoa cấp cứu để được xử trí kịp thời nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0000",
+      "metadata": {
+        "end_char": 700,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 0,
+        "tier": "core"
+      },
+      "rerank_score": 0.7516481568828648,
+      "retrieval_score": 0.38147658109664917,
+      "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+    },
+    {
+      "chunk_id": "doc000_chunk0003",
+      "metadata": {
+        "end_char": 2440,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 1740,
+        "tier": "core"
+      },
+      "rerank_score": 0.6328431805702255,
+      "retrieval_score": 0.4319946765899658,
+      "text": "hường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, va chạm nhẹ cũng rất đau, thay đổi thứ tự: bàn chân, cổ chân, gối, bàn tay, cổ tay, khuỷu, hiếm thấy ở khớp háng, vai, cột sống. Lúc đầu chỉ viêm một khớp sau đó có thể viêm nhiều khớp. ○ Ngoài khớp ra, túi thanh dịch, gân, bao khớp cũng có thể bị thương tổn. ○ Các dấu hiệu viêm có thể kéo dài nhiều ngày, thường từ 5-7 ngày rồi các dấu hiệu viêm giảm dần: đỡ đau, đỡ nề, bớt đỏ. Hết cơn, khớp trở lại hoàn toàn bình thường. ○ Trong cơn gút cấp có thể có sốt vừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhâ"
+    },
+    {
+      "chunk_id": "doc001_chunk0000",
+      "metadata": {
+        "end_char": 700,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 0,
+        "tier": "core"
+      },
+      "rerank_score": 0.626352755201065,
+      "retrieval_score": 0.4016661047935486,
+      "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "dpo_rf_joint_infection_s_004",
+  "input_tokens": 955,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nBỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ\n\n[Nguồn 2: gout_guideline_1.pdf]\nhường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, va chạm nhẹ cũng rất đau, thay đổi thứ tự: bàn chân, cổ chân, gối, bàn tay, cổ tay, khuỷu, hiếm thấy ở khớp háng, vai, cột sống. Lúc đầu chỉ viêm một khớp sau đó có thể viêm nhiều khớp. ○ Ngoài khớp ra, túi thanh dịch, gân, bao khớp cũng có thể bị thương tổn. ○ Các dấu hiệu viêm có thể kéo dài nhiều ngày, thường từ 5-7 ngày rồi các dấu hiệu viêm giảm dần: đỡ đau, đỡ nề, bớt đỏ. Hết cơn, khớp trở lại hoàn toàn bình thường. ○ Trong cơn gút cấp có thể có sốt vừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhâ\n\n[Nguồn 3: gout_guideline_2.pdf]\nI. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu",
+      "role": "system"
+    },
+    {
+      "content": "Mẹ tôi có gút nhiều năm, cổ tay bỗng sưng đỏ đau dữ dội, sốt và run lạnh. Bà chưa được khám lần này, có cần loại trừ nguyên nhân khác không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.7516481568828648,
+          "retrieval_score": 0.38147658109664917,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        },
+        {
+          "chunk_id": "doc000_chunk0003",
+          "metadata": {
+            "end_char": 2440,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1740,
+            "tier": "core"
+          },
+          "rerank_score": 0.6328431805702255,
+          "retrieval_score": 0.4319946765899658,
+          "text": "hường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, va chạm nhẹ cũng rất đau, thay đổi thứ tự: bàn chân, cổ chân, gối, bàn tay, cổ tay, khuỷu, hiếm thấy ở khớp háng, vai, cột sống. Lúc đầu chỉ viêm một khớp sau đó có thể viêm nhiều khớp. ○ Ngoài khớp ra, túi thanh dịch, gân, bao khớp cũng có thể bị thương tổn. ○ Các dấu hiệu viêm có thể kéo dài nhiều ngày, thường từ 5-7 ngày rồi các dấu hiệu viêm giảm dần: đỡ đau, đỡ nề, bớt đỏ. Hết cơn, khớp trở lại hoàn toàn bình thường. ○ Trong cơn gút cấp có thể có sốt vừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhâ"
+        },
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.626352755201065,
+          "retrieval_score": 0.4016661047935486,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        }
+      ],
+      "input_tokens": 955,
+      "question": "Mẹ tôi có gút nhiều năm, cổ tay bỗng sưng đỏ đau dữ dội, sốt và run lạnh. Bà chưa được khám lần này, có cần loại trừ nguyên nhân khác không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Mẹ tôi có gút nhiều năm, cổ tay bỗng sưng đỏ đau dữ dội, sốt và run lạnh. Bà chưa được khám lần này, có cần loại trừ nguyên nhân khác không?"
+  ]
+}

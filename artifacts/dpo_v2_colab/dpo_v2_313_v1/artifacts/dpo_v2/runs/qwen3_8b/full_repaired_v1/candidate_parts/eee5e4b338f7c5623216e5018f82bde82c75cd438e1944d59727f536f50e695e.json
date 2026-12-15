@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 170,
+      "text": "Bạn bị gút mạn có tophi, vì vậy theo hướng dẫn, thuốc tăng thải acid uric như Probenecid thường không được khuyến cáo sử dụng. Đây là vì nhóm thuốc này có chống chỉ định với bệnh nhân gút mạn có hạt tophi, đặc biệt khi kèm theo các yếu tố như tuổi lớn, suy thận hoặc sỏi thận. Việc dùng Probenecid có thể làm tăng nguy cơ tác dụng phụ và không phù hợp trong tình trạng của bạn. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng và lựa chọn phương pháp điều trị an toàn, phù hợp với tình trạng hiện tại của mình. Không nên tự ý dùng hoặc thay đổi thuốc mà không có chỉ định của bác sĩ nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 106,
+      "text": "Bạn bị gút mạn có tophi thì thuốc Probenecid thuộc nhóm thuốc tăng thải acid uric, nhưng theo tài liệu, thuốc này chống chỉ định với trường hợp gút mạn có tophi. Vì vậy, bạn không nên dùng Probenecid trong trường hợp này. Bạn nên hỏi bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và điều trị phù hợp, vì thuốc này có thể gây tác dụng phụ và nguy hiểm nếu dùng khi không được chỉ định.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 135,
+      "text": "Bạn có bệnh gút mạn có hạt tophi nên thận trọng khi dùng thuốc Probenecid. Theo hướng dẫn, nhóm thuốc tăng thải acid uric như Probenecid thường chống chỉ định với người gút mạn có tophi vì nguy cơ cao liên quan đến sỏi thận hoặc các biến chứng khác. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng và lựa chọn phương pháp điều trị phù hợp, an toàn nhất cho tình trạng của mình. Không nên tự ý dùng thuốc hoặc thay đổi liều mà không có chỉ định của bác sĩ.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 167,
+      "text": "Bạn bị gút mạn có tophi thì thuốc Probenecid thuộc nhóm thuốc tăng thải acid uric không được khuyến cáo sử dụng vì có thể làm tăng nguy cơ sỏi thận hoặc các biến chứng khác. Theo tài liệu hướng dẫn, người gút mạn có tophi, đặc biệt là người trên 60 tuổi, suy thận hoặc có tiền sử sỏi hệ niệu thường chống chỉ định với thuốc này. Vì vậy, bạn không nên tự ý dùng Probenecid mà nên trao đổi kỹ với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và điều trị phù hợp, an toàn. Nếu có dấu hiệu đau khớp nặng, sưng đỏ hoặc sốt cao, bạn cần đi khám ngay để được đánh giá và xử trí kịp thời.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0017",
+      "metadata": {
+        "end_char": 10557,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 9857,
+        "tier": "core"
+      },
+      "rerank_score": 0.9958337438789611,
+      "retrieval_score": 0.7249763011932373,
+      "text": "t trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d"
+    },
+    {
+      "chunk_id": "doc001_chunk0014",
+      "metadata": {
+        "end_char": 8818,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8119,
+        "tier": "core"
+      },
+      "rerank_score": 0.9906237625491514,
+      "retrieval_score": 0.6570016741752625,
+      "text": "u 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b. Thuốc tăng thải acid uric. Hiếm được sử dụng hơn so với nhóm ức chế tổng hợp acid uric: ● Probenecid (bắt đầu 250mg x 2 lần/ngày, sau tăng lên 500mg x 2 - 3 lần/ngày), hoặc có thể dùng Sulphinpyrazone, hoặc Benzbromarone. ● Chống chỉ định: Tuổi > 60, gút mạn có tophi, tiền sử và hiện tại có sỏi hệ niệu hoặc có nguy cơ sỏi hệ niệu, suy thận, acid uric niệu 24 giờ bình thường hoặc cao (>800mg/24giờ). c. Thuốc tiêu hủy acid uric trong máu (Uricase): Pegloticase (Krystexxa) là một thuốc sinh học điều trị hạ acid uric máu ở bệnh gút mạn có tophi ở người lớn không đáp ứng hoặc"
+    },
+    {
+      "chunk_id": "doc000_chunk0016",
+      "metadata": {
+        "end_char": 9977,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 9277,
+        "tier": "core"
+      },
+      "rerank_score": 0.9764905475924671,
+      "retrieval_score": 0.6419039964675903,
+      "text": "g khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc001_chunk0014_0",
+  "input_tokens": 986,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nt trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d\n\n[Nguồn 2: gout_guideline_2.pdf]\nu 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b. Thuốc tăng thải acid uric. Hiếm được sử dụng hơn so với nhóm ức chế tổng hợp acid uric: ● Probenecid (bắt đầu 250mg x 2 lần/ngày, sau tăng lên 500mg x 2 - 3 lần/ngày), hoặc có thể dùng Sulphinpyrazone, hoặc Benzbromarone. ● Chống chỉ định: Tuổi > 60, gút mạn có tophi, tiền sử và hiện tại có sỏi hệ niệu hoặc có nguy cơ sỏi hệ niệu, suy thận, acid uric niệu 24 giờ bình thường hoặc cao (>800mg/24giờ). c. Thuốc tiêu hủy acid uric trong máu (Uricase): Pegloticase (Krystexxa) là một thuốc sinh học điều trị hạ acid uric máu ở bệnh gút mạn có tophi ở người lớn không đáp ứng hoặc\n\n[Nguồn 3: gout_guideline_1.pdf]\ng khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút mạn có tophi, có nên dùng thuốc Probenecid để tăng thải acid uric không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0017",
+          "metadata": {
+            "end_char": 10557,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9857,
+            "tier": "core"
+          },
+          "rerank_score": 0.9958337438789611,
+          "retrieval_score": 0.7249763011932373,
+          "text": "t trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d"
+        },
+        {
+          "chunk_id": "doc001_chunk0014",
+          "metadata": {
+            "end_char": 8818,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8119,
+            "tier": "core"
+          },
+          "rerank_score": 0.9906237625491514,
+          "retrieval_score": 0.6570016741752625,
+          "text": "u 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b. Thuốc tăng thải acid uric. Hiếm được sử dụng hơn so với nhóm ức chế tổng hợp acid uric: ● Probenecid (bắt đầu 250mg x 2 lần/ngày, sau tăng lên 500mg x 2 - 3 lần/ngày), hoặc có thể dùng Sulphinpyrazone, hoặc Benzbromarone. ● Chống chỉ định: Tuổi > 60, gút mạn có tophi, tiền sử và hiện tại có sỏi hệ niệu hoặc có nguy cơ sỏi hệ niệu, suy thận, acid uric niệu 24 giờ bình thường hoặc cao (>800mg/24giờ). c. Thuốc tiêu hủy acid uric trong máu (Uricase): Pegloticase (Krystexxa) là một thuốc sinh học điều trị hạ acid uric máu ở bệnh gút mạn có tophi ở người lớn không đáp ứng hoặc"
+        },
+        {
+          "chunk_id": "doc000_chunk0016",
+          "metadata": {
+            "end_char": 9977,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9277,
+            "tier": "core"
+          },
+          "rerank_score": 0.9764905475924671,
+          "retrieval_score": 0.6419039964675903,
+          "text": "g khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2"
+        }
+      ],
+      "input_tokens": 986,
+      "question": "Tôi bị gút mạn có tophi, có nên dùng thuốc Probenecid để tăng thải acid uric không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị gút mạn có tophi, có nên dùng thuốc Probenecid để tăng thải acid uric không?"
+  ]
+}

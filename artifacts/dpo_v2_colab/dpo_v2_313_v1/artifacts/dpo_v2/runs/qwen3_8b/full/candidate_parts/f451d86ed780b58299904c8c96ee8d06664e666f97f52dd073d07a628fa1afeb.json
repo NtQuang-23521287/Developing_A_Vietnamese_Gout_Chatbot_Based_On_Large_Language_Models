@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 213,
+      "text": "Với tình trạng gút tái phát nhiều lần, việc uống thuốc dự phòng liên tục rất quan trọng để giảm tần suất và mức độ đợt gút cấp. Theo hướng dẫn, thuốc dự phòng thường bắt đầu với liều thấp, ví dụ như colchicin khoảng 0,5–1 mg một lần mỗi ngày, kéo dài ít nhất 6 tháng. Tuy nhiên, thời gian dùng thuốc và liều cụ thể cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá dựa trên tình trạng sức khỏe tổng thể, chức năng thận và các yếu tố khác của bạn. Nếu bạn có bệnh thận mạn tính hoặc tuổi trên 70, liều thuốc cần được điều chỉnh cẩn thận. Việc tuân thủ đúng thuốc dự phòng và theo dõi định kỳ sẽ giúp kiểm soát tốt hơn bệnh gút. Nếu có dấu hiệu tái phát đợt gút cấp hoặc các triệu chứng bất thường, bạn nên đi khám sớm để được tư vấn và điều chỉnh thuốc phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 177,
+      "text": "Chào bạn, với bệnh gút tái phát nhiều lần, việc uống thuốc dự phòng liên tục là rất quan trọng để giảm tần suất và mức độ các đợt gút cấp. Thông thường, thuốc dự phòng như colchicin có thể được dùng với liều thấp, khoảng 0,5 – 1 mg/ngày, kéo dài ít nhất 6 tháng. Tuy nhiên, thời gian cụ thể và liều dùng cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá dựa trên tình trạng sức khỏe, mức độ bệnh và các yếu tố khác của bạn. Bạn nên đi khám để được tư vấn và điều chỉnh thuốc phù hợp, tránh tự ý dùng hoặc ngưng thuốc đột ngột. Nếu có dấu hiệu tái phát đợt gút cấp, cũng cần khám sớm để xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 178,
+      "text": "Bạn bị gút tái phát nhiều lần nên việc uống thuốc dự phòng liên tục là rất cần thiết để giảm tần suất và mức độ cơn gút cấp. Theo hướng dẫn, thuốc dự phòng thường dùng là colchicin với liều 0,5–1 mg uống 1–2 lần/ngày, kéo dài ít nhất 6 tháng. Tuy nhiên, liều và thời gian điều trị cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá cụ thể dựa trên tình trạng sức khỏe tổng thể, đặc biệt nếu bạn có bệnh thận mạn tính hoặc tuổi lớn hơn 70 tuổi. Bạn nên khám bác sĩ để được tư vấn và theo dõi phù hợp, không tự ý tăng giảm liều thuốc. Nếu có dấu hiệu đau khớp cấp hoặc các triệu chứng khác, cần đi khám sớm để tránh biến chứng.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 184,
+      "text": "Chào bạn, với tình trạng gút tái phát nhiều lần, việc uống thuốc dự phòng liên tục là rất quan trọng để giảm các đợt cấp và phòng ngừa sỏi thận do acid uric. Theo hướng dẫn, thuốc dự phòng thường được dùng kéo dài ít nhất 6 tháng, nhưng cần theo dõi và điều chỉnh liều phù hợp với tình trạng sức khỏe của bạn, đặc biệt nếu bạn có bệnh thận mạn tính hoặc lớn tuổi. Tuy nhiên, để xác định chính xác loại thuốc và liều dùng phù hợp, bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp. Việc tự ý thay đổi thuốc hoặc kéo dài thời gian dùng mà không có chỉ định của bác sĩ có thể gây tác dụng phụ hoặc giảm hiệu quả điều trị. Bạn nên đi khám để được đánh giá kỹ và có hướng dẫn cụ thể nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0012",
+      "metadata": {
+        "end_char": 7659,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6959,
+        "tier": "core"
+      },
+      "rerank_score": 0.5655387048199066,
+      "retrieval_score": 0.5537451505661011,
+      "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+    },
+    {
+      "chunk_id": "doc003_chunk0032",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.46956586761768726,
+      "retrieval_score": 0.6077831983566284,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+    },
+    {
+      "chunk_id": "doc000_chunk0014",
+      "metadata": {
+        "end_char": 8817,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8118,
+        "tier": "core"
+      },
+      "rerank_score": 0.415966049901893,
+      "retrieval_score": 0.6440000534057617,
+      "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc001_chunk0011_2",
+  "input_tokens": 1090,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ng/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp\n\n[Nguồn 3: gout_guideline_1.pdf]\ng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút tái phát nhiều lần, có cần uống thuốc dự phòng liên tục không và thời gian dùng thuốc là bao lâu?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 0.5655387048199066,
+          "retrieval_score": 0.5537451505661011,
+          "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+        },
+        {
+          "chunk_id": "doc003_chunk0032",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.46956586761768726,
+          "retrieval_score": 0.6077831983566284,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+        },
+        {
+          "chunk_id": "doc000_chunk0014",
+          "metadata": {
+            "end_char": 8817,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8118,
+            "tier": "core"
+          },
+          "rerank_score": 0.415966049901893,
+          "retrieval_score": 0.6440000534057617,
+          "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+        }
+      ],
+      "input_tokens": 1090,
+      "question": "Tôi bị gút tái phát nhiều lần, có cần uống thuốc dự phòng liên tục không và thời gian dùng thuốc là bao lâu?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị gút tái phát nhiều lần, có cần uống thuốc dự phòng liên tục không và thời gian dùng thuốc là bao lâu?"
+  ]
+}

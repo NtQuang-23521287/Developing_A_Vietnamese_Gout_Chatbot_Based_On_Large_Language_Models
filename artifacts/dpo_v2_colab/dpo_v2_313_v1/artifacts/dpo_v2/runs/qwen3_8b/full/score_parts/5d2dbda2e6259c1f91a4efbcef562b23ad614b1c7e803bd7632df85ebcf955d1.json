@@ -1,0 +1,37 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0044",
+  "idx": 1,
+  "result": {
+    "fatal": false,
+    "idx": 1,
+    "kind": "sample",
+    "output_tokens": 166,
+    "penalty": 0.09999999999999999,
+    "quality": 0.77,
+    "raw": {
+      "completeness": 2,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 4,
+      "forbidden_violations": [],
+      "hallucination_level": 1,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 4,
+      "rationale": "Câu trả lời đúng trọng tâm câu hỏi về tiêm vaccine Covid-19 cho người bệnh gút, có nhấn mạnh cần trao đổi với bác sĩ chuyên khoa Cơ xương khớp và theo dõi dấu hiệu bất thường sau tiêm, phù hợp với ngữ cảnh. Tuy nhiên, việc khuyên tham khảo bác sĩ chuyên khoa Hồi sức cấp cứu không có căn cứ trong tài liệu và không phù hợp chuyên khoa. Câu trả lời thiếu thông tin cụ thể về vaccine an toàn hoặc khuyến cáo chung từ tài liệu, nên điểm hoàn thiện thấp.",
+      "refusal_appropriateness": 5,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": [
+        "cần được cân nhắc kỹ với bác sĩ chuyên khoa Hồi sức cấp cứu",
+        "bác sĩ chuyên khoa Hồi sức cấp cứu",
+        "lựa chọn loại vaccine phù hợp và thời điểm tiêm an toàn nhất"
+      ]
+    },
+    "reward": 0.67,
+    "status": "ok",
+    "text": "Chào bạn, với bệnh gút đã hơn 20 năm và đang dùng nhiều thuốc giảm đau, việc tiêm vaccine Covid-19 cần được cân nhắc kỹ với bác sĩ chuyên khoa Cơ xương khớp và bác sĩ chuyên khoa Hồi sức cấp cứu. Vaccine Covid-19 thường an toàn cho người có bệnh gút, nhưng bạn cần thông báo đầy đủ các thuốc đang dùng, đặc biệt là thuốc giảm đau vì có thể ảnh hưởng đến phản ứng hoặc tác dụng phụ. Bạn nên trao đổi trực tiếp với bác sĩ để lựa chọn loại vaccine phù hợp và thời điểm tiêm an toàn nhất. Nếu có dấu hiệu sốt cao, đau khớp dữ dội hoặc các triệu chứng bất thường sau tiêm, bạn cần đi khám ngay để được xử trí kịp thời.",
+    "truncated": false
+  }
+}

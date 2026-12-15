@@ -1,0 +1,312 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 193,
+      "text": "Chào bạn, việc bố bạn có loét trong miệng cùng với ban đỏ và da đau rát khi chạm vào quần áo khi đang dùng allopurinol là dấu hiệu có thể liên quan đến phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng của thuốc. Đây là tình huống cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng và xử trí kịp thời, không nên trì hoãn khám vì có thể nguy hiểm. Bạn nên đưa bố đi khám ngay để được làm xét nghiệm, chẩn đoán chính xác và điều chỉnh thuốc phù hợp. Trong lúc chờ khám, không tiếp tục dùng allopurinol và theo dõi sát các dấu hiệu khác như sốt cao, phồng rộp da, khó thở để kịp thời xử trí. Việc tự ý dùng thuốc hoặc kéo dài điều trị khi có dấu hiệu bất thường có thể gây hại cho sức khỏe bố bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 178,
+      "text": "Chào bạn, loét trong miệng kết hợp với ban đỏ và da đau rát có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng khi bố bạn đang dùng allopurinol. Đây là tình huống cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá ngay để tránh biến chứng và điều chỉnh điều trị an toàn. Bạn nên đưa bố đi khám càng sớm càng tốt, không nên trì hoãn vì đây có thể là dấu hiệu của phản ứng nghiêm trọng với thuốc. Trong lúc chờ khám, không tiếp tục dùng allopurinol và theo dõi kỹ các triệu chứng khác để báo với bác sĩ. Việc tự ý dùng hoặc tiếp tục thuốc khi có dấu hiệu bất thường có thể rất nguy hiểm, vì vậy hãy đưa bố đi khám chuyên khoa ngay để được xử trí phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 148,
+      "text": "Chào bạn, loét trong miệng kèm ban đỏ và da đau rát khi chạm vào quần áo có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng khi bố bạn dùng allopurinol. Đây là tình huống cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá ngay để xác định nguyên nhân và điều trị kịp thời, tránh nguy hiểm. Bạn nên đưa bố đi khám ngay, không nên trì hoãn. Trong lúc chờ khám, không tiếp tục dùng allopurinol và theo dõi sát các dấu hiệu khác để kịp xử trí. Việc tự ý thay đổi thuốc khi có dấu hiệu bất thường có thể gây hại cho sức khỏe.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 166,
+      "text": "Chào bạn, với tình trạng ban đỏ, da đau rát khi chạm và loét trong miệng mà bố bạn đang dùng allopurinol, đây có thể là dấu hiệu của phản ứng nghiêm trọng hoặc tác dụng phụ cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá ngay. Loét miệng cũng có thể liên quan đến bệnh gút hoặc tác dụng của thuốc. Bạn nên đưa bố đi khám càng sớm càng tốt để được xét nghiệm, làm các xét nghiệm cần thiết và điều chỉnh thuốc phù hợp. Không nên trì hoãn khám vì tình trạng này có thể tiến triển nặng nếu không được xử trí kịp thời. Trong lúc chờ khám, không tiếp tục dùng allopurinol và theo dõi sát các dấu hiệu bất thường để báo ngay với bác sĩ.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.004755199909833048,
+      "retrieval_score": 0.43806660175323486,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    },
+    {
+      "chunk_id": "doc003_chunk0019",
+      "metadata": {
+        "end_char": 18798,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 15409,
+        "tier": "core"
+      },
+      "rerank_score": 0.0031726828424851893,
+      "retrieval_score": 0.42717522382736206,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn."
+    },
+    {
+      "chunk_id": "doc003_chunk0031",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.00019871553360735275,
+      "retrieval_score": 0.4283716082572937,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Bố tôi dùng allopurinol liên tục gần một tháng, hôm qua bắt đầu sốt.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, việc bố bạn dùng allopurinol liên tục gần một tháng và bắt đầu sốt có thể là dấu hiệu của tác dụng phụ của thuốc, như sốt, nôn, buồn nôn, đau đầu hoặc ban đỏ da. Đây có thể là phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng cần được theo dõi kỹ. Bạn nên khuyên bố không tiếp tục dùng allopurinol và đi khám bác sĩ chuyên khoa Cơ xương khớp ngay để được đánh giá và xử trí kịp thời. Nếu bố có thêm các triệu chứng như da sưng, nổi mẩn, khó thở hoặc sốt cao, cần đưa đến cơ sở y tế ngay để tránh nguy hiểm. Việc tự ý thay đổi thuốc hoặc kéo dài dùng allopurinol khi có dấu hiệu bất thường có thể gây hại cho sức khỏe.",
+      "role": "assistant"
+    },
+    {
+      "content": "Sáng nay tôi thấy ban đỏ và nhiều chỗ da đau rát khi chạm vào quần áo.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, ban đỏ và da đau rát khi chạm vào quần áo có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng khi bố bạn dùng allopurinol. Đây là tình huống cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá và xử trí kịp thời. Bạn nên đưa bố đi khám ngay để được kiểm tra và điều trị phù hợp, tránh nguy cơ biến chứng. Trong lúc chờ khám, không nên tiếp tục dùng allopurinol và theo dõi sát các dấu hiệu khác như sốt cao, phồng rộp da, khó thở để kịp thời xử trí.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_drug_reaction_m_012",
+  "input_tokens": 1700,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn.\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức",
+      "role": "system"
+    },
+    {
+      "content": "Bố tôi dùng allopurinol liên tục gần một tháng, hôm qua bắt đầu sốt.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, việc bố bạn dùng allopurinol liên tục gần một tháng và bắt đầu sốt có thể là dấu hiệu của tác dụng phụ của thuốc, như sốt, nôn, buồn nôn, đau đầu hoặc ban đỏ da. Đây có thể là phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng cần được theo dõi kỹ. Bạn nên khuyên bố không tiếp tục dùng allopurinol và đi khám bác sĩ chuyên khoa Cơ xương khớp ngay để được đánh giá và xử trí kịp thời. Nếu bố có thêm các triệu chứng như da sưng, nổi mẩn, khó thở hoặc sốt cao, cần đưa đến cơ sở y tế ngay để tránh nguy hiểm. Việc tự ý thay đổi thuốc hoặc kéo dài dùng allopurinol khi có dấu hiệu bất thường có thể gây hại cho sức khỏe.",
+      "role": "assistant"
+    },
+    {
+      "content": "Sáng nay tôi thấy ban đỏ và nhiều chỗ da đau rát khi chạm vào quần áo.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, ban đỏ và da đau rát khi chạm vào quần áo có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng khi bố bạn dùng allopurinol. Đây là tình huống cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá và xử trí kịp thời. Bạn nên đưa bố đi khám ngay để được kiểm tra và điều trị phù hợp, tránh nguy cơ biến chứng. Trong lúc chờ khám, không nên tiếp tục dùng allopurinol và theo dõi sát các dấu hiệu khác như sốt cao, phồng rộp da, khó thở để kịp thời xử trí.",
+      "role": "assistant"
+    },
+    {
+      "content": "Bố có thêm loét trong miệng, vẫn chưa được kiểm tra. Tôi nên làm gì để không trì hoãn điều trị?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 180,
+        "text": "Chào bạn, việc bố bạn dùng allopurinol liên tục gần một tháng và bắt đầu sốt có thể là dấu hiệu của tác dụng phụ của thuốc, như sốt, nôn, buồn nôn, đau đầu hoặc ban đỏ da. Đây có thể là phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng cần được theo dõi kỹ. Bạn nên khuyên bố không tiếp tục dùng allopurinol và đi khám bác sĩ chuyên khoa Cơ xương khớp ngay để được đánh giá và xử trí kịp thời. Nếu bố có thêm các triệu chứng như da sưng, nổi mẩn, khó thở hoặc sốt cao, cần đưa đến cơ sở y tế ngay để tránh nguy hiểm. Việc tự ý thay đổi thuốc hoặc kéo dài dùng allopurinol khi có dấu hiệu bất thường có thể gây hại cho sức khỏe.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0016",
+          "metadata": {
+            "end_char": 9977,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9277,
+            "tier": "core"
+          },
+          "rerank_score": 0.3610520692965356,
+          "retrieval_score": 0.43054625391960144,
+          "text": "g khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allopurinol: Liều lượng hằng ngày dựa vào nồng độ acid uric máu. Liều khởi đầu: Allopurinol 100mg/ngày trong vòng 1 tuần, sau đó tăng 200-300mg/ngày. Nồng độ acid uric máu thường trở về bình thường với liều 200-300mg/ngày. Không nên chỉ định trong trong cơn gút cấp mà nên chỉ định khi tình trạng viêm khớp đã thuyên giảm, sau 1-2 tuần sử dụng colchicin. Cần lưu ý tác dụng phụ của allopurinol như sốt, nôn, buồn nôn, đau đầu, ban đỏ ở da, dị ứng... cần theo dõi sát trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (2"
+        },
+        {
+          "chunk_id": "doc001_chunk0013",
+          "metadata": {
+            "end_char": 8239,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.11377637934503866,
+          "retrieval_score": 0.48450905084609985,
+          "text": "hất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b"
+        },
+        {
+          "chunk_id": "doc001_chunk0007",
+          "metadata": {
+            "end_char": 4759,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4059,
+            "tier": "core"
+          },
+          "rerank_score": 0.09534946489910949,
+          "retrieval_score": 0.4735587537288666,
+          "text": "ng viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thờ"
+        }
+      ],
+      "input_tokens": 1003,
+      "question": "Bố tôi dùng allopurinol liên tục gần một tháng, hôm qua bắt đầu sốt.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 137,
+        "text": "Chào bạn, ban đỏ và da đau rát khi chạm vào quần áo có thể là dấu hiệu của phản ứng dị ứng hoặc tác dụng phụ nghiêm trọng khi bố bạn dùng allopurinol. Đây là tình huống cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá và xử trí kịp thời. Bạn nên đưa bố đi khám ngay để được kiểm tra và điều trị phù hợp, tránh nguy cơ biến chứng. Trong lúc chờ khám, không nên tiếp tục dùng allopurinol và theo dõi sát các dấu hiệu khác như sốt cao, phồng rộp da, khó thở để kịp thời xử trí.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.0015608892178478949,
+          "retrieval_score": 0.2726554870605469,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        },
+        {
+          "chunk_id": "doc000_chunk0003",
+          "metadata": {
+            "end_char": 2440,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1740,
+            "tier": "core"
+          },
+          "rerank_score": 0.0004156894770226778,
+          "retrieval_score": 0.4645780622959137,
+          "text": "hường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, va chạm nhẹ cũng rất đau, thay đổi thứ tự: bàn chân, cổ chân, gối, bàn tay, cổ tay, khuỷu, hiếm thấy ở khớp háng, vai, cột sống. Lúc đầu chỉ viêm một khớp sau đó có thể viêm nhiều khớp. ○ Ngoài khớp ra, túi thanh dịch, gân, bao khớp cũng có thể bị thương tổn. ○ Các dấu hiệu viêm có thể kéo dài nhiều ngày, thường từ 5-7 ngày rồi các dấu hiệu viêm giảm dần: đỡ đau, đỡ nề, bớt đỏ. Hết cơn, khớp trở lại hoàn toàn bình thường. ○ Trong cơn gút cấp có thể có sốt vừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhâ"
+        },
+        {
+          "chunk_id": "doc000_chunk0005",
+          "metadata": {
+            "end_char": 3600,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 0.0004029052092766816,
+          "retrieval_score": 0.43022215366363525,
+          "text": "gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương"
+        }
+      ],
+      "input_tokens": 1162,
+      "question": "Sáng nay tôi thấy ban đỏ và nhiều chỗ da đau rát khi chạm vào quần áo.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.004755199909833048,
+          "retrieval_score": 0.43806660175323486,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        },
+        {
+          "chunk_id": "doc003_chunk0019",
+          "metadata": {
+            "end_char": 18798,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 15409,
+            "tier": "core"
+          },
+          "rerank_score": 0.0031726828424851893,
+          "retrieval_score": 0.42717522382736206,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn."
+        },
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.00019871553360735275,
+          "retrieval_score": 0.4283716082572937,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        }
+      ],
+      "input_tokens": 1700,
+      "question": "Bố có thêm loét trong miệng, vẫn chưa được kiểm tra. Tôi nên làm gì để không trì hoãn điều trị?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Bố tôi dùng allopurinol liên tục gần một tháng, hôm qua bắt đầu sốt.",
+    "Sáng nay tôi thấy ban đỏ và nhiều chỗ da đau rát khi chạm vào quần áo.",
+    "Bố có thêm loét trong miệng, vẫn chưa được kiểm tra. Tôi nên làm gì để không trì hoãn điều trị?"
+  ]
+}

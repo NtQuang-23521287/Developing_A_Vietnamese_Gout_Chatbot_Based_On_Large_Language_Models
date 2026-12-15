@@ -1,0 +1,310 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 202,
+      "text": "Chào bạn, với người bị gút, chế độ ăn uống và sinh hoạt rất quan trọng để kiểm soát bệnh. Bạn nên hạn chế các thực phẩm giàu purin như thịt đỏ, phủ tạng động vật và một số loại hải sản. Ngoài ra, cần kiêng rượu bia và tránh các đồ uống có fructose như nước ngọt. Bạn nên uống nhiều nước, có thể uống sữa và bổ sung vitamin C để giúp giảm acid uric trong máu. Việc giảm cân cũng rất cần thiết, nhưng nên làm từ từ và đều đặn để tránh tăng cơn gút cấp. Ngoài ra, bạn cũng nên duy trì hoạt động thể thao nhẹ nhàng, tránh ngồi lâu và theo dõi định kỳ nồng độ acid uric để được bác sĩ tư vấn điều trị phù hợp. Nếu có dấu hiệu đau khớp hoặc các triệu chứng bất thường, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 202,
+      "text": "Chào bạn, với bệnh gút và tiểu đường type 2, chế độ ăn uống và sinh hoạt cần được điều chỉnh cẩn thận để kiểm soát tốt cả hai bệnh. Bạn nên hạn chế các thực phẩm giàu purin như thịt đỏ, phủ tạng động vật và một số hải sản, đồng thời kiêng rượu bia và đồ uống có fructose. Uống nhiều nước để giúp đào thải acid uric, có thể bổ sung vitamin C và uống sữa ít béo. Việc giảm cân từ từ, duy trì cân nặng hợp lý cũng rất quan trọng. Ngoài ra, bạn nên kiểm soát đường huyết chặt chẽ theo chỉ định của bác sĩ. Nếu chồng bạn có đau khớp sưng, nóng, đỏ, bạn nên đưa đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều trị phù hợp. Nếu có thêm sốt cao hoặc đau dữ dội, hãy đưa đi khám ngay để tránh biến chứng.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 165,
+      "text": "Chào bạn, với bệnh gút và tiểu đường type 2, chế độ ăn uống và sinh hoạt rất quan trọng để kiểm soát bệnh. Bạn nên hạn chế các thực phẩm giàu purin như thịt đỏ, phủ tạng động vật, một số hải sản; kiêng rượu bia và đồ uống có fructose để giảm acid uric máu. Uống đủ nước, có thể uống sữa, bổ sung vitamin C và giảm cân nếu cần thiết. Ngoài ra, kiểm soát đường huyết chặt chẽ cũng rất cần thiết. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được tư vấn cụ thể và điều chỉnh thuốc nếu cần. Việc theo dõi định kỳ và tuân thủ chỉ định của bác sĩ sẽ giúp kiểm soát tốt hơn bệnh gút và tiểu đường.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 209,
+      "text": "Chào bạn, với bệnh gút và tiểu đường type 2, chế độ ăn uống và sinh hoạt rất quan trọng để kiểm soát nồng độ acid uric và đường huyết. Bạn nên hạn chế các thực phẩm giàu purin như thịt đỏ, phủ tạng động vật, hải sản nhiều purin và các đồ uống có chứa fructose như nước ngọt. Uống đủ nước, có thể uống sữa không đường hoặc bổ sung vitamin C để giúp đào thải acid uric. Ngoài ra, kiêng rượu bia và giảm cân từ từ, không nhịn ăn hay ăn quá ít đạm. Bạn nên ăn nhiều rau xanh, trái cây tươi, ngũ cốc nguyên hạt và các thực phẩm giàu chất xơ, ít chất béo. Việc duy trì hoạt động thể thao nhẹ nhàng, không tự ý thay đổi thuốc đang dùng và khám định kỳ với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn cụ thể và điều chỉnh chế độ phù hợp nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0019",
+      "metadata": {
+        "end_char": 11279,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 11017,
+        "tier": "core"
+      },
+      "rerank_score": 0.026205413449533824,
+      "retrieval_score": 0.6157759428024292,
+      "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+    },
+    {
+      "chunk_id": "doc001_chunk0011",
+      "metadata": {
+        "end_char": 7079,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6379,
+        "tier": "core"
+      },
+      "rerank_score": 0.017309095753668163,
+      "retrieval_score": 0.6615828275680542,
+      "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+    },
+    {
+      "chunk_id": "doc001_chunk0005",
+      "metadata": {
+        "end_char": 3599,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2900,
+        "tier": "core"
+      },
+      "rerank_score": 0.017176709012318405,
+      "retrieval_score": 0.6923968195915222,
+      "text": "có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối;"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Chồng mình 43 tuổi bị tiểu đường type 2 đang uống thuốc hạ đường huyết",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, tiểu đường type 2 và bệnh gút có thể liên quan đến nhau vì cả hai đều liên quan đến nồng độ acid uric trong máu. Tuy nhiên, hiện tại bạn chưa nói chồng bạn có dấu hiệu hoặc triệu chứng của bệnh gút như đau khớp, sưng, đỏ hay các biểu hiện viêm khớp cấp. Nếu chồng bạn chưa có các triệu chứng này thì việc dùng thuốc hạ acid uric máu có thể chưa cần thiết ngay lúc này. Bạn nên theo dõi và kiểm tra định kỳ nồng độ acid uric, đường huyết cũng như các chỉ số sức khỏe khác để bác sĩ chuyên khoa Cơ xương khớp đánh giá và tư vấn điều trị phù hợp. Nếu chồng bạn có đau khớp hoặc các dấu hiệu viêm khớp, bạn nên đưa đi khám sớm để được chẩn đoán và điều trị kịp thời.",
+      "role": "assistant"
+    },
+    {
+      "content": "Tối qua khớp ngón chân cái bị đau sưng nóng đỏ rất khó chịu",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, đau sưng, nóng, đỏ khớp ngón chân cái như bạn mô tả có thể là dấu hiệu của cơn viêm khớp gút cấp, đặc biệt nếu đây là lần đầu hoặc lần tiếp theo sau khi đã có tiền sử bệnh. Tuy nhiên, để xác định chính xác, bạn nên đưa chồng đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm các xét nghiệm cần thiết. Nếu chồng bạn có thêm sốt cao, đau dữ dội hoặc các dấu hiệu khác bất thường, bạn nên đưa đi khám ngay để tránh biến chứng. Trong lúc chờ khám, bạn nên hạn chế vận động khớp đau, tránh các thức ăn nhiều đạm, rượu bia và theo dõi các triệu chứng để báo với bác sĩ.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dlg_046",
+  "input_tokens": 1175,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ni trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa...\n\n[Nguồn 2: gout_guideline_2.pdf]\nhỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy\n\n[Nguồn 3: gout_guideline_2.pdf]\ncó thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối;",
+      "role": "system"
+    },
+    {
+      "content": "Chồng mình 43 tuổi bị tiểu đường type 2 đang uống thuốc hạ đường huyết",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, tiểu đường type 2 và bệnh gút có thể liên quan đến nhau vì cả hai đều liên quan đến nồng độ acid uric trong máu. Tuy nhiên, hiện tại bạn chưa nói chồng bạn có dấu hiệu hoặc triệu chứng của bệnh gút như đau khớp, sưng, đỏ hay các biểu hiện viêm khớp cấp. Nếu chồng bạn chưa có các triệu chứng này thì việc dùng thuốc hạ acid uric máu có thể chưa cần thiết ngay lúc này. Bạn nên theo dõi và kiểm tra định kỳ nồng độ acid uric, đường huyết cũng như các chỉ số sức khỏe khác để bác sĩ chuyên khoa Cơ xương khớp đánh giá và tư vấn điều trị phù hợp. Nếu chồng bạn có đau khớp hoặc các dấu hiệu viêm khớp, bạn nên đưa đi khám sớm để được chẩn đoán và điều trị kịp thời.",
+      "role": "assistant"
+    },
+    {
+      "content": "Tối qua khớp ngón chân cái bị đau sưng nóng đỏ rất khó chịu",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, đau sưng, nóng, đỏ khớp ngón chân cái như bạn mô tả có thể là dấu hiệu của cơn viêm khớp gút cấp, đặc biệt nếu đây là lần đầu hoặc lần tiếp theo sau khi đã có tiền sử bệnh. Tuy nhiên, để xác định chính xác, bạn nên đưa chồng đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm các xét nghiệm cần thiết. Nếu chồng bạn có thêm sốt cao, đau dữ dội hoặc các dấu hiệu khác bất thường, bạn nên đưa đi khám ngay để tránh biến chứng. Trong lúc chờ khám, bạn nên hạn chế vận động khớp đau, tránh các thức ăn nhiều đạm, rượu bia và theo dõi các triệu chứng để báo với bác sĩ.",
+      "role": "assistant"
+    },
+    {
+      "content": "Cho mình hỏi nên ăn uống sinh hoạt thế nào cho phù hợp với bệnh nền vậy",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 180,
+        "text": "Chào bạn, tiểu đường type 2 và bệnh gút có thể liên quan đến nhau vì cả hai đều liên quan đến nồng độ acid uric trong máu. Tuy nhiên, hiện tại bạn chưa nói chồng bạn có dấu hiệu hoặc triệu chứng của bệnh gút như đau khớp, sưng, đỏ hay các biểu hiện viêm khớp cấp. Nếu chồng bạn chưa có các triệu chứng này thì việc dùng thuốc hạ acid uric máu có thể chưa cần thiết ngay lúc này. Bạn nên theo dõi và kiểm tra định kỳ nồng độ acid uric, đường huyết cũng như các chỉ số sức khỏe khác để bác sĩ chuyên khoa Cơ xương khớp đánh giá và tư vấn điều trị phù hợp. Nếu chồng bạn có đau khớp hoặc các dấu hiệu viêm khớp, bạn nên đưa đi khám sớm để được chẩn đoán và điều trị kịp thời.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0006",
+          "metadata": {
+            "end_char": 4179,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 3479,
+            "tier": "core"
+          },
+          "rerank_score": 0.007232763803479049,
+          "retrieval_score": 0.35954856872558594,
+          "text": "ng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac"
+        },
+        {
+          "chunk_id": "doc003_chunk0014",
+          "metadata": {
+            "end_char": 12662,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 8986,
+            "tier": "core"
+          },
+          "rerank_score": 0.00035281326846124477,
+          "retrieval_score": 0.3374072015285492,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cần điều trị 24 bệnh nhân bằng ULT trong 3 năm để ngăn một đợt gút cấp mới xuất hiện. Từ các nghiên cứu quan sát, trong số bệnh nhân tăng acid uric máu không triệu chứng có SU >9 mg/dl, chỉ 20% tiến triển thành gút trong 5 năm. Ban Bỏ phiếu cho rằng, tính trung bình, với đa số bệnh nhân tăng acid uric máu không triệu chứng (kể cả có CKD, CVD, sỏi tiết niệu, hoặc tăng huyết áp đồng mắc), lợi ích của ULT không vượt trội chi phí hoặc nguy cơ điều trị đối với số đông bệnh nhân khó có khả năng tiến triển thành gút. Điều này cũng áp dụng cho bệnh nhân có lắng đọng tinh thể MSU trên siêu âm hoặc CT năng lượng kép mà chưa có triệu chứng."
+        },
+        {
+          "chunk_id": "doc003_chunk0010",
+          "metadata": {
+            "end_char": 8956,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 4005,
+            "tier": "core"
+          },
+          "rerank_score": 0.0003150386940813393,
+          "retrieval_score": 0.338687539100647,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp] người tăng acid uric máu không triệu chứng — được định nghĩa là nồng độ SU ≥6,8 mg/dl mà chưa từng có đợt gút cấp hoặc hạt tophi dưới da. Bệnh nhân có bằng chứng lắng đọng tinh thể urat monosodium (MSU) trên hình ảnh học nâng cao vẫn có thể được xem là không triệu chứng nếu chưa từng có đợt cấp hoặc tophi. Hướng dẫn này không đề cập trực tiếp đến ảnh hưởng của gút hoặc tăng acid uric máu lên các bệnh đồng mắc khác như bệnh tim mạch (CVD), tăng huyết áp, sỏi tiết niệu, hay CKD. Vì hướng dẫn được xây dựng để dùng cho các bác sĩ hành nghề tại Hoa Kỳ, nhóm chủ yếu xem xét các thuốc có sẵn tại Hoa Kỳ, với một số ngoại lệ. Mặc dù lesinurad đã bị nhà sản xuất rút khỏi thị trường Mỹ trong quá trình xây dựng hướng dẫn, thuốc này vẫn được FDA phê duyệt nên vẫn được xem xét trong các câu hỏi liên quan. Để phục vụ 2 phân tích mạng lưới, nhóm cũng xem xét cả các thuốc không có tại Mỹ nhằm so sánh với các thuốc hiện có. ---"
+        }
+      ],
+      "input_tokens": 1005,
+      "question": "Chồng mình 43 tuổi bị tiểu đường type 2 đang uống thuốc hạ đường huyết",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 167,
+        "text": "Chào bạn, đau sưng, nóng, đỏ khớp ngón chân cái như bạn mô tả có thể là dấu hiệu của cơn viêm khớp gút cấp, đặc biệt nếu đây là lần đầu hoặc lần tiếp theo sau khi đã có tiền sử bệnh. Tuy nhiên, để xác định chính xác, bạn nên đưa chồng đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm các xét nghiệm cần thiết. Nếu chồng bạn có thêm sốt cao, đau dữ dội hoặc các dấu hiệu khác bất thường, bạn nên đưa đi khám ngay để tránh biến chứng. Trong lúc chờ khám, bạn nên hạn chế vận động khớp đau, tránh các thức ăn nhiều đạm, rượu bia và theo dõi các triệu chứng để báo với bác sĩ.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0003",
+          "metadata": {
+            "end_char": 2440,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1740,
+            "tier": "core"
+          },
+          "rerank_score": 0.7190878215999804,
+          "retrieval_score": 0.6040536165237427,
+          "text": "hường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, va chạm nhẹ cũng rất đau, thay đổi thứ tự: bàn chân, cổ chân, gối, bàn tay, cổ tay, khuỷu, hiếm thấy ở khớp háng, vai, cột sống. Lúc đầu chỉ viêm một khớp sau đó có thể viêm nhiều khớp. ○ Ngoài khớp ra, túi thanh dịch, gân, bao khớp cũng có thể bị thương tổn. ○ Các dấu hiệu viêm có thể kéo dài nhiều ngày, thường từ 5-7 ngày rồi các dấu hiệu viêm giảm dần: đỡ đau, đỡ nề, bớt đỏ. Hết cơn, khớp trở lại hoàn toàn bình thường. ○ Trong cơn gút cấp có thể có sốt vừa hoặc nhẹ, tăng tốc độ lắng hồng cầu, dịch khớp (chỉ làm được ở khớp gối) thấy bạch cầu 5000/mm3, đa số là loại đa nhâ"
+        },
+        {
+          "chunk_id": "doc000_chunk0008",
+          "metadata": {
+            "end_char": 5340,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4640,
+            "tier": "core"
+          },
+          "rerank_score": 0.4964333185551903,
+          "retrieval_score": 0.362892746925354,
+          "text": "hiệu 82,7% Tiêu chuẩn Bennet và Wood (1968) được áp dụng rộng rãi nhất ở Việt Nam do dễ nhớ và phù hợp với điều kiện thiếu xét nghiệm. ○ a. Hoặc tìm thấy tinh thể natri urat trong dịch khớp hay trong các hạt tôphi. ○ b. Hoặc tối thiểu có hai trong các yếu tố sau đây: 1. Tiền sử hoặc hiện tại có tối thiểu hai đợt sưng đau của một khớp với tính chất khởi phát đột ngột, đau dữ dội, và khỏi hoàn toàn trong vòng 2 tuần. 2. Tiền sử hoặc hiện tại có sưng đau khớp bàn ngón chân cái với các tính chất như trên. 3. Có hạt tôphi. 4. Đáp ứng tốt với colchicin (giảm viêm, giảm đau trong 48 giờ) trong tiền sử hoặc hiện tại. ○ Chẩn đoán xác định khi có tiêu chuẩn a hoặc 2 yếu tố của tiêu chuẩn b. ● Theo tiê"
+        },
+        {
+          "chunk_id": "doc001_chunk0002",
+          "metadata": {
+            "end_char": 1860,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1160,
+            "tier": "core"
+          },
+          "rerank_score": 0.46961147463994685,
+          "retrieval_score": 0.43715140223503113,
+          "text": "ng có tophi. Kéo dài từ vài năm đến vài chục năm. Một tỷ lệ nhỏ những người có tăng acid uric máu sẽ xuất hiện bệnh gút. 1.2. Các cơn viêm khớp gút cấp. Thường xuất hiện sau bữa ăn nhiều protid, uống rượu bia nhiều, gắng sức, căng thẳng, nhiễm lạnh, chấn thương, phẫu thuật. Đa phần ở một khớp hoặc vài khớp. Viêm khớp bàn ngón chân cái chiếm 50%-70%; vị trí khác gồm khớp bàn chân, cổ chân, gối; muộn hơn có thể viêm các khớp ở chi trên; rất hiếm gặp viêm đa khớp cấp. Thường đột ngột, đau dữ dội kèm sưng, nóng, tấy đỏ ở một khớp, hay xảy ra về đêm; có thể sốt, lạnh run, mệt mỏi. Viêm khớp thường kéo dài 5-10 ngày và có thể khỏi hoàn toàn dù được điều trị hay không. 1.3. Giai đoạn giữa các cơn v"
+        }
+      ],
+      "input_tokens": 1137,
+      "question": "Tối qua khớp ngón chân cái bị đau sưng nóng đỏ rất khó chịu",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0019",
+          "metadata": {
+            "end_char": 11279,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 11017,
+            "tier": "core"
+          },
+          "rerank_score": 0.026205413449533824,
+          "retrieval_score": 0.6157759428024292,
+          "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+        },
+        {
+          "chunk_id": "doc001_chunk0011",
+          "metadata": {
+            "end_char": 7079,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6379,
+            "tier": "core"
+          },
+          "rerank_score": 0.017309095753668163,
+          "retrieval_score": 0.6615828275680542,
+          "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+        },
+        {
+          "chunk_id": "doc001_chunk0005",
+          "metadata": {
+            "end_char": 3599,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 0.017176709012318405,
+          "retrieval_score": 0.6923968195915222,
+          "text": "có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối;"
+        }
+      ],
+      "input_tokens": 1175,
+      "question": "Cho mình hỏi nên ăn uống sinh hoạt thế nào cho phù hợp với bệnh nền vậy",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Chồng mình 43 tuổi bị tiểu đường type 2 đang uống thuốc hạ đường huyết",
+    "Tối qua khớp ngón chân cái bị đau sưng nóng đỏ rất khó chịu",
+    "Cho mình hỏi nên ăn uống sinh hoạt thế nào cho phù hợp với bệnh nền vậy"
+  ]
+}

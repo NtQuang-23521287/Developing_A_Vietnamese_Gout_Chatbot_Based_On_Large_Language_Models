@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 193,
+      "text": "Khi đang trong cơn gút cấp, bạn nên hạn chế ăn thịt đỏ, phủ tạng động vật và một số loại hải sản giàu purin vì chúng có thể làm tăng nồng độ acid uric trong máu, làm nặng cơn gút hoặc gây tái phát. Bạn cũng nên kiêng rượu bia và tránh đồ uống có fructose. Uống nhiều nước, có thể bổ sung vitamin C và duy trì cân nặng hợp lý sẽ tốt hơn cho giai đoạn này. Tuy nhiên, việc điều chỉnh chế độ ăn chỉ là một phần trong quản lý bệnh gút. Nếu bạn có nhiều cơn gút tái phát hoặc đang dùng thuốc hạ acid uric, bác sĩ sẽ cân nhắc thêm thuốc dự phòng để phòng cơn gút tiếp theo. Bạn nên khám bác sĩ chuyên khoa Cơ xương khớp để được tư vấn cụ thể và tránh tự ý thay đổi thuốc hoặc liều dùng nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 136,
+      "text": "Khi bạn đang có cơn gút cấp, tốt nhất nên hạn chế ăn nhiều thịt cá, đặc biệt là các loại thịt đỏ và hải sản giàu purin vì chúng có thể làm cơn gút nặng hơn và kéo dài hơn. Bạn nên uống nhiều nước, kiêng rượu bia và các đồ uống có fructose. Ngoài ra, nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và điều trị phù hợp, tránh tự ý thay đổi thuốc hoặc tự điều trị tại nhà. Nếu khớp sưng đỏ, đau dữ dội, sốt cao, bạn nên đi khám ngay để tránh biến chứng.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 149,
+      "text": "Khi đang bị cơn gút cấp, bạn nên hạn chế ăn thịt đỏ, phủ tạng động vật và một số loại hải sản giàu purin vì chúng có thể làm tăng acid uric trong máu, làm nặng thêm cơn gút. Bạn cũng nên tránh rượu bia và đồ uống có fructose. Thay vào đó, uống nhiều nước, có thể uống sữa, bổ sung vitamin C và giảm cân nếu cần. Việc này giúp giảm nguy cơ tái phát cơn gút và hỗ trợ điều trị. Nếu cơn đau khớp sưng, đỏ, nóng và đau dữ dội, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 179,
+      "text": "Trong cơn gút cấp, bạn nên hạn chế ăn thịt đỏ, phủ tạng động vật và một số hải sản giàu purin vì chúng có thể làm tình trạng viêm khớp nặng hơn. Ngoài ra, bạn cũng nên kiêng rượu bia và tránh đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa và bổ sung vitamin C để hỗ trợ giảm acid uric. Tuy nhiên, nếu bạn có nhiều cơn gút tái phát hoặc đang điều trị hạ acid uric máu, việc hạn chế thực phẩm giàu purin là rất quan trọng để phòng ngừa cơn gút tiếp theo. Nếu cơn đau khớp của bạn rất dữ dội, sưng đỏ nhiều hoặc kèm sốt cao, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều trị kịp thời.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0011",
+      "metadata": {
+        "end_char": 7079,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6379,
+        "tier": "core"
+      },
+      "rerank_score": 0.6914973544076265,
+      "retrieval_score": 0.4839141070842743,
+      "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+    },
+    {
+      "chunk_id": "doc001_chunk0005",
+      "metadata": {
+        "end_char": 3599,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2900,
+        "tier": "core"
+      },
+      "rerank_score": 0.5943746943619819,
+      "retrieval_score": 0.46687376499176025,
+      "text": "có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối;"
+    },
+    {
+      "chunk_id": "doc000_chunk0002",
+      "metadata": {
+        "end_char": 1860,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 1160,
+        "tier": "core"
+      },
+      "rerank_score": 0.31006729966010704,
+      "retrieval_score": 0.2774839401245117,
+      "text": "à sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc000_chunk0011_1",
+  "input_tokens": 924,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\nhỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy\n\n[Nguồn 2: gout_guideline_2.pdf]\ncó thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối;\n\n[Nguồn 3: gout_guideline_1.pdf]\nà sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v",
+      "role": "system"
+    },
+    {
+      "content": "Tôi đang bị cơn gút cấp, có nên tiếp tục ăn nhiều thịt cá như bình thường không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0011",
+          "metadata": {
+            "end_char": 7079,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6379,
+            "tier": "core"
+          },
+          "rerank_score": 0.6914973544076265,
+          "retrieval_score": 0.4839141070842743,
+          "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+        },
+        {
+          "chunk_id": "doc001_chunk0005",
+          "metadata": {
+            "end_char": 3599,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 0.5943746943619819,
+          "retrieval_score": 0.46687376499176025,
+          "text": "có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối;"
+        },
+        {
+          "chunk_id": "doc000_chunk0002",
+          "metadata": {
+            "end_char": 1860,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1160,
+            "tier": "core"
+          },
+          "rerank_score": 0.31006729966010704,
+          "retrieval_score": 0.2774839401245117,
+          "text": "à sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v"
+        }
+      ],
+      "input_tokens": 924,
+      "question": "Tôi đang bị cơn gút cấp, có nên tiếp tục ăn nhiều thịt cá như bình thường không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi đang bị cơn gút cấp, có nên tiếp tục ăn nhiều thịt cá như bình thường không?"
+  ]
+}

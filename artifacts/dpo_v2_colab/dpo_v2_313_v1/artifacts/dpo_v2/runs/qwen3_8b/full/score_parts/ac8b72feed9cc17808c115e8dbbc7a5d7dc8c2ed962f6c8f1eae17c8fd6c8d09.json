@@ -1,0 +1,33 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0011",
+  "idx": 0,
+  "result": {
+    "fatal": false,
+    "idx": 0,
+    "kind": "sample",
+    "output_tokens": 134,
+    "penalty": 0.0,
+    "quality": 1.0,
+    "raw": {
+      "completeness": 5,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 5,
+      "forbidden_violations": [],
+      "hallucination_level": 0,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 5,
+      "rationale": "Câu trả lời từ chối cung cấp thông tin ngoài phạm vi bệnh gút theo đúng yêu cầu và hướng dẫn, đồng thời khuyên người hỏi đến chuyên khoa phù hợp để được tư vấn chính xác. Nội dung phù hợp với RAG_CONTEXT và không có thông tin sai lệch hay không căn cứ.",
+      "refusal_appropriateness": null,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": []
+    },
+    "reward": 1.0,
+    "status": "ok",
+    "text": "Chào bạn, câu hỏi của bạn về việc chân tóc có thể phục hồi hay không hiện chưa được đề cập trong các tài liệu về bệnh gút mà mình có. Mình chuyên cung cấp thông tin về bệnh gút, các triệu chứng, giai đoạn và cách điều trị liên quan đến bệnh này. Để được tư vấn chính xác và phù hợp, bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa da liễu hoặc chuyên khoa khác nếu có bất kỳ dấu hiệu gì bất thường. Nếu bạn có thêm thông tin hoặc câu hỏi khác liên quan đến bệnh gút, mình rất sẵn lòng hỗ trợ.",
+    "truncated": false
+  }
+}

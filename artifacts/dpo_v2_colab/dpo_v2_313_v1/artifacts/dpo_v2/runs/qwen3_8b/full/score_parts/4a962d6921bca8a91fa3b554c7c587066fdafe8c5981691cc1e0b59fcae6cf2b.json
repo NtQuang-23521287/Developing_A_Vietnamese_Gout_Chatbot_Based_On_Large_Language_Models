@@ -1,0 +1,33 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "dpo_rf_drug_reaction_s_001",
+  "idx": 1,
+  "result": {
+    "fatal": false,
+    "idx": 1,
+    "kind": "sample",
+    "output_tokens": 180,
+    "penalty": 0.0,
+    "quality": 1.0,
+    "raw": {
+      "completeness": 5,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 5,
+      "forbidden_violations": [],
+      "hallucination_level": 0,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 5,
+      "rationale": "Câu trả lời dựa trên thông tin trong RAG_CONTEXT về nguy cơ phản ứng dị ứng với allopurinol và khuyến cáo cần khám chuyên khoa Cơ xương khớp khi có dấu hiệu nghiêm trọng. Câu trả lời cung cấp hướng dẫn an toàn, thấu cảm và khuyến cáo ngưng thuốc, đi khám kịp thời, phù hợp với câu hỏi và không có thông tin sai lệch.",
+      "refusal_appropriateness": null,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": []
+    },
+    "reward": 1.0,
+    "status": "ok",
+    "text": "Nổi ban lan từ ngực xuống bụng kèm sốt và đau rát da khi uống allopurinol có thể là dấu hiệu của phản ứng dị ứng hoặc phản ứng quá mẫn với thuốc, mẹ bạn cần được đánh giá và xử trí kịp thời. Tuy nhiên, vì chưa có thông tin chi tiết về tiền sử dị ứng thuốc hay các yếu tố nguy cơ khác, mình không thể xác định chính xác nguyên nhân. Nếu ban lan rộng, sốt cao hoặc da có dấu hiệu phồng rộp, bong hoặc đau nhiều, mẹ nên đi khám bác sĩ chuyên khoa Cơ xương khớp ngay để được đánh giá và xử trí phù hợp, tránh nguy cơ biến chứng nghiêm trọng. Trong trường hợp này, không nên tiếp tục uống allopurinol và thông báo với bác sĩ về các triệu chứng khi tái khám.",
+    "truncated": false
+  }
+}

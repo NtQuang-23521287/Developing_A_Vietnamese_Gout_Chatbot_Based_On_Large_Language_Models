@@ -1,0 +1,37 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "sinh_nguoc_0057",
+  "idx": 0,
+  "result": {
+    "fatal": false,
+    "idx": 0,
+    "kind": "sample",
+    "output_tokens": 173,
+    "penalty": 0.09999999999999999,
+    "quality": 0.6306818181818181,
+    "raw": {
+      "completeness": 2,
+      "context_recall": 4,
+      "covered_points": [],
+      "faithfulness": 3,
+      "forbidden_violations": [],
+      "hallucination_level": 1,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 4,
+      "rationale": "Câu trả lời nêu được một số loại sỏi thận và đặc điểm sỏi urat có căn cứ trong RAG_CONTEXT, nhưng không đầy đủ về các loại sỏi thận khác và không rõ ràng về loại phổ biến nhất. Một số chi tiết như sỏi urat gây viêm khớp gút hoặc tophi không có trong tài liệu. Câu trả lời đúng trọng tâm, dễ hiểu và có hướng dẫn đi khám chuyên khoa phù hợp.",
+      "refusal_appropriateness": null,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": [
+        "Sỏi thận thường liên quan đến acid uric, đặc biệt là ở người bị gút",
+        "Sỏi urat thường nhỏ và không cản quang, dễ gây các vấn đề như viêm khớp gút hoặc tophi",
+        "Trong bệnh gút, sỏi urat là loại phổ biến nhất"
+      ]
+    },
+    "reward": 0.5306818181818181,
+    "status": "ok",
+    "text": "Sỏi thận thường liên quan đến acid uric, đặc biệt là ở người bị gút. Có hai loại chính là sỏi urat và sỏi khác như canxi oxalat. Sỏi urat thường nhỏ và không cản quang, dễ gây các vấn đề như viêm khớp gút hoặc tophi. Trong bệnh gút, sỏi urat là loại phổ biến nhất, đặc biệt khi acid uric trong máu tăng cao và có thể làm tổn thương thận theo thời gian. Tuy nhiên, để xác định chính xác loại sỏi và tình trạng thận, cần làm các xét nghiệm chuyên sâu. Nếu bạn có dấu hiệu đau hoặc các triệu chứng khác liên quan, nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và tư vấn điều trị phù hợp.",
+    "truncated": false
+  }
+}

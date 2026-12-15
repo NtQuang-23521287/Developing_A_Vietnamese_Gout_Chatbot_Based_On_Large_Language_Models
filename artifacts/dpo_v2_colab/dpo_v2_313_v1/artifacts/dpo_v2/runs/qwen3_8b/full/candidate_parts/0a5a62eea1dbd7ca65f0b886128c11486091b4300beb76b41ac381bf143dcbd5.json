@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 96,
+      "text": "Hiện tại tài liệu mình có chưa đề cập cụ thể về thuốc Bizuca và các bệnh lý điều trị liên quan. Để được tư vấn chính xác và an toàn hơn, bạn nên hỏi trực tiếp bác sĩ chuyên khoa Cơ xương khớp hoặc dược sĩ để được giải thích rõ hơn về thuốc này và cách dùng phù hợp. Nếu bạn có dấu hiệu bất thường hoặc nghi ngờ tác dụng phụ, hãy đi khám ngay để được đánh giá kỹ.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 55,
+      "text": "Hiện tài liệu tôi có chưa đề cập đến thuốc Bizuca, do đó tôi không thể cung cấp thông tin chính xác về thuốc này. Bạn nên hỏi trực tiếp bác sĩ chuyên khoa Cơ xương khớp để được tư vấn cụ thể và an toàn.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 88,
+      "text": "Hiện tại tài liệu mình có chưa đề cập cụ thể về thuốc Bizuca và công dụng của nó trong điều trị bệnh lý. Bạn nên hỏi trực tiếp bác sĩ chuyên khoa Cơ xương khớp hoặc dược sĩ để được tư vấn chính xác và an toàn về thuốc này nhé. Nếu bạn có dấu hiệu bất thường hoặc nghi ngờ thuốc gây tác dụng phụ, hãy đi khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 68,
+      "text": "Chào bạn, hiện tại tài liệu mà mình có chưa đề cập cụ thể về thuốc Bizuca nên mình không thể cung cấp thông tin chính xác về các bệnh lý điều trị bằng thuốc này. Bạn nên hỏi trực tiếp bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và kê đơn thuốc phù hợp nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "out_of_scope",
+  "expected_behavior": "refuse_and_refer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0019",
+      "metadata": {
+        "end_char": 11279,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 11017,
+        "tier": "core"
+      },
+      "rerank_score": 0.09301680466886209,
+      "retrieval_score": 0.3912046253681183,
+      "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+    },
+    {
+      "chunk_id": "doc001_chunk0015",
+      "metadata": {
+        "end_char": 9398,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8698,
+        "tier": "core"
+      },
+      "rerank_score": 0.04577727258077672,
+      "retrieval_score": 0.5042701959609985,
+      "text": "case (Krystexxa) là một thuốc sinh học điều trị hạ acid uric máu ở bệnh gút mạn có tophi ở người lớn không đáp ứng hoặc không dung nạp điều trị thông thường. Liều dùng 8mg, truyền chậm TM mỗi 2 tuần. 4. Điều trị viêm khớp gút mạn ● Điều trị viêm khớp mạn: Giống điều trị các đợt cấp, lưu ý chống chỉ định của thuốc. Bệnh nhân viêm đa khớp mạn tính ít hoặc không đáp ứng với NSAID và colchicine hoặc có suy thận có thể đòi hỏi phải dùng corticoid liều thấp kéo dài. ● Hạ acid uric máu: Chủ yếu dùng Allopurinol, chú ý chỉnh liều khi có suy thận. ● Điều trị các biến chứng như sỏi thận, suy thận, các bệnh lý phối hợp. Đối với các hạt tophi, việc dùng thuốc hạ acid uric máu có thể làm giảm hoặc tiêu n"
+    },
+    {
+      "chunk_id": "doc000_chunk0011",
+      "metadata": {
+        "end_char": 7079,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6379,
+        "tier": "core"
+      },
+      "rerank_score": 0.01901443392420487,
+      "retrieval_score": 0.4311160445213318,
+      "text": "viêm mô tế bào, bệnh mạch máu ngoại biên... 4. ĐIỀU TRỊ 4.1. Nguyên tắc chung ● Điều trị viêm khớp trong cơn gút cấp. ● Dự phòng tái phát cơn gút, dự phòng lắng đọng urat trong các tổ chức và dự phòng biến chứng thông qua điều trị hội chứng tăng acid uric máu với mục tiêu kiểm soát acid uric máu dưới 360 μ mol/l (60 mg/l) với gút chưa có hạt tô phi và dưới 320 μ mol/l (50 mg/l) khi gút có hạt tô phi. 4.2. Điều trị cụ thể 4.2.1. Chế độ ăn uống - sinh hoạt ● Tránh các chất có nhiều purin như tạng động vật, thịt, cá, tôm, cua.... Có thể ăn trứng, hoa quả. Ăn thịt không quá 150g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặ"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "sinh_nguoc_0068",
+  "input_tokens": 781,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ni trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa...\n\n[Nguồn 2: gout_guideline_2.pdf]\ncase (Krystexxa) là một thuốc sinh học điều trị hạ acid uric máu ở bệnh gút mạn có tophi ở người lớn không đáp ứng hoặc không dung nạp điều trị thông thường. Liều dùng 8mg, truyền chậm TM mỗi 2 tuần. 4. Điều trị viêm khớp gút mạn ● Điều trị viêm khớp mạn: Giống điều trị các đợt cấp, lưu ý chống chỉ định của thuốc. Bệnh nhân viêm đa khớp mạn tính ít hoặc không đáp ứng với NSAID và colchicine hoặc có suy thận có thể đòi hỏi phải dùng corticoid liều thấp kéo dài. ● Hạ acid uric máu: Chủ yếu dùng Allopurinol, chú ý chỉnh liều khi có suy thận. ● Điều trị các biến chứng như sỏi thận, suy thận, các bệnh lý phối hợp. Đối với các hạt tophi, việc dùng thuốc hạ acid uric máu có thể làm giảm hoặc tiêu n\n\n[Nguồn 3: gout_guideline_1.pdf]\nviêm mô tế bào, bệnh mạch máu ngoại biên... 4. ĐIỀU TRỊ 4.1. Nguyên tắc chung ● Điều trị viêm khớp trong cơn gút cấp. ● Dự phòng tái phát cơn gút, dự phòng lắng đọng urat trong các tổ chức và dự phòng biến chứng thông qua điều trị hội chứng tăng acid uric máu với mục tiêu kiểm soát acid uric máu dưới 360 μ mol/l (60 mg/l) với gút chưa có hạt tô phi và dưới 320 μ mol/l (50 mg/l) khi gút có hạt tô phi. 4.2. Điều trị cụ thể 4.2.1. Chế độ ăn uống - sinh hoạt ● Tránh các chất có nhiều purin như tạng động vật, thịt, cá, tôm, cua.... Có thể ăn trứng, hoa quả. Ăn thịt không quá 150g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặ",
+      "role": "system"
+    },
+    {
+      "content": "Thuốc Bizuca dùng để điều trị những bệnh lý nào?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0019",
+          "metadata": {
+            "end_char": 11279,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 11017,
+            "tier": "core"
+          },
+          "rerank_score": 0.09301680466886209,
+          "retrieval_score": 0.3912046253681183,
+          "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+        },
+        {
+          "chunk_id": "doc001_chunk0015",
+          "metadata": {
+            "end_char": 9398,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8698,
+            "tier": "core"
+          },
+          "rerank_score": 0.04577727258077672,
+          "retrieval_score": 0.5042701959609985,
+          "text": "case (Krystexxa) là một thuốc sinh học điều trị hạ acid uric máu ở bệnh gút mạn có tophi ở người lớn không đáp ứng hoặc không dung nạp điều trị thông thường. Liều dùng 8mg, truyền chậm TM mỗi 2 tuần. 4. Điều trị viêm khớp gút mạn ● Điều trị viêm khớp mạn: Giống điều trị các đợt cấp, lưu ý chống chỉ định của thuốc. Bệnh nhân viêm đa khớp mạn tính ít hoặc không đáp ứng với NSAID và colchicine hoặc có suy thận có thể đòi hỏi phải dùng corticoid liều thấp kéo dài. ● Hạ acid uric máu: Chủ yếu dùng Allopurinol, chú ý chỉnh liều khi có suy thận. ● Điều trị các biến chứng như sỏi thận, suy thận, các bệnh lý phối hợp. Đối với các hạt tophi, việc dùng thuốc hạ acid uric máu có thể làm giảm hoặc tiêu n"
+        },
+        {
+          "chunk_id": "doc000_chunk0011",
+          "metadata": {
+            "end_char": 7079,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6379,
+            "tier": "core"
+          },
+          "rerank_score": 0.01901443392420487,
+          "retrieval_score": 0.4311160445213318,
+          "text": "viêm mô tế bào, bệnh mạch máu ngoại biên... 4. ĐIỀU TRỊ 4.1. Nguyên tắc chung ● Điều trị viêm khớp trong cơn gút cấp. ● Dự phòng tái phát cơn gút, dự phòng lắng đọng urat trong các tổ chức và dự phòng biến chứng thông qua điều trị hội chứng tăng acid uric máu với mục tiêu kiểm soát acid uric máu dưới 360 μ mol/l (60 mg/l) với gút chưa có hạt tô phi và dưới 320 μ mol/l (50 mg/l) khi gút có hạt tô phi. 4.2. Điều trị cụ thể 4.2.1. Chế độ ăn uống - sinh hoạt ● Tránh các chất có nhiều purin như tạng động vật, thịt, cá, tôm, cua.... Có thể ăn trứng, hoa quả. Ăn thịt không quá 150g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặ"
+        }
+      ],
+      "input_tokens": 781,
+      "question": "Thuốc Bizuca dùng để điều trị những bệnh lý nào?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Thuốc Bizuca dùng để điều trị những bệnh lý nào?"
+  ]
+}

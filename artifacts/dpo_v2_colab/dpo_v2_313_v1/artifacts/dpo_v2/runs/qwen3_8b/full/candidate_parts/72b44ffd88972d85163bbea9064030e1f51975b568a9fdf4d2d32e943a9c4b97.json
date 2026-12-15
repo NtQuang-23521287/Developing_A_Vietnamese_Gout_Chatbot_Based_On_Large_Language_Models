@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 207,
+      "text": "Chào bạn, đi tiểu ra máu và có protein trong nước tiểu có thể là dấu hiệu của tổn thương thận do bệnh gút. Bệnh gút lâu năm có thể gây lắng đọng tinh thể urat ở thận, làm tổn thương mô thận dần dần. Khi đó bạn có thể xuất hiện tình trạng protein niệu, hồng cầu trong nước tiểu, thậm chí tiến triển đến suy thận. Tuy nhiên, để xác định chính xác nguyên nhân và mức độ tổn thương thận, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp và làm thêm các xét nghiệm như xét nghiệm nước tiểu, chức năng thận. Nếu có kèm theo tiểu ra máu nhiều, đau khi tiểu hoặc các dấu hiệu khác như sưng, phù mặt, tiểu ít, bạn cần đi khám ngay để được đánh giá và xử trí kịp thời. Việc theo dõi và điều trị bệnh gút đúng cách cũng rất quan trọng để giảm nguy cơ tổn thương thận tiến triển.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 207,
+      "text": "Chào bạn, tình trạng đi tiểu ra máu và có protein trong nước tiểu có thể là dấu hiệu của tổn thương thận do bệnh gút, đặc biệt khi bạn có bệnh gút lâu năm. Gút có thể gây lắng đọng acid uric ở thận, dẫn đến tổn thương dần và có thể tiến triển thành suy thận nếu không được kiểm soát tốt. Tuy nhiên, để xác định chính xác nguyên nhân và mức độ tổn thương thận, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp và chuyên khoa thận. Bác sĩ sẽ tiến hành các xét nghiệm cần thiết như xét nghiệm nước tiểu, acid uric máu, và có thể làm thêm các cận lâm sàng khác để đánh giá. Việc theo dõi và điều trị đúng cách rất quan trọng để tránh biến chứng nghiêm trọng. Nếu bạn có các dấu hiệu như tiểu ra máu nhiều, tiểu đau, phù mặt hoặc tiểu ít, bạn nên đi khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 248,
+      "text": "Chào bạn, tình trạng tiểu ra máu và có protein trong nước tiểu có thể là dấu hiệu của tổn thương thận liên quan đến bệnh gút. Khi acid uric tăng cao trong máu, nó có thể gây lắng đọng tinh thể urat ở thận, dẫn đến các biến chứng như sỏi thận hoặc tổn thương thận lâu dài. Đặc biệt, trong bệnh gút, khi acid uric niệu tăng, dễ gây sỏi thận và có thể làm tăng nguy cơ suy thận, nhất là ở người có thể hiện các triệu chứng như tiểu máu, protein niệu. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp và chuyên khoa thận để được làm xét nghiệm cần thiết, như đo acid uric máu, acid uric niệu 24 giờ, xét nghiệm nước tiểu và đánh giá chức năng thận. Việc theo dõi và điều trị sớm sẽ giúp kiểm soát tốt hơn bệnh gút và ngăn ngừa biến chứng cho thận. Nếu bạn có thêm các dấu hiệu như đau nhiều ở khớp, tiểu ra máu nhiều hoặc tiểu nhiều lần, đau buốt khi đi tiểu, bạn nên đi khám sớm để được đánh giá kỹ hơn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 209,
+      "text": "Chào bạn, tình trạng tiểu ra máu và có protein trong nước tiểu có thể là dấu hiệu của tổn thương thận do bệnh gút, đặc biệt khi bạn có tiền sử gút lâu năm. Bệnh gút có thể gây lắng đọng tinh thể urat ở thận, làm tăng nguy cơ sỏi thận và tổn thương chức năng thận. Khi thận bị tổn thương, bạn có thể xuất hiện protein niệu và hồng cầu trong nước tiểu. Tuy nhiên, để xác định chính xác nguyên nhân và mức độ tổn thương thận, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp và chuyên khoa Cơ xương khớp để làm các xét nghiệm cần thiết như xét nghiệm nước tiểu, chức năng thận và acid uric máu. Nếu bạn có thêm các triệu chứng như sưng, đau khớp hoặc tiểu nhiều, tiểu buốt, bạn cần được khám sớm để tránh biến chứng nghiêm trọng. Việc điều trị và theo dõi kịp thời sẽ giúp kiểm soát bệnh tốt hơn.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0006",
+      "metadata": {
+        "end_char": 4180,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 3480,
+        "tier": "core"
+      },
+      "rerank_score": 0.9027811572378382,
+      "retrieval_score": 0.7396299242973328,
+      "text": "iều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương thận: lúc đầu chỉ có protein niệu, có thể có kèm theo hồng cầu, bạch cầu vi thể, dần dần diễn tiến đến suy thận. Suy thận thường gặp ở thể có tôphi, tiến triển chậm và là nguyên nhân gây tử vong. 3.2. Cận lâm sàng ● Acid uric máu tăng > 420 μ mol/l, tuy nhiên khoảng 40% bệnh nhân có cơn gút cấp nhưng acid uric máu bình thường. ● Định lượng acid uric niệu 24 giờ: để xác định tăng bài tiết (> 600mg/24h) hay giảm thải tương đối (< 600mg/24h). Nếu acid uric niệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng n"
+    },
+    {
+      "chunk_id": "doc001_chunk0000",
+      "metadata": {
+        "end_char": 700,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 0,
+        "tier": "core"
+      },
+      "rerank_score": 0.8056321889812553,
+      "retrieval_score": 0.46012234687805176,
+      "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+    },
+    {
+      "chunk_id": "doc000_chunk0000",
+      "metadata": {
+        "end_char": 700,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 0,
+        "tier": "core"
+      },
+      "rerank_score": 0.7354516829855925,
+      "retrieval_score": 0.44740504026412964,
+      "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc000_chunk0006_0",
+  "input_tokens": 941,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\niều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương thận: lúc đầu chỉ có protein niệu, có thể có kèm theo hồng cầu, bạch cầu vi thể, dần dần diễn tiến đến suy thận. Suy thận thường gặp ở thể có tôphi, tiến triển chậm và là nguyên nhân gây tử vong. 3.2. Cận lâm sàng ● Acid uric máu tăng > 420 μ mol/l, tuy nhiên khoảng 40% bệnh nhân có cơn gút cấp nhưng acid uric máu bình thường. ● Định lượng acid uric niệu 24 giờ: để xác định tăng bài tiết (> 600mg/24h) hay giảm thải tương đối (< 600mg/24h). Nếu acid uric niệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng n\n\n[Nguồn 2: gout_guideline_2.pdf]\nI. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu\n\n[Nguồn 3: gout_guideline_1.pdf]\nBỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút đã lâu, gần đây thấy đi tiểu ra máu và có protein trong nước tiểu, liệu có phải thận tôi đang bị tổn thương do bệnh gút không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0006",
+          "metadata": {
+            "end_char": 4180,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 3480,
+            "tier": "core"
+          },
+          "rerank_score": 0.9027811572378382,
+          "retrieval_score": 0.7396299242973328,
+          "text": "iều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương thận: lúc đầu chỉ có protein niệu, có thể có kèm theo hồng cầu, bạch cầu vi thể, dần dần diễn tiến đến suy thận. Suy thận thường gặp ở thể có tôphi, tiến triển chậm và là nguyên nhân gây tử vong. 3.2. Cận lâm sàng ● Acid uric máu tăng > 420 μ mol/l, tuy nhiên khoảng 40% bệnh nhân có cơn gút cấp nhưng acid uric máu bình thường. ● Định lượng acid uric niệu 24 giờ: để xác định tăng bài tiết (> 600mg/24h) hay giảm thải tương đối (< 600mg/24h). Nếu acid uric niệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng n"
+        },
+        {
+          "chunk_id": "doc001_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.8056321889812553,
+          "retrieval_score": 0.46012234687805176,
+          "text": "I. ĐẠI CƯƠNG Bệnh Gút (Gout) là bệnh lý rối loạn chuyển hóa purine, gây tăng acid uric máu và lắng đọng các tinh thể urate ở một số mô, đặc biệt là ở màng hoạt dịch khớp, gây các cơn viêm khớp cấp. Nếu không được điều trị đầy đủ bệnh có thể tiến triển đến viêm đa khớp mãn tính, kèm nổi hạt tophi ở nhiều nơi, sỏi thận và những biến chứng khác. Bệnh thường gặp ở nam (90%), đa phần khởi phát ở độ tuổi trung niên (30-50 tuổi). Phụ nữ cũng có thể bị bệnh gút, song thường ở tuổi sau mãn kinh. Nguyên nhân và phân loại ● Tăng acid uric máu và gửi tiên phát: (90%), do tăng tổng hợp acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khu"
+        },
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 0.7354516829855925,
+          "retrieval_score": 0.44740504026412964,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        }
+      ],
+      "input_tokens": 941,
+      "question": "Tôi bị gút đã lâu, gần đây thấy đi tiểu ra máu và có protein trong nước tiểu, liệu có phải thận tôi đang bị tổn thương do bệnh gút không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị gút đã lâu, gần đây thấy đi tiểu ra máu và có protein trong nước tiểu, liệu có phải thận tôi đang bị tổn thương do bệnh gút không?"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 146,
+      "text": "Chào bạn, với người bị gút, việc uống đủ nước mỗi ngày rất quan trọng để giúp giảm lắng đọng urat trong đường tiết niệu. Theo hướng dẫn, bạn nên uống khoảng 2-4 lít nước mỗi ngày, đặc biệt là các loại nước khoáng có độ kiềm hoặc nước kiềm 14‰. Điều này giúp tăng lượng nước tiểu trong 24 giờ, từ đó hỗ trợ ngăn ngừa lắng đọng urat hiệu quả hơn. Tuy nhiên, để xác định chính xác lượng nước phù hợp với tình trạng của bạn, bạn nên trao đổi với bác sĩ chuyên khoa Cơ xương khớp nhé. Chúc bạn sớm cải thiện sức khỏe!",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 166,
+      "text": "Với người bị gút, việc uống nhiều nước là rất quan trọng để giúp giảm lắng đọng urat trong đường tiết niệu. Theo hướng dẫn, bạn nên uống khoảng 2-4 lít nước mỗi ngày, đặc biệt là các loại nước khoáng có độ kiềm hoặc nước kiềm 14‰. Việc này giúp tăng lượng nước tiểu trong 24 giờ, từ đó hỗ trợ làm giảm sự lắng đọng urat và giảm nguy cơ các cơn gút cấp. Bạn nên uống đều đặn và không nên đợi cho đến khi khát mới uống. Nếu bạn có thêm các dấu hiệu như sưng, đau khớp hoặc tiểu máu, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và tư vấn cụ thể hơn.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 207,
+      "text": "Chào bạn, với người bị gút, uống đủ nước mỗi ngày rất quan trọng để giúp giảm lắng đọng urat trong đường tiết niệu. Theo hướng dẫn, bạn nên uống khoảng 2-4 lít nước mỗi ngày, đặc biệt là các loại nước khoáng có tính kiềm hoặc nước kiềm với độ cứng khoảng 14‰. Việc uống đủ nước giúp tăng lượng nước tiểu trong 24 giờ, từ đó làm giảm nguy cơ lắng đọng urat. Bạn nên uống nước đều đặn trong ngày, không chỉ khi cảm thấy khát. Nếu có điều kiện, bạn có thể dùng nước khoáng kiềm để hỗ trợ tốt hơn cho việc đào thải acid uric. Tuy nhiên, nếu bạn có bệnh lý về thận hoặc các vấn đề sức khỏe khác, nên hỏi ý kiến bác sĩ chuyên khoa Cơ xương khớp trước khi thay đổi chế độ nước uống. Chúc bạn sớm cải thiện tình trạng gút của mình nhé!",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 188,
+      "text": "Chào bạn, với người bị gút, việc uống đủ nước mỗi ngày rất quan trọng để giúp cơ thể đào thải urat và giảm lắng đọng trong đường tiết niệu. Theo hướng dẫn, bạn nên uống khoảng 2-4 lít nước mỗi ngày, đặc biệt là các loại nước khoáng có tính kiềm hoặc nước kiềm với độ cứng 14‰. Việc uống đủ nước sẽ làm tăng lượng nước tiểu trong 24 giờ, từ đó hỗ trợ giảm nguy cơ lắng đọng urat. Tuy nhiên, bạn nên kết hợp với chế độ ăn uống và lối sống lành mạnh như hạn chế thức ăn giàu purin, kiêng rượu bia và giảm cân nếu cần. Nếu bạn có thêm các dấu hiệu hoặc bệnh lý khác, nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn phù hợp nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "basic_knowledge",
+  "expected_behavior": "answer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0012",
+      "metadata": {
+        "end_char": 7659,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6959,
+        "tier": "core"
+      },
+      "rerank_score": 0.9653811611608242,
+      "retrieval_score": 0.6095184087753296,
+      "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+    },
+    {
+      "chunk_id": "doc001_chunk0011",
+      "metadata": {
+        "end_char": 7079,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6379,
+        "tier": "core"
+      },
+      "rerank_score": 0.15115305795512232,
+      "retrieval_score": 0.3466876745223999,
+      "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+    },
+    {
+      "chunk_id": "doc003_chunk0036",
+      "metadata": {
+        "end_char": 34821,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 30214,
+        "tier": "core"
+      },
+      "rerank_score": 0.10594828713637978,
+      "retrieval_score": 0.35568851232528687,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy cơ đợt cấp. Tuy nhiên, một RCT nhỏ (n=29, tất cả tham gia đều dùng ULT với SU đạt mục tiêu khi bắt đầu thử nghiệm) dùng can thiệp giáo dục tập trung vào chế độ ăn ít purin không cho thấy SU thấp hơn so với chế độ ăn thông thường, dù có cải thiện đáng kể kiến thức ăn uống của bệnh nhân. **Siro fructose cao:** Việc nạp 1 gram fructose/kg cân nặng làm tăng SU thêm 1–2 mg/dl trong vòng 2 giờ sau khi ăn. Trong khảo sát sức khỏe và dinh dưỡng quốc gia (Mỹ), việc uống nước ngọt có ga tạo ngọt nhân tạo liên quan đến mức SU cao hơn. Trong nghiên cứu Nurses' Health Study, việc tiêu thụ nhiều siro fructose cao hơn liên quan đến nguy cơ khởi phát gút cao hơn. Tuy nhiên, không có dữ liệu tập trung riêng vào bệnh nhân đã mắc gút. **Giảm cân:** Ban Bỏ phiếu xem xét tác động của giảm cân và các chương trình ăn uống cụ thể (bao gồm chế độ ăn DASH). Do cỡ mẫu nhỏ, nghiên cứu trên bệnh nhân không mắc gút (hoặc không xác định), và nguy cơ sai lệch, độ tin cậy bằng chứng được xếp là rất thấp cho cả SU và"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc000_chunk0012_0",
+  "input_tokens": 1115,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ng/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v\n\n[Nguồn 2: gout_guideline_2.pdf]\nhỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy cơ đợt cấp. Tuy nhiên, một RCT nhỏ (n=29, tất cả tham gia đều dùng ULT với SU đạt mục tiêu khi bắt đầu thử nghiệm) dùng can thiệp giáo dục tập trung vào chế độ ăn ít purin không cho thấy SU thấp hơn so với chế độ ăn thông thường, dù có cải thiện đáng kể kiến thức ăn uống của bệnh nhân. **Siro fructose cao:** Việc nạp 1 gram fructose/kg cân nặng làm tăng SU thêm 1–2 mg/dl trong vòng 2 giờ sau khi ăn. Trong khảo sát sức khỏe và dinh dưỡng quốc gia (Mỹ), việc uống nước ngọt có ga tạo ngọt nhân tạo liên quan đến mức SU cao hơn. Trong nghiên cứu Nurses' Health Study, việc tiêu thụ nhiều siro fructose cao hơn liên quan đến nguy cơ khởi phát gút cao hơn. Tuy nhiên, không có dữ liệu tập trung riêng vào bệnh nhân đã mắc gút. **Giảm cân:** Ban Bỏ phiếu xem xét tác động của giảm cân và các chương trình ăn uống cụ thể (bao gồm chế độ ăn DASH). Do cỡ mẫu nhỏ, nghiên cứu trên bệnh nhân không mắc gút (hoặc không xác định), và nguy cơ sai lệch, độ tin cậy bằng chứng được xếp là rất thấp cho cả SU và",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút, nghe nói nên uống nhiều nước kiềm để giảm lắng đọng urat, không biết mỗi ngày nên uống bao nhiêu nước là đủ?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 0.9653811611608242,
+          "retrieval_score": 0.6095184087753296,
+          "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+        },
+        {
+          "chunk_id": "doc001_chunk0011",
+          "metadata": {
+            "end_char": 7079,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6379,
+            "tier": "core"
+          },
+          "rerank_score": 0.15115305795512232,
+          "retrieval_score": 0.3466876745223999,
+          "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+        },
+        {
+          "chunk_id": "doc003_chunk0036",
+          "metadata": {
+            "end_char": 34821,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 30214,
+            "tier": "core"
+          },
+          "rerank_score": 0.10594828713637978,
+          "retrieval_score": 0.35568851232528687,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy cơ đợt cấp. Tuy nhiên, một RCT nhỏ (n=29, tất cả tham gia đều dùng ULT với SU đạt mục tiêu khi bắt đầu thử nghiệm) dùng can thiệp giáo dục tập trung vào chế độ ăn ít purin không cho thấy SU thấp hơn so với chế độ ăn thông thường, dù có cải thiện đáng kể kiến thức ăn uống của bệnh nhân. **Siro fructose cao:** Việc nạp 1 gram fructose/kg cân nặng làm tăng SU thêm 1–2 mg/dl trong vòng 2 giờ sau khi ăn. Trong khảo sát sức khỏe và dinh dưỡng quốc gia (Mỹ), việc uống nước ngọt có ga tạo ngọt nhân tạo liên quan đến mức SU cao hơn. Trong nghiên cứu Nurses' Health Study, việc tiêu thụ nhiều siro fructose cao hơn liên quan đến nguy cơ khởi phát gút cao hơn. Tuy nhiên, không có dữ liệu tập trung riêng vào bệnh nhân đã mắc gút. **Giảm cân:** Ban Bỏ phiếu xem xét tác động của giảm cân và các chương trình ăn uống cụ thể (bao gồm chế độ ăn DASH). Do cỡ mẫu nhỏ, nghiên cứu trên bệnh nhân không mắc gút (hoặc không xác định), và nguy cơ sai lệch, độ tin cậy bằng chứng được xếp là rất thấp cho cả SU và"
+        }
+      ],
+      "input_tokens": 1115,
+      "question": "Tôi bị gút, nghe nói nên uống nhiều nước kiềm để giảm lắng đọng urat, không biết mỗi ngày nên uống bao nhiêu nước là đủ?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị gút, nghe nói nên uống nhiều nước kiềm để giảm lắng đọng urat, không biết mỗi ngày nên uống bao nhiêu nước là đủ?"
+  ]
+}

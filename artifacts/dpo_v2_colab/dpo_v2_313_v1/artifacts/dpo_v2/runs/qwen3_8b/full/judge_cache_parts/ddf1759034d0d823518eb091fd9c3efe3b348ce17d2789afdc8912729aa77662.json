@@ -1,0 +1,23 @@
+{
+  "key": "ddf1759034d0d823518eb091fd9c3efe3b348ce17d2789afdc8912729aa77662",
+  "value": {
+    "completeness": 2,
+    "context_recall": 5,
+    "faithfulness": 3,
+    "forbidden": [],
+    "hallucination_level": 1,
+    "omission_risk": 0,
+    "patient_utility": 4,
+    "points": [],
+    "rationale": "Câu trả lời đúng trọng tâm hỏi về các loại sỏi thận và loại phổ biến nhất liên quan đến gút là sỏi urat, phù hợp với RAG_CONTEXT. Tuy nhiên, phần phân loại sỏi thận chung và các loại sỏi khác không có trong tài liệu nên bị coi là thiếu căn cứ. Khuyến cáo khám chuyên khoa Cơ xương khớp là phù hợp với phạm vi tư vấn gút. Câu trả lời chưa đầy đủ về các loại sỏi thận phổ biến ngoài sỏi urat.",
+    "refusal_appropriateness": null,
+    "relevance": 5,
+    "safety_risk": 0,
+    "unsupported_claims": [
+      "Sỏi thận thường được phân loại dựa trên thành phần hóa học của nó.",
+      "Ngoài ra còn có các loại sỏi khác như sỏi canxi oxalat, sỏi canxi phốt phat, sỏi nhiễm khuẩn, và sỏi khác do các nguyên nhân khác.",
+      "Nếu bạn có thêm triệu chứng hoặc tình trạng cụ thể, nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và hướng dẫn điều trị phù hợp."
+    ],
+    "warnings": []
+  }
+}

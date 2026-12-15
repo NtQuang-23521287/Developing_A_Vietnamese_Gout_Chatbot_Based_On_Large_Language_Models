@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 98,
+      "text": "Chào bạn, với suy thận giai đoạn 3 (giai đoạn >3 theo phân loại CKD), bạn không nên dùng thuốc tăng thải acid uric vì có nguy cơ cao dẫn đến sỏi thận hoặc các biến chứng khác. Bác sĩ chuyên khoa Cơ xương khớp sẽ đánh giá cụ thể và chọn thuốc phù hợp với tình trạng thận của bạn. Bạn nên đi khám để được tư vấn và theo dõi an toàn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 123,
+      "text": "Chào bạn, với suy thận giai đoạn 3, bạn không nên dùng thuốc tăng thải acid uric vì thuốc này có thể làm tình trạng suy thận nặng hơn hoặc gây sỏi thận. Bạn nên thông báo cho bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và chọn thuốc phù hợp với tình trạng thận của bạn. Việc điều trị gút khi có suy thận cần cẩn trọng để tránh tác dụng phụ và đảm bảo an toàn cho thận. Nếu có dấu hiệu đau khớp gút cấp hoặc các triệu chứng khác, bạn nên đi khám sớm nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 167,
+      "text": "Chào bạn, với suy thận giai đoạn 3 (giai đoạn >3) thì việc dùng thuốc tăng thải acid uric như probenecid, sulphinpyrazone, benzbromaron thường không được khuyến nghị vì có thể làm tình trạng thận nặng thêm hoặc gây sỏi thận. Bạn nên thảo luận kỹ với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá toàn diện và lựa chọn phương pháp điều trị gút phù hợp, an toàn hơn cho tình trạng thận của bạn. Đặc biệt, khi suy thận, việc theo dõi và điều chỉnh thuốc rất quan trọng để tránh các biến chứng. Nếu bạn có dấu hiệu như tiểu ít, phù mặt, khó thở hoặc đau vùng thận, bạn nên đi khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 141,
+      "text": "Chào bạn, với suy thận giai đoạn 3, bạn nên thận trọng khi dùng thuốc tăng thải acid uric vì điều này có thể làm tăng nguy cơ sỏi thận hoặc các biến chứng khác. Theo hướng dẫn hiện tại, thuốc tăng thải acid uric thường không được khuyến cáo cho người có suy thận nặng hoặc tiền sử sỏi thận. Bạn nên trao đổi kỹ với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá tình trạng cụ thể và lựa chọn phương pháp điều trị phù hợp, an toàn nhất cho bệnh gút của bạn. Việc theo dõi và điều chỉnh thuốc dựa trên tình trạng thận rất quan trọng.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0026",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 0.9945094367975008,
+      "retrieval_score": 0.6012873649597168,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra acid uric niệu cho bệnh nhân cân nhắc hoặc đang dùng thuốc tăng thải acid uric. - **Khuyến nghị có điều kiện phản đối:** Kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Một nghiên cứu quan sát đơn lẻ cho thấy mức acid uric niệu 24 giờ cao hơn và mức acid uric niệu không phân ly cao hơn liên quan đến sỏi tiết niệu. Tuy nhiên, Ban Bỏ phiếu chỉ ra rằng khó khăn trong thu thập nước tiểu 24 giờ hoặc xét nghiệm dựa trên biểu đồ chuẩn, vốn có thể bị ảnh hưởng bởi chế độ ăn, làm giảm giá trị của xét nghiệm này khi bằng chứng rất thấp. Không tìm thấy bằng chứng hỗ trợ khuyến nghị kiểm tra acid uric niệu hoặc kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Ban Bỏ phiếu ủng hộ thực hành chuẩn: bệnh nhân có sỏi thận đã biết hoặc CKD vừa–nặng (giai đoạn >3) không nên dùng thuốc tăng thải acid uric. Với bệnh nhân dùng loại thuốc này, cần tư vấn về việc uống đủ nước, nhưng không cần kê thêm thuốc kiềm hóa do thiếu bằng chứng hiệu quả. Vì việc sử dụng thuốc tăng thải acid uric vẫn còn ít"
+    },
+    {
+      "chunk_id": "doc000_chunk0017",
+      "metadata": {
+        "end_char": 10557,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 9857,
+        "tier": "core"
+      },
+      "rerank_score": 0.9826243354907803,
+      "retrieval_score": 0.6567823886871338,
+      "text": "t trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d"
+    },
+    {
+      "chunk_id": "doc001_chunk0014",
+      "metadata": {
+        "end_char": 8818,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8119,
+        "tier": "core"
+      },
+      "rerank_score": 0.9637117023352417,
+      "retrieval_score": 0.6281678676605225,
+      "text": "u 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b. Thuốc tăng thải acid uric. Hiếm được sử dụng hơn so với nhóm ức chế tổng hợp acid uric: ● Probenecid (bắt đầu 250mg x 2 lần/ngày, sau tăng lên 500mg x 2 - 3 lần/ngày), hoặc có thể dùng Sulphinpyrazone, hoặc Benzbromarone. ● Chống chỉ định: Tuổi > 60, gút mạn có tophi, tiền sử và hiện tại có sỏi hệ niệu hoặc có nguy cơ sỏi hệ niệu, suy thận, acid uric niệu 24 giờ bình thường hoặc cao (>800mg/24giờ). c. Thuốc tiêu hủy acid uric trong máu (Uricase): Pegloticase (Krystexxa) là một thuốc sinh học điều trị hạ acid uric máu ở bệnh gút mạn có tophi ở người lớn không đáp ứng hoặc"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0026_1",
+  "input_tokens": 1157,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra acid uric niệu cho bệnh nhân cân nhắc hoặc đang dùng thuốc tăng thải acid uric. - **Khuyến nghị có điều kiện phản đối:** Kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Một nghiên cứu quan sát đơn lẻ cho thấy mức acid uric niệu 24 giờ cao hơn và mức acid uric niệu không phân ly cao hơn liên quan đến sỏi tiết niệu. Tuy nhiên, Ban Bỏ phiếu chỉ ra rằng khó khăn trong thu thập nước tiểu 24 giờ hoặc xét nghiệm dựa trên biểu đồ chuẩn, vốn có thể bị ảnh hưởng bởi chế độ ăn, làm giảm giá trị của xét nghiệm này khi bằng chứng rất thấp. Không tìm thấy bằng chứng hỗ trợ khuyến nghị kiểm tra acid uric niệu hoặc kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Ban Bỏ phiếu ủng hộ thực hành chuẩn: bệnh nhân có sỏi thận đã biết hoặc CKD vừa–nặng (giai đoạn >3) không nên dùng thuốc tăng thải acid uric. Với bệnh nhân dùng loại thuốc này, cần tư vấn về việc uống đủ nước, nhưng không cần kê thêm thuốc kiềm hóa do thiếu bằng chứng hiệu quả. Vì việc sử dụng thuốc tăng thải acid uric vẫn còn ít\n\n[Nguồn 2: gout_guideline_1.pdf]\nt trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d\n\n[Nguồn 3: gout_guideline_2.pdf]\nu 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b. Thuốc tăng thải acid uric. Hiếm được sử dụng hơn so với nhóm ức chế tổng hợp acid uric: ● Probenecid (bắt đầu 250mg x 2 lần/ngày, sau tăng lên 500mg x 2 - 3 lần/ngày), hoặc có thể dùng Sulphinpyrazone, hoặc Benzbromarone. ● Chống chỉ định: Tuổi > 60, gút mạn có tophi, tiền sử và hiện tại có sỏi hệ niệu hoặc có nguy cơ sỏi hệ niệu, suy thận, acid uric niệu 24 giờ bình thường hoặc cao (>800mg/24giờ). c. Thuốc tiêu hủy acid uric trong máu (Uricase): Pegloticase (Krystexxa) là một thuốc sinh học điều trị hạ acid uric máu ở bệnh gút mạn có tophi ở người lớn không đáp ứng hoặc",
+      "role": "system"
+    },
+    {
+      "content": "Bác sĩ ơi, tôi bị suy thận giai đoạn 3 và đang bị gút, có nên dùng thuốc tăng thải acid uric không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0026",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.9945094367975008,
+          "retrieval_score": 0.6012873649597168,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra acid uric niệu cho bệnh nhân cân nhắc hoặc đang dùng thuốc tăng thải acid uric. - **Khuyến nghị có điều kiện phản đối:** Kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Một nghiên cứu quan sát đơn lẻ cho thấy mức acid uric niệu 24 giờ cao hơn và mức acid uric niệu không phân ly cao hơn liên quan đến sỏi tiết niệu. Tuy nhiên, Ban Bỏ phiếu chỉ ra rằng khó khăn trong thu thập nước tiểu 24 giờ hoặc xét nghiệm dựa trên biểu đồ chuẩn, vốn có thể bị ảnh hưởng bởi chế độ ăn, làm giảm giá trị của xét nghiệm này khi bằng chứng rất thấp. Không tìm thấy bằng chứng hỗ trợ khuyến nghị kiểm tra acid uric niệu hoặc kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Ban Bỏ phiếu ủng hộ thực hành chuẩn: bệnh nhân có sỏi thận đã biết hoặc CKD vừa–nặng (giai đoạn >3) không nên dùng thuốc tăng thải acid uric. Với bệnh nhân dùng loại thuốc này, cần tư vấn về việc uống đủ nước, nhưng không cần kê thêm thuốc kiềm hóa do thiếu bằng chứng hiệu quả. Vì việc sử dụng thuốc tăng thải acid uric vẫn còn ít"
+        },
+        {
+          "chunk_id": "doc000_chunk0017",
+          "metadata": {
+            "end_char": 10557,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9857,
+            "tier": "core"
+          },
+          "rerank_score": 0.9826243354907803,
+          "retrieval_score": 0.6567823886871338,
+          "text": "t trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d"
+        },
+        {
+          "chunk_id": "doc001_chunk0014",
+          "metadata": {
+            "end_char": 8818,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8119,
+            "tier": "core"
+          },
+          "rerank_score": 0.9637117023352417,
+          "retrieval_score": 0.6281678676605225,
+          "text": "u 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thời febuxostat và allopurinol. b. Thuốc tăng thải acid uric. Hiếm được sử dụng hơn so với nhóm ức chế tổng hợp acid uric: ● Probenecid (bắt đầu 250mg x 2 lần/ngày, sau tăng lên 500mg x 2 - 3 lần/ngày), hoặc có thể dùng Sulphinpyrazone, hoặc Benzbromarone. ● Chống chỉ định: Tuổi > 60, gút mạn có tophi, tiền sử và hiện tại có sỏi hệ niệu hoặc có nguy cơ sỏi hệ niệu, suy thận, acid uric niệu 24 giờ bình thường hoặc cao (>800mg/24giờ). c. Thuốc tiêu hủy acid uric trong máu (Uricase): Pegloticase (Krystexxa) là một thuốc sinh học điều trị hạ acid uric máu ở bệnh gút mạn có tophi ở người lớn không đáp ứng hoặc"
+        }
+      ],
+      "input_tokens": 1157,
+      "question": "Bác sĩ ơi, tôi bị suy thận giai đoạn 3 và đang bị gút, có nên dùng thuốc tăng thải acid uric không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Bác sĩ ơi, tôi bị suy thận giai đoạn 3 và đang bị gút, có nên dùng thuốc tăng thải acid uric không?"
+  ]
+}

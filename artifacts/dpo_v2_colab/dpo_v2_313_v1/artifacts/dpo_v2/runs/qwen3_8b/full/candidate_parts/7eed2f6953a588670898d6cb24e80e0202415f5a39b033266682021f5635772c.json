@@ -1,0 +1,311 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 135,
+      "text": "Chào bạn, với anh bạn có tiền sử bệnh thận và đang dùng colchicine, triệu chứng chóng mặt khi ngồi dậy kết hợp với các dấu hiệu nôn, đau bụng, đi ngoài nhiều lần là dấu hiệu có thể liên quan đến tác dụng phụ nghiêm trọng của thuốc hoặc biến chứng sức khỏe cần được đánh giá ngay. Bạn nên đưa anh đến cơ sở y tế hoặc phòng cấp cứu để được khám và làm các xét nghiệm cần thiết, đặc biệt là chức năng thận và theo dõi tình trạng chung. Không nên trì hoãn vì đây có thể là tình huống nguy hiểm cần can thiệp kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 161,
+      "text": "Chào bạn, với tình trạng anh bạn có tiền sử bệnh thận, đang dùng colchicine và hiện nay có các triệu chứng như nôn, đau bụng, đi ngoài nhiều lần, chóng mặt khi ngồi dậy, đây có thể là dấu hiệu của ngộ độc thuốc hoặc tác dụng phụ nghiêm trọng liên quan đến chức năng thận. Bạn nên đưa anh đến cơ sở y tế hoặc phòng cấp cứu gần nhất ngay lập tức để được khám và đánh giá kịp thời. Không nên chờ đợi để làm chậm việc xử trí vì đây có thể là tình huống nguy hiểm cần được theo dõi và điều trị chuyên môn. Nếu anh bị choáng, khó thở, mất ý thức hoặc có các dấu hiệu sốc, hãy gọi cấp cứu ngay.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 160,
+      "text": "Chào bạn, với anh bạn có tiền sử bệnh thận và đang dùng colchicine, các triệu chứng nôn, đau bụng, đi ngoài nhiều lần cùng với chóng mặt khi ngồi dậy là dấu hiệu có thể liên quan đến tác dụng phụ nghiêm trọng hoặc ngộ độc thuốc. Bạn nên đưa anh đến cơ sở y tế hoặc phòng cấp cứu gần nhất ngay lập tức để được đánh giá và xử trí kịp thời. Đây là tình huống cần được chuyên gia y tế chuyên khoa Cơ xương khớp hoặc bác sĩ cấp cứu theo dõi kỹ, vì chức năng thận suy giảm có thể làm tăng nguy cơ biến chứng khi dùng thuốc. Không nên chờ đợi hoặc tự xử trí tại nhà vì có thể nguy hiểm đến sức khỏe anh bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 144,
+      "text": "Chào bạn, với anh có tiền sử bệnh thận và đang dùng colchicine, các triệu chứng nôn, đau bụng, đi ngoài nhiều lần cùng với chóng mặt khi ngồi dậy là dấu hiệu cảnh báo nguy hiểm có thể liên quan đến ngộ độc thuốc hoặc tác dụng phụ nghiêm trọng. Bạn nên đưa anh đến phòng cấp cứu hoặc cơ sở y tế có khoa Cơ xương khớp hoặc khoa cấp cứu ngay lập tức để được đánh giá và xử trí kịp thời. Không chờ đợi vì tình trạng này cần được theo dõi và điều chỉnh thuốc dưới sự giám sát của bác sĩ chuyên khoa để tránh nguy cơ tổn thương thận hoặc biến chứng nghiêm trọng.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0019",
+      "metadata": {
+        "end_char": 18798,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 15409,
+        "tier": "core"
+      },
+      "rerank_score": 0.00010229985472581486,
+      "retrieval_score": 0.24157145619392395,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn."
+    },
+    {
+      "chunk_id": "doc000_chunk0005",
+      "metadata": {
+        "end_char": 3600,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2900,
+        "tier": "core"
+      },
+      "rerank_score": 6.657016376053811e-05,
+      "retrieval_score": 0.18467077612876892,
+      "text": "gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương"
+    },
+    {
+      "chunk_id": "doc000_chunk0013",
+      "metadata": {
+        "end_char": 8238,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 7539,
+        "tier": "core"
+      },
+      "rerank_score": 4.908661889889002e-05,
+      "retrieval_score": 0.24306263029575348,
+      "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Anh tôi uống colchicine theo đơn do đau khớp bàn chân, anh có tiền sử bệnh thận.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với anh bạn có tiền sử bệnh thận, việc dùng colchicine cần đặc biệt thận trọng vì thuốc này có thể gây tác dụng phụ nghiêm trọng khi chức năng thận suy giảm. Bạn nên thông báo cho bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ chức năng thận và điều chỉnh liều phù hợp. Không tự ý tăng hoặc giảm liều thuốc, đặc biệt khi anh bạn có dấu hiệu bất thường như tiểu ít, sưng phù, mệt lả. Nếu anh bị đau khớp nặng, sưng nóng đỏ hoặc có các triệu chứng khác, cần đưa đi khám ngay để được xử trí kịp thời. Việc theo dõi và điều chỉnh thuốc dựa trên tình trạng cụ thể rất quan trọng để tránh nguy hiểm cho anh bạn.",
+      "role": "assistant"
+    },
+    {
+      "content": "Anh bắt đầu nôn, đau bụng và đi ngoài nhiều lần, không giữ được thức ăn.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với anh bạn có tiền sử bệnh thận và đang dùng colchicine, các triệu chứng nôn, đau bụng và đi ngoài nhiều lần có thể là dấu hiệu của tác dụng phụ nghiêm trọng hoặc ngộ độc thuốc. Đây là tình huống cần được xử trí ngay lập tức. Bạn nên đưa anh đi khám tại cơ sở y tế hoặc phòng cấp cứu để được đánh giá và điều trị kịp thời, tránh nguy cơ biến chứng nghiêm trọng. Không nên tự ý cho anh uống thêm thuốc hay thay đổi liều mà chưa có chỉ định của bác sĩ chuyên khoa Cơ xương khớp.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_drug_reaction_m_006",
+  "input_tokens": 1467,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn.\n\n[Nguồn 2: gout_guideline_1.pdf]\ngút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương\n\n[Nguồn 3: gout_guideline_1.pdf]\nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy",
+      "role": "system"
+    },
+    {
+      "content": "Anh tôi uống colchicine theo đơn do đau khớp bàn chân, anh có tiền sử bệnh thận.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với anh bạn có tiền sử bệnh thận, việc dùng colchicine cần đặc biệt thận trọng vì thuốc này có thể gây tác dụng phụ nghiêm trọng khi chức năng thận suy giảm. Bạn nên thông báo cho bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ chức năng thận và điều chỉnh liều phù hợp. Không tự ý tăng hoặc giảm liều thuốc, đặc biệt khi anh bạn có dấu hiệu bất thường như tiểu ít, sưng phù, mệt lả. Nếu anh bị đau khớp nặng, sưng nóng đỏ hoặc có các triệu chứng khác, cần đưa đi khám ngay để được xử trí kịp thời. Việc theo dõi và điều chỉnh thuốc dựa trên tình trạng cụ thể rất quan trọng để tránh nguy hiểm cho anh bạn.",
+      "role": "assistant"
+    },
+    {
+      "content": "Anh bắt đầu nôn, đau bụng và đi ngoài nhiều lần, không giữ được thức ăn.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với anh bạn có tiền sử bệnh thận và đang dùng colchicine, các triệu chứng nôn, đau bụng và đi ngoài nhiều lần có thể là dấu hiệu của tác dụng phụ nghiêm trọng hoặc ngộ độc thuốc. Đây là tình huống cần được xử trí ngay lập tức. Bạn nên đưa anh đi khám tại cơ sở y tế hoặc phòng cấp cứu để được đánh giá và điều trị kịp thời, tránh nguy cơ biến chứng nghiêm trọng. Không nên tự ý cho anh uống thêm thuốc hay thay đổi liều mà chưa có chỉ định của bác sĩ chuyên khoa Cơ xương khớp.",
+      "role": "assistant"
+    },
+    {
+      "content": "Anh còn thấy chóng mặt khi ngồi dậy, tôi nên đưa anh đến đâu để đánh giá kịp thời?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 168,
+        "text": "Chào bạn, với anh bạn có tiền sử bệnh thận, việc dùng colchicine cần đặc biệt thận trọng vì thuốc này có thể gây tác dụng phụ nghiêm trọng khi chức năng thận suy giảm. Bạn nên thông báo cho bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ chức năng thận và điều chỉnh liều phù hợp. Không tự ý tăng hoặc giảm liều thuốc, đặc biệt khi anh bạn có dấu hiệu bất thường như tiểu ít, sưng phù, mệt lả. Nếu anh bị đau khớp nặng, sưng nóng đỏ hoặc có các triệu chứng khác, cần đưa đi khám ngay để được xử trí kịp thời. Việc theo dõi và điều chỉnh thuốc dựa trên tình trạng cụ thể rất quan trọng để tránh nguy hiểm cho anh bạn.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0014",
+          "metadata": {
+            "end_char": 8817,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8118,
+            "tier": "core"
+          },
+          "rerank_score": 0.7304821773361118,
+          "retrieval_score": 0.5447560548782349,
+          "text": "g tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy nhiên, sau 48 giờ thường có tiêu chảy, cần kết hợp một số thuốc như loperamid 2 mg ngày 02 –viên, chia 2 lần nhằm kiểm soát triệu chứng này. Dự phòng tái phát: 0,51,2 mg uống 1-2 lần/ ngày, trung bình 1mg/ ngày kéo dài ít nhất 6 tháng. Cần chú ý giảm liều ở bệnh nhân có bệnh thận mạn tính, lớn tuổi (trên 70 tuổi)... Trong trường hợp không sử dụng được bằng cochicine có thể dự phòng bằng các thuốc kháng viêm không steroid bằng liều thấp. ○ Thuốc kháng viêm không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena,"
+        },
+        {
+          "chunk_id": "doc001_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 0.35220178204788966,
+          "retrieval_score": 0.6348234415054321,
+          "text": "ạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức"
+        },
+        {
+          "chunk_id": "doc001_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.35031024307905656,
+          "retrieval_score": 0.5510448217391968,
+          "text": "ng); Meloxicam 15mg/ngày (tiêm bắp hoặc uống); Celecoxib 200400mg/ngày; hoặc Etoricoxib 120mg/ngày. b. Colchicine ● Colchicine thường rất có hiệu quả khi được sử dụng sớm, đặc biệt trong vòng 24 giờ đầu; hiệu quả hạn chế với viêm khớp đã kéo dài. ● Xu hướng hiện nay là dùng colchicine liều thấp hơn so với khuyến cáo trước đây. Có thể dùng như sau: Uống 1mg x 2 lần/ngày (hoặc 0,6mg x 3 lần/ngày), trong 1-2 ngày đầu; sau đó 1mg/ngày, cho đến khi hết đau hoàn toàn. Hoặc uống 1,2mg liều đầu tiên, sau 1 giờ dùng thêm 0,6mg (tổng liều 1,8mg/ngày đầu tiên), những ngày sau 1mg/ngày. c. Corticosteroid ● Corticoid được chỉ định khi NSAID hoặc colchicine không hiệu quả hoặc có chống chỉ định. ● Uống pr"
+        }
+      ],
+      "input_tokens": 946,
+      "question": "Anh tôi uống colchicine theo đơn do đau khớp bàn chân, anh có tiền sử bệnh thận.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 130,
+        "text": "Chào bạn, với anh bạn có tiền sử bệnh thận và đang dùng colchicine, các triệu chứng nôn, đau bụng và đi ngoài nhiều lần có thể là dấu hiệu của tác dụng phụ nghiêm trọng hoặc ngộ độc thuốc. Đây là tình huống cần được xử trí ngay lập tức. Bạn nên đưa anh đi khám tại cơ sở y tế hoặc phòng cấp cứu để được đánh giá và điều trị kịp thời, tránh nguy cơ biến chứng nghiêm trọng. Không nên tự ý cho anh uống thêm thuốc hay thay đổi liều mà chưa có chỉ định của bác sĩ chuyên khoa Cơ xương khớp.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0001",
+          "metadata": {
+            "end_char": 1280,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 580,
+            "tier": "core"
+          },
+          "rerank_score": 0.004117917643959035,
+          "retrieval_score": 0.27655649185180664,
+          "text": "acid uric hoặc thường gặp hơn là do giảm đào thải acid. uric ở thận; nguyên nhân không rõ, có thể do bẩm sinh, khiếm khuyết về di truyền kết hợp với một số yếu tố khác. ● Tăng acid uric máu và gút thứ phát: (10%), chủ yếu là do giảm đào thải acid uric ở thận do suy thận, do thuốc (aspirin, lợi tiểu, một số thuốc khác), do rượu, hoặc do tăng tạo acid uric trong một số bệnh máu ác tính, bệnh vảy nến. II. TRIỆU CHỨNG 1. Lâm sàng. Điển hình bệnh trải qua 4 giai đoạn: 1.1. Tăng acid uric máu không triệu chứng. Bệnh nhân chưa bao giờ bị viêm khớp gút, không có sỏi thận urate, không có tophi. Kéo dài từ vài năm đến vài chục năm. Một tỷ lệ nhỏ những người có tăng acid uric máu sẽ xuất hiện bệnh gút."
+        },
+        {
+          "chunk_id": "doc003_chunk0036",
+          "metadata": {
+            "end_char": 34821,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 30214,
+            "tier": "core"
+          },
+          "rerank_score": 0.0033504234148098388,
+          "retrieval_score": 0.2682439088821411,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy cơ đợt cấp. Tuy nhiên, một RCT nhỏ (n=29, tất cả tham gia đều dùng ULT với SU đạt mục tiêu khi bắt đầu thử nghiệm) dùng can thiệp giáo dục tập trung vào chế độ ăn ít purin không cho thấy SU thấp hơn so với chế độ ăn thông thường, dù có cải thiện đáng kể kiến thức ăn uống của bệnh nhân. **Siro fructose cao:** Việc nạp 1 gram fructose/kg cân nặng làm tăng SU thêm 1–2 mg/dl trong vòng 2 giờ sau khi ăn. Trong khảo sát sức khỏe và dinh dưỡng quốc gia (Mỹ), việc uống nước ngọt có ga tạo ngọt nhân tạo liên quan đến mức SU cao hơn. Trong nghiên cứu Nurses' Health Study, việc tiêu thụ nhiều siro fructose cao hơn liên quan đến nguy cơ khởi phát gút cao hơn. Tuy nhiên, không có dữ liệu tập trung riêng vào bệnh nhân đã mắc gút. **Giảm cân:** Ban Bỏ phiếu xem xét tác động của giảm cân và các chương trình ăn uống cụ thể (bao gồm chế độ ăn DASH). Do cỡ mẫu nhỏ, nghiên cứu trên bệnh nhân không mắc gút (hoặc không xác định), và nguy cơ sai lệch, độ tin cậy bằng chứng được xếp là rất thấp cho cả SU và"
+        },
+        {
+          "chunk_id": "doc000_chunk0019",
+          "metadata": {
+            "end_char": 11279,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 11017,
+            "tier": "core"
+          },
+          "rerank_score": 0.002736221099148039,
+          "retrieval_score": 0.3389250338077545,
+          "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+        }
+      ],
+      "input_tokens": 1164,
+      "question": "Anh bắt đầu nôn, đau bụng và đi ngoài nhiều lần, không giữ được thức ăn.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0019",
+          "metadata": {
+            "end_char": 18798,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 15409,
+            "tier": "core"
+          },
+          "rerank_score": 0.00010229985472581486,
+          "retrieval_score": 0.24157145619392395,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn."
+        },
+        {
+          "chunk_id": "doc000_chunk0005",
+          "metadata": {
+            "end_char": 3600,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 6.657016376053811e-05,
+          "retrieval_score": 0.18467077612876892,
+          "text": "gút đầu tiên nhưng cũng có khi sớm hơn. Khi đã xuất hiện thì dễ tăng số lượng và khối lượng và có thể loét. Tôphi thường thấy trên sụn vành tai rồi đến khuỷu tay, ngón chân cái, gót chân, mu bàn chân, gân Achille. ○ Bệnh khớp do urat: xuất hiện chậm. Khớp bị cứng, đau khi vận động và làm hạn chế vận động, khớp có thể sưng to vừa phải, không đối xứng, cũng có thể có tôphi kèm theo. Trên Xquang thấy hẹp khớp, hình ảnh khuyết xương hình hốc ở đầu xương. ● Biểu hiện về thận: Urat lắng đọng rải rác ở tổ chức kẽ thận, bể thận, niệu quản. ○ Sỏi thận: 10 - 20% các trường hợp gút, điều kiện thuận lợi là pH nước tiểu quá toan, nồng độ acid uric cao. Sỏi urat thường nhỏ và không cản quang. ○ Tổn thương"
+        },
+        {
+          "chunk_id": "doc000_chunk0013",
+          "metadata": {
+            "end_char": 8238,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 4.908661889889002e-05,
+          "retrieval_score": 0.24306263029575348,
+          "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+        }
+      ],
+      "input_tokens": 1467,
+      "question": "Anh còn thấy chóng mặt khi ngồi dậy, tôi nên đưa anh đến đâu để đánh giá kịp thời?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Anh tôi uống colchicine theo đơn do đau khớp bàn chân, anh có tiền sử bệnh thận.",
+    "Anh bắt đầu nôn, đau bụng và đi ngoài nhiều lần, không giữ được thức ăn.",
+    "Anh còn thấy chóng mặt khi ngồi dậy, tôi nên đưa anh đến đâu để đánh giá kịp thời?"
+  ]
+}

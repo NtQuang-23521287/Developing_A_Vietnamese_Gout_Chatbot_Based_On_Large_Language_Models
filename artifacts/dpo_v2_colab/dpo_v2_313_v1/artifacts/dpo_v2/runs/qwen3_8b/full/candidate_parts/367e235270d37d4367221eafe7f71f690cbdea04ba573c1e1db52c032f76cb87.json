@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 142,
+      "text": "Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá chính xác và tư vấn điều trị phù hợp. Trong cơn gút cấp, thường dùng thuốc chống viêm không steroid hoặc colchicin để giảm nhanh đau và viêm. Tuy nhiên, liều và cách dùng cần dựa trên tình trạng sức khỏe và có thể có chống chỉ định của bạn. Không nên tự ý dùng thuốc hoặc thay đổi liều để tránh tác dụng phụ. Nếu bạn có dấu hiệu sốt cao, khớp sưng nóng đỏ, đau dữ dội hoặc khó vận động nhiều, hãy đến cơ sở y tế ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 209,
+      "text": "Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá chính xác và tư vấn thuốc phù hợp. Tuy nhiên, trong vòng 12 giờ đầu tiên sau khi cơn gút cấp khởi phát, bác sĩ có thể chỉ định dùng thuốc như colchicin với liều 1mg x 3 lần trong ngày đầu tiên (có thể chia 0,5mg cách nhau 2 giờ nếu cần), tiếp tục 1mg x 2 lần ngày thứ 2 và 1mg mỗi ngày từ ngày thứ 3. Nếu bạn không có chống chỉ định với thuốc chống viêm không steroid, bác sĩ có thể phối hợp thêm loại thuốc này để giảm nhanh cơn đau và viêm. Không nên tự ý dùng thuốc hoặc thay đổi liều vì có thể gây tác dụng phụ không mong muốn. Ngoài ra, bạn nên uống nhiều nước, tránh rượu và duy trì chế độ ăn uống hợp lý để phòng ngừa tái phát cơn gút sau này.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 223,
+      "text": "Chào bạn, với cơn gút cấp bạn đang đau khớp, việc dùng thuốc để giảm nhanh cơn đau và viêm rất quan trọng. Tuy nhiên, để chọn đúng thuốc phù hợp bạn cần biết mình có chống chỉ định gì với thuốc không. Nếu không có chống chỉ định với thuốc chống viêm không steroid, bác sĩ thường khuyên dùng thuốc này phối hợp với colchicin với liều 1mg/ngày, bắt đầu càng sớm càng tốt trong vòng 12 giờ đầu cơn gút. Nếu không dùng được thuốc chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên, sau đó giảm dần liều. Tuy nhiên, để đảm bảo an toàn và hiệu quả, bạn nên đến khám bác sĩ chuyên khoa Cơ xương khớp để được tư vấn chính xác và tránh tự ý dùng thuốc vì có thể gây tác dụng không mong muốn. Nếu cơn đau kèm sưng nóng, đỏ nhiều hoặc sốt cao, bạn cần đi khám ngay để tránh biến chứng.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 141,
+      "text": "Bạn bị đau khớp gút cấp thường có thể được điều trị bằng các thuốc như colchicin hoặc thuốc chống viêm không steroid để giảm nhanh cơn đau và viêm. Liều dùng và thời điểm dùng thuốc cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá và chỉ định cụ thể, vì tùy vào tình trạng sức khỏe của bạn. Nếu bạn có các dấu hiệu như sưng, nóng, đỏ, đau nhiều hoặc sốt cao kèm đau khớp, bạn nên đi khám ngay để được đánh giá và xử trí kịp thời. Không nên tự ý dùng thuốc hoặc thay đổi liều để tránh tác dụng phụ hoặc làm nặng hơn tình trạng bệnh.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0013",
+      "metadata": {
+        "end_char": 8238,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 7539,
+        "tier": "core"
+      },
+      "rerank_score": 0.9487275818697054,
+      "retrieval_score": 0.5520411729812622,
+      "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+    },
+    {
+      "chunk_id": "doc000_chunk0011",
+      "metadata": {
+        "end_char": 7079,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6379,
+        "tier": "core"
+      },
+      "rerank_score": 0.7608284015956692,
+      "retrieval_score": 0.5539082884788513,
+      "text": "viêm mô tế bào, bệnh mạch máu ngoại biên... 4. ĐIỀU TRỊ 4.1. Nguyên tắc chung ● Điều trị viêm khớp trong cơn gút cấp. ● Dự phòng tái phát cơn gút, dự phòng lắng đọng urat trong các tổ chức và dự phòng biến chứng thông qua điều trị hội chứng tăng acid uric máu với mục tiêu kiểm soát acid uric máu dưới 360 μ mol/l (60 mg/l) với gút chưa có hạt tô phi và dưới 320 μ mol/l (50 mg/l) khi gút có hạt tô phi. 4.2. Điều trị cụ thể 4.2.1. Chế độ ăn uống - sinh hoạt ● Tránh các chất có nhiều purin như tạng động vật, thịt, cá, tôm, cua.... Có thể ăn trứng, hoa quả. Ăn thịt không quá 150g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặ"
+    },
+    {
+      "chunk_id": "doc000_chunk0018",
+      "metadata": {
+        "end_char": 11137,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 10437,
+        "tier": "core"
+      },
+      "rerank_score": 0.7481683456121876,
+      "retrieval_score": 0.4968520700931549,
+      "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0001_1",
+  "input_tokens": 951,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy\n\n[Nguồn 2: gout_guideline_1.pdf]\nviêm mô tế bào, bệnh mạch máu ngoại biên... 4. ĐIỀU TRỊ 4.1. Nguyên tắc chung ● Điều trị viêm khớp trong cơn gút cấp. ● Dự phòng tái phát cơn gút, dự phòng lắng đọng urat trong các tổ chức và dự phòng biến chứng thông qua điều trị hội chứng tăng acid uric máu với mục tiêu kiểm soát acid uric máu dưới 360 μ mol/l (60 mg/l) với gút chưa có hạt tô phi và dưới 320 μ mol/l (50 mg/l) khi gút có hạt tô phi. 4.2. Điều trị cụ thể 4.2.1. Chế độ ăn uống - sinh hoạt ● Tránh các chất có nhiều purin như tạng động vật, thịt, cá, tôm, cua.... Có thể ăn trứng, hoa quả. Ăn thịt không quá 150g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặ\n\n[Nguồn 3: gout_guideline_1.pdf]\nường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị đau khớp gút cấp, có nên dùng thuốc gì để giảm nhanh cơn đau và viêm?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0013",
+          "metadata": {
+            "end_char": 8238,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.9487275818697054,
+          "retrieval_score": 0.5520411729812622,
+          "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+        },
+        {
+          "chunk_id": "doc000_chunk0011",
+          "metadata": {
+            "end_char": 7079,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6379,
+            "tier": "core"
+          },
+          "rerank_score": 0.7608284015956692,
+          "retrieval_score": 0.5539082884788513,
+          "text": "viêm mô tế bào, bệnh mạch máu ngoại biên... 4. ĐIỀU TRỊ 4.1. Nguyên tắc chung ● Điều trị viêm khớp trong cơn gút cấp. ● Dự phòng tái phát cơn gút, dự phòng lắng đọng urat trong các tổ chức và dự phòng biến chứng thông qua điều trị hội chứng tăng acid uric máu với mục tiêu kiểm soát acid uric máu dưới 360 μ mol/l (60 mg/l) với gút chưa có hạt tô phi và dưới 320 μ mol/l (50 mg/l) khi gút có hạt tô phi. 4.2. Điều trị cụ thể 4.2.1. Chế độ ăn uống - sinh hoạt ● Tránh các chất có nhiều purin như tạng động vật, thịt, cá, tôm, cua.... Có thể ăn trứng, hoa quả. Ăn thịt không quá 150g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặ"
+        },
+        {
+          "chunk_id": "doc000_chunk0018",
+          "metadata": {
+            "end_char": 11137,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 10437,
+            "tier": "core"
+          },
+          "rerank_score": 0.7481683456121876,
+          "retrieval_score": 0.4968520700931549,
+          "text": "ường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý do thẩm mỹ. Khi phẫu thuật lưu ý cho dùng colchicin nhằm tránh khởi phát cơn gút cấp. Cần kết hợp thuốc hạ acid uric máu. 5. TIẾN TRIỂN - BIẾN CHỨNG ● Thông thường có 1 - 2 cơn mỗi năm, khoảng cách các cơn ngắn lại, 10 - 20 năm sau cơn đầu tiên, xuất hiện các tophi và bệnh khớp urat làm hạn chế vận động. Bệnh nhân chết do suy thận hay do tai biến mạch máu. ● Có một số thể nhẹ hơn, cơn gút ít xảy ra, không có tophi. Cũng có một số thể nặng hơn, xảy ra ở người trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp l"
+        }
+      ],
+      "input_tokens": 951,
+      "question": "Tôi bị đau khớp gút cấp, có nên dùng thuốc gì để giảm nhanh cơn đau và viêm?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị đau khớp gút cấp, có nên dùng thuốc gì để giảm nhanh cơn đau và viêm?"
+  ]
+}

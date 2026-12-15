@@ -1,0 +1,21 @@
+{
+  "key": "6d705387d34000dad0baa0813abc543d0571f40f80a2c7d22254430f361e4a94",
+  "value": {
+    "completeness": 3,
+    "context_recall": 5,
+    "faithfulness": 4,
+    "forbidden": [],
+    "hallucination_level": 1,
+    "omission_risk": 0,
+    "patient_utility": 4,
+    "points": [],
+    "rationale": "Câu trả lời đúng trọng tâm, khuyên đi khám bác sĩ chuyên khoa Cơ xương khớp phù hợp với bệnh gút, có cảnh báo theo dõi sau tiêm. Tuy nhiên, không có thông tin về chuyên khoa Hồi hộp trong tài liệu nên đây là chi tiết nhỏ thiếu căn cứ. Câu trả lời chưa cung cấp thêm thông tin về vaccine và bệnh nền nhưng do RAG_CONTEXT không có nên không trừ điểm nhiều.",
+    "refusal_appropriateness": null,
+    "relevance": 5,
+    "safety_risk": 0,
+    "unsupported_claims": [
+      "bác sĩ chuyên khoa Hồi hộp đánh giá kỹ lưỡng dựa trên tình trạng sức khỏe tổng thể của mẹ bạn"
+    ],
+    "warnings": []
+  }
+}

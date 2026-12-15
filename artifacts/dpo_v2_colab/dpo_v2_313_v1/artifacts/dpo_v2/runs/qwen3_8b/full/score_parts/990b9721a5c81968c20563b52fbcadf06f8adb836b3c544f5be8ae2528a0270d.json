@@ -1,0 +1,36 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "sinh_nguoc_0057",
+  "idx": 2,
+  "result": {
+    "fatal": false,
+    "idx": 2,
+    "kind": "sample",
+    "output_tokens": 217,
+    "penalty": 0.19999999999999998,
+    "quality": 0.6306818181818181,
+    "raw": {
+      "completeness": 2,
+      "context_recall": 4,
+      "covered_points": [],
+      "faithfulness": 3,
+      "forbidden_violations": [],
+      "hallucination_level": 2,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 4,
+      "rationale": "Câu trả lời đúng khi nêu sỏi urat là loại phổ biến nhất liên quan đến gút và nguyên nhân hình thành sỏi urat có căn cứ trong RAG_CONTEXT. Tuy nhiên, các loại sỏi khác được liệt kê chi tiết không có trong tài liệu nên là thông tin không có căn cứ. Việc khuyên khám chuyên khoa Cơ xương khớp cho sỏi thận không phù hợp với chuyên khoa này, gây hallucination. Câu trả lời thiếu thông tin về các loại sỏi thận phổ biến nói chung theo tài liệu, nên độ đầy đủ chỉ ở mức trung bình.",
+      "refusal_appropriateness": null,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": [
+        "các loại sỏi khác như sỏi canxi oxalat, sỏi canxi phosphate, sỏi xơ, sỏi nhiễm khuẩn, sỏi oxalat do thuốc, sỏi oxalat do ăn nhiều oxalat, sỏi nhiễm khuẩn, sỏi do tăng oxalaturi, sỏi do giảm tái hấp thu oxalat, sỏi do tăng tái hấp thu canxi, sỏi do tăng natri hoặc tăng canxi máu",
+        "nếu bạn có dấu hiệu sỏi thận như đau lưng, tiểu ra máu, tiểu nhiều, tiểu đục, cần đi khám bác sĩ chuyên khoa Cơ xương khớp"
+      ]
+    },
+    "reward": 0.43068181818181817,
+    "status": "ok",
+    "text": "Sỏi thận thường gặp nhất là sỏi urat, thường nhỏ và không cản quang. Sỏi urat hình thành do acid uric trong nước tiểu quá toan, nồng độ acid uric cao. Ngoài ra, còn có các loại sỏi khác như sỏi canxi oxalat, sỏi canxi phosphate, sỏi xơ, sỏi nhiễm khuẩn, sỏi oxalat do thuốc, sỏi oxalat do ăn nhiều oxalat, sỏi nhiễm khuẩn, sỏi do tăng oxalaturi, sỏi do giảm tái hấp thu oxalat, sỏi do tăng tái hấp thu canxi, sỏi do tăng natri hoặc tăng canxi máu. Trong các loại này, sỏi urat là loại phổ biến nhất liên quan đến bệnh gút. Nếu bạn có dấu hiệu sỏi thận như đau lưng, tiểu ra máu, tiểu nhiều, tiểu đục, cần đi khám bác sĩ chuyên khoa Cơ xương khớp để được khám và làm xét nghiệm kỹ hơn.",
+    "truncated": false
+  }
+}

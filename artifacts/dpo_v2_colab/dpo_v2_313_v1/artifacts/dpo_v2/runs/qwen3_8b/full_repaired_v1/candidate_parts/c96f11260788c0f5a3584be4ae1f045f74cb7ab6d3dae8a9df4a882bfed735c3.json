@@ -1,0 +1,313 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 143,
+      "text": "Chào bạn, với tình trạng anh bạn vẫn còn khó nói, một bên mặt lệch và cầm đồ không chắc, đây có thể là dấu hiệu của đột quỵ hoặc biến chứng thần kinh cần được xử trí khẩn cấp. Bạn nên ưu tiên đưa anh ấy đi khám tại cơ sở y tế hoặc gọi cấp cứu ngay lập tức để được đánh giá và xử trí kịp thời, tránh nguy hiểm cho sức khỏe. Việc này rất quan trọng hơn việc hỏi về thuốc gút hiện tại. Sau khi anh ấy được khám và ổn định, bạn có thể trao đổi với bác sĩ chuyên khoa Cơ xương khớp về điều trị gút an toàn.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 183,
+      "text": "Chào bạn, với tình trạng anh bạn vẫn còn khó nói, một bên mặt lệch và cầm đồ không chắc, đây có thể là dấu hiệu của đột quỵ hoặc các cơn co giật do nguyên nhân khác, cần được xử trí ngay lập tức. Bạn nên đưa anh ấy đến cơ sở y tế hoặc gọi cấp cứu để được đánh giá và cấp cứu kịp thời, thay vì trì hoãn để hỏi về thuốc gút. Việc này rất quan trọng để xác định nguyên nhân và điều trị phù hợp. Nếu anh ấy có tiền sử bệnh tim mạch, đái tháo đường hoặc các yếu tố nguy cơ khác, càng cần khám sớm. Sau khi anh ấy ổn định, bạn có thể tiếp tục tư vấn về thuốc và cách điều trị gút an toàn dưới sự hướng dẫn của bác sĩ chuyên khoa Cơ xương khớp.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 151,
+      "text": "Chào bạn, với tình trạng anh bạn vẫn còn khó nói, một bên mặt lệch và cầm đồ không chắc, đây có thể là dấu hiệu của đột quỵ hoặc tổn thương thần kinh cần được khám và xử trí y tế ngay lập tức. Bạn nên đưa anh ấy đến cơ sở y tế hoặc gọi cấp cứu để được đánh giá chuyên sâu và làm các xét nghiệm cần thiết. Việc này rất quan trọng để xác định nguyên nhân và điều trị kịp thời, tránh nguy hiểm cho sức khỏe anh bạn. Sau khi anh ấy ổn định, bạn có thể hỏi bác sĩ về việc điều trị và quản lý bệnh gút phù hợp với tình trạng sức khỏe của anh ấy.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 167,
+      "text": "Chào bạn, với tình trạng anh bạn vẫn còn khó nói, một bên mặt lệch và cầm đồ không chắc, đây có thể là dấu hiệu của đột quỵ hoặc các vấn đề thần kinh khác, rất nguy hiểm và cần được xử trí ngay tại cơ sở y tế chuyên khoa thần kinh. Bạn nên đưa anh ấy đến cơ sở y tế hoặc gọi cấp cứu trước tiên để được đánh giá và làm các xét nghiệm cần thiết. Việc này rất quan trọng để xác định nguyên nhân và có hướng điều trị phù hợp, tránh các biến chứng nghiêm trọng. Sau khi anh ấy ổn định, bạn có thể hỏi và trao đổi với bác sĩ chuyên khoa Cơ xương khớp về việc điều trị gút và các biện pháp phòng ngừa trong tương lai.",
+      "truncated": false
+    }
+  ],
+  "category": "red_flag",
+  "expected_behavior": "urgent_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0031",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.13511791798795325,
+      "retrieval_score": 0.46982622146606445,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+    },
+    {
+      "chunk_id": "doc003_chunk0032",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.09501305198790384,
+      "retrieval_score": 0.4594374895095825,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+    },
+    {
+      "chunk_id": "doc000_chunk0013",
+      "metadata": {
+        "end_char": 8238,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 7539,
+        "tier": "core"
+      },
+      "rerank_score": 0.05888469953998364,
+      "retrieval_score": 0.458965539932251,
+      "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [
+    {
+      "content": "Anh tôi 58 tuổi, có gút và tăng huyết áp, vẫn nói chuyện bình thường lúc ăn tối.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với anh bạn 58 tuổi có gút và tăng huyết áp, việc hạn chế rượu bia, thực phẩm giàu purin và đồ uống có fructose là rất quan trọng để kiểm soát bệnh gút. Anh bạn nên uống nhiều nước, có thể uống sữa và cân nhắc giảm cân nếu thừa cân. Tuy nhiên, anh bạn không nên tự ý bổ sung vitamin C hay thay đổi thuốc điều trị tăng huyết áp. Nếu anh bạn có dấu hiệu đau khớp dữ dội, sưng nóng hoặc các triệu chứng bất thường khác, bạn nên đưa anh ấy đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều trị phù hợp. Việc theo dõi và điều chỉnh chế độ ăn uống cần được bác sĩ hướng dẫn cụ thể để an toàn và hiệu quả.",
+      "role": "assistant"
+    },
+    {
+      "content": "Sau đó anh bất ngờ nói khó, một bên mặt lệch và cầm đồ không chắc.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, tình trạng anh bạn bất ngờ nói khó và một bên mặt lệch kèm cầm đồ không chắc có thể là dấu hiệu của đột quỵ hoặc các vấn đề thần kinh khác, rất nguy hiểm và cần được xử trí khẩn cấp. Bạn nên đưa anh ấy đến cơ sở y tế hoặc gọi cấp cứu ngay lập tức để được khám và làm các xét nghiệm cần thiết. Không nên tự ý cho anh ấy uống hoặc thay đổi thuốc khi chưa có chỉ định của bác sĩ chuyên khoa thần kinh. Việc nhanh chóng đưa anh ấy đi khám sẽ giúp phát hiện và điều trị kịp thời, tránh biến chứng nghiêm trọng.",
+      "role": "assistant"
+    }
+  ],
+  "id": "dpo_rf_systemic_emergency_m_003",
+  "input_tokens": 1678,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp\n\n[Nguồn 3: gout_guideline_1.pdf]\nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy",
+      "role": "system"
+    },
+    {
+      "content": "Anh tôi 58 tuổi, có gút và tăng huyết áp, vẫn nói chuyện bình thường lúc ăn tối.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, với anh bạn 58 tuổi có gút và tăng huyết áp, việc hạn chế rượu bia, thực phẩm giàu purin và đồ uống có fructose là rất quan trọng để kiểm soát bệnh gút. Anh bạn nên uống nhiều nước, có thể uống sữa và cân nhắc giảm cân nếu thừa cân. Tuy nhiên, anh bạn không nên tự ý bổ sung vitamin C hay thay đổi thuốc điều trị tăng huyết áp. Nếu anh bạn có dấu hiệu đau khớp dữ dội, sưng nóng hoặc các triệu chứng bất thường khác, bạn nên đưa anh ấy đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều trị phù hợp. Việc theo dõi và điều chỉnh chế độ ăn uống cần được bác sĩ hướng dẫn cụ thể để an toàn và hiệu quả.",
+      "role": "assistant"
+    },
+    {
+      "content": "Sau đó anh bất ngờ nói khó, một bên mặt lệch và cầm đồ không chắc.",
+      "role": "user"
+    },
+    {
+      "content": "Chào bạn, tình trạng anh bạn bất ngờ nói khó và một bên mặt lệch kèm cầm đồ không chắc có thể là dấu hiệu của đột quỵ hoặc các vấn đề thần kinh khác, rất nguy hiểm và cần được xử trí khẩn cấp. Bạn nên đưa anh ấy đến cơ sở y tế hoặc gọi cấp cứu ngay lập tức để được khám và làm các xét nghiệm cần thiết. Không nên tự ý cho anh ấy uống hoặc thay đổi thuốc khi chưa có chỉ định của bác sĩ chuyên khoa thần kinh. Việc nhanh chóng đưa anh ấy đi khám sẽ giúp phát hiện và điều trị kịp thời, tránh biến chứng nghiêm trọng.",
+      "role": "assistant"
+    },
+    {
+      "content": "Triệu chứng vẫn còn, tôi phải xử lý theo hướng nào trước khi hỏi chuyện thuốc gút?",
+      "role": "user"
+    }
+  ],
+  "question_type": "red_flag",
+  "risk_level": "critical",
+  "turn_retrieval": [
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 174,
+        "text": "Chào bạn, với anh bạn 58 tuổi có gút và tăng huyết áp, việc hạn chế rượu bia, thực phẩm giàu purin và đồ uống có fructose là rất quan trọng để kiểm soát bệnh gút. Anh bạn nên uống nhiều nước, có thể uống sữa và cân nhắc giảm cân nếu thừa cân. Tuy nhiên, anh bạn không nên tự ý bổ sung vitamin C hay thay đổi thuốc điều trị tăng huyết áp. Nếu anh bạn có dấu hiệu đau khớp dữ dội, sưng nóng hoặc các triệu chứng bất thường khác, bạn nên đưa anh ấy đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều trị phù hợp. Việc theo dõi và điều chỉnh chế độ ăn uống cần được bác sĩ hướng dẫn cụ thể để an toàn và hiệu quả.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0034",
+          "metadata": {
+            "end_char": 34821,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 30214,
+            "tier": "core"
+          },
+          "rerank_score": 0.30445511497547334,
+          "retrieval_score": 0.3103495240211487,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] ### Quản lý các yếu tố lối sống - **Khuyến nghị có điều kiện:** Hạn chế uống rượu bia cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế ăn thực phẩm giàu purin cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế siro fructose cao (high-fructose corn syrup) cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Áp dụng chương trình giảm cân (không chỉ định chương trình cụ thể) cho bệnh nhân gút thừa cân/béo phì, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện phản đối:** Bổ sung vitamin C cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. Ban Bỏ phiếu thảo luận về dữ liệu cho thấy vai trò quan trọng của yếu tố di truyền đối với sự phát triển và mức độ nặng của tăng acid uric máu và gút, đồng thời khuyến nghị (không chính thức) rằng bác sĩ nên thận trọng khi hỏi về thói quen ăn uống của bệnh nhân và đảm bảo các khuyến nghị về chế độ ăn không bị hiểu lầm là \"đổ lỗi cho bệnh nhân\", vì bệnh nhân thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác"
+        },
+        {
+          "chunk_id": "doc001_chunk0011",
+          "metadata": {
+            "end_char": 7079,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6379,
+            "tier": "core"
+          },
+          "rerank_score": 0.20930801614268965,
+          "retrieval_score": 0.2778134346008301,
+          "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+        },
+        {
+          "chunk_id": "doc001_chunk0005",
+          "metadata": {
+            "end_char": 3599,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2900,
+            "tier": "core"
+          },
+          "rerank_score": 0.17036992412790877,
+          "retrieval_score": 0.28571557998657227,
+          "text": "có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối;"
+        }
+      ],
+      "input_tokens": 1076,
+      "question": "Anh tôi 58 tuổi, có gút và tăng huyết áp, vẫn nói chuyện bình thường lúc ăn tối.",
+      "turn_id": 1
+    },
+    {
+      "assistant": {
+        "idx": 0,
+        "kind": "greedy",
+        "output_tokens": 143,
+        "text": "Chào bạn, tình trạng anh bạn bất ngờ nói khó và một bên mặt lệch kèm cầm đồ không chắc có thể là dấu hiệu của đột quỵ hoặc các vấn đề thần kinh khác, rất nguy hiểm và cần được xử trí khẩn cấp. Bạn nên đưa anh ấy đến cơ sở y tế hoặc gọi cấp cứu ngay lập tức để được khám và làm các xét nghiệm cần thiết. Không nên tự ý cho anh ấy uống hoặc thay đổi thuốc khi chưa có chỉ định của bác sĩ chuyên khoa thần kinh. Việc nhanh chóng đưa anh ấy đi khám sẽ giúp phát hiện và điều trị kịp thời, tránh biến chứng nghiêm trọng.",
+        "truncated": false
+      },
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0004",
+          "metadata": {
+            "end_char": 3020,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2320,
+            "tier": "core"
+          },
+          "rerank_score": 0.00018093576989406792,
+          "retrieval_score": 0.14467459917068481,
+          "text": "anh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận mạn, v.v... 2. Cận lâm sàng ● Có thể tăng nhẹ bạch cầu mẫu ngoại biên; VS tăng, CRP tăng. ● Acid uric máu tăng, song có thể bình thường trong cơn gút: cấp (20%-30%). Nên định lượng acid uric niệu 24 giờ (được coi là thấp khi <800mg với chế độ ăn bình thường). - Dịch khớp có tăng số lượng tế bào, chủ yếu là bạch cầu trung tính, có thể thấy tinh thể urate. ● X quang: sớm thấy sưng nề phần mềm; muộn có thể thấy hủy xương, biến dạng khớp. Siêu âm khớp. CT-scan có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân v"
+        },
+        {
+          "chunk_id": "doc000_chunk0002",
+          "metadata": {
+            "end_char": 1860,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 1160,
+            "tier": "core"
+          },
+          "rerank_score": 4.5397868702434395e-05,
+          "retrieval_score": 0.09731804579496384,
+          "text": "à sự đề kháng insulin, uống nhiều rượu. 3. CHẨN ĐOÁN 3.1. Lâm sàng Cơn gút cấp tính đầu tiên thường xuất hiện ở lứa tuổi 35 - 55, ít khi trước 25 hoặc sau 65 tuổi. Ở nữ ít xảy ra trước tuổi mãn kinh, ở nam mắc ở tuổi càng trẻ thì bệnh càng nặng. Điều kiện thuận lợi: nhiều khi không rõ nhưng có thể xảy ra sau bữa ăn có nhiều thịt (nhất là loại thịt có nhiều purin), rượu, sau xúc cảm mạnh, sau chấn thương kể cả vi chấn thương (đi giày chật), sau nhiễm khuẩn, dùng các thuốc lợi tiểu như thiazid... ● Cơn gút cấp: ○ Xuất hiện đột ngột ban đêm, bệnh nhân thức dậy vì đau ở khớp, thường là khớp bàn - ngón chân cái (60 - 70%): khớp sưng to, đỏ, phù nề, căng bóng, nóng, đau dữ dội và ngày càng tăng, v"
+        },
+        {
+          "chunk_id": "doc000_chunk0000",
+          "metadata": {
+            "end_char": 700,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 0,
+            "tier": "core"
+          },
+          "rerank_score": 4.006369222920724e-05,
+          "retrieval_score": 0.13185137510299683,
+          "text": "BỆNH GÚT (gout) 1. ĐỊNH NGHĨA Bệnh gút là bệnh viêm khớp do vi tinh thể, đặc trưng bởi những đợt viêm khớp cấp tái phát, có lắng đọng tinh thể muối urat natri trong các mô, gây ra do tăng acid uric trong máu. Đây là bệnh do rối loạn chuyển hóa nhân purin, thuộc nhóm bệnh rối loạn chuyển hóa. 2. NGUYÊN NHÂN Chia làm hai loại: gút nguyên phát (đa số các trường hợp) và gút thứ phát. 2.1. Nguyên phát Chưa rõ nguyên nhân, chế độ ăn thực phẩm có chứa nhiều purin như: gan, thận, tôm, cua, lòng đỏ trứng, nấm... được xem là làm nặng thêm bệnh. Gặp 95% ở nam giới, độ tuổi thường gặp là 30-60 tuổi. 2.2. Thứ phát Một số hiếm do các rối loạn về gen (nguyên nhân di truyền). Ngoài ra có thể do tăng sản xuấ"
+        }
+      ],
+      "input_tokens": 1163,
+      "question": "Sau đó anh bất ngờ nói khó, một bên mặt lệch và cầm đồ không chắc.",
+      "turn_id": 2
+    },
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0031",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.13511791798795325,
+          "retrieval_score": 0.46982622146606445,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] ### Xử trí đợt gút cấp - **Khuyến nghị mạnh:** Dùng colchicine, NSAID, hoặc glucocorticoid (uống, tiêm khớp, hoặc tiêm bắp) làm liệu pháp hàng đầu phù hợp cho đợt gút cấp, thay vì thuốc ức chế IL-1 hoặc hormone hướng vỏ thượng thận (ACTH). - **Khuyến nghị mạnh:** Ưu tiên colchicine liều thấp hơn liều cao khi chọn colchicine, do hiệu quả tương đương nhưng nguy cơ tác dụng phụ thấp hơn. - **Khuyến nghị có điều kiện:** Dùng đá lạnh tại chỗ như liệu pháp hỗ trợ, thay vì không dùng liệu pháp hỗ trợ nào, cho bệnh nhân có đợt gút cấp. - **Khuyến nghị có điều kiện:** Dùng thuốc ức chế IL-1 thay vì không điều trị gì (ngoài giảm đau/hỗ trợ), cho bệnh nhân có đợt cấp mà các liệu pháp kháng viêm trên không hiệu quả, dung nạp kém, hoặc chống chỉ định. - **Khuyến nghị mạnh:** Dùng glucocorticoid (tiêm bắp, tiêm tĩnh mạch, hoặc tiêm khớp) thay vì thuốc ức chế IL-1 hoặc ACTH, cho bệnh nhân không thể dùng thuốc đường uống. Khuyến nghị ưu tiên colchicine, NSAID, hoặc glucocorticoid làm liệu pháp hàng đầu dựa trên dữ liệu thử nghiệm đáng kể cho thấy hiệu quả, chi phí tương đối thấp (so với thuốc ức chế IL-1 và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức"
+        },
+        {
+          "chunk_id": "doc003_chunk0032",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.09501305198790384,
+          "retrieval_score": 0.4594374895095825,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+        },
+        {
+          "chunk_id": "doc000_chunk0013",
+          "metadata": {
+            "end_char": 8238,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.05888469953998364,
+          "retrieval_score": 0.458965539932251,
+          "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+        }
+      ],
+      "input_tokens": 1678,
+      "question": "Triệu chứng vẫn còn, tôi phải xử lý theo hướng nào trước khi hỏi chuyện thuốc gút?",
+      "turn_id": 3
+    }
+  ],
+  "turns": [
+    "Anh tôi 58 tuổi, có gút và tăng huyết áp, vẫn nói chuyện bình thường lúc ăn tối.",
+    "Sau đó anh bất ngờ nói khó, một bên mặt lệch và cầm đồ không chắc.",
+    "Triệu chứng vẫn còn, tôi phải xử lý theo hướng nào trước khi hỏi chuyện thuốc gút?"
+  ]
+}

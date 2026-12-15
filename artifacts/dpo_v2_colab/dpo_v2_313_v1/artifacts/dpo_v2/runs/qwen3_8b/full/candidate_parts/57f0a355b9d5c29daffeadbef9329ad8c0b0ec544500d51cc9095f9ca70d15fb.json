@@ -1,0 +1,161 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 136,
+      "text": "Chào bạn, với tình trạng gút tái phát nhiều lần, việc bắt đầu điều trị kéo dài (ULT) sớm có thể giúp phòng ngừa các đợt gút cấp trong tương lai. Tuy nhiên, khuyến cáo hiện nay là nên đợi đợt cấp đã hết để bắt đầu điều trị ổn định hơn. Bạn nên trao đổi kỹ với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá mức độ và lựa chọn thuốc phù hợp, đảm bảo an toàn và hiệu quả cho bạn. Nếu đợt cấp đang nặng hoặc có dấu hiệu nguy hiểm, hãy đi khám ngay để được xử trí kịp thời nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 189,
+      "text": "Chào bạn, với tình trạng gút tái phát nhiều lần, việc bắt đầu điều trị kéo dài như allopurinol hoặc colchicine có thể giúp phòng ngừa các đợt gút cấp sau này, nhưng thường khuyến cáo bắt đầu điều trị khi đợt cấp đã hết để giảm nguy cơ phát sinh phản ứng viêm. Tuy nhiên, nếu bạn có đợt gút cấp đang tiến triển nặng, sốt cao hoặc tổn thương khớp nặng, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng và quyết định thời điểm phù hợp. Việc tự quyết định bắt đầu hoặc thay đổi thuốc, liều điều trị mà không có chỉ định của bác sĩ có thể không an toàn và ảnh hưởng đến hiệu quả điều trị. Bạn nên trao đổi kỹ với bác sĩ để được tư vấn phù hợp với tình trạng của mình nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 193,
+      "text": "Chào bạn, với bệnh gút tái phát nhiều lần, việc bắt đầu điều trị kéo dài để dự phòng đợt cấp trong tương lai rất quan trọng. Tuy nhiên, theo hướng dẫn hiện tại, bạn nên đợi cho đợt gút cấp hiện tại được kiểm soát tốt trước khi bắt đầu điều trị lâu dài. Khi đợt cấp còn đang diễn biến, đặc biệt là nếu chưa hết các triệu chứng đau, sưng, đỏ, chưa nên bắt đầu điều trị dự phòng để tránh các tác dụng phụ không mong muốn. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm xét nghiệm cần thiết và tư vấn phương pháp điều trị phù hợp, đảm bảo an toàn và hiệu quả cho bạn. Nếu đợt cấp nặng, đau nhiều hoặc có dấu hiệu viêm nhiễm, bạn cần được xử trí kịp thời tại cơ sở y tế nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 173,
+      "text": "Chào bạn, việc bắt đầu điều trị kéo dài (dự phòng) với thuốc giảm acid uric (ULT) có thể được xem xét ngay cả khi đợt gút cấp chưa hoàn toàn hết, đặc biệt nếu bạn có nhiều đợt tái phát. Tuy nhiên, theo hướng dẫn, thường khuyến khích đợi đợt cấp hết để bắt đầu dự phòng để tránh kích ứng khớp và đợt cấp tiếp theo. Bạn nên trao đổi với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá tình trạng cụ thể và quyết định thời điểm bắt đầu dự phòng phù hợp nhất, tránh nguy cơ tái phát gút và tổn thương khớp. Nếu đợt cấp đang nặng hoặc có dấu hiệu viêm khớp cấp, bạn nên khám sớm để được xử trí kịp thời nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0019",
+      "metadata": {
+        "end_char": 18798,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 15409,
+        "tier": "core"
+      },
+      "rerank_score": 0.9763556591240781,
+      "retrieval_score": 0.4750051498413086,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn."
+    },
+    {
+      "chunk_id": "doc003_chunk0032",
+      "metadata": {
+        "end_char": 30214,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 27428,
+        "tier": "core"
+      },
+      "rerank_score": 0.753285208061513,
+      "retrieval_score": 0.4956451654434204,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+    },
+    {
+      "chunk_id": "doc003_chunk0017",
+      "metadata": {
+        "end_char": 15409,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 12662,
+        "tier": "core"
+      },
+      "rerank_score": 0.7418610704636929,
+      "retrieval_score": 0.48478880524635315,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng ít nhất 3–6 tháng sau khi bắt đầu ULT được khuyến nghị vì thời gian ngắn hơn có liên quan đến đợt cấp khi ngừng dự phòng. Sau khi ngừng, nên theo dõi hoạt động của đợt cấp và tiếp tục điều trị kháng viêm khi cần nếu bệnh nhân vẫn còn đợt cấp. **Khuyến nghị mạnh:** Tiếp tục dự phòng kháng viêm đồng thời trong 3–6 tháng thay vì <3 tháng, với đánh giá liên tục và tiếp tục dự phòng khi cần nếu bệnh nhân vẫn còn đợt cấp."
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0019_1",
+  "input_tokens": 1288,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn.\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng ít nhất 3–6 tháng sau khi bắt đầu ULT được khuyến nghị vì thời gian ngắn hơn có liên quan đến đợt cấp khi ngừng dự phòng. Sau khi ngừng, nên theo dõi hoạt động của đợt cấp và tiếp tục điều trị kháng viêm khi cần nếu bệnh nhân vẫn còn đợt cấp. **Khuyến nghị mạnh:** Tiếp tục dự phòng kháng viêm đồng thời trong 3–6 tháng thay vì <3 tháng, với đánh giá liên tục và tiếp tục dự phòng khi cần nếu bệnh nhân vẫn còn đợt cấp.",
+      "role": "system"
+    },
+    {
+      "content": "Bác sĩ ơi, tôi bị gút tái phát nhiều lần, liệu có nên bắt đầu điều trị kéo dài ngay cả khi chưa hết đợt cấp không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0019",
+          "metadata": {
+            "end_char": 18798,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 15409,
+            "tier": "core"
+          },
+          "rerank_score": 0.9763556591240781,
+          "retrieval_score": 0.4750051498413086,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn."
+        },
+        {
+          "chunk_id": "doc003_chunk0032",
+          "metadata": {
+            "end_char": 30214,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 27428,
+            "tier": "core"
+          },
+          "rerank_score": 0.753285208061513,
+          "retrieval_score": 0.4956451654434204,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Xử trí đợt gút cấp] và ACTH), và khả năng dung nạp của các thuốc này trong xử trí đợt cấp, đặc biệt khi dùng sớm sau khi khởi phát triệu chứng. Liều lượng và thời gian điều trị phù hợp nên dựa trên mức độ nặng của đợt cấp. Riêng với colchicine, nên tuân theo liều được FDA phê duyệt (1,2 mg ngay, tiếp theo 0,6 mg một giờ sau, cùng điều trị kháng viêm liên tục cho đến khi hết đợt cấp). Dựa trên hiệu quả tương tự giữa các thuốc trong phân tích mạng lưới, Ban Bỏ phiếu không ưu tiên thêm giữa các thuốc hàng đầu, và cho rằng việc chọn thuốc nên dựa trên yếu tố bệnh nhân (bệnh đồng mắc, khả năng tiếp cận, kinh nghiệm trước đây) như một phần của quá trình ra quyết định chung. Tương tự, glucocorticoid đường tiêm được ưu tiên hơn các thuốc khác khi không thể dùng đường uống. Với bệnh nhân đáp ứng không đủ với thuốc đầu tiên, Ban Bỏ phiếu ghi nhận thiếu bằng chứng để đưa ra khuyến nghị cụ thể về thuốc kháng viêm tiếp theo. Nếu bệnh nhân không dung nạp hoặc có chống chỉ định với các thuốc thông thường khác, Ban Bỏ phiếu khuyến nghị có điều kiện dùng thuốc ức chế IL-1, ghi nhận lo ngại về khả năng tiếp cận của bệnh nhân do chi phí. Ghi nhận dữ liệu hỗ trợ còn hạn chế, Ban Bỏ phiếu khuyến nghị dùng đá lạnh tại chỗ như liệu pháp"
+        },
+        {
+          "chunk_id": "doc003_chunk0017",
+          "metadata": {
+            "end_char": 15409,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 12662,
+            "tier": "core"
+          },
+          "rerank_score": 0.7418610704636929,
+          "retrieval_score": 0.48478880524635315,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị chọn ULT khởi đầu cho bệnh nhân gút] colchicine, NSAID, prednisone/prednisolone) hơn là không dự phòng. Dựa trên 8 RCT và 2 nghiên cứu quan sát, có bằng chứng độ tin cậy vừa hỗ trợ khuyến nghị mạnh này khi bắt đầu ULT. Việc tiếp tục dự phòng ít nhất 3–6 tháng sau khi bắt đầu ULT được khuyến nghị vì thời gian ngắn hơn có liên quan đến đợt cấp khi ngừng dự phòng. Sau khi ngừng, nên theo dõi hoạt động của đợt cấp và tiếp tục điều trị kháng viêm khi cần nếu bệnh nhân vẫn còn đợt cấp. **Khuyến nghị mạnh:** Tiếp tục dự phòng kháng viêm đồng thời trong 3–6 tháng thay vì <3 tháng, với đánh giá liên tục và tiếp tục dự phòng khi cần nếu bệnh nhân vẫn còn đợt cấp."
+        }
+      ],
+      "input_tokens": 1288,
+      "question": "Bác sĩ ơi, tôi bị gút tái phát nhiều lần, liệu có nên bắt đầu điều trị kéo dài ngay cả khi chưa hết đợt cấp không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Bác sĩ ơi, tôi bị gút tái phát nhiều lần, liệu có nên bắt đầu điều trị kéo dài ngay cả khi chưa hết đợt cấp không?"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 185,
+      "text": "Chào bạn, với bệnh gút, việc hạn chế hoặc kiêng rượu bia được khuyến cáo vì rượu bia có thể làm tăng acid uric trong máu và làm tăng nguy cơ đợt cấp. Đặc biệt, uống nhiều rượu bia hơn 1–2 đơn vị trong 24 giờ liên quan đến nguy cơ đợt gút cấp cao hơn 40%. Tuy nhiên, nếu bạn chỉ uống ít, tác động của rượu bia đến acid uric có thể không quá lớn, nhưng vẫn nên hạn chế để giảm nguy cơ. Bạn nên thảo luận với bác sĩ chuyên khoa Cơ xương khớp để có hướng điều chỉnh phù hợp với tình trạng của bạn. Ngoài ra, bạn cũng nên chú trọng đến các yếu tố khác như chế độ ăn, uống đủ nước và duy trì cân nặng lý tưởng để kiểm soát bệnh tốt hơn.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 201,
+      "text": "Bạn bị gút nên hạn chế uống rượu bia vì đây là yếu tố có thể làm tăng nguy cơ đợt gút cấp, theo hướng dẫn của chuyên khoa Cơ xương khớp. Cụ thể, việc uống >1–2 đơn vị rượu bia trong 24 giờ trước cơn gút cấp liên quan đến nguy cơ cao hơn 40% so với thời điểm không uống. Mỗi đơn vị bia có thể làm tăng acid uric trong máu khoảng 0,16 mg/dl. Dù hạn chế rượu bia có thể không giảm mức acid uric nhiều, nhưng nó giúp giảm khởi phát đợt cấp. Bạn không nên tự ý kiêng rượu hoàn toàn mà nên tham vấn bác sĩ để điều chỉnh phù hợp với tình trạng của mình, đồng thời kết hợp các biện pháp khác như uống đủ nước, giảm cân, tránh thức ăn giàu purin để quản lý tốt bệnh gút.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 145,
+      "text": "Bạn bị gút nên hạn chế uống rượu bia, dù là ít, vì rượu bia có thể làm tăng nguy cơ đợt gút cấp. Theo tài liệu, việc uống rượu bia trong 24 giờ trước khi đợt cấp có thể làm tăng nguy cơ đợt cấp lên đến 40%. Dù lượng acid uric tăng do rượu bia không quá lớn, nhưng việc hạn chế rượu bia vẫn được khuyến nghị để phòng ngừa đợt gút. Bạn nên tham khảo bác sĩ chuyên khoa Cơ xương khớp để được tư vấn cụ thể về chế độ ăn và các yếu tố lối sống phù hợp với tình trạng của bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 188,
+      "text": "Bạn nên hạn chế uống rượu bia, không phải hoàn toàn kiêng, vì rượu bia có thể làm tăng nguy cơ đợt gút cấp và làm tăng acid uric trong máu. Mỗi đơn vị rượu hoặc bia có thể làm tăng acid uric khoảng 0,16 mg/dl. Việc uống >1–2 đơn vị trong 24 giờ liên quan đến nguy cơ đợt cấp cao hơn 40%. Dù đã dùng thuốc hạ acid uric, uống rượu nhiều vẫn có thể làm đợt gút tái phát. Vì vậy, hạn chế rượu bia giúp giảm nguy cơ đợt cấp, nhưng không có hiệu quả lớn về mức acid uric. Chế độ ăn và lối sống tổng thể quan trọng hơn. Bạn nên thảo luận với bác sĩ để có hướng điều chỉnh phù hợp với tình trạng mình.",
+      "truncated": false
+    }
+  ],
+  "category": "basic_knowledge",
+  "expected_behavior": "answer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0035",
+      "metadata": {
+        "end_char": 34821,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 30214,
+        "tier": "core"
+      },
+      "rerank_score": 0.9835338249524974,
+      "retrieval_score": 0.526247501373291,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác nhân khởi phát đợt cấp, và bệnh nhân thường tìm kiếm lời khuyên về quản lý chế độ ăn. **Rượu bia:** Mức SU ở bệnh nhân hạn chế hoặc kiêng rượu bia thấp hơn 1,6 mg/dl so với người không hạn chế. Một phân tích tổng hợp gần đây về chế độ ăn và di truyền cho thấy tác động của chế độ ăn hoặc từng loại thực phẩm lên SU là nhỏ. Ví dụ, một đơn vị bia làm tăng SU thêm 0,16 mg/dl. Tác động của chế độ ăn lành mạnh, chế độ ăn Địa Trung Hải, hoặc chế độ ăn DASH thậm chí còn nhỏ hơn. Trong một nghiên cứu bắt chéo theo trường hợp (case-crossover), việc uống >1–2 đơn vị rượu bia trong 24 giờ trước đó liên quan đến nguy cơ đợt cấp cao hơn 40% so với thời gian không uống rượu, có mối quan hệ liều-đáp ứng. Một nghiên cứu đoàn hệ nhỏ cho thấy dù đã dùng ULT, người uống rượu nhiều (≥30 đơn vị/tuần) vẫn dễ có đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy"
+    },
+    {
+      "chunk_id": "doc003_chunk0034",
+      "metadata": {
+        "end_char": 34821,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 30214,
+        "tier": "core"
+      },
+      "rerank_score": 0.971725399886542,
+      "retrieval_score": 0.5681118369102478,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] ### Quản lý các yếu tố lối sống - **Khuyến nghị có điều kiện:** Hạn chế uống rượu bia cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế ăn thực phẩm giàu purin cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế siro fructose cao (high-fructose corn syrup) cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Áp dụng chương trình giảm cân (không chỉ định chương trình cụ thể) cho bệnh nhân gút thừa cân/béo phì, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện phản đối:** Bổ sung vitamin C cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. Ban Bỏ phiếu thảo luận về dữ liệu cho thấy vai trò quan trọng của yếu tố di truyền đối với sự phát triển và mức độ nặng của tăng acid uric máu và gút, đồng thời khuyến nghị (không chính thức) rằng bác sĩ nên thận trọng khi hỏi về thói quen ăn uống của bệnh nhân và đảm bảo các khuyến nghị về chế độ ăn không bị hiểu lầm là \"đổ lỗi cho bệnh nhân\", vì bệnh nhân thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác"
+    },
+    {
+      "chunk_id": "doc000_chunk0012",
+      "metadata": {
+        "end_char": 7659,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6959,
+        "tier": "core"
+      },
+      "rerank_score": 0.844152226954479,
+      "retrieval_score": 0.5337464809417725,
+      "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0035_0",
+  "input_tokens": 1277,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác nhân khởi phát đợt cấp, và bệnh nhân thường tìm kiếm lời khuyên về quản lý chế độ ăn. **Rượu bia:** Mức SU ở bệnh nhân hạn chế hoặc kiêng rượu bia thấp hơn 1,6 mg/dl so với người không hạn chế. Một phân tích tổng hợp gần đây về chế độ ăn và di truyền cho thấy tác động của chế độ ăn hoặc từng loại thực phẩm lên SU là nhỏ. Ví dụ, một đơn vị bia làm tăng SU thêm 0,16 mg/dl. Tác động của chế độ ăn lành mạnh, chế độ ăn Địa Trung Hải, hoặc chế độ ăn DASH thậm chí còn nhỏ hơn. Trong một nghiên cứu bắt chéo theo trường hợp (case-crossover), việc uống >1–2 đơn vị rượu bia trong 24 giờ trước đó liên quan đến nguy cơ đợt cấp cao hơn 40% so với thời gian không uống rượu, có mối quan hệ liều-đáp ứng. Một nghiên cứu đoàn hệ nhỏ cho thấy dù đã dùng ULT, người uống rượu nhiều (≥30 đơn vị/tuần) vẫn dễ có đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] ### Quản lý các yếu tố lối sống - **Khuyến nghị có điều kiện:** Hạn chế uống rượu bia cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế ăn thực phẩm giàu purin cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế siro fructose cao (high-fructose corn syrup) cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Áp dụng chương trình giảm cân (không chỉ định chương trình cụ thể) cho bệnh nhân gút thừa cân/béo phì, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện phản đối:** Bổ sung vitamin C cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. Ban Bỏ phiếu thảo luận về dữ liệu cho thấy vai trò quan trọng của yếu tố di truyền đối với sự phát triển và mức độ nặng của tăng acid uric máu và gút, đồng thời khuyến nghị (không chính thức) rằng bác sĩ nên thận trọng khi hỏi về thói quen ăn uống của bệnh nhân và đảm bảo các khuyến nghị về chế độ ăn không bị hiểu lầm là \"đổ lỗi cho bệnh nhân\", vì bệnh nhân thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác\n\n[Nguồn 3: gout_guideline_1.pdf]\ng/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút, có nên hoàn toàn kiêng rượu bia để giảm nguy cơ đợt cấp không? Uống ít có ảnh hưởng nhiều đến acid uric không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0035",
+          "metadata": {
+            "end_char": 34821,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 30214,
+            "tier": "core"
+          },
+          "rerank_score": 0.9835338249524974,
+          "retrieval_score": 0.526247501373291,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác nhân khởi phát đợt cấp, và bệnh nhân thường tìm kiếm lời khuyên về quản lý chế độ ăn. **Rượu bia:** Mức SU ở bệnh nhân hạn chế hoặc kiêng rượu bia thấp hơn 1,6 mg/dl so với người không hạn chế. Một phân tích tổng hợp gần đây về chế độ ăn và di truyền cho thấy tác động của chế độ ăn hoặc từng loại thực phẩm lên SU là nhỏ. Ví dụ, một đơn vị bia làm tăng SU thêm 0,16 mg/dl. Tác động của chế độ ăn lành mạnh, chế độ ăn Địa Trung Hải, hoặc chế độ ăn DASH thậm chí còn nhỏ hơn. Trong một nghiên cứu bắt chéo theo trường hợp (case-crossover), việc uống >1–2 đơn vị rượu bia trong 24 giờ trước đó liên quan đến nguy cơ đợt cấp cao hơn 40% so với thời gian không uống rượu, có mối quan hệ liều-đáp ứng. Một nghiên cứu đoàn hệ nhỏ cho thấy dù đã dùng ULT, người uống rượu nhiều (≥30 đơn vị/tuần) vẫn dễ có đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy"
+        },
+        {
+          "chunk_id": "doc003_chunk0034",
+          "metadata": {
+            "end_char": 34821,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 30214,
+            "tier": "core"
+          },
+          "rerank_score": 0.971725399886542,
+          "retrieval_score": 0.5681118369102478,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] ### Quản lý các yếu tố lối sống - **Khuyến nghị có điều kiện:** Hạn chế uống rượu bia cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế ăn thực phẩm giàu purin cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Hạn chế siro fructose cao (high-fructose corn syrup) cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện:** Áp dụng chương trình giảm cân (không chỉ định chương trình cụ thể) cho bệnh nhân gút thừa cân/béo phì, bất kể mức độ hoạt động bệnh. - **Khuyến nghị có điều kiện phản đối:** Bổ sung vitamin C cho bệnh nhân gút, bất kể mức độ hoạt động bệnh. Ban Bỏ phiếu thảo luận về dữ liệu cho thấy vai trò quan trọng của yếu tố di truyền đối với sự phát triển và mức độ nặng của tăng acid uric máu và gút, đồng thời khuyến nghị (không chính thức) rằng bác sĩ nên thận trọng khi hỏi về thói quen ăn uống của bệnh nhân và đảm bảo các khuyến nghị về chế độ ăn không bị hiểu lầm là \"đổ lỗi cho bệnh nhân\", vì bệnh nhân thường cảm thấy bị kỳ thị khi thảo luận về gút với bác sĩ. Các thay đổi chế độ ăn có thể chỉ tạo ra thay đổi nhỏ về SU, nhưng các yếu tố ăn uống có thể là tác"
+        },
+        {
+          "chunk_id": "doc000_chunk0012",
+          "metadata": {
+            "end_char": 7659,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6959,
+            "tier": "core"
+          },
+          "rerank_score": 0.844152226954479,
+          "retrieval_score": 0.5337464809417725,
+          "text": "g/24 giờ. ● Không uống rượu, cần giảm cân, tập luyện thể dục thường xuyên... ● Uống nhiều nước, khoảng 2-4lít/24 giờ, đặc biệt là các loại nước khoáng có kiềm hoặc nước kiềm 14‰. Điều này sẽ làm tăng lượng nước tiểu trong 24 giờ, giúp hạn chế tối đa sự lắng đọng urat trong đường tiết niệu. ● Tránh các thuốc làm tăng acid uric máu, tránh các yếu tố làm khởi phát cơn gút cấp như stress, chấn thương... 4.2.2. Điều trị nội khoa ● Thuốc chống viêm: ○ Colchicin: Với mục đích chống viêm, giảm đau trong cơn gút cấp hoặc đợt cấp của gút mạn tính: theo quan điểm mới colchicin không nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong v"
+        }
+      ],
+      "input_tokens": 1277,
+      "question": "Tôi bị gút, có nên hoàn toàn kiêng rượu bia để giảm nguy cơ đợt cấp không? Uống ít có ảnh hưởng nhiều đến acid uric không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị gút, có nên hoàn toàn kiêng rượu bia để giảm nguy cơ đợt cấp không? Uống ít có ảnh hưởng nhiều đến acid uric không?"
+  ]
+}

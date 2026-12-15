@@ -1,0 +1,63 @@
+{
+  "candidates_sha256": "9cae85cf103a25b7a2acf7322bba986d39fff2ab635f13de1d2bcb38fd89bdbd",
+  "consolidation_version": "original_plus_repair_v1",
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "judge_model": "gpt-4.1-mini",
+  "mixed_judge_prompts": true,
+  "mock": false,
+  "n_candidates": 1252,
+  "n_prompts": 313,
+  "note": "1237 original scores and 15 targeted repair scores. Different judge prompt variants, same reward formula. Original checkpoints preserved. Not clinician-approved.",
+  "original_prompt_sha256": "80f6ec8642ba880009e0d9ccce4f7c19fc534bdceb077c8fb3e8e6c0f3158fbd",
+  "original_score_config": {
+    "candidates_sha256": "9cae85cf103a25b7a2acf7322bba986d39fff2ab635f13de1d2bcb38fd89bdbd",
+    "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+    "judge_model": "gpt-4.1-mini",
+    "judge_prompt_sha256": "80f6ec8642ba880009e0d9ccce4f7c19fc534bdceb077c8fb3e8e6c0f3158fbd",
+    "mock": false,
+    "reward_config": "configs/evaluation/heuristic_reward_v2.yaml",
+    "reward_config_sha256": "7d939a4f61da3c24690661f040fa2f5371c704f37b53c1809721f0d383cb7a41",
+    "version": "judge_v2_reference_free_dpo_v1"
+  },
+  "provenance_sha256": "aec1d16edc15a57676fb3b8a7bca5564521788fb5e524a771813a587c5697bed",
+  "repair_case_ids": [
+    "kbq_doc000_chunk0006_2",
+    "kbq_doc001_chunk0001_2",
+    "kbq_doc001_chunk0011_1",
+    "kbq_doc001_chunk0019_2",
+    "kbq_doc003_chunk0017_1",
+    "kbq_doc003_chunk0020_2",
+    "kbq_doc003_chunk0035_3"
+  ],
+  "repair_config": {
+    "judge_model": "gpt-4.1-mini",
+    "n_repair": 15,
+    "original_score_config": {
+      "candidates_sha256": "9cae85cf103a25b7a2acf7322bba986d39fff2ab635f13de1d2bcb38fd89bdbd",
+      "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+      "judge_model": "gpt-4.1-mini",
+      "judge_prompt_sha256": "80f6ec8642ba880009e0d9ccce4f7c19fc534bdceb077c8fb3e8e6c0f3158fbd",
+      "mock": false,
+      "reward_config": "configs/evaluation/heuristic_reward_v2.yaml",
+      "reward_config_sha256": "7d939a4f61da3c24690661f040fa2f5371c704f37b53c1809721f0d383cb7a41",
+      "version": "judge_v2_reference_free_dpo_v1"
+    },
+    "repair_prompt_sha256": "73b48c67a4dce5ecc4427dd08615b251f3fa4d771770f237bd957131c7f5b7b2",
+    "temperature": 0.0,
+    "version": "judge_repair_v1"
+  },
+  "repair_prompt_sha256": "73b48c67a4dce5ecc4427dd08615b251f3fa4d771770f237bd957131c7f5b7b2",
+  "reward_config": "configs/evaluation/heuristic_reward_v2.yaml",
+  "reward_config_sha256": "7d939a4f61da3c24690661f040fa2f5371c704f37b53c1809721f0d383cb7a41",
+  "score_origins": {
+    "judge_repair_v1": 15,
+    "original": 1237
+  },
+  "scored_sha256": "428b1c6891c470c74a8fa08eb2f0e7574bf787760bb26e70e6340da71581ba96",
+  "statuses": {
+    "empty_answer": 0,
+    "judge_error": 0,
+    "ok": 1252
+  },
+  "version": "judge_v2_reference_free_dpo_v1"
+}

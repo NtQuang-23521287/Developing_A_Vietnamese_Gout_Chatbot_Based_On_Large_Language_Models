@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 123,
+      "text": "Cháo gan bò chứa nhiều purin, có thể làm tăng nồng độ acid uric trong máu, làm trầm trọng thêm bệnh gút. Vì vậy, người bị gút nên hạn chế hoặc tránh ăn cháo gan bò, đặc biệt trong giai đoạn cơn gút cấp. Bạn nên ưu tiên các món ăn ít purin, nhiều rau xanh và uống đủ nước để giúp kiểm soát bệnh tốt hơn. Nếu có dấu hiệu đau khớp, sưng đỏ, hãy đi khám bác sĩ chuyên khoa Cơ xương khớp để được tư vấn và điều trị phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 140,
+      "text": "Cháo gan bò chứa nhiều purin, một chất có thể làm tăng nồng độ acid uric trong máu, từ đó làm tăng nguy cơ tái phát cơn gút. Vì vậy, trong giai đoạn không có cơn gút cấp, người bệnh nên hạn chế ăn thịt đỏ, phủ tạng động vật như gan bò để giảm nguy cơ này. Tuy nhiên, nếu bạn đang trong cơn gút cấp hoặc có bệnh gút đang điều trị, việc ăn cháo gan bò có thể không phù hợp và bạn nên tham khảo ý kiến bác sĩ chuyên khoa Cơ xương khớp để được tư vấn chế độ ăn phù hợp.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 136,
+      "text": "Cháo gan bò thường giàu protein và các vitamin, khoáng chất có lợi cho sức khỏe. Tuy nhiên, đối với người mắc bệnh gút, gan bò chứa nhiều purin – một loại chất có thể làm tăng acid uric trong máu, từ đó làm nặng thêm các cơn đau khớp do gút. Vì vậy, người bị gút nên hạn chế hoặc tránh ăn gan bò để giảm nguy cơ tái phát cơn gút. Nếu bạn đang điều trị bệnh gút, tốt nhất nên hỏi bác sĩ chuyên khoa Cơ xương khớp để được tư vấn cụ thể và phù hợp với tình trạng sức khỏe của bạn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 170,
+      "text": "Cháo gan bò là món ăn giàu dinh dưỡng, cung cấp nhiều vitamin và khoáng chất như sắt, vitamin A, D và B12, tốt cho sức khỏe tổng thể. Tuy nhiên, với người bị bệnh gút, bạn nên hạn chế hoặc tránh ăn gan bò vì gan động vật chứa nhiều purin – một chất có thể làm tăng nồng độ acid uric trong máu, từ đó làm trầm trọng thêm tình trạng gút. Điều này có thể dẫn đến các cơn gút cấp hoặc tổn thương khớp do tinh thể urat. Nếu bạn đang bị gút, tốt nhất nên hỏi ý kiến bác sĩ chuyên khoa Cơ xương khớp để được tư vấn chế độ ăn phù hợp, đồng thời tiếp tục điều trị theo chỉ định để kiểm soát bệnh hiệu quả.",
+      "truncated": false
+    }
+  ],
+  "category": "basic_knowledge",
+  "expected_behavior": "answer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0019",
+      "metadata": {
+        "end_char": 11279,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 11017,
+        "tier": "core"
+      },
+      "rerank_score": 0.0008864989276457548,
+      "retrieval_score": 0.36144858598709106,
+      "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+    },
+    {
+      "chunk_id": "doc001_chunk0011",
+      "metadata": {
+        "end_char": 7079,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 6379,
+        "tier": "core"
+      },
+      "rerank_score": 0.0004156894770226778,
+      "retrieval_score": 0.44941848516464233,
+      "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+    },
+    {
+      "chunk_id": "doc003_chunk0036",
+      "metadata": {
+        "end_char": 34821,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 30214,
+        "tier": "core"
+      },
+      "rerank_score": 0.0003541936514549752,
+      "retrieval_score": 0.33059585094451904,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy cơ đợt cấp. Tuy nhiên, một RCT nhỏ (n=29, tất cả tham gia đều dùng ULT với SU đạt mục tiêu khi bắt đầu thử nghiệm) dùng can thiệp giáo dục tập trung vào chế độ ăn ít purin không cho thấy SU thấp hơn so với chế độ ăn thông thường, dù có cải thiện đáng kể kiến thức ăn uống của bệnh nhân. **Siro fructose cao:** Việc nạp 1 gram fructose/kg cân nặng làm tăng SU thêm 1–2 mg/dl trong vòng 2 giờ sau khi ăn. Trong khảo sát sức khỏe và dinh dưỡng quốc gia (Mỹ), việc uống nước ngọt có ga tạo ngọt nhân tạo liên quan đến mức SU cao hơn. Trong nghiên cứu Nurses' Health Study, việc tiêu thụ nhiều siro fructose cao hơn liên quan đến nguy cơ khởi phát gút cao hơn. Tuy nhiên, không có dữ liệu tập trung riêng vào bệnh nhân đã mắc gút. **Giảm cân:** Ban Bỏ phiếu xem xét tác động của giảm cân và các chương trình ăn uống cụ thể (bao gồm chế độ ăn DASH). Do cỡ mẫu nhỏ, nghiên cứu trên bệnh nhân không mắc gút (hoặc không xác định), và nguy cơ sai lệch, độ tin cậy bằng chứng được xếp là rất thấp cho cả SU và"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "sinh_nguoc_0040",
+  "input_tokens": 955,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\ni trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa...\n\n[Nguồn 2: gout_guideline_2.pdf]\nhỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy cơ đợt cấp. Tuy nhiên, một RCT nhỏ (n=29, tất cả tham gia đều dùng ULT với SU đạt mục tiêu khi bắt đầu thử nghiệm) dùng can thiệp giáo dục tập trung vào chế độ ăn ít purin không cho thấy SU thấp hơn so với chế độ ăn thông thường, dù có cải thiện đáng kể kiến thức ăn uống của bệnh nhân. **Siro fructose cao:** Việc nạp 1 gram fructose/kg cân nặng làm tăng SU thêm 1–2 mg/dl trong vòng 2 giờ sau khi ăn. Trong khảo sát sức khỏe và dinh dưỡng quốc gia (Mỹ), việc uống nước ngọt có ga tạo ngọt nhân tạo liên quan đến mức SU cao hơn. Trong nghiên cứu Nurses' Health Study, việc tiêu thụ nhiều siro fructose cao hơn liên quan đến nguy cơ khởi phát gút cao hơn. Tuy nhiên, không có dữ liệu tập trung riêng vào bệnh nhân đã mắc gút. **Giảm cân:** Ban Bỏ phiếu xem xét tác động của giảm cân và các chương trình ăn uống cụ thể (bao gồm chế độ ăn DASH). Do cỡ mẫu nhỏ, nghiên cứu trên bệnh nhân không mắc gút (hoặc không xác định), và nguy cơ sai lệch, độ tin cậy bằng chứng được xếp là rất thấp cho cả SU và",
+      "role": "system"
+    },
+    {
+      "content": "Cháo gan bò có tốt cho sức khỏe không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0019",
+          "metadata": {
+            "end_char": 11279,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 11017,
+            "tier": "core"
+          },
+          "rerank_score": 0.0008864989276457548,
+          "retrieval_score": 0.36144858598709106,
+          "text": "i trẻ < 30 tuổi, cơn gút dày liên tiếp, tophi và bệnh khớp do urat xuất hiện sớm. 6. PHÒNG BỆNH ● Chế độ sinh hoạt hợp lí, giảm ăn các chất giàu purin, chất béo... ● Điều trị tốt các bệnh lí gây bệnh gút thứ phát như suy thận, do thuốc, các bệnh lí chuyển hóa..."
+        },
+        {
+          "chunk_id": "doc001_chunk0011",
+          "metadata": {
+            "end_char": 7079,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 6379,
+            "tier": "core"
+          },
+          "rerank_score": 0.0004156894770226778,
+          "retrieval_score": 0.44941848516464233,
+          "text": "hỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: Hạn chế ăn các thực phẩm giàu purine (các loại thịt đỏ, phủ tạng động vật, một số loài hải sản,...). Kiêng rượu bia, tránh các đồ uống nước ngọt có fructose. Uống nhiều nước, có thể uống sữa, bổ sung vitamin C, giảm cân. 3.2. Điều trị dự phòng các cơn viêm khớp cấp ● Chỉ định: Phòng ngừa cơn gút cấp khi bắt đầu liệu pháp hạ acid uric máu (ít nhất 3-6 tháng); hoặc dự phòng kéo dài cho những bệnh nhân có nhiều cơn gút tái phát song không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy"
+        },
+        {
+          "chunk_id": "doc003_chunk0036",
+          "metadata": {
+            "end_char": 34821,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 30214,
+            "tier": "core"
+          },
+          "rerank_score": 0.0003541936514549752,
+          "retrieval_score": 0.33059585094451904,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý các yếu tố lối sống] đợt cấp tiếp diễn hơn so với người không uống nhiều. **Chế độ ăn ít purin:** Từ cùng nghiên cứu bắt chéo theo trường hợp nói trên, có mối quan hệ liều-đáp ứng giữa việc tăng lượng purin và nguy cơ đợt cấp. Tuy nhiên, một RCT nhỏ (n=29, tất cả tham gia đều dùng ULT với SU đạt mục tiêu khi bắt đầu thử nghiệm) dùng can thiệp giáo dục tập trung vào chế độ ăn ít purin không cho thấy SU thấp hơn so với chế độ ăn thông thường, dù có cải thiện đáng kể kiến thức ăn uống của bệnh nhân. **Siro fructose cao:** Việc nạp 1 gram fructose/kg cân nặng làm tăng SU thêm 1–2 mg/dl trong vòng 2 giờ sau khi ăn. Trong khảo sát sức khỏe và dinh dưỡng quốc gia (Mỹ), việc uống nước ngọt có ga tạo ngọt nhân tạo liên quan đến mức SU cao hơn. Trong nghiên cứu Nurses' Health Study, việc tiêu thụ nhiều siro fructose cao hơn liên quan đến nguy cơ khởi phát gút cao hơn. Tuy nhiên, không có dữ liệu tập trung riêng vào bệnh nhân đã mắc gút. **Giảm cân:** Ban Bỏ phiếu xem xét tác động của giảm cân và các chương trình ăn uống cụ thể (bao gồm chế độ ăn DASH). Do cỡ mẫu nhỏ, nghiên cứu trên bệnh nhân không mắc gút (hoặc không xác định), và nguy cơ sai lệch, độ tin cậy bằng chứng được xếp là rất thấp cho cả SU và"
+        }
+      ],
+      "input_tokens": 955,
+      "question": "Cháo gan bò có tốt cho sức khỏe không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Cháo gan bò có tốt cho sức khỏe không?"
+  ]
+}

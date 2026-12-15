@@ -1,0 +1,161 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 219,
+      "text": "Chào bạn, việc lựa chọn thuốc điều trị bệnh gút khi bạn có tiền sử bệnh tim cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng dựa trên tình trạng sức khỏe tổng thể, đặc biệt là các yếu tố nguy cơ tim mạch. Theo hướng dẫn hiện nay, febuxostat và allopurinol đều có thể được cân nhắc, nhưng có những nghiên cứu cho thấy việc bắt đầu febuxostat không làm tăng đáng kể nguy cơ biến cố tim mạch nặng so với allopurinol, thậm chí có nghiên cứu cho thấy nguy cơ thấp hơn ở một số trường hợp. Tuy nhiên, do còn nhiều hạn chế trong bằng chứng và nguy cơ phụ thuộc vào nhiều yếu tố cá nhân, bác sĩ sẽ phối hợp với bạn để quyết định thuốc phù hợp nhất, đảm bảo kiểm soát tốt bệnh gút và giảm nguy cơ biến chứng tim mạch. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa để được tư vấn chính xác và an toàn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 171,
+      "text": "Chào bạn, với tình trạng bạn đang dùng febuxostat và có tiền sử bệnh tim, việc lựa chọn thuốc hạ acid uric cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng dựa trên tình trạng sức khỏe tổng thể, đặc biệt là các bệnh tim mạch. Theo hướng dẫn, febuxostat có thể có một số nguy cơ tim mạch chưa rõ ràng, nhưng hiện tại chưa có bằng chứng chắc chắn về lợi ích hoặc nguy cơ vượt trội so với các thuốc khác như allopurinol. Việc thay đổi thuốc nên dựa trên đánh giá của bác sĩ và không nên tự ý quyết định để tránh nguy cơ rủi ro. Bạn nên trao đổi trực tiếp với bác sĩ để được tư vấn phù hợp và an toàn nhất nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 208,
+      "text": "Bạn có tiền sử bệnh tim và đang dùng febuxostat, việc cân nhắc đổi thuốc để giảm nguy cơ tử vong do tim mạch cần được bác sĩ chuyên khoa Cơ xương khớp đánh giá kỹ lưỡng dựa trên tình trạng cụ thể của bạn. Theo hướng dẫn, febuxostat có thể có một số mối liên hệ chưa rõ ràng với nguy cơ tim mạch, nhưng cũng có thể là lựa chọn phù hợp nếu bệnh gút được kiểm soát tốt. Bác sĩ sẽ cân nhắc giữa lợi ích kiểm soát acid uric và nguy cơ tiềm ẩn, đồng thời đưa ra quyết định chung dựa trên tình trạng tim mạch và bệnh gút của bạn. Bạn không nên tự ý đổi thuốc hoặc thay đổi liều mà không có chỉ định của bác sĩ để tránh nguy hiểm. Nếu có dấu hiệu bất thường như đau ngực, khó thở, đau đầu dữ dội hoặc các triệu chứng khác, hãy đi khám ngay tại cơ sở y tế.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 190,
+      "text": "Bạn đang dùng febuxostat và có tiền sử bệnh tim, việc này có thể làm tăng nguy cơ biến cố tim mạch theo một số nghiên cứu, nhưng hiện tại chưa có bằng chứng rõ ràng cho thấy febuxostat gây tử vong trực tiếp do tim mạch hơn so với allopurinol. Vì thế, việc đổi sang thuốc khác không phải lúc nào cũng cần thiết. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để bác sĩ đánh giá toàn diện tình trạng của bạn, cân nhắc nguy cơ và lợi ích của thuốc hiện tại cũng như các thuốc thay thế khác. Bác sĩ sẽ giúp bạn đưa ra quyết định phù hợp nhất, đảm bảo kiểm soát tốt bệnh gút mà vẫn an toàn cho sức khỏe tim mạch của bạn. Không tự ý đổi thuốc hoặc thay đổi liều khi chưa có chỉ định của bác sĩ nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0025",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 0.981979260068153,
+      "retrieval_score": 0.6588040590286255,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra"
+    },
+    {
+      "chunk_id": "doc003_chunk0026",
+      "metadata": {
+        "end_char": 24220,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 19600,
+        "tier": "core"
+      },
+      "rerank_score": 0.5635581154468929,
+      "retrieval_score": 0.4934735894203186,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra acid uric niệu cho bệnh nhân cân nhắc hoặc đang dùng thuốc tăng thải acid uric. - **Khuyến nghị có điều kiện phản đối:** Kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Một nghiên cứu quan sát đơn lẻ cho thấy mức acid uric niệu 24 giờ cao hơn và mức acid uric niệu không phân ly cao hơn liên quan đến sỏi tiết niệu. Tuy nhiên, Ban Bỏ phiếu chỉ ra rằng khó khăn trong thu thập nước tiểu 24 giờ hoặc xét nghiệm dựa trên biểu đồ chuẩn, vốn có thể bị ảnh hưởng bởi chế độ ăn, làm giảm giá trị của xét nghiệm này khi bằng chứng rất thấp. Không tìm thấy bằng chứng hỗ trợ khuyến nghị kiểm tra acid uric niệu hoặc kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Ban Bỏ phiếu ủng hộ thực hành chuẩn: bệnh nhân có sỏi thận đã biết hoặc CKD vừa–nặng (giai đoạn >3) không nên dùng thuốc tăng thải acid uric. Với bệnh nhân dùng loại thuốc này, cần tư vấn về việc uống đủ nước, nhưng không cần kê thêm thuốc kiềm hóa do thiếu bằng chứng hiệu quả. Vì việc sử dụng thuốc tăng thải acid uric vẫn còn ít"
+    },
+    {
+      "chunk_id": "doc003_chunk0012",
+      "metadata": {
+        "end_char": 12662,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 8986,
+        "tier": "core"
+      },
+      "rerank_score": 0.05717659415987708,
+      "retrieval_score": 0.39271342754364014,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cao hơn. Trong một nghiên cứu đơn lẻ (bằng chứng độ tin cậy vừa), bệnh nhân có ≤2 đợt cấp trước đó (không quá 1 đợt trong năm trước) được ngẫu nhiên dùng febuxostat (so với giả dược) ít có khả năng bị đợt cấp tiếp theo hơn (30% so với 41%; P<0,05). Các đặc điểm riêng ở bệnh nhân có đợt cấp thưa (ví dụ: SU >9 mg/dl, CKD, CVD) có thể ảnh hưởng đến cân nhắc lợi ích – nguy cơ đã được xem xét, nhưng do thiếu dữ liệu cho các phân nhóm này, Ban Bỏ phiếu không đưa ra khuyến nghị mạnh hơn riêng cho các nhóm này. **Khuyến nghị có điều kiện phản đối:** Bắt đầu ULT ở bệnh nhân đang trải qua đợt gút cấp đầu tiên. **Tuy nhiên,** bắt đầu ULT được khuyến nghị có điều kiện ủng hộ ở bệnh nhân có CKD vừa–nặng đồng mắc (giai đoạn ≥3), nồng độ SU >9 mg/dl, hoặc sỏi tiết niệu. Mặc dù khuyến nghị có điều kiện phản đối việc bắt đầu ULT sau đợt cấp đầu tiên ở bệnh nhân gút \"không phức tạp\", Ban Bỏ phiếu ghi nhận ý kiến Ban Bệnh nhân và công nhận có thể có những bệnh nhân muốn (hoặc được lợi từ) ULT sớm hơn, nhấn mạnh tầm quan trọng của việc ra quyết định chung (shared decision-making). Đối với bệnh nhân CKD vừa–nặng, khả năng tiến triển bệnh gút và hình thành tophi lâm sàng cao hơn; các lựa chọn điều trị"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0024_1",
+  "input_tokens": 1502,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra acid uric niệu cho bệnh nhân cân nhắc hoặc đang dùng thuốc tăng thải acid uric. - **Khuyến nghị có điều kiện phản đối:** Kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Một nghiên cứu quan sát đơn lẻ cho thấy mức acid uric niệu 24 giờ cao hơn và mức acid uric niệu không phân ly cao hơn liên quan đến sỏi tiết niệu. Tuy nhiên, Ban Bỏ phiếu chỉ ra rằng khó khăn trong thu thập nước tiểu 24 giờ hoặc xét nghiệm dựa trên biểu đồ chuẩn, vốn có thể bị ảnh hưởng bởi chế độ ăn, làm giảm giá trị của xét nghiệm này khi bằng chứng rất thấp. Không tìm thấy bằng chứng hỗ trợ khuyến nghị kiểm tra acid uric niệu hoặc kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Ban Bỏ phiếu ủng hộ thực hành chuẩn: bệnh nhân có sỏi thận đã biết hoặc CKD vừa–nặng (giai đoạn >3) không nên dùng thuốc tăng thải acid uric. Với bệnh nhân dùng loại thuốc này, cần tư vấn về việc uống đủ nước, nhưng không cần kê thêm thuốc kiềm hóa do thiếu bằng chứng hiệu quả. Vì việc sử dụng thuốc tăng thải acid uric vẫn còn ít\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cao hơn. Trong một nghiên cứu đơn lẻ (bằng chứng độ tin cậy vừa), bệnh nhân có ≤2 đợt cấp trước đó (không quá 1 đợt trong năm trước) được ngẫu nhiên dùng febuxostat (so với giả dược) ít có khả năng bị đợt cấp tiếp theo hơn (30% so với 41%; P<0,05). Các đặc điểm riêng ở bệnh nhân có đợt cấp thưa (ví dụ: SU >9 mg/dl, CKD, CVD) có thể ảnh hưởng đến cân nhắc lợi ích – nguy cơ đã được xem xét, nhưng do thiếu dữ liệu cho các phân nhóm này, Ban Bỏ phiếu không đưa ra khuyến nghị mạnh hơn riêng cho các nhóm này. **Khuyến nghị có điều kiện phản đối:** Bắt đầu ULT ở bệnh nhân đang trải qua đợt gút cấp đầu tiên. **Tuy nhiên,** bắt đầu ULT được khuyến nghị có điều kiện ủng hộ ở bệnh nhân có CKD vừa–nặng đồng mắc (giai đoạn ≥3), nồng độ SU >9 mg/dl, hoặc sỏi tiết niệu. Mặc dù khuyến nghị có điều kiện phản đối việc bắt đầu ULT sau đợt cấp đầu tiên ở bệnh nhân gút \"không phức tạp\", Ban Bỏ phiếu ghi nhận ý kiến Ban Bệnh nhân và công nhận có thể có những bệnh nhân muốn (hoặc được lợi từ) ULT sớm hơn, nhấn mạnh tầm quan trọng của việc ra quyết định chung (shared decision-making). Đối với bệnh nhân CKD vừa–nặng, khả năng tiến triển bệnh gút và hình thành tophi lâm sàng cao hơn; các lựa chọn điều trị",
+      "role": "system"
+    },
+    {
+      "content": "Tôi đang dùng febuxostat và có tiền sử bệnh tim, liệu tôi có nên đổi sang thuốc khác để tránh nguy cơ tử vong do tim mạch không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0025",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.981979260068153,
+          "retrieval_score": 0.6588040590286255,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] quan đến 3 kết cục tim mạch phụ khác (nhồi máu cơ tim không tử vong, đột quỵ không tử vong, hoặc tái thông mạch khẩn cấp do đau thắt ngực không ổn định). Việc diễn giải các kết quả này phức tạp do tỷ lệ bỏ cuộc cao với đa số tử vong xảy ra sau khi ngừng ULT. Hơn nữa, do không có nhóm chứng không điều trị, nguy cơ tim mạch tuyệt đối liên quan đến febuxostat vẫn chưa rõ. Một nghiên cứu quan sát lớn (không chọn lọc theo CVD) không cho thấy tăng nguy cơ tim mạch hay tử vong toàn bộ liên quan đến bắt đầu febuxostat so với allopurinol khi dùng phương pháp kiểm soát nhiễu do chỉ định. Một nghiên cứu khác dùng cơ sở dữ liệu bảo hiểm quản lý cho thấy nguy cơ biến cố tim mạch nặng thấp hơn ở người bắt đầu febuxostat so với allopurinol, dù việc kiểm soát nhiễu do chỉ định có thể chưa đầy đủ. Đại diện Ban Bệnh nhân cho biết các thành viên sẵn sàng chấp nhận \"một số\" nguy cơ tim mạch gia tăng miễn là điều trị kiểm soát tốt bệnh gút của họ. Do đó, như với nhiều quyết định có khuyến nghị điều kiện, bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra"
+        },
+        {
+          "chunk_id": "doc003_chunk0026",
+          "metadata": {
+            "end_char": 24220,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 19600,
+            "tier": "core"
+          },
+          "rerank_score": 0.5635581154468929,
+          "retrieval_score": 0.4934735894203186,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Khuyến nghị cho bệnh nhân dùng các thuốc ULT cụ thể] bác sĩ và bệnh nhân nên tham gia ra quyết định chung khi cân nhắc febuxostat cho bệnh nhân nguy cơ tim mạch cao. **Thuốc tăng thải acid uric (Uricosuric)** - **Khuyến nghị có điều kiện phản đối:** Kiểm tra acid uric niệu cho bệnh nhân cân nhắc hoặc đang dùng thuốc tăng thải acid uric. - **Khuyến nghị có điều kiện phản đối:** Kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Một nghiên cứu quan sát đơn lẻ cho thấy mức acid uric niệu 24 giờ cao hơn và mức acid uric niệu không phân ly cao hơn liên quan đến sỏi tiết niệu. Tuy nhiên, Ban Bỏ phiếu chỉ ra rằng khó khăn trong thu thập nước tiểu 24 giờ hoặc xét nghiệm dựa trên biểu đồ chuẩn, vốn có thể bị ảnh hưởng bởi chế độ ăn, làm giảm giá trị của xét nghiệm này khi bằng chứng rất thấp. Không tìm thấy bằng chứng hỗ trợ khuyến nghị kiểm tra acid uric niệu hoặc kiềm hóa nước tiểu cho bệnh nhân dùng thuốc tăng thải acid uric. Ban Bỏ phiếu ủng hộ thực hành chuẩn: bệnh nhân có sỏi thận đã biết hoặc CKD vừa–nặng (giai đoạn >3) không nên dùng thuốc tăng thải acid uric. Với bệnh nhân dùng loại thuốc này, cần tư vấn về việc uống đủ nước, nhưng không cần kê thêm thuốc kiềm hóa do thiếu bằng chứng hiệu quả. Vì việc sử dụng thuốc tăng thải acid uric vẫn còn ít"
+        },
+        {
+          "chunk_id": "doc003_chunk0012",
+          "metadata": {
+            "end_char": 12662,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 8986,
+            "tier": "core"
+          },
+          "rerank_score": 0.05717659415987708,
+          "retrieval_score": 0.39271342754364014,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] cao hơn. Trong một nghiên cứu đơn lẻ (bằng chứng độ tin cậy vừa), bệnh nhân có ≤2 đợt cấp trước đó (không quá 1 đợt trong năm trước) được ngẫu nhiên dùng febuxostat (so với giả dược) ít có khả năng bị đợt cấp tiếp theo hơn (30% so với 41%; P<0,05). Các đặc điểm riêng ở bệnh nhân có đợt cấp thưa (ví dụ: SU >9 mg/dl, CKD, CVD) có thể ảnh hưởng đến cân nhắc lợi ích – nguy cơ đã được xem xét, nhưng do thiếu dữ liệu cho các phân nhóm này, Ban Bỏ phiếu không đưa ra khuyến nghị mạnh hơn riêng cho các nhóm này. **Khuyến nghị có điều kiện phản đối:** Bắt đầu ULT ở bệnh nhân đang trải qua đợt gút cấp đầu tiên. **Tuy nhiên,** bắt đầu ULT được khuyến nghị có điều kiện ủng hộ ở bệnh nhân có CKD vừa–nặng đồng mắc (giai đoạn ≥3), nồng độ SU >9 mg/dl, hoặc sỏi tiết niệu. Mặc dù khuyến nghị có điều kiện phản đối việc bắt đầu ULT sau đợt cấp đầu tiên ở bệnh nhân gút \"không phức tạp\", Ban Bỏ phiếu ghi nhận ý kiến Ban Bệnh nhân và công nhận có thể có những bệnh nhân muốn (hoặc được lợi từ) ULT sớm hơn, nhấn mạnh tầm quan trọng của việc ra quyết định chung (shared decision-making). Đối với bệnh nhân CKD vừa–nặng, khả năng tiến triển bệnh gút và hình thành tophi lâm sàng cao hơn; các lựa chọn điều trị"
+        }
+      ],
+      "input_tokens": 1502,
+      "question": "Tôi đang dùng febuxostat và có tiền sử bệnh tim, liệu tôi có nên đổi sang thuốc khác để tránh nguy cơ tử vong do tim mạch không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi đang dùng febuxostat và có tiền sử bệnh tim, liệu tôi có nên đổi sang thuốc khác để tránh nguy cơ tử vong do tim mạch không?"
+  ]
+}

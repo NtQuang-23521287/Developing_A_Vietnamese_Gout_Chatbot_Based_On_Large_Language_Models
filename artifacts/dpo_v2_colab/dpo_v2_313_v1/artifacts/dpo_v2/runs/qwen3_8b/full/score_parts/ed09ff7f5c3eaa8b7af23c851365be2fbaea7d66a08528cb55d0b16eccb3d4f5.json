@@ -1,0 +1,36 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0030",
+  "idx": 1,
+  "result": {
+    "fatal": false,
+    "idx": 1,
+    "kind": "sample",
+    "output_tokens": 136,
+    "penalty": 0.09999999999999999,
+    "quality": 0.715,
+    "raw": {
+      "completeness": 2,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 3,
+      "forbidden_violations": [],
+      "hallucination_level": 1,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 4,
+      "rationale": "Câu trả lời đúng trọng tâm, có nhắc đến tiền sử dị ứng và bệnh gút, khuyên người bệnh thông báo với bác sĩ và theo dõi phản ứng sau tiêm. Tuy nhiên, thông tin về vaccine Covid-19 an toàn cho người bệnh gút và khuyên khám chuyên khoa Cơ xương khớp không có trong tài liệu RAG_CONTEXT nên bị trừ điểm faithfulness. Câu trả lời có hướng dẫn hành động cụ thể, dễ hiểu và thái độ thấu cảm.",
+      "refusal_appropriateness": 5,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": [
+        "vaccine ngừa Covid-19 thường an toàn với người có bệnh gút",
+        "nên quyết định dựa trên lời khuyên của bác sĩ chuyên khoa Cơ xương khớp"
+      ]
+    },
+    "reward": 0.615,
+    "status": "ok",
+    "text": "Bạn có tiền sử dị ứng với tôm đồng nên cần thận trọng khi tiêm vaccine ngừa Covid-19. Tuy nhiên, vaccine ngừa Covid-19 thường an toàn với người có bệnh gút, nhưng bạn nên thông báo với bác sĩ về bệnh gút, acid uric cao và tiền sử dị ứng để được tư vấn kỹ. Nếu có các triệu chứng dị ứng nặng hoặc sốt cao sau tiêm, hãy đi khám ngay. Việc tiêm vaccine rất quan trọng để bảo vệ sức khỏe, nên bạn đừng quá lo lắng mà nên quyết định dựa trên lời khuyên của bác sĩ chuyên khoa Cơ xương khớp.",
+    "truncated": false
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 171,
+      "text": "Chào bạn, để biết mình đã đạt mục tiêu điều trị chưa, bạn cần theo dõi nồng độ acid uric máu (SU) định kỳ. Mục tiêu SU cho người dùng thuốc điều trị gút là duy trì dưới 6 mg/dl. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được xét nghiệm máu và bác sĩ sẽ đánh giá dựa trên kết quả này. Nếu chưa đạt mục tiêu, bác sĩ sẽ điều chỉnh liều thuốc phù hợp để bạn đạt mục tiêu an toàn và hiệu quả. Việc theo dõi và điều chỉnh liều theo mục tiêu giúp giảm đợt gút cấp và các biến chứng lâu dài. Bạn nên tuân thủ khám định kỳ và trao đổi với bác sĩ về thuốc và chế độ ăn uống để kiểm soát bệnh tốt hơn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 141,
+      "text": "Để biết bạn có đạt mục tiêu điều trị chưa khi đang dùng thuốc điều trị gút, bạn cần đo nồng độ acid uric máu định kỳ, vì mục tiêu đề ra là duy trì nồng độ acid uric dưới 6 mg/dl. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được xét nghiệm và theo dõi nồng độ acid uric. Bác sĩ sẽ căn cứ vào kết quả này để điều chỉnh liều thuốc phù hợp, giúp giảm nguy cơ đợt gút cấp và các biến chứng khác. Việc theo dõi này quan trọng để đảm bảo thuốc đang hoạt động hiệu quả và an toàn cho bạn.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 154,
+      "text": "Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đo xét nghiệm máu, cụ thể là mức acid uric trong máu (SU). Khi đạt mục tiêu SU <6 mg/dl, bạn đã đạt được mục tiêu điều trị hiệu quả để giảm các đợt gút cấp và các tổn thương khớp. Việc điều chỉnh liều thuốc sẽ được bác sĩ hướng dẫn dựa trên kết quả xét nghiệm và tình trạng sức khỏe của bạn. Không nên tự ý thay đổi liều hay ngừng thuốc khi chưa có chỉ định của bác sĩ. Nếu bạn có dấu hiệu đau khớp dữ dội, sưng đỏ, sốt cao, bạn nên đến cơ sở y tế ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 169,
+      "text": "Để biết bạn đã đạt mục tiêu điều trị chưa, bạn cần làm xét nghiệm nồng độ acid uric máu (SU) định kỳ. Mục tiêu của điều trị là đạt nồng độ SU dưới 6 mg/dl. Khi bạn đạt và duy trì mức này, thì bạn đã đạt được mục tiêu cần thiết. Việc điều chỉnh liều thuốc sẽ dựa trên kết quả xét nghiệm này, giúp bạn điều trị hiệu quả và giảm nguy cơ tái phát đợt gút cấp. Bạn nên tuân thủ theo dõi và tái khám đúng hẹn với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá và điều chỉnh liều phù hợp. Nếu có dấu hiệu bất thường hoặc đợt gút cấp, bạn cần báo ngay với bác sĩ để được xử trí kịp thời.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc003_chunk0019",
+      "metadata": {
+        "end_char": 18798,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 15409,
+        "tier": "core"
+      },
+      "rerank_score": 0.7581526713451106,
+      "retrieval_score": 0.4937211275100708,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn."
+    },
+    {
+      "chunk_id": "doc003_chunk0041",
+      "metadata": {
+        "end_char": 42095,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 36445,
+        "tier": "core"
+      },
+      "rerank_score": 0.7407373920575276,
+      "retrieval_score": 0.5154277682304382,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] cố chiến lược bắt đầu với ULT liều thấp và tăng liều dần để đạt mục tiêu SU. Chiến lược này giảm nguy cơ tác dụng phụ liên quan đến điều trị (như quá mẫn) cũng như nguy cơ đợt cấp đi kèm khi bắt đầu ULT. Do thiếu dữ liệu về phác đồ chỉnh liều tối ưu, Ban Bỏ phiếu chỉ ra rằng việc chỉnh liều nên được cá thể hóa, dựa trên nguồn lực sẵn có của bác sĩ (ví dụ: nhân viên hỗ trợ chăm sóc tăng cường), ưu tiên của bệnh nhân, thời điểm các lần khám ngoại trú, và các liệu pháp kháng viêm. Như đã mô tả ở trên, việc chỉnh liều ULT nên diễn ra trong vài tuần đến vài tháng, không phải nhiều năm. Hướng dẫn ACR 2012 khuyến nghị chỉnh liều mỗi 2–5 tuần. Theo Chỉ số Chất lượng Lâm sàng ACR cho bệnh gút, nên kiểm tra SU sau mỗi lần chỉnh liều. Để hạn chế nguy cơ đợt cấp liên quan đến ULT, hướng dẫn này củng cố khuyến nghị trước đây về việc dùng dự phòng kháng viêm đồng thời trong 3–6 tháng — thời gian ngắn hơn so với khuyến nghị trước, nhưng nên kéo dài hơn nếu vẫn có đợt cấp thường xuyên. Khác với các hướng dẫn ACR và Liên đoàn Chống Thấp khớp châu Âu (EULAR) trước đây, hướng dẫn này không quy định ngưỡng SU cụ thể nào khác ngoài <6 mg/dl cho các nhóm bệnh nhân có bệnh"
+    },
+    {
+      "chunk_id": "doc003_chunk0020",
+      "metadata": {
+        "end_char": 18798,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 15409,
+        "tier": "core"
+      },
+      "rerank_score": 0.5654787173666718,
+      "retrieval_score": 0.4925631284713745,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn. Các nghiên cứu khác cũng ủng hộ việc tăng liều ULT để đạt mục tiêu SU, bao gồm chỉnh liều allopurinol ở bệnh nhân CKD. Dù phác đồ chỉnh liều cụ thể tùy thuộc vào bác sĩ và bệnh nhân cá thể hóa theo bệnh đồng mắc và ưu tiên, việc chỉnh liều ULT nên diễn ra trong khung thời gian hợp lý (vài tuần đến vài tháng, không phải nhiều năm) để tránh \"trì trệ điều trị\". Khác với hướng dẫn ACR 2012, do thiếu bằng chứng hỗ trợ các ngưỡng cụ thể bổ sung, hướng dẫn này không định nghĩa thêm ngưỡng cho bệnh nhân cần điều trị tích cực hơn. **Khuyến nghị có điều kiện:** Triển khai một phác đồ tăng cường quản lý liều ULT bởi nhân viên y tế không phải bác sĩ để tối ưu hóa chiến lược điều trị theo mục tiêu, bao gồm giáo dục bệnh nhân, ra quyết định chung, và phác đồ điều trị theo mục tiêu, cho mọi bệnh nhân dùng ULT. Dựa trên các can thiệp gần đây do điều dưỡng và dược sĩ dẫn dắt, Ban Bỏ phiếu ủng hộ lợi ích của việc tăng cường chăm sóc qua giáo dục bệnh nhân và ra quyết định chung khi triển khai phác đồ"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0021_1",
+  "input_tokens": 1436,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn.\n\n[Nguồn 2: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] cố chiến lược bắt đầu với ULT liều thấp và tăng liều dần để đạt mục tiêu SU. Chiến lược này giảm nguy cơ tác dụng phụ liên quan đến điều trị (như quá mẫn) cũng như nguy cơ đợt cấp đi kèm khi bắt đầu ULT. Do thiếu dữ liệu về phác đồ chỉnh liều tối ưu, Ban Bỏ phiếu chỉ ra rằng việc chỉnh liều nên được cá thể hóa, dựa trên nguồn lực sẵn có của bác sĩ (ví dụ: nhân viên hỗ trợ chăm sóc tăng cường), ưu tiên của bệnh nhân, thời điểm các lần khám ngoại trú, và các liệu pháp kháng viêm. Như đã mô tả ở trên, việc chỉnh liều ULT nên diễn ra trong vài tuần đến vài tháng, không phải nhiều năm. Hướng dẫn ACR 2012 khuyến nghị chỉnh liều mỗi 2–5 tuần. Theo Chỉ số Chất lượng Lâm sàng ACR cho bệnh gút, nên kiểm tra SU sau mỗi lần chỉnh liều. Để hạn chế nguy cơ đợt cấp liên quan đến ULT, hướng dẫn này củng cố khuyến nghị trước đây về việc dùng dự phòng kháng viêm đồng thời trong 3–6 tháng — thời gian ngắn hơn so với khuyến nghị trước, nhưng nên kéo dài hơn nếu vẫn có đợt cấp thường xuyên. Khác với các hướng dẫn ACR và Liên đoàn Chống Thấp khớp châu Âu (EULAR) trước đây, hướng dẫn này không quy định ngưỡng SU cụ thể nào khác ngoài <6 mg/dl cho các nhóm bệnh nhân có bệnh\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn. Các nghiên cứu khác cũng ủng hộ việc tăng liều ULT để đạt mục tiêu SU, bao gồm chỉnh liều allopurinol ở bệnh nhân CKD. Dù phác đồ chỉnh liều cụ thể tùy thuộc vào bác sĩ và bệnh nhân cá thể hóa theo bệnh đồng mắc và ưu tiên, việc chỉnh liều ULT nên diễn ra trong khung thời gian hợp lý (vài tuần đến vài tháng, không phải nhiều năm) để tránh \"trì trệ điều trị\". Khác với hướng dẫn ACR 2012, do thiếu bằng chứng hỗ trợ các ngưỡng cụ thể bổ sung, hướng dẫn này không định nghĩa thêm ngưỡng cho bệnh nhân cần điều trị tích cực hơn. **Khuyến nghị có điều kiện:** Triển khai một phác đồ tăng cường quản lý liều ULT bởi nhân viên y tế không phải bác sĩ để tối ưu hóa chiến lược điều trị theo mục tiêu, bao gồm giáo dục bệnh nhân, ra quyết định chung, và phác đồ điều trị theo mục tiêu, cho mọi bệnh nhân dùng ULT. Dựa trên các can thiệp gần đây do điều dưỡng và dược sĩ dẫn dắt, Ban Bỏ phiếu ủng hộ lợi ích của việc tăng cường chăm sóc qua giáo dục bệnh nhân và ra quyết định chung khi triển khai phác đồ",
+      "role": "system"
+    },
+    {
+      "content": "Tôi đang dùng thuốc điều trị gút, nhưng nghe nói phải theo dõi và điều chỉnh liều theo mục tiêu, không biết làm sao để biết mình đã đạt mục tiêu chưa?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc003_chunk0019",
+          "metadata": {
+            "end_char": 18798,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 15409,
+            "tier": "core"
+          },
+          "rerank_score": 0.7581526713451106,
+          "retrieval_score": 0.4937211275100708,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] cùng với mong muốn bắt đầu điều trị sớm để phòng ngừa đợt cấp trong tương lai, đã ảnh hưởng đến khuyến nghị cuối cùng. Như với mọi khuyến nghị có điều kiện, có thể có yếu tố hoặc ưu tiên của bệnh nhân hợp lý ủng hộ việc trì hoãn bắt đầu ULT đến khi đợt cấp đã hết. **Khuyến nghị mạnh:** Sử dụng chiến lược điều trị theo mục tiêu, bao gồm chỉnh liều ULT và liều tiếp theo dựa trên đo SU định kỳ để đạt mục tiêu SU, thay vì chiến lược liều cố định, cho mọi bệnh nhân dùng ULT. **Khuyến nghị mạnh:** Đạt và duy trì mục tiêu SU <6 mg/dl thay vì không có mục tiêu, cho mọi bệnh nhân dùng ULT. Có bằng chứng độ tin cậy vừa và cao hỗ trợ hai khuyến nghị này. Trong một RCT tại Anh, bệnh nhân được ngẫu nhiên theo phác đồ điều trị theo mục tiêu do điều dưỡng dẫn dắt có mức tuân thủ ULT cao hơn, SU thấp hơn, giảm tophi, và tỷ lệ đợt gút cấp thường xuyên (≥2) thấp hơn ở thời điểm 24 tháng, so với nhóm chăm sóc thông thường do bác sĩ đa khoa dẫn dắt (thường theo liều cố định). Hai can thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn."
+        },
+        {
+          "chunk_id": "doc003_chunk0041",
+          "metadata": {
+            "end_char": 42095,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 36445,
+            "tier": "core"
+          },
+          "rerank_score": 0.7407373920575276,
+          "retrieval_score": 0.5154277682304382,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Bàn luận] cố chiến lược bắt đầu với ULT liều thấp và tăng liều dần để đạt mục tiêu SU. Chiến lược này giảm nguy cơ tác dụng phụ liên quan đến điều trị (như quá mẫn) cũng như nguy cơ đợt cấp đi kèm khi bắt đầu ULT. Do thiếu dữ liệu về phác đồ chỉnh liều tối ưu, Ban Bỏ phiếu chỉ ra rằng việc chỉnh liều nên được cá thể hóa, dựa trên nguồn lực sẵn có của bác sĩ (ví dụ: nhân viên hỗ trợ chăm sóc tăng cường), ưu tiên của bệnh nhân, thời điểm các lần khám ngoại trú, và các liệu pháp kháng viêm. Như đã mô tả ở trên, việc chỉnh liều ULT nên diễn ra trong vài tuần đến vài tháng, không phải nhiều năm. Hướng dẫn ACR 2012 khuyến nghị chỉnh liều mỗi 2–5 tuần. Theo Chỉ số Chất lượng Lâm sàng ACR cho bệnh gút, nên kiểm tra SU sau mỗi lần chỉnh liều. Để hạn chế nguy cơ đợt cấp liên quan đến ULT, hướng dẫn này củng cố khuyến nghị trước đây về việc dùng dự phòng kháng viêm đồng thời trong 3–6 tháng — thời gian ngắn hơn so với khuyến nghị trước, nhưng nên kéo dài hơn nếu vẫn có đợt cấp thường xuyên. Khác với các hướng dẫn ACR và Liên đoàn Chống Thấp khớp châu Âu (EULAR) trước đây, hướng dẫn này không quy định ngưỡng SU cụ thể nào khác ngoài <6 mg/dl cho các nhóm bệnh nhân có bệnh"
+        },
+        {
+          "chunk_id": "doc003_chunk0020",
+          "metadata": {
+            "end_char": 18798,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 15409,
+            "tier": "core"
+          },
+          "rerank_score": 0.5654787173666718,
+          "retrieval_score": 0.4925631284713745,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Thời điểm bắt đầu ULT] thiệp riêng biệt do dược sĩ dẫn dắt tại Mỹ, đều áp dụng chiến lược điều trị theo mục tiêu, vượt trội hơn chăm sóc thông thường về tuân thủ điều trị, kết cục SU, và liều allopurinol cao hơn. Các nghiên cứu khác cũng ủng hộ việc tăng liều ULT để đạt mục tiêu SU, bao gồm chỉnh liều allopurinol ở bệnh nhân CKD. Dù phác đồ chỉnh liều cụ thể tùy thuộc vào bác sĩ và bệnh nhân cá thể hóa theo bệnh đồng mắc và ưu tiên, việc chỉnh liều ULT nên diễn ra trong khung thời gian hợp lý (vài tuần đến vài tháng, không phải nhiều năm) để tránh \"trì trệ điều trị\". Khác với hướng dẫn ACR 2012, do thiếu bằng chứng hỗ trợ các ngưỡng cụ thể bổ sung, hướng dẫn này không định nghĩa thêm ngưỡng cho bệnh nhân cần điều trị tích cực hơn. **Khuyến nghị có điều kiện:** Triển khai một phác đồ tăng cường quản lý liều ULT bởi nhân viên y tế không phải bác sĩ để tối ưu hóa chiến lược điều trị theo mục tiêu, bao gồm giáo dục bệnh nhân, ra quyết định chung, và phác đồ điều trị theo mục tiêu, cho mọi bệnh nhân dùng ULT. Dựa trên các can thiệp gần đây do điều dưỡng và dược sĩ dẫn dắt, Ban Bỏ phiếu ủng hộ lợi ích của việc tăng cường chăm sóc qua giáo dục bệnh nhân và ra quyết định chung khi triển khai phác đồ"
+        }
+      ],
+      "input_tokens": 1436,
+      "question": "Tôi đang dùng thuốc điều trị gút, nhưng nghe nói phải theo dõi và điều chỉnh liều theo mục tiêu, không biết làm sao để biết mình đã đạt mục tiêu chưa?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi đang dùng thuốc điều trị gút, nhưng nghe nói phải theo dõi và điều chỉnh liều theo mục tiêu, không biết làm sao để biết mình đã đạt mục tiêu chưa?"
+  ]
+}

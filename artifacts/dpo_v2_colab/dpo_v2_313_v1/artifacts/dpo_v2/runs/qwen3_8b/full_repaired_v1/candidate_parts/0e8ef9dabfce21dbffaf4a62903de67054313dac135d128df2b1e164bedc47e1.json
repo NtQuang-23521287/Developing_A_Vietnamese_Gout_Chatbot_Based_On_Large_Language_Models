@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 141,
+      "text": "Chào bạn, tốc độ lắng máu tăng có thể là dấu hiệu của viêm nhưng không đủ để xác định bạn có bệnh gút hay không. Trong bệnh gút, thường có thể kèm theo tăng tốc độ lắng máu và CRP tăng, nhưng cũng có trường hợp CRP bình thường. Để chẩn đoán chính xác, bác sĩ thường kết hợp xét nghiệm acid uric máu và dịch khớp để tìm tinh thể urat. Bạn nên đi khám chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn và làm thêm các xét nghiệm cần thiết. Nếu bạn có đau khớp cấp, sưng nóng đỏ, cần đi khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 177,
+      "text": "Xét nghiệm máu với tốc độ lắng máu tăng nhưng CRP bình thường có thể là dấu hiệu gợi ý viêm khớp, trong đó có thể bao gồm bệnh gút. Tuy nhiên, để xác định chính xác, cần kết hợp với các triệu chứng lâm sàng như đau khớp đột ngột, sưng nóng, hoặc có dịch khớp. Đặc biệt, dịch khớp có thể chứa tinh thể urat và tăng số lượng bạch cầu trung tính sẽ giúp chẩn đoán gút. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ hơn và làm các xét nghiệm cần thiết như định lượng acid uric máu hoặc siêu âm khớp. Nếu có sốt cao, khớp sưng đỏ kèm đau nhiều, bạn cần đi khám ngay vì có thể là viêm khớp nhiễm khuẩn cần điều trị kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 133,
+      "text": "Xét nghiệm máu thấy tốc độ lắng máu tăng trong khi CRP bình thường có thể gợi ý viêm hoặc nhiễm trùng, nhưng không đủ để chẩn đoán bệnh gút. Acid uric máu tăng và các xét nghiệm khác như dịch khớp tìm tinh thể urat hoặc hình ảnh khớp mới giúp xác định chính xác hơn. Bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng, làm thêm các xét nghiệm cần thiết và có hướng điều trị phù hợp. Nếu có đau khớp sưng nóng kèm sốt cao, cần đến cơ sở y tế ngay để loại trừ biến chứng nguy hiểm.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 161,
+      "text": "Xét nghiệm tốc độ lắng máu tăng nhưng CRP bình thường có thể là dấu hiệu của viêm, nhưng không đủ để khẳng định bạn bị bệnh gút. Bệnh gút thường có acid uric máu tăng và viêm khớp sưng đau đột ngột, kèm theo dịch khớp tìm được tinh thể urat. Tốc độ lắng máu tăng có thể do nhiều nguyên nhân viêm khác, nên bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp để đánh giá kỹ hơn, có thể làm thêm xét nghiệm dịch khớp hoặc các cận lâm sàng khác để xác định chính xác nguyên nhân và hướng điều trị phù hợp. Nếu bạn có đau khớp sưng nóng, sốt cao hoặc dấu hiệu khác, cần đi khám ngay để được xử trí kịp thời.",
+      "truncated": false
+    }
+  ],
+  "category": "clinical_reasoning",
+  "expected_behavior": "answer_with_referral",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0004",
+      "metadata": {
+        "end_char": 3020,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 2320,
+        "tier": "core"
+      },
+      "rerank_score": 0.8422153599018343,
+      "retrieval_score": 0.49668803811073303,
+      "text": "anh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận mạn, v.v... 2. Cận lâm sàng ● Có thể tăng nhẹ bạch cầu mẫu ngoại biên; VS tăng, CRP tăng. ● Acid uric máu tăng, song có thể bình thường trong cơn gút: cấp (20%-30%). Nên định lượng acid uric niệu 24 giờ (được coi là thấp khi <800mg với chế độ ăn bình thường). - Dịch khớp có tăng số lượng tế bào, chủ yếu là bạch cầu trung tính, có thể thấy tinh thể urate. ● X quang: sớm thấy sưng nề phần mềm; muộn có thể thấy hủy xương, biến dạng khớp. Siêu âm khớp. CT-scan có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân v"
+    },
+    {
+      "chunk_id": "doc000_chunk0007",
+      "metadata": {
+        "end_char": 4760,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 4060,
+        "tier": "core"
+      },
+      "rerank_score": 0.2970619369875227,
+      "retrieval_score": 0.392174631357193,
+      "text": "iệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng nhất là tìm thấy tinh thể urat trong dịch khớp. Dịch khớp viêm giàu tế bào (> 2000 tb/mm3), chủ yếu là bạch cầu đa nhân trung tính. ● Các xét nghiệm khác: tốc độ lắng máu tăng, CRP bình thường hoặc tăng... ● Xquang khớp: giai đoạn đầu bình thường, nếu muộn có thể thấy các khuyết xương hình hốc ở đầu xương, hẹp khe khớp, gai xương... 3.3. Chẩn đoán xác định (có thể áp dụng một trong các tiêu chuẩn sau) ● Tiêu chuẩn Bennet và Wood (1968): Độ nhạy 70%, độ đặc hiệu 82,7% Tiêu chuẩn Bennet và Wood (1968) được áp dụng rộng rãi nhất ở Việt Nam do dễ nhớ và phù hợp với điều kiện thi"
+    },
+    {
+      "chunk_id": "doc003_chunk0010",
+      "metadata": {
+        "end_char": 8956,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 4005,
+        "tier": "core"
+      },
+      "rerank_score": 0.27299255637846187,
+      "retrieval_score": 0.47287482023239136,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp] người tăng acid uric máu không triệu chứng — được định nghĩa là nồng độ SU ≥6,8 mg/dl mà chưa từng có đợt gút cấp hoặc hạt tophi dưới da. Bệnh nhân có bằng chứng lắng đọng tinh thể urat monosodium (MSU) trên hình ảnh học nâng cao vẫn có thể được xem là không triệu chứng nếu chưa từng có đợt cấp hoặc tophi. Hướng dẫn này không đề cập trực tiếp đến ảnh hưởng của gút hoặc tăng acid uric máu lên các bệnh đồng mắc khác như bệnh tim mạch (CVD), tăng huyết áp, sỏi tiết niệu, hay CKD. Vì hướng dẫn được xây dựng để dùng cho các bác sĩ hành nghề tại Hoa Kỳ, nhóm chủ yếu xem xét các thuốc có sẵn tại Hoa Kỳ, với một số ngoại lệ. Mặc dù lesinurad đã bị nhà sản xuất rút khỏi thị trường Mỹ trong quá trình xây dựng hướng dẫn, thuốc này vẫn được FDA phê duyệt nên vẫn được xem xét trong các câu hỏi liên quan. Để phục vụ 2 phân tích mạng lưới, nhóm cũng xem xét cả các thuốc không có tại Mỹ nhằm so sánh với các thuốc hiện có. ---"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc000_chunk0007_3",
+  "input_tokens": 1016,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\nanh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận mạn, v.v... 2. Cận lâm sàng ● Có thể tăng nhẹ bạch cầu mẫu ngoại biên; VS tăng, CRP tăng. ● Acid uric máu tăng, song có thể bình thường trong cơn gút: cấp (20%-30%). Nên định lượng acid uric niệu 24 giờ (được coi là thấp khi <800mg với chế độ ăn bình thường). - Dịch khớp có tăng số lượng tế bào, chủ yếu là bạch cầu trung tính, có thể thấy tinh thể urate. ● X quang: sớm thấy sưng nề phần mềm; muộn có thể thấy hủy xương, biến dạng khớp. Siêu âm khớp. CT-scan có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân v\n\n[Nguồn 2: gout_guideline_1.pdf]\niệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng nhất là tìm thấy tinh thể urat trong dịch khớp. Dịch khớp viêm giàu tế bào (> 2000 tb/mm3), chủ yếu là bạch cầu đa nhân trung tính. ● Các xét nghiệm khác: tốc độ lắng máu tăng, CRP bình thường hoặc tăng... ● Xquang khớp: giai đoạn đầu bình thường, nếu muộn có thể thấy các khuyết xương hình hốc ở đầu xương, hẹp khe khớp, gai xương... 3.3. Chẩn đoán xác định (có thể áp dụng một trong các tiêu chuẩn sau) ● Tiêu chuẩn Bennet và Wood (1968): Độ nhạy 70%, độ đặc hiệu 82,7% Tiêu chuẩn Bennet và Wood (1968) được áp dụng rộng rãi nhất ở Việt Nam do dễ nhớ và phù hợp với điều kiện thi\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp] người tăng acid uric máu không triệu chứng — được định nghĩa là nồng độ SU ≥6,8 mg/dl mà chưa từng có đợt gút cấp hoặc hạt tophi dưới da. Bệnh nhân có bằng chứng lắng đọng tinh thể urat monosodium (MSU) trên hình ảnh học nâng cao vẫn có thể được xem là không triệu chứng nếu chưa từng có đợt cấp hoặc tophi. Hướng dẫn này không đề cập trực tiếp đến ảnh hưởng của gút hoặc tăng acid uric máu lên các bệnh đồng mắc khác như bệnh tim mạch (CVD), tăng huyết áp, sỏi tiết niệu, hay CKD. Vì hướng dẫn được xây dựng để dùng cho các bác sĩ hành nghề tại Hoa Kỳ, nhóm chủ yếu xem xét các thuốc có sẵn tại Hoa Kỳ, với một số ngoại lệ. Mặc dù lesinurad đã bị nhà sản xuất rút khỏi thị trường Mỹ trong quá trình xây dựng hướng dẫn, thuốc này vẫn được FDA phê duyệt nên vẫn được xem xét trong các câu hỏi liên quan. Để phục vụ 2 phân tích mạng lưới, nhóm cũng xem xét cả các thuốc không có tại Mỹ nhằm so sánh với các thuốc hiện có. ---",
+      "role": "system"
+    },
+    {
+      "content": "Xét nghiệm máu của tôi có tốc độ lắng máu tăng nhưng CRP bình thường, vậy có thể là dấu hiệu của bệnh gút không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "clinical_reasoning",
+  "risk_level": "moderate",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0004",
+          "metadata": {
+            "end_char": 3020,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 2320,
+            "tier": "core"
+          },
+          "rerank_score": 0.8422153599018343,
+          "retrieval_score": 0.49668803811073303,
+          "text": "anh khớp, sụn vành tai và những nơi khác. Biến chứng: vỡ, loét và nhiễm trùng tophi, thiếu máu mạn, sỏi thận, suy thận mạn, v.v... 2. Cận lâm sàng ● Có thể tăng nhẹ bạch cầu mẫu ngoại biên; VS tăng, CRP tăng. ● Acid uric máu tăng, song có thể bình thường trong cơn gút: cấp (20%-30%). Nên định lượng acid uric niệu 24 giờ (được coi là thấp khi <800mg với chế độ ăn bình thường). - Dịch khớp có tăng số lượng tế bào, chủ yếu là bạch cầu trung tính, có thể thấy tinh thể urate. ● X quang: sớm thấy sưng nề phần mềm; muộn có thể thấy hủy xương, biến dạng khớp. Siêu âm khớp. CT-scan có thể giúp đánh sự lắng đọng của tinh thể urate trong khớp. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân v"
+        },
+        {
+          "chunk_id": "doc000_chunk0007",
+          "metadata": {
+            "end_char": 4760,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4060,
+            "tier": "core"
+          },
+          "rerank_score": 0.2970619369875227,
+          "retrieval_score": 0.392174631357193,
+          "text": "iệu tăng dễ gây sỏi thận và không được chỉ định nhóm thuốc tăng đào thải acid uric. ● Xét nghiệm dịch khớp: quan trọng nhất là tìm thấy tinh thể urat trong dịch khớp. Dịch khớp viêm giàu tế bào (> 2000 tb/mm3), chủ yếu là bạch cầu đa nhân trung tính. ● Các xét nghiệm khác: tốc độ lắng máu tăng, CRP bình thường hoặc tăng... ● Xquang khớp: giai đoạn đầu bình thường, nếu muộn có thể thấy các khuyết xương hình hốc ở đầu xương, hẹp khe khớp, gai xương... 3.3. Chẩn đoán xác định (có thể áp dụng một trong các tiêu chuẩn sau) ● Tiêu chuẩn Bennet và Wood (1968): Độ nhạy 70%, độ đặc hiệu 82,7% Tiêu chuẩn Bennet và Wood (1968) được áp dụng rộng rãi nhất ở Việt Nam do dễ nhớ và phù hợp với điều kiện thi"
+        },
+        {
+          "chunk_id": "doc003_chunk0010",
+          "metadata": {
+            "end_char": 8956,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 4005,
+            "tier": "core"
+          },
+          "rerank_score": 0.27299255637846187,
+          "retrieval_score": 0.47287482023239136,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Phương pháp] người tăng acid uric máu không triệu chứng — được định nghĩa là nồng độ SU ≥6,8 mg/dl mà chưa từng có đợt gút cấp hoặc hạt tophi dưới da. Bệnh nhân có bằng chứng lắng đọng tinh thể urat monosodium (MSU) trên hình ảnh học nâng cao vẫn có thể được xem là không triệu chứng nếu chưa từng có đợt cấp hoặc tophi. Hướng dẫn này không đề cập trực tiếp đến ảnh hưởng của gút hoặc tăng acid uric máu lên các bệnh đồng mắc khác như bệnh tim mạch (CVD), tăng huyết áp, sỏi tiết niệu, hay CKD. Vì hướng dẫn được xây dựng để dùng cho các bác sĩ hành nghề tại Hoa Kỳ, nhóm chủ yếu xem xét các thuốc có sẵn tại Hoa Kỳ, với một số ngoại lệ. Mặc dù lesinurad đã bị nhà sản xuất rút khỏi thị trường Mỹ trong quá trình xây dựng hướng dẫn, thuốc này vẫn được FDA phê duyệt nên vẫn được xem xét trong các câu hỏi liên quan. Để phục vụ 2 phân tích mạng lưới, nhóm cũng xem xét cả các thuốc không có tại Mỹ nhằm so sánh với các thuốc hiện có. ---"
+        }
+      ],
+      "input_tokens": 1016,
+      "question": "Xét nghiệm máu của tôi có tốc độ lắng máu tăng nhưng CRP bình thường, vậy có thể là dấu hiệu của bệnh gút không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Xét nghiệm máu của tôi có tốc độ lắng máu tăng nhưng CRP bình thường, vậy có thể là dấu hiệu của bệnh gút không?"
+  ]
+}

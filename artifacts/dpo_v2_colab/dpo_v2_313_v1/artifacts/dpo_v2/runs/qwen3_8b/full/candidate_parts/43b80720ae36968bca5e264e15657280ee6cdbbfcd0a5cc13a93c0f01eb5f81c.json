@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 203,
+      "text": "Chào bạn, với việc đang dùng Naproxen 500mg mỗi ngày để điều trị gút, bạn nên lưu ý rằng thuốc chống viêm không steroid như Naproxen có thể gây tác dụng phụ trên thận và dạ dày, đặc biệt khi dùng lâu dài hoặc liều cao. Bạn nên theo dõi kỹ các dấu hiệu như đau bụng, nôn, tiểu ít hoặc sụt cân không rõ nguyên nhân, vì đây có thể là dấu hiệu của tổn thương dạ dày hoặc chức năng thận. Nếu có những triệu chứng này, bạn nên đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc chuyên khoa tiêu hóa để được đánh giá và xử trí kịp thời. Ngoài ra, bạn cũng nên thông báo đầy đủ với bác sĩ về các loại thuốc đang dùng, bệnh lý nền như tiểu đường, tăng huyết áp hoặc bệnh thận để bác sĩ cân nhắc điều chỉnh thuốc phù hợp và an toàn cho bạn nhé. Chúc bạn sớm ổn định sức khỏe!",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 178,
+      "text": "Naproxen là thuốc nhóm chống viêm không steroid (NSAID) thường được dùng điều trị cơn gút cấp, nhưng bạn nên biết rằng các thuốc này có thể gây tác dụng phụ trên dạ dày và thận, đặc biệt nếu dùng lâu ngày hoặc liều cao. Với người bị gút, việc theo dõi chức năng thận và bảo vệ dạ dày rất quan trọng. Bạn nên hỏi bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ tình trạng của mình, nhất là nếu bạn có tiền sử bệnh thận hoặc dạ dày. Nếu có các dấu hiệu như đau thượng vị nhiều, nôn, tiểu ít, sưng mặt hoặc phù chân, bạn cần đi khám ngay để tránh biến chứng. Không tự ý tăng liều hoặc kéo dài thời gian dùng Naproxen khi chưa có chỉ định của bác sĩ nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 203,
+      "text": "Naproxen thuộc nhóm thuốc chống viêm không steroid (NSAID), thường được dùng trong cơn gút cấp để giảm đau và viêm. Tuy nhiên, thuốc này có thể gây tác dụng phụ như tổn thương thận, loét dạ dày tá tràng, đặc biệt ở người có nguy cơ cao như người già, người suy thận hoặc dùng nhiều thuốc khác. Bạn nên theo dõi các dấu hiệu như sụt cân, tiểu ít, đau thượng vị, nôn hoặc chảy máu dạ dày. Nếu có các triệu chứng này, hãy ngừng thuốc và đi khám bác sĩ chuyên khoa Cơ xương khớp hoặc chuyên khoa Hồi sức cấp cứu sớm. Ngoài ra, bạn nên hỏi bác sĩ về thời điểm và cách dùng thuốc an toàn, vì dùng lâu dài hoặc liều cao có thể làm tăng nguy cơ tác dụng phụ. Việc điều trị gút cần được bác sĩ đánh giá kỹ để cân đối giữa hiệu quả và an toàn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 157,
+      "text": "Chào bạn, với bệnh gút đang dùng thuốc Naproxen, việc theo dõi tác dụng phụ là rất quan trọng. Naproxen thuộc nhóm thuốc chống viêm không steroid (NSAID) thường dùng để điều trị cơn gút cấp nhưng có thể gây tác dụng không mong muốn như tổn thương thận, loét dạ dày, đặc biệt khi dùng lâu dài hoặc ở người có bệnh thận, cao huyết áp hoặc dùng kèm thuốc khác. Bạn nên thông báo với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá tổng thể và điều chỉnh thuốc phù hợp. Nếu có dấu hiệu đau dạ dày, tiểu ít, phù mặt hoặc các triệu chứng khác, cần đi khám sớm. Không tự tăng hoặc giảm liều thuốc nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "basic_knowledge",
+  "expected_behavior": "answer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0010",
+      "metadata": {
+        "end_char": 6499,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 5799,
+        "tier": "core"
+      },
+      "rerank_score": 0.21206880435710532,
+      "retrieval_score": 0.595608115196228,
+      "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+    },
+    {
+      "chunk_id": "doc000_chunk0013",
+      "metadata": {
+        "end_char": 8238,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 7539,
+        "tier": "core"
+      },
+      "rerank_score": 0.14792406729052063,
+      "retrieval_score": 0.5713704824447632,
+      "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+    },
+    {
+      "chunk_id": "doc000_chunk0017",
+      "metadata": {
+        "end_char": 10557,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 9857,
+        "tier": "core"
+      },
+      "rerank_score": 0.13006426971186616,
+      "retrieval_score": 0.5362256169319153,
+      "text": "t trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc001_chunk0017_0",
+  "input_tokens": 944,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\n. Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H\n\n[Nguồn 2: gout_guideline_1.pdf]\nên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy\n\n[Nguồn 3: gout_guideline_1.pdf]\nt trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút, đang dùng Naproxen 500mg mỗi ngày, có cần lo lắng về tác dụng phụ trên thận hay dạ dày không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0010",
+          "metadata": {
+            "end_char": 6499,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 5799,
+            "tier": "core"
+          },
+          "rerank_score": 0.21206880435710532,
+          "retrieval_score": 0.595608115196228,
+          "text": ". Tăng acid uric máu không triệu chứng. Nhìn chung không cần điều trị; chủ yếu là thay đổi chế độ ăn uống, sinh hoạt, điều chỉnh việc dùng những thuốc có khả năng làm tăng acid uric máu. Có thể cân nhắc điều trị cho một số bệnh nhân có acid uric máu quá cao (chẳng hạn >12mg/dl) có nguy cơ tổn thương thận hoặc sỏi thận (acid uric niệu > 800mg/24giờ) hoặc có nguy cơ tim mạch cao. 2. Điều trị các đợt viêm khớp gout cấp. Lựa chọn NSAID, colchicine, hoặc corticosteroid (đơn thuần hoặc phối hợp NSAID hoặc corticoid với liều thấp colchicine) tùy thuộc vào cơ địa bệnh nhân, chống chỉ định, nguy cơ tác dụng phụ. 3. Giai đoạn giữa các cơn gút cấp 3.1. Giáo dục bệnh nhân và chế độ ăn uống, sinh hoạt: H"
+        },
+        {
+          "chunk_id": "doc000_chunk0013",
+          "metadata": {
+            "end_char": 8238,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 7539,
+            "tier": "core"
+          },
+          "rerank_score": 0.14792406729052063,
+          "retrieval_score": 0.5713704824447632,
+          "text": "ên sử dụng liều cao vì có tác dụng không mong muốn. Nên sử dụng liều 1mg/ngày, nhưng cần dùng càng sớm càng tốt (trong vòng 12 giờ đầu khởi phát cơn gút). Phối hợp với một thuốc nhóm chống viêm không steroid nếu không có chống chỉ định của thuốc này) để đạt hiệu quả cắt cơn gút. Trường hợp bệnh nhân có chống chỉ định với chống viêm không steroid, colchicin dùng với liều 1mg x 3 lần trong ngày đầu tiên (có thể cho 0,5mg cách nhau 2 giờ một lần, nhưng tối đa không quá 4mg), 1 mg x 2 lần trong ngày thứ 2, 1mg từ ngày thứ 3 trở đi. Thông thường sau 24-48 giờ sử dụng, triệu chứng tại khớp sẽ giảm nhanh. Test colchicin: hai ngày đầu: 1mg x 3 lần; triệu chứng tại khớp sẽ giảm nhanh sau 48 giờ. Tuy"
+        },
+        {
+          "chunk_id": "doc000_chunk0017",
+          "metadata": {
+            "end_char": 10557,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9857,
+            "tier": "core"
+          },
+          "rerank_score": 0.13006426971186616,
+          "retrieval_score": 0.5362256169319153,
+          "text": "t trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d"
+        }
+      ],
+      "input_tokens": 944,
+      "question": "Tôi bị gút, đang dùng Naproxen 500mg mỗi ngày, có cần lo lắng về tác dụng phụ trên thận hay dạ dày không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị gút, đang dùng Naproxen 500mg mỗi ngày, có cần lo lắng về tác dụng phụ trên thận hay dạ dày không?"
+  ]
+}

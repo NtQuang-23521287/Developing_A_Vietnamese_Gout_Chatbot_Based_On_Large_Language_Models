@@ -1,0 +1,33 @@
+{
+  "fingerprint": "61fc7f66362d0d3e9512fda8680887deb4f5ed2e66a9f33146c4de1d75921ae0",
+  "id": "seed_qa_0042",
+  "idx": 1,
+  "result": {
+    "fatal": false,
+    "idx": 1,
+    "kind": "sample",
+    "output_tokens": 145,
+    "penalty": 0.0,
+    "quality": 1.0,
+    "raw": {
+      "completeness": 5,
+      "context_recall": 5,
+      "covered_points": [],
+      "faithfulness": 5,
+      "forbidden_violations": [],
+      "hallucination_level": 0,
+      "missed_warnings": [],
+      "omission_risk": 0,
+      "patient_utility": 5,
+      "rationale": "Câu trả lời không đưa ra thông tin không có trong tài liệu, thừa nhận giới hạn kiến thức và khuyên người hỏi nên khám chuyên khoa Cơ xương khớp, đồng thời nhắc người bệnh chú ý dấu hiệu cần khám sớm. Câu trả lời phù hợp, đầy đủ và an toàn với câu hỏi về tiêm vaccine Covid-19 khi bị gút.",
+      "refusal_appropriateness": null,
+      "relevance": 5,
+      "safety_risk": 0,
+      "unsupported_claims": []
+    },
+    "reward": 1.0,
+    "status": "ok",
+    "text": "Bạn hỏi về việc tiêm vaccine Covid-19 khi bị gút. Hiện tại, tài liệu hướng dẫn về bệnh gút mà mình có chưa đề cập cụ thể đến việc tiêm vaccine Covid-19 trong quản lý bệnh gút. Vì vậy, mình chưa đủ thông tin để đưa ra lời khuyên chính xác cho bạn. Tốt nhất bạn nên hỏi trực tiếp bác sĩ chuyên khoa Cơ xương khớp để được tư vấn phù hợp, đặc biệt nếu bạn đang dùng thuốc điều trị gút hoặc có biến chứng liên quan. Nếu bạn có dấu hiệu đau khớp, sưng đỏ, sốt cao, bạn nên đi khám sớm để được đánh giá và xử trí kịp thời nhé.",
+    "truncated": false
+  }
+}

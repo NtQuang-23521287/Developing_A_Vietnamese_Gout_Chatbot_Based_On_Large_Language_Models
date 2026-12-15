@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 191,
+      "text": "Chào bạn, với suy thận giai đoạn 3, việc lựa chọn thuốc hạ acid uric cần đặc biệt cẩn trọng vì nhiều thuốc có thể không phù hợp hoặc cần điều chỉnh liều. Theo tài liệu hướng dẫn, allopurinol thường được dùng cho bệnh nhân gút nhưng cần điều chỉnh liều dựa vào mức lọc cầu thận. Tuy nhiên, thuốc như febuxostat hoặc các thuốc tăng thải acid uric như probenecid có thể không phù hợp với suy thận giai đoạn 3. Bạn nên trao đổi trực tiếp với bác sĩ chuyên khoa Cơ xương khớp để được đánh giá kỹ lưỡng và lựa chọn thuốc phù hợp, an toàn nhất cho tình trạng của bạn. Nếu bạn có dấu hiệu bất thường như đau khớp nặng, sưng, sốt cao, hãy đến cơ sở y tế ngay để được xử trí kịp thời.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 194,
+      "text": "Chào bạn, với tình trạng suy thận giai đoạn 3, việc lựa chọn thuốc hạ acid uric cần đặc biệt thận trọng vì nhiều thuốc có thể không an toàn hoặc hiệu quả khi chức năng thận suy giảm. Theo hướng dẫn, allopurinol thường được ưu tiên nhưng cần điều chỉnh liều dựa trên mức lọc cầu thận. Febuxostat cũng có thể được xem xét, nhưng cần thận trọng do có thể tác động đến chức năng thận. Tuy nhiên, bạn không nên tự ý dùng thuốc hoặc thay đổi liều mà không được bác sĩ chuyên khoa Cơ xương khớp khám và đánh giá kỹ. Vì vậy, bạn nên đi khám để bác sĩ xác định chính xác mức lọc cầu thận và chọn thuốc phù hợp nhất cho bạn. Nếu bạn có dấu hiệu đau khớp hoặc các triệu chứng khác, hãy thông báo với bác sĩ để được tư vấn thêm. Chúc bạn sớm khỏe!",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 156,
+      "text": "Chào bạn, với suy thận giai đoạn 3, việc lựa chọn thuốc hạ acid uric cần rất thận trọng để tránh tác dụng phụ. Theo tài liệu hiện có, thuốc nhóm ức chế tổng hợp acid uric như allopurinol thường được ưu tiên hơn vì có thể điều chỉnh liều dựa trên mức lọc cầu thận. Tuy nhiên, bạn nên tránh thuốc nhóm tăng thải acid uric như probenecid vì chúng có thể gây hại cho thận. Bạn nên trao đổi kỹ với bác sĩ chuyên khoa Cơ xương khớp để được tư vấn liều phù hợp và theo dõi sát sao. Không tự ý thay đổi thuốc hoặc liều dùng khi chưa có chỉ định của bác sĩ nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 238,
+      "text": "Chào bạn, với suy thận giai đoạn 3, việc lựa chọn thuốc hạ acid uric cần rất thận trọng để tránh tác dụng phụ và đảm bảo an toàn. Theo hướng dẫn hiện nay, nhóm thuốc ức chế tổng hợp acid uric như allopurinol thường được ưu tiên hơn vì chúng ít ảnh hưởng đến chức năng thận so với nhóm thuốc tăng thải acid uric như probenecid. Tuy nhiên, bạn cần thông báo chính xác mức lọc cầu thận và tình trạng thận với bác sĩ chuyên khoa Cơ xương khớp để bác sĩ điều chỉnh liều phù hợp và theo dõi chặt. Đặc biệt, thuốc allopurinol có thể gây phản ứng dị ứng nghiêm trọng ở một số người, nên bạn cần tuân thủ chỉ định và không tự ý thay đổi liều. Nếu có dấu hiệu bất thường như phát ban, sưng phồng, choáng, bạn nên đi khám ngay. Việc điều trị gút lâu dài cần kết hợp với kiểm soát tốt các yếu tố nguy cơ và theo dõi định kỳ để giảm đợt gút cấp và phòng biến chứng.",
+      "truncated": false
+    }
+  ],
+  "category": "basic_knowledge",
+  "expected_behavior": "answer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc001_chunk0007",
+      "metadata": {
+        "end_char": 4759,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 4059,
+        "tier": "core"
+      },
+      "rerank_score": 0.8881781760875761,
+      "retrieval_score": 0.6339450478553772,
+      "text": "ng viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thờ"
+    },
+    {
+      "chunk_id": "doc000_chunk0017",
+      "metadata": {
+        "end_char": 10557,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 9857,
+        "tier": "core"
+      },
+      "rerank_score": 0.8786270185919375,
+      "retrieval_score": 0.6808018684387207,
+      "text": "t trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d"
+    },
+    {
+      "chunk_id": "doc003_chunk0011",
+      "metadata": {
+        "end_char": 12662,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 8986,
+        "tier": "core"
+      },
+      "rerank_score": 0.861305056347204,
+      "retrieval_score": 0.7258223295211792,
+      "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] ### Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc **Khuyến nghị mạnh:** Bắt đầu ULT được khuyến nghị mạnh cho bệnh nhân gút có bất kỳ đặc điểm nào sau đây: ≥1 hạt tophi dưới da; có bằng chứng tổn thương trên X-quang (bất kỳ phương pháp hình ảnh nào) do gút; HOẶC có đợt gút cấp thường xuyên (định nghĩa là ≥2 lần/năm). Từ phân tích mạng lưới ULT và các thử nghiệm ngẫu nhiên có đối chứng (RCT) của pegloticase và lesinurad, có bằng chứng độ tin cậy cao về hiệu quả của ULT trong việc giảm tần suất đợt cấp, giảm tophi và giảm nồng độ SU. Nhiều thành viên Ban Bệnh nhân ban đầu ngần ngại bắt đầu ULT, nhưng sau khi thấy triệu chứng viêm và tophi được kiểm soát tốt hơn, họ trở thành những người ủng hộ mạnh mẽ việc bắt đầu ULT sớm hơn. **Khuyến nghị có điều kiện:** Bắt đầu ULT được khuyến nghị có điều kiện cho bệnh nhân từng có >1 đợt cấp nhưng tần suất thưa (<2 lần/năm). Đối với bệnh nhân có đợt cấp ít hơn và không có tophi, lợi ích lâm sàng tiềm năng của ULT sẽ thấp hơn so với bệnh nhân có gánh nặng bệnh gút cao hơn. Trong một nghiên cứu đơn lẻ (bằng chứng độ tin cậy vừa), bệnh nhân có ≤2 đợt cấp trước đó (không quá 1 đợt trong năm trước) được ngẫu nhiên dùng febuxostat (so với giả dược) ít có"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "kbq_doc003_chunk0015_0",
+  "input_tokens": 1174,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_2.pdf]\nng viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thờ\n\n[Nguồn 2: gout_guideline_1.pdf]\nt trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] ### Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc **Khuyến nghị mạnh:** Bắt đầu ULT được khuyến nghị mạnh cho bệnh nhân gút có bất kỳ đặc điểm nào sau đây: ≥1 hạt tophi dưới da; có bằng chứng tổn thương trên X-quang (bất kỳ phương pháp hình ảnh nào) do gút; HOẶC có đợt gút cấp thường xuyên (định nghĩa là ≥2 lần/năm). Từ phân tích mạng lưới ULT và các thử nghiệm ngẫu nhiên có đối chứng (RCT) của pegloticase và lesinurad, có bằng chứng độ tin cậy cao về hiệu quả của ULT trong việc giảm tần suất đợt cấp, giảm tophi và giảm nồng độ SU. Nhiều thành viên Ban Bệnh nhân ban đầu ngần ngại bắt đầu ULT, nhưng sau khi thấy triệu chứng viêm và tophi được kiểm soát tốt hơn, họ trở thành những người ủng hộ mạnh mẽ việc bắt đầu ULT sớm hơn. **Khuyến nghị có điều kiện:** Bắt đầu ULT được khuyến nghị có điều kiện cho bệnh nhân từng có >1 đợt cấp nhưng tần suất thưa (<2 lần/năm). Đối với bệnh nhân có đợt cấp ít hơn và không có tophi, lợi ích lâm sàng tiềm năng của ULT sẽ thấp hơn so với bệnh nhân có gánh nặng bệnh gút cao hơn. Trong một nghiên cứu đơn lẻ (bằng chứng độ tin cậy vừa), bệnh nhân có ≤2 đợt cấp trước đó (không quá 1 đợt trong năm trước) được ngẫu nhiên dùng febuxostat (so với giả dược) ít có",
+      "role": "system"
+    },
+    {
+      "content": "Tôi bị gút và suy thận giai đoạn 3, bác sĩ có thể cho tôi biết thuốc hạ acid uric nào an toàn và hiệu quả nhất không?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc001_chunk0007",
+          "metadata": {
+            "end_char": 4759,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 4059,
+            "tier": "core"
+          },
+          "rerank_score": 0.8881781760875761,
+          "retrieval_score": 0.6339450478553772,
+          "text": "ng viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp acid uric. Cơ chế tác dụng do ức chế men Xanthine Oxydase: ● Allopurinol (Zyloric). Bắt đầu liều thấp (100-150mg/ngày), tăng dần (~100mg mỗi 2-4 tuần), liều duy trì trung bình 200– 400mg/ngày (tối đa 800mg/ngày), uống liên tục, không ngắt quãng, điều chỉnh liều khi suy thận (căn cứ vào mức lọc cầu thận). Lưu ý thuốc có thể gây dị ứng từ nhẹ đến rất nặng ở một số ít bệnh nhân. ● Febuxostat (Adenuric). Thuốc được chỉ định khi bệnh nhân dị ứng hoặc không đáp ứng với allopurinol. Bắt đầu liều 40mg/ngày, có thể tăng lên 80mg/ngày sau 2 tuần (tối đa 120mg/ngày). Không dùng đồng thờ"
+        },
+        {
+          "chunk_id": "doc000_chunk0017",
+          "metadata": {
+            "end_char": 10557,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 9857,
+            "tier": "core"
+          },
+          "rerank_score": 0.8786270185919375,
+          "retrieval_score": 0.6808018684387207,
+          "text": "t trong những ngày đầu dùng thuốc, thậm chí sau 1-2 tuần dùng thuốc này. ○ Nhóm thuốc tăng thải acid uric: Probenecid (250mg- 3g/ngày), Sunfinpyrazol (100-800mg/ngày), Benzbriodaron, Benzbromaron... Chỉ định nhóm này cần xét nghiệm acid uric niệu. Chống chỉ định khi acid uric niệu trên 600 mg/24 giờ, suy thận, sỏi thận, người cao tuổi, gút mạn có hạt tophi. Đôi khi có thể dùng phối hợp allopurinol với một loại thuốc tăng đào thải acid uric. Cả hai nhóm thuốc này đều nên chỉ định trong cơn gút cấp. 4.2.3. Điều trị ngoại khoa Phẫu thuật cắt bỏ hạt tôphi được chỉ định trong trường hợp gút kèm biến chứng loét, bội nhiễm hạt tôphi hoặc hạt tôphi kích thước lớn, ảnh hưởng đến vận động hoặc vì lý d"
+        },
+        {
+          "chunk_id": "doc003_chunk0011",
+          "metadata": {
+            "end_char": 12662,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 8986,
+            "tier": "core"
+          },
+          "rerank_score": 0.861305056347204,
+          "retrieval_score": 0.7258223295211792,
+          "text": "[Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc] ### Chỉ định dùng liệu pháp hạ acid uric (ULT) bằng thuốc **Khuyến nghị mạnh:** Bắt đầu ULT được khuyến nghị mạnh cho bệnh nhân gút có bất kỳ đặc điểm nào sau đây: ≥1 hạt tophi dưới da; có bằng chứng tổn thương trên X-quang (bất kỳ phương pháp hình ảnh nào) do gút; HOẶC có đợt gút cấp thường xuyên (định nghĩa là ≥2 lần/năm). Từ phân tích mạng lưới ULT và các thử nghiệm ngẫu nhiên có đối chứng (RCT) của pegloticase và lesinurad, có bằng chứng độ tin cậy cao về hiệu quả của ULT trong việc giảm tần suất đợt cấp, giảm tophi và giảm nồng độ SU. Nhiều thành viên Ban Bệnh nhân ban đầu ngần ngại bắt đầu ULT, nhưng sau khi thấy triệu chứng viêm và tophi được kiểm soát tốt hơn, họ trở thành những người ủng hộ mạnh mẽ việc bắt đầu ULT sớm hơn. **Khuyến nghị có điều kiện:** Bắt đầu ULT được khuyến nghị có điều kiện cho bệnh nhân từng có >1 đợt cấp nhưng tần suất thưa (<2 lần/năm). Đối với bệnh nhân có đợt cấp ít hơn và không có tophi, lợi ích lâm sàng tiềm năng của ULT sẽ thấp hơn so với bệnh nhân có gánh nặng bệnh gút cao hơn. Trong một nghiên cứu đơn lẻ (bằng chứng độ tin cậy vừa), bệnh nhân có ≤2 đợt cấp trước đó (không quá 1 đợt trong năm trước) được ngẫu nhiên dùng febuxostat (so với giả dược) ít có"
+        }
+      ],
+      "input_tokens": 1174,
+      "question": "Tôi bị gút và suy thận giai đoạn 3, bác sĩ có thể cho tôi biết thuốc hạ acid uric nào an toàn và hiệu quả nhất không?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Tôi bị gút và suy thận giai đoạn 3, bác sĩ có thể cho tôi biết thuốc hạ acid uric nào an toàn và hiệu quả nhất không?"
+  ]
+}

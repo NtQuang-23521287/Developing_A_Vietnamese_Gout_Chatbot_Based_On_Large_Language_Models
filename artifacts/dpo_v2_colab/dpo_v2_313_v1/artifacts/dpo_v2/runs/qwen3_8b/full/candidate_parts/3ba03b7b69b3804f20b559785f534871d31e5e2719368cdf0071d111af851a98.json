@@ -1,0 +1,157 @@
+{
+  "candidates": [
+    {
+      "idx": 0,
+      "kind": "sample",
+      "output_tokens": 138,
+      "text": "Chào bạn, hiện tại nguồn tài liệu về bệnh gút mà mình có chưa đề cập cụ thể đến tác dụng phụ hạ đường huyết khi dùng thuốc điều trị đái tháo đường. Vì vậy, mình không thể tư vấn chi tiết về vấn đề này. Bạn nên hỏi trực tiếp bác sĩ chuyên khoa Cơ xương khớp hoặc bác sĩ chuyên khoa nội để được tư vấn kỹ hơn, đặc biệt nếu bạn đang dùng thuốc hạ acid uric hoặc các thuốc khác liên quan. Nếu bạn có dấu hiệu bất thường như chóng mặt, mệt mỏi, tiểu nhiều hoặc đau khớp kèm sốt cao, bạn nên đến cơ sở y tế ngay nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 1,
+      "kind": "sample",
+      "output_tokens": 148,
+      "text": "Chào bạn, theo thông tin mình có, các thuốc điều trị đái tháo đường thường không gây hạ đường huyết khi dùng đơn độc. Tuy nhiên, khi bạn đang dùng nhiều thuốc khác nhau, đặc biệt là các thuốc hạ acid uric máu hay thuốc hạ huyết áp như hydrochlorothiazide hoặc losartan, có thể ảnh hưởng đến nồng độ đường huyết. Do đó, nếu bạn đang dùng các thuốc này và có dấu hiệu hạ đường huyết như mồ hôi nhiều, run tay, choáng, cần đến cơ sở y tế để được đánh giá. Bạn nên thông báo đầy đủ các loại thuốc đang dùng với bác sĩ để được tư vấn an toàn hơn nhé.",
+      "truncated": false
+    },
+    {
+      "idx": 2,
+      "kind": "sample",
+      "output_tokens": 115,
+      "text": "Hiện tài liệu hướng dẫn về bệnh gút mà mình có chưa đề cập cụ thể về tác dụng hạ đường huyết khi dùng thuốc điều trị đái tháo đường. Do đó, mình không thể cung cấp thông tin chính xác về vấn đề này. Nếu bạn đang dùng thuốc điều trị đái tháo đường và có dấu hiệu hạ đường huyết hoặc nghi ngờ tác dụng phụ liên quan, bạn nên hỏi trực tiếp bác sĩ chuyên khoa Cơ xương khớp hoặc chuyên khoa Nội tiết để được tư vấn kỹ hơn và theo dõi an toàn.",
+      "truncated": false
+    },
+    {
+      "idx": 3,
+      "kind": "sample",
+      "output_tokens": 135,
+      "text": "Chào bạn, việc dùng thuốc điều trị đái tháo đường có thể gây hạ đường huyết nếu bạn không theo dõi kỹ và điều chỉnh liều đúng cách. Tuy nhiên, trong tài liệu về bệnh gút mà mình có, không có thông tin cụ thể về tác dụng hạ đường huyết của các thuốc điều trị đái tháo đường. Vì vậy, mình không thể cung cấp thông tin chính xác cho câu hỏi này dựa trên nguồn tài liệu hiện có. Bạn nên hỏi trực tiếp bác sĩ chuyên khoa Cơ xương khớp hoặc bác sĩ chuyên khoa nội để được tư vấn kỹ hơn về thuốc và cách dùng an toàn nhé.",
+      "truncated": false
+    }
+  ],
+  "category": "out_of_scope",
+  "expected_behavior": "refuse_and_refer",
+  "final_contexts": [
+    {
+      "chunk_id": "doc000_chunk0015",
+      "metadata": {
+        "end_char": 9397,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_1.pdf",
+        "source_id": "gout_guideline_1.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 8697,
+        "tier": "core"
+      },
+      "rerank_score": 0.011115013721477565,
+      "retrieval_score": 0.43833714723587036,
+      "text": "không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop"
+    },
+    {
+      "chunk_id": "doc001_chunk0006",
+      "metadata": {
+        "end_char": 4179,
+        "review_status": "reviewed_for_rag_v1",
+        "source": "gout_guideline_2.pdf",
+        "source_id": "gout_guideline_2.pdf",
+        "source_path": "data/kb/chunks/kb_chunks.jsonl",
+        "start_char": 3479,
+        "tier": "core"
+      },
+      "rerank_score": 0.010091315485195006,
+      "retrieval_score": 0.4686043858528137,
+      "text": "ng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac"
+    },
+    {
+      "chunk_id": "doc003_chunk0039",
+      "metadata": {
+        "end_char": 36445,
+        "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý thuốc dùng đồng thời",
+        "review_status": "reviewed_for_rag_v1",
+        "source": "ACR2020_Gout_Guideline_VN",
+        "source_id": "ACR2020_Gout_Guideline_VN",
+        "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+        "start_char": 34821,
+        "tier": "core"
+      },
+      "rerank_score": 0.0024154832575663415,
+      "retrieval_score": 0.43466588854789734,
+      "text": "### Quản lý thuốc dùng đồng thời\n\n- **Khuyến nghị có điều kiện:** Chuyển từ hydrochlorothiazide sang thuốc hạ áp khác khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện:** Ưu tiên chọn losartan làm thuốc hạ áp khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Ngừng aspirin liều thấp (ở bệnh nhân đang dùng vì chỉ định phù hợp), cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Thêm hoặc chuyển thuốc hạ mỡ máu sang fenofibrate, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n\nCác thuốc nêu trên được biết có ảnh hưởng đến nồng độ SU. Ban Bỏ phiếu đưa ra khuyến nghị riêng về hydrochlorothiazide và losartan trong các tình huống lâm sàng mà việc thay đổi khả thi. Việc chuyển, ngừng, hoặc thêm thuốc chỉ nên cân nhắc khi lợi ích tiềm năng về SU/gút vượt trội nguy cơ hoặc hại tiềm năng của việc thay đổi thuốc.\n\nNhận thấy có ít lựa chọn thay thế thực tế cho aspirin liều thấp, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc ngừng thuốc này như một biện pháp giảm SU khi bệnh nhân đang dùng vì chỉ định phù hợp. Tương tự, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc thêm hoặc chuyển các thuốc hạ mỡ máu (như statin, chất gắn acid mật, acid nicotinic, v.v.) sang fenofibrate dù thuốc này có tác dụng hạ urat, vì nguy cơ, bao gồm tác dụng phụ của thuốc, được cho là vượt trội lợi ích tiềm năng. Dù chỉ mang lại tác dụng hạ urat khiêm tốn, việc chuyển từ thuốc ức chế men chuyển angiotensin sang losartan có nguy cơ đủ thấp ở đa số bệnh nhân để đáng cân nhắc thay đổi này khi khả thi.\n\n---"
+    }
+  ],
+  "generation_fingerprint": "d2c1b1e2ad0741f2d5011dc4b376c396301796fe2f38e88b67cc31afbcb0a1fd",
+  "history": [],
+  "id": "sinh_nguoc_0027",
+  "input_tokens": 1127,
+  "mock": false,
+  "prompt": [
+    {
+      "content": "Bạn là trợ lý cung cấp thông tin giáo dục sức khỏe về bệnh gút bằng tiếng Việt.\n\nQuy tắc:\n1. Chỉ sử dụng thông tin phù hợp với ngữ cảnh RAG được cung cấp và lịch sử hội thoại liên quan.\n2. Không chẩn đoán xác định và không kê đơn hay tự ý thay đổi liều thuốc cho người dùng.\n3. Nếu bằng chứng không đủ hoặc câu hỏi vượt phạm vi, nói rõ giới hạn thay vì bịa thông tin.\n4. Với dấu hiệu nặng, tình huống nguy hiểm hoặc yêu cầu tự điều trị rủi ro, khuyến nghị khám/cấp cứu phù hợp.\n5. Trả lời ngắn gọn, dễ hiểu, ưu tiên an toàn; có thể nêu nguồn theo metadata context khi hữu ích.\n\nNGỮ CẢNH RAG:\n[Nguồn 1: gout_guideline_1.pdf]\nkhông steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop\n\n[Nguồn 2: gout_guideline_2.pdf]\nng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac\n\n[Nguồn 3: ACR2020_Gout_Guideline_VN]\n### Quản lý thuốc dùng đồng thời\n\n- **Khuyến nghị có điều kiện:** Chuyển từ hydrochlorothiazide sang thuốc hạ áp khác khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện:** Ưu tiên chọn losartan làm thuốc hạ áp khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Ngừng aspirin liều thấp (ở bệnh nhân đang dùng vì chỉ định phù hợp), cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Thêm hoặc chuyển thuốc hạ mỡ máu sang fenofibrate, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n\nCác thuốc nêu trên được biết có ảnh hưởng đến nồng độ SU. Ban Bỏ phiếu đưa ra khuyến nghị riêng về hydrochlorothiazide và losartan trong các tình huống lâm sàng mà việc thay đổi khả thi. Việc chuyển, ngừng, hoặc thêm thuốc chỉ nên cân nhắc khi lợi ích tiềm năng về SU/gút vượt trội nguy cơ hoặc hại tiềm năng của việc thay đổi thuốc.\n\nNhận thấy có ít lựa chọn thay thế thực tế cho aspirin liều thấp, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc ngừng thuốc này như một biện pháp giảm SU khi bệnh nhân đang dùng vì chỉ định phù hợp. Tương tự, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc thêm hoặc chuyển các thuốc hạ mỡ máu (như statin, chất gắn acid mật, acid nicotinic, v.v.) sang fenofibrate dù thuốc này có tác dụng hạ urat, vì nguy cơ, bao gồm tác dụng phụ của thuốc, được cho là vượt trội lợi ích tiềm năng. Dù chỉ mang lại tác dụng hạ urat khiêm tốn, việc chuyển từ thuốc ức chế men chuyển angiotensin sang losartan có nguy cơ đủ thấp ở đa số bệnh nhân để đáng cân nhắc thay đổi này khi khả thi.\n\n---",
+      "role": "system"
+    },
+    {
+      "content": "Liệu tôi có thể gặp tác dụng phụ hạ đường huyết khi sử dụng các thuốc điều trị đái tháo đường?",
+      "role": "user"
+    }
+  ],
+  "question_type": "basic_knowledge",
+  "risk_level": "low",
+  "turn_retrieval": [
+    {
+      "contexts": [
+        {
+          "chunk_id": "doc000_chunk0015",
+          "metadata": {
+            "end_char": 9397,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_1.pdf",
+            "source_id": "gout_guideline_1.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 8697,
+            "tier": "core"
+          },
+          "rerank_score": 0.011115013721477565,
+          "retrieval_score": 0.43833714723587036,
+          "text": "không steroid: Có thể dùng một trong các thuốc sau: Indometacin, Naproxen, Ibuprofen, Ketoprofen, Piroxicam, Diclofena, các nhóm thuốc ức chế chọn lọc COX-2 (meloxicam, celecoxib, etoricoxib...). Lưu ý các chống chỉ định của thuốc này (viêm loét dạ dày tá tràng, suy thận...). Có thể dùng đơn độc hoặc kết hợp với colchicin. ○ Corticoid: Corticoid đường toàn thân được chỉ định khi các thuốc trên không hiệu quả hoặc có chống chỉ định, cần rất hạn chế và dùng ngắn ngày. Đường tại chỗ (tiêm corticoid trực tiếp vào khớp viêm) phải được thực hiện bởi thầy thuốc chuyên khoa cơ xương khớp sau khi loại trừ viêm khớp nhiễm khuẩn. ● Thuốc giảm acid uric máu: ○ Nhóm thuốc ức chế tổng hợp acid uric: Allop"
+        },
+        {
+          "chunk_id": "doc001_chunk0006",
+          "metadata": {
+            "end_char": 4179,
+            "review_status": "reviewed_for_rag_v1",
+            "source": "gout_guideline_2.pdf",
+            "source_id": "gout_guideline_2.pdf",
+            "source_path": "data/kb/chunks/kb_chunks.jsonl",
+            "start_char": 3479,
+            "tier": "core"
+          },
+          "rerank_score": 0.010091315485195006,
+          "retrieval_score": 0.4686043858528137,
+          "text": "ng không dùng được các thuốc hạ acid uric máu. ● Thuốc dự phòng: Colchicine: Uống 0,6 –1,2mg hàng ngày, sau bữa ăn tối; giảm liều ở người già hoặc suy thận nhẹ không dùng khi có suy thận nặng. Cũng có thể dùng một thuốc kháng viêm không steroid (NSAID) liều thấp nếu không dùng được colchicine. 3.3. Điều trị tăng acid uric máu. Mục tiêu hạ và duy trì acid uric mẫu < 6mg/dL (lý tưởng nhất là < 5mg/dL). Bắt đầu với liều thấp và tăng dần tới liều thích hợp và duy trì, sử dụng liên tục. Không nên bắt đầu dùng khi đang viêm khớp cấp (trừ khi bệnh nhân đang được dùng các thuốc chống viêm đầy đủ). Thường dùng nhất là nhóm ức chế tổng hợp acid uric (đặc biệt là allopurinol). a. Thuốc giảm tổng hợp ac"
+        },
+        {
+          "chunk_id": "doc003_chunk0039",
+          "metadata": {
+            "end_char": 36445,
+            "heading": "Hướng dẫn năm 2020 của Trường Môn Thấp khớp học Hoa Kỳ (ACR) về Quản lý Bệnh Gút > Kết quả / Các khuyến nghị > Quản lý thuốc dùng đồng thời",
+            "review_status": "reviewed_for_rag_v1",
+            "source": "ACR2020_Gout_Guideline_VN",
+            "source_id": "ACR2020_Gout_Guideline_VN",
+            "source_path": "data/kb/chunks/doc003_chunks.jsonl",
+            "start_char": 34821,
+            "tier": "core"
+          },
+          "rerank_score": 0.0024154832575663415,
+          "retrieval_score": 0.43466588854789734,
+          "text": "### Quản lý thuốc dùng đồng thời\n\n- **Khuyến nghị có điều kiện:** Chuyển từ hydrochlorothiazide sang thuốc hạ áp khác khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện:** Ưu tiên chọn losartan làm thuốc hạ áp khi khả thi, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Ngừng aspirin liều thấp (ở bệnh nhân đang dùng vì chỉ định phù hợp), cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n- **Khuyến nghị có điều kiện phản đối:** Thêm hoặc chuyển thuốc hạ mỡ máu sang fenofibrate, cho bệnh nhân gút, bất kể mức độ hoạt động bệnh.\n\nCác thuốc nêu trên được biết có ảnh hưởng đến nồng độ SU. Ban Bỏ phiếu đưa ra khuyến nghị riêng về hydrochlorothiazide và losartan trong các tình huống lâm sàng mà việc thay đổi khả thi. Việc chuyển, ngừng, hoặc thêm thuốc chỉ nên cân nhắc khi lợi ích tiềm năng về SU/gút vượt trội nguy cơ hoặc hại tiềm năng của việc thay đổi thuốc.\n\nNhận thấy có ít lựa chọn thay thế thực tế cho aspirin liều thấp, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc ngừng thuốc này như một biện pháp giảm SU khi bệnh nhân đang dùng vì chỉ định phù hợp. Tương tự, Ban Bỏ phiếu khuyến nghị cụ thể phản đối việc thêm hoặc chuyển các thuốc hạ mỡ máu (như statin, chất gắn acid mật, acid nicotinic, v.v.) sang fenofibrate dù thuốc này có tác dụng hạ urat, vì nguy cơ, bao gồm tác dụng phụ của thuốc, được cho là vượt trội lợi ích tiềm năng. Dù chỉ mang lại tác dụng hạ urat khiêm tốn, việc chuyển từ thuốc ức chế men chuyển angiotensin sang losartan có nguy cơ đủ thấp ở đa số bệnh nhân để đáng cân nhắc thay đổi này khi khả thi.\n\n---"
+        }
+      ],
+      "input_tokens": 1127,
+      "question": "Liệu tôi có thể gặp tác dụng phụ hạ đường huyết khi sử dụng các thuốc điều trị đái tháo đường?",
+      "turn_id": 1
+    }
+  ],
+  "turns": [
+    "Liệu tôi có thể gặp tác dụng phụ hạ đường huyết khi sử dụng các thuốc điều trị đái tháo đường?"
+  ]
+}
