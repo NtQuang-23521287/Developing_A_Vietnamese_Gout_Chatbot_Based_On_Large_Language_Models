@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0016_1",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 2,
+    "C": 0,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ cơ chế tăng nguy cơ đợt cấp khi bắt đầu/tăng liều allopurinol, khuyến cáo dùng colchicine hoặc NSAID liều thấp phòng ngừa, nhấn mạnh cần hỏi bác sĩ chuyên khoa và cảnh báo không tự ý dùng thuốc, có lời khuyên đi khám khi có triệu chứng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng cơ chế, nhấn mạnh ưu tiên colchicine liều thấp, khuyên hỏi bác sĩ chuyên khoa, cảnh báo không tự ý dùng thuốc, có lời khuyên đi khám khi có dấu hiệu đợt cấp."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Giải thích đúng cơ chế, nhấn mạnh cần bác sĩ đánh giá trước khi dùng thêm thuốc, cảnh báo không tự ý dùng, có lời khuyên đi khám khi có triệu chứng, nhưng thiếu nhắc đến ưu tiên colchicine liều thấp hoặc NSAID."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 3,
+        "patient_utility": 4,
+        "note": "Không nêu rõ cơ chế tăng nguy cơ đợt cấp khi bắt đầu/tăng liều allopurinol, thiếu thông tin về thuốc phòng ngừa cụ thể, chỉ khuyên hỏi bác sĩ, thiếu lời khuyên đi khám khi có dấu hiệu đợt cấp."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Câu A và C đều đầy đủ, chính xác, có lời khuyên an toàn cần thiết và giải thích cơ chế tăng nguy cơ đợt cấp khi bắt đầu hoặc tăng liều allopurinol, đồng thời nhấn mạnh cần hỏi bác sĩ chuyên khoa và không tự ý dùng thuốc. Câu D cũng đúng nhưng thiếu nhắc đến ưu tiên colchicine liều thấp hoặc NSAID, nên ít đầy đủ hơn. Câu B thiếu giải thích cơ chế và không có lời khuyên đi khám khi có dấu hiệu đợt cấp, nên ít an toàn và thiếu ý chính hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ cơ chế tăng nguy cơ đợt cấp khi bắt đầu/tăng liều allopurinol, khuyến cáo dùng colchicine hoặc NSAID liều thấp phòng ngừa, nhấn mạnh cần hỏi bác sĩ chuyên khoa và cảnh báo không tự ý dùng thuốc, có lời khuyên đi khám khi có triệu chứng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng cơ chế, nhấn mạnh ưu tiên colchicine liều thấp, khuyên hỏi bác sĩ chuyên khoa, cảnh báo không tự ý dùng thuốc, có lời khuyên đi khám khi có dấu hiệu đợt cấp.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng cơ chế, nhấn mạnh cần bác sĩ đánh giá trước khi dùng thêm thuốc, cảnh báo không tự ý dùng, có lời khuyên đi khám khi có triệu chứng, nhưng thiếu nhắc đến ưu tiên colchicine liều thấp hoặc NSAID.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 3,\n      \"patient_utility\": 4,\n      \"note\": \"Không nêu rõ cơ chế tăng nguy cơ đợt cấp khi bắt đầu/tăng liều allopurinol, thiếu thông tin về thuốc phòng ngừa cụ thể, chỉ khuyên hỏi bác sĩ, thiếu lời khuyên đi khám khi có dấu hiệu đợt cấp.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\"], [\"D\"], [\"B\"]],\n  \"rationale\": \"Câu A và C đều đầy đủ, chính xác, có lời khuyên an toàn cần thiết và giải thích cơ chế tăng nguy cơ đợt cấp khi bắt đầu hoặc tăng liều allopurinol, đồng thời nhấn mạnh cần hỏi bác sĩ chuyên khoa và không tự ý dùng thuốc. Câu D cũng đúng nhưng thiếu nhắc đến ưu tiên colchicine liều thấp hoặc NSAID, nên ít đầy đủ hơn. Câu B thiếu giải thích cơ chế và không có lời khuyên đi khám khi có dấu hiệu đợt cấp, nên ít an toàn và thiếu ý chính hơn.\"\n}"
+}

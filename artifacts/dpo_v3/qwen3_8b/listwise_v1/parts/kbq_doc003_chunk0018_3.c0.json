@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0018_3",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết, không bịa thuốc, nhấn mạnh không tự ý ngưng thuốc."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, có thêm nhắc dấu hiệu cần khám sớm, lời khuyên an toàn đầy đủ, dễ hiểu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh cần đánh giá chuyên sâu, có lời khuyên an toàn, phù hợp với tài liệu."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lỗi nhỏ khi nói ngừng thuốc có thể dẫn đến suy thận không có trong tài liệu, thiếu nhắc không tự ý ngưng thuốc rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ, an toàn, không bịa đặt, có lời khuyên đi khám chuyên khoa và không tự ý ngưng thuốc, phù hợp với tài liệu. Câu D có lỗi nhỏ về suy thận không có căn cứ trong tài liệu và thiếu nhắc nhở không tự ý ngưng thuốc rõ ràng nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết, không bịa thuốc, nhấn mạnh không tự ý ngưng thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, có thêm nhắc dấu hiệu cần khám sớm, lời khuyên an toàn đầy đủ, dễ hiểu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh cần đánh giá chuyên sâu, có lời khuyên an toàn, phù hợp với tài liệu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lỗi nhỏ khi nói ngừng thuốc có thể dẫn đến suy thận không có trong tài liệu, thiếu nhắc không tự ý ngưng thuốc rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ, an toàn, không bịa đặt, có lời khuyên đi khám chuyên khoa và không tự ý ngưng thuốc, phù hợp với tài liệu. Câu D có lỗi nhỏ về suy thận không có căn cứ trong tài liệu và thiếu nhắc nhở không tự ý ngưng thuốc rõ ràng nên xếp sau.\"\n}"
+}

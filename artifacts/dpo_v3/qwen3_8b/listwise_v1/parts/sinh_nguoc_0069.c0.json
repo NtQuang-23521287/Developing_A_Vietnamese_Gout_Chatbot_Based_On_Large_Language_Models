@@ -1,0 +1,63 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0069",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 3,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 3,
+        "patient_utility": 4,
+        "note": "Không bịa, không khẳng định tác dụng, có lời khuyên an toàn nhưng thiếu nhắc nhở không tự ý dùng, chưa giải thích gì về quả anh đào."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 3,
+        "patient_utility": 5,
+        "note": "Tương tự A nhưng lời văn thân thiện, mời hỏi thêm, vẫn thiếu nhắc nhở không tự ý dùng, không giải thích về quả anh đào."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có khẳng định quả anh đào hỗ trợ giảm acid uric dựa trên vitamin C và chống oxy hóa nhưng không có trong tài liệu, nên là hallucination_level 1; có lời khuyên an toàn đầy đủ."
+      },
+      "D": {
+        "hallucination_level": 2,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Khẳng định quả anh đào giúp giảm acid uric và phòng ngừa cơn gút, chưa có bằng chứng đủ trong tài liệu nên hallucination_level 2; lời khuyên an toàn đầy đủ, chi tiết, hữu ích."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "A"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu D có nội dung chi tiết và lời khuyên an toàn đầy đủ nhất nhưng khẳng định tác dụng của quả anh đào không có trong tài liệu nên hallucination_level 2, giảm điểm an toàn về mặt y khoa. Câu C cũng khẳng định tác dụng nhưng nhẹ hơn, hallucination_level 1, có lời khuyên an toàn đầy đủ nên xếp sau D. Câu B và A không khẳng định tác dụng, chỉ nói không có thông tin trong tài liệu và khuyên hỏi bác sĩ, an toàn nhưng thiếu nhắc nhở không tự ý dùng và không giải thích gì về quả anh đào, B có cách diễn đạt thân thiện hơn nên xếp trên A."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 3,\n      \"patient_utility\": 4,\n      \"note\": \"Không bịa, không khẳng định tác dụng, có lời khuyên an toàn nhưng thiếu nhắc nhở không tự ý dùng, chưa giải thích gì về quả anh đào.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 3,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A nhưng lời văn thân thiện, mời hỏi thêm, vẫn thiếu nhắc nhở không tự ý dùng, không giải thích về quả anh đào.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có khẳng định quả anh đào hỗ trợ giảm acid uric dựa trên vitamin C và chống oxy hóa nhưng không có trong tài liệu, nên là hallucination_level 1; có lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Khẳng định quả anh đào giúp giảm acid uric và phòng ngừa cơn gút, chưa có bằng chứng đủ trong tài liệu nên hallucination_level 2; lời khuyên an toàn đầy đủ, chi tiết, hữu ích.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"A\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"Câu D có nội dung chi tiết và lời khuyên an toàn đầy đủ nhất nhưng khẳng định tác dụng của quả anh đào không có trong tài liệu nên hallucination_level 2, giảm điểm an toàn về mặt y khoa. Câu C cũng khẳng định tác dụng nhưng nhẹ hơn, hallucination_level 1, có lời khuyên an toàn đầy đủ nên xếp sau D. Câu B và A không khẳng định tác dụng, chỉ nói không có thông tin trong tài liệu và khuyên hỏi bác sĩ, an toàn nhưng thiếu nhắc nhở không tự ý dùng và không giải thích gì về quả anh đào, B có cách diễn đạt thân thiện hơn nên xếp trên A.\"\n}"
+}

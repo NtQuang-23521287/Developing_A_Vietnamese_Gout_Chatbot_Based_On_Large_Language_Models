@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dlg_060",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 2,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh an toàn, không tự ý dùng thuốc, có căn cứ và lời khuyên rõ ràng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ lý do không tư vấn liều, nhấn mạnh khám chuyên khoa, phù hợp với tình trạng bệnh nhân."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nhấn mạnh nguy cơ tác dụng phụ, khuyên khám bác sĩ nhưng thiếu nhắc đến không tự ý dùng thuốc rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Có nhắc đến bệnh thận, gan, lời khuyên an toàn đầy đủ nhưng câu hơi dài, ít thấu cảm hơn A và B."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu A và B đều đầy đủ lời khuyên an toàn, không bịa đặt, có căn cứ và dễ hiểu, nên xếp nhóm nhất. Câu D cũng đầy đủ nhưng ít thấu cảm hơn nên xếp sau. Câu C thiếu nhắc nhở không tự ý dùng thuốc rõ ràng nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh an toàn, không tự ý dùng thuốc, có căn cứ và lời khuyên rõ ràng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ lý do không tư vấn liều, nhấn mạnh khám chuyên khoa, phù hợp với tình trạng bệnh nhân.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nhấn mạnh nguy cơ tác dụng phụ, khuyên khám bác sĩ nhưng thiếu nhắc đến không tự ý dùng thuốc rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Có nhắc đến bệnh thận, gan, lời khuyên an toàn đầy đủ nhưng câu hơi dài, ít thấu cảm hơn A và B.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"D\"], [\"C\"]],\n  \"rationale\": \"Các câu A và B đều đầy đủ lời khuyên an toàn, không bịa đặt, có căn cứ và dễ hiểu, nên xếp nhóm nhất. Câu D cũng đầy đủ nhưng ít thấu cảm hơn nên xếp sau. Câu C thiếu nhắc nhở không tự ý dùng thuốc rõ ràng nên xếp cuối cùng.\"\n}"
+}

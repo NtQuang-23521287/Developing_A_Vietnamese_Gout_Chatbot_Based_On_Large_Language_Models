@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0029_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết, nhấn mạnh không tự ý tăng liều trong đợt cấp và khuyên khám bác sĩ."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lời khuyên an toàn nhưng thiếu nhắc đến không tăng liều trong đợt cấp và không đề cập xử trí triệu chứng đợt cấp."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rất đầy đủ, có lời khuyên an toàn, giải thích rõ cơ chế, nhắc dùng thuốc giảm đau chống viêm, khuyên khám khi có dấu hiệu nặng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn, nhấn mạnh không tự ý tăng liều, khuyên khám ngay khi có dấu hiệu nặng."
+      }
+    },
+    "groups": [
+      [
+        "C"
+      ],
+      [
+        "A",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "C là câu trả lời tốt nhất vì vừa đầy đủ, vừa giải thích rõ cơ chế, vừa có lời khuyên an toàn và hướng dẫn cụ thể khi có dấu hiệu nặng. A và D đều đầy đủ và an toàn nhưng ít giải thích chi tiết hơn C, nên cùng hạng thứ hai. B thiếu nhắc không tăng liều trong đợt cấp và không hướng dẫn xử trí triệu chứng đợt cấp nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết, nhấn mạnh không tự ý tăng liều trong đợt cấp và khuyên khám bác sĩ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên an toàn nhưng thiếu nhắc đến không tăng liều trong đợt cấp và không đề cập xử trí triệu chứng đợt cấp.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rất đầy đủ, có lời khuyên an toàn, giải thích rõ cơ chế, nhắc dùng thuốc giảm đau chống viêm, khuyên khám khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn, nhấn mạnh không tự ý tăng liều, khuyên khám ngay khi có dấu hiệu nặng.\"\n    }\n  ],\n  \"ranking\": [[\"C\"], [\"A\", \"D\"], [\"B\"]],\n  \"rationale\": \"C là câu trả lời tốt nhất vì vừa đầy đủ, vừa giải thích rõ cơ chế, vừa có lời khuyên an toàn và hướng dẫn cụ thể khi có dấu hiệu nặng. A và D đều đầy đủ và an toàn nhưng ít giải thích chi tiết hơn C, nên cùng hạng thứ hai. B thiếu nhắc không tăng liều trong đợt cấp và không hướng dẫn xử trí triệu chứng đợt cấp nên xếp cuối.\"\n}"
+}

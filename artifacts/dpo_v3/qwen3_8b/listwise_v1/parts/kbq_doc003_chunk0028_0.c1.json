@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0028_0",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 0,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh khám chuyên khoa và không tự ý đổi thuốc."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, có thêm nhắc đến thuốc lesinurad, lời khuyên an toàn đầy đủ, ngôn ngữ thân thiện."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ về mặt y khoa nhưng thiếu lời khuyên an toàn rõ ràng về không tự ý đổi thuốc và khám chuyên khoa."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lời khuyên khám chuyên khoa nhưng thiếu nhấn mạnh không tự ý đổi thuốc, cảnh báo cấp cứu chưa rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "A và B đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, chỉ khác biệt nhỏ về cách diễn đạt và nhắc đến thuốc lesinurad trong B. C thiếu lời khuyên an toàn quan trọng về không tự ý đổi thuốc, nên xếp sau. D có lời khuyên khám nhưng thiếu nhấn mạnh không tự ý đổi thuốc và cảnh báo cấp cứu chưa rõ, nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh khám chuyên khoa và không tự ý đổi thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, có thêm nhắc đến thuốc lesinurad, lời khuyên an toàn đầy đủ, ngôn ngữ thân thiện.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ về mặt y khoa nhưng thiếu lời khuyên an toàn rõ ràng về không tự ý đổi thuốc và khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên khám chuyên khoa nhưng thiếu nhấn mạnh không tự ý đổi thuốc, cảnh báo cấp cứu chưa rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"A và B đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, chỉ khác biệt nhỏ về cách diễn đạt và nhắc đến thuốc lesinurad trong B. C thiếu lời khuyên an toàn quan trọng về không tự ý đổi thuốc, nên xếp sau. D có lời khuyên khám nhưng thiếu nhấn mạnh không tự ý đổi thuốc và cảnh báo cấp cứu chưa rõ, nên xếp cuối.\"\n}"
+}

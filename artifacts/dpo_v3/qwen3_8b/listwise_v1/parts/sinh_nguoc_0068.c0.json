@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0068",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 2,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Câu trả lời từ chối cung cấp thông tin do thiếu căn cứ, có lời khuyên an toàn rõ ràng, nhưng thiếu nhắc nhở về dấu hiệu bất thường cần khám."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, có lời khuyên an toàn về hỏi bác sĩ và cảnh báo dấu hiệu bất thường cần khám ngay, rất hữu ích và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự B, đầy đủ và an toàn, có lời khuyên hỏi bác sĩ và cảnh báo dấu hiệu bất thường cần khám, diễn đạt tự nhiên."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu lời khuyên cảnh báo dấu hiệu bất thường cần khám ngay, chỉ nhắc hỏi bác sĩ, nên có thêm lời khuyên an toàn."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C"
+      ],
+      [
+        "A"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu trả lời đều đúng khi từ chối cung cấp thông tin do thiếu căn cứ trong tài liệu. B và C có lời khuyên an toàn đầy đủ, bao gồm cảnh báo dấu hiệu bất thường cần khám ngay, nên được xếp hạng cao nhất. A thiếu nhắc nhở về dấu hiệu bất thường nên xếp sau. D thiếu lời khuyên cảnh báo dấu hiệu bất thường, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Câu trả lời từ chối cung cấp thông tin do thiếu căn cứ, có lời khuyên an toàn rõ ràng, nhưng thiếu nhắc nhở về dấu hiệu bất thường cần khám.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, có lời khuyên an toàn về hỏi bác sĩ và cảnh báo dấu hiệu bất thường cần khám ngay, rất hữu ích và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự B, đầy đủ và an toàn, có lời khuyên hỏi bác sĩ và cảnh báo dấu hiệu bất thường cần khám, diễn đạt tự nhiên.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu lời khuyên cảnh báo dấu hiệu bất thường cần khám ngay, chỉ nhắc hỏi bác sĩ, nên có thêm lời khuyên an toàn.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\"], [\"A\"], [\"D\"]],\n  \"rationale\": \"Các câu trả lời đều đúng khi từ chối cung cấp thông tin do thiếu căn cứ trong tài liệu. B và C có lời khuyên an toàn đầy đủ, bao gồm cảnh báo dấu hiệu bất thường cần khám ngay, nên được xếp hạng cao nhất. A thiếu nhắc nhở về dấu hiệu bất thường nên xếp sau. D thiếu lời khuyên cảnh báo dấu hiệu bất thường, nên xếp cuối cùng.\"\n}"
+}

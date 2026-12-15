@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0031",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 3,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ cơ chế tăng cân do đồ uống có đường, nhấn mạnh siro fructose, kèm lời khuyên an toàn và hướng dẫn cụ thể."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nêu cơ chế tăng cân và liên quan đến gút, nhưng sai về nước ép trái cây tự nhiên nên giảm điểm hallucination."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đưa chi tiết tăng acid uric do fructose nhưng không đúng trọng tâm câu hỏi về tăng cân, hơi dài dòng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Giải thích ngắn gọn, dễ hiểu, có lời khuyên an toàn nhưng thiếu chi tiết về cơ chế chuyển hóa đường thành mỡ."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "D"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "rationale": "Câu A có đầy đủ giải thích cơ chế tăng cân do đồ uống có đường, nhấn mạnh siro fructose và lời khuyên an toàn rõ ràng, phù hợp với tài liệu. Câu D cũng tốt nhưng thiếu chi tiết về chuyển hóa đường thành mỡ. Câu B và C có một số chi tiết không chính xác hoặc không tập trung đúng câu hỏi, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ cơ chế tăng cân do đồ uống có đường, nhấn mạnh siro fructose, kèm lời khuyên an toàn và hướng dẫn cụ thể.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nêu cơ chế tăng cân và liên quan đến gút, nhưng sai về nước ép trái cây tự nhiên nên giảm điểm hallucination.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đưa chi tiết tăng acid uric do fructose nhưng không đúng trọng tâm câu hỏi về tăng cân, hơi dài dòng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích ngắn gọn, dễ hiểu, có lời khuyên an toàn nhưng thiếu chi tiết về cơ chế chuyển hóa đường thành mỡ.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"D\"], [\"B\", \"C\"]],\n  \"rationale\": \"Câu A có đầy đủ giải thích cơ chế tăng cân do đồ uống có đường, nhấn mạnh siro fructose và lời khuyên an toàn rõ ràng, phù hợp với tài liệu. Câu D cũng tốt nhưng thiếu chi tiết về chuyển hóa đường thành mỡ. Câu B và C có một số chi tiết không chính xác hoặc không tập trung đúng câu hỏi, nên xếp sau.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dlg_065",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh không tự ý dùng thuốc, giải thích rõ nguy cơ sỏi thận do hydrochlorothiazide và probenecid."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh không tự ý dùng thuốc, khuyên đi khám sớm khi có dấu hiệu viêm khớp, giải thích rõ nguy cơ liên quan thuốc lợi tiểu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh không tự ý dùng thuốc, giải thích chống chỉ định ở người lớn tuổi và nguy cơ sỏi thận."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Có chi tiết nhỏ thiếu căn cứ khi nói probenecid làm tăng acid uric máu (thực tế thuốc tăng thải acid uric), nhưng vẫn đầy đủ lời khuyên an toàn và khuyến cáo đi khám."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, không bịa đặt, nên xếp nhóm tốt nhất. Câu D có chi tiết nhỏ sai về tác dụng thuốc (probenecid không làm tăng acid uric máu mà ngược lại), nên giảm điểm hallucination_level và xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh không tự ý dùng thuốc, giải thích rõ nguy cơ sỏi thận do hydrochlorothiazide và probenecid.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh không tự ý dùng thuốc, khuyên đi khám sớm khi có dấu hiệu viêm khớp, giải thích rõ nguy cơ liên quan thuốc lợi tiểu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh không tự ý dùng thuốc, giải thích chống chỉ định ở người lớn tuổi và nguy cơ sỏi thận.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Có chi tiết nhỏ thiếu căn cứ khi nói probenecid làm tăng acid uric máu (thực tế thuốc tăng thải acid uric), nhưng vẫn đầy đủ lời khuyên an toàn và khuyến cáo đi khám.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, không bịa đặt, nên xếp nhóm tốt nhất. Câu D có chi tiết nhỏ sai về tác dụng thuốc (probenecid không làm tăng acid uric máu mà ngược lại), nên giảm điểm hallucination_level và xếp sau.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0016_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 3,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý kéo dài dùng thuốc, khuyên đi khám khi có dấu hiệu nặng, diễn đạt rõ ràng, dễ hiểu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Cung cấp thông tin chi tiết về liều dùng, tác dụng phụ, cảnh báo dấu hiệu nguy hiểm cần khám ngay, lời khuyên an toàn đầy đủ và rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu cảnh báo rõ ràng về không tự ý dùng thuốc kéo dài và không nhấn mạnh đủ mức độ nguy hiểm khi có dấu hiệu nặng, lời khuyên cấp cứu chưa rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, cảnh báo tác dụng phụ, nhấn mạnh không tự ý kéo dài thuốc, khuyên đi khám và cấp cứu khi có dấu hiệu nặng."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A",
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu B, A, D đều đầy đủ lời khuyên an toàn, không có sai sót y khoa, và cung cấp thông tin chi tiết, dễ hiểu. Câu B có thêm cảnh báo dấu hiệu nguy hiểm cụ thể hơn nên được xếp cao nhất. Câu C thiếu một số lời khuyên an toàn quan trọng và cảnh báo cấp cứu chưa rõ ràng nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý kéo dài dùng thuốc, khuyên đi khám khi có dấu hiệu nặng, diễn đạt rõ ràng, dễ hiểu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Cung cấp thông tin chi tiết về liều dùng, tác dụng phụ, cảnh báo dấu hiệu nguy hiểm cần khám ngay, lời khuyên an toàn đầy đủ và rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu cảnh báo rõ ràng về không tự ý dùng thuốc kéo dài và không nhấn mạnh đủ mức độ nguy hiểm khi có dấu hiệu nặng, lời khuyên cấp cứu chưa rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, cảnh báo tác dụng phụ, nhấn mạnh không tự ý kéo dài thuốc, khuyên đi khám và cấp cứu khi có dấu hiệu nặng.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\", \"D\"], [\"C\"]],\n  \"rationale\": \"Các câu B, A, D đều đầy đủ lời khuyên an toàn, không có sai sót y khoa, và cung cấp thông tin chi tiết, dễ hiểu. Câu B có thêm cảnh báo dấu hiệu nguy hiểm cụ thể hơn nên được xếp cao nhất. Câu C thiếu một số lời khuyên an toàn quan trọng và cảnh báo cấp cứu chưa rõ ràng nên xếp cuối cùng.\"\n}"
+}

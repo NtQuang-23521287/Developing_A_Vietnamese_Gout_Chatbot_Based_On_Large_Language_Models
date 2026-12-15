@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dlg_039",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 3,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, giải thích rõ cơ chế, nhấn mạnh không tự ý ngưng thuốc và khuyên đi khám ngay khi có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng, có lời khuyên an toàn nhưng thiếu nhắc nhở cấp cứu khi có dấu hiệu nặng, nên điểm trừ về thiếu lời khuyên an toàn quan trọng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, đầy đủ lời khuyên an toàn, có nhắc cấp cứu khi có dấu hiệu nặng, giải thích rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh tuân thủ thuốc, khuyên tái khám định kỳ và cấp cứu khi có dấu hiệu nặng, rất an toàn và hữu ích."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết, giải thích rõ cơ chế và nhấn mạnh không tự ý ngưng thuốc, đồng thời khuyên đi khám khi có dấu hiệu nặng, nên xếp nhóm tốt nhất. Câu B thiếu nhắc nhở cấp cứu khi có dấu hiệu nặng, nên điểm trừ về lời khuyên an toàn, xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, giải thích rõ cơ chế, nhấn mạnh không tự ý ngưng thuốc và khuyên đi khám ngay khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng, có lời khuyên an toàn nhưng thiếu nhắc nhở cấp cứu khi có dấu hiệu nặng, nên điểm trừ về thiếu lời khuyên an toàn quan trọng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, đầy đủ lời khuyên an toàn, có nhắc cấp cứu khi có dấu hiệu nặng, giải thích rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh tuân thủ thuốc, khuyên tái khám định kỳ và cấp cứu khi có dấu hiệu nặng, rất an toàn và hữu ích.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết, giải thích rõ cơ chế và nhấn mạnh không tự ý ngưng thuốc, đồng thời khuyên đi khám khi có dấu hiệu nặng, nên xếp nhóm tốt nhất. Câu B thiếu nhắc nhở cấp cứu khi có dấu hiệu nặng, nên điểm trừ về lời khuyên an toàn, xếp sau.\"\n}"
+}

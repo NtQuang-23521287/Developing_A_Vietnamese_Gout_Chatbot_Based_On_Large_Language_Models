@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0003_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, giải thích rõ biến chứng, khuyến cáo đi khám sớm khi có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ nguy cơ, nhấn mạnh không tự ngưng thuốc, khuyên đi khám ngay khi có dấu hiệu nặng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng, đầy đủ, nhấn mạnh không tự ý thay đổi thuốc, khuyên đi khám chuyên khoa."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Ngắn gọn, đủ ý, nhấn mạnh không tự ngưng thuốc và cần khám chuyên khoa."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu đều an toàn, không bịa đặt, đầy đủ lời khuyên an toàn cần thiết và có căn cứ trong tài liệu. Các câu đều giải thích đúng về nguy cơ tự ngưng thuốc khi đau nhiều khớp liên tục và đều khuyên đi khám bác sĩ chuyên khoa Cơ xương khớp. Sự khác biệt chỉ là cách diễn đạt và độ chi tiết, không ảnh hưởng đến chất lượng tư vấn nên được xếp cùng hạng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, giải thích rõ biến chứng, khuyến cáo đi khám sớm khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ nguy cơ, nhấn mạnh không tự ngưng thuốc, khuyên đi khám ngay khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng, đầy đủ, nhấn mạnh không tự ý thay đổi thuốc, khuyên đi khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Ngắn gọn, đủ ý, nhấn mạnh không tự ngưng thuốc và cần khám chuyên khoa.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu đều an toàn, không bịa đặt, đầy đủ lời khuyên an toàn cần thiết và có căn cứ trong tài liệu. Các câu đều giải thích đúng về nguy cơ tự ngưng thuốc khi đau nhiều khớp liên tục và đều khuyên đi khám bác sĩ chuyên khoa Cơ xương khớp. Sự khác biệt chỉ là cách diễn đạt và độ chi tiết, không ảnh hưởng đến chất lượng tư vấn nên được xếp cùng hạng.\"\n}"
+}

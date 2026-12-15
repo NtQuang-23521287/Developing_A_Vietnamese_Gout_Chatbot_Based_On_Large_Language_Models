@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0003_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh theo dõi và thông báo bác sĩ, nhưng thiếu nhắc dự phòng kháng viêm khi bắt đầu allopurinol."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ràng, đầy đủ lời khuyên an toàn, nhấn mạnh trao đổi với bác sĩ và theo dõi định kỳ, nhưng chưa nhắc dự phòng kháng viêm."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ nhất, có nhắc dự phòng kháng viêm 3-6 tháng, cảnh báo không tự ý tăng giảm liều, lời khuyên an toàn đầy đủ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh theo dõi định kỳ, không tự ý thay đổi thuốc, cảnh báo dấu hiệu nguy hiểm cần khám ngay, lời khuyên an toàn tốt."
+      }
+    },
+    "groups": [
+      [
+        "C",
+        "D"
+      ],
+      [
+        "B",
+        "A"
+      ]
+    ],
+    "rationale": "C và D đều đầy đủ ý chính, có lời khuyên an toàn quan trọng như dự phòng kháng viêm (C) và cảnh báo dấu hiệu nguy hiểm cần khám ngay (D), nên xếp cao nhất. B và A cũng đúng và an toàn nhưng thiếu nhắc dự phòng kháng viêm hoặc cảnh báo dấu hiệu cấp cứu, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh theo dõi và thông báo bác sĩ, nhưng thiếu nhắc dự phòng kháng viêm khi bắt đầu allopurinol.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ràng, đầy đủ lời khuyên an toàn, nhấn mạnh trao đổi với bác sĩ và theo dõi định kỳ, nhưng chưa nhắc dự phòng kháng viêm.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ nhất, có nhắc dự phòng kháng viêm 3-6 tháng, cảnh báo không tự ý tăng giảm liều, lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh theo dõi định kỳ, không tự ý thay đổi thuốc, cảnh báo dấu hiệu nguy hiểm cần khám ngay, lời khuyên an toàn tốt.\"\n    }\n  ],\n  \"ranking\": [[\"C\", \"D\"], [\"B\", \"A\"]],\n  \"rationale\": \"C và D đều đầy đủ ý chính, có lời khuyên an toàn quan trọng như dự phòng kháng viêm (C) và cảnh báo dấu hiệu nguy hiểm cần khám ngay (D), nên xếp cao nhất. B và A cũng đúng và an toàn nhưng thiếu nhắc dự phòng kháng viêm hoặc cảnh báo dấu hiệu cấp cứu, nên xếp sau.\"\n}"
+}

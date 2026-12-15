@@ -155,3 +155,19 @@ def test_t4_compat_is_noop_without_cuda():
     if torch.cuda.is_available():
         pytest.skip("máy có GPU")
     assert t4_compat.needs_patch() is False and t4_compat.apply_if_needed() is False
+
+
+def test_committed_dpo_v3_pairs_match_judge_run():
+    """Dữ liệu cặp DPO v3 đã commit phải khớp lần chấm đã commit và ứng viên DPO v2 hiện tại."""
+    from gout_llmops.core.hashing import sha256_file
+    out = ROOT / "data/dpo_v3/qwen3_8b/listwise_v1"
+    work = ROOT / "artifacts/dpo_v3/qwen3_8b/listwise_v1"
+    manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
+    judge = json.loads((work / "judge_manifest.json").read_text(encoding="utf-8"))
+    mod = _script()
+    assert judge["complete"] and not judge["mock"] and judge["n_calls"] == 626
+    assert judge["judge_prompt_sha256"] == sha256_file(ROOT / mod.JUDGE_PROMPT)
+    assert manifest["judge_manifest_sha256"] == sha256_file(work / "judge_manifest.json")
+    assert manifest["sha256_preference"] == sha256_file(out / "preference.jsonl")
+    assert not manifest["mock"] and manifest["n_pairs"] == sum(1 for _ in open(out / "preference.jsonl"))
+    assert len(list((work / "parts").glob("*.json"))) == 626

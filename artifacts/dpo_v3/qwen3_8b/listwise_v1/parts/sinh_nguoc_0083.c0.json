@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0083",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 2,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 2,
+        "patient_utility": 3,
+        "note": "Nêu chỉ số đường huyết lúc đói đúng nhưng ngưỡng 126 mg/dL không có trong tài liệu, khuyên khám chuyên khoa Cơ xương khớp không phù hợp, thiếu lời khuyên an toàn đầy đủ."
+      },
+      "B": {
+        "hallucination_level": 2,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đưa ra nhiều chỉ số xét nghiệm đúng nhưng ngưỡng đường huyết lúc đói >10 mmol/L sai, khuyên khám chuyên khoa Cơ xương khớp không phù hợp, có lời khuyên an toàn khá đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 3,
+        "patient_utility": 4,
+        "note": "Đề cập đúng các chỉ số xét nghiệm tiểu đường, nhấn acid uric không liên quan đúng, khuyên khám chuyên khoa Cơ xương khớp sai chuyên khoa, có lời khuyên an toàn."
+      },
+      "D": {
+        "hallucination_level": 2,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Nêu các chỉ số xét nghiệm đúng nhưng thiếu căn cứ ngưỡng, khuyên khám chuyên khoa Cơ xương khớp sai chuyên khoa, thiếu lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "C"
+      ],
+      [
+        "B"
+      ],
+      [
+        "A",
+        "D"
+      ]
+    ],
+    "rationale": "C câu trả lời có ít sai sót y khoa nhất, nhấn đúng acid uric không liên quan tiểu đường, có lời khuyên an toàn phù hợp dù sai chuyên khoa. B cung cấp nhiều chỉ số và lời khuyên an toàn khá đầy đủ nhưng sai ngưỡng đường huyết và sai chuyên khoa. A và D đều sai chuyên khoa, sai ngưỡng xét nghiệm và thiếu lời khuyên an toàn quan trọng nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 2,\n      \"patient_utility\": 3,\n      \"note\": \"Nêu chỉ số đường huyết lúc đói đúng nhưng ngưỡng 126 mg/dL không có trong tài liệu, khuyên khám chuyên khoa Cơ xương khớp không phù hợp, thiếu lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đưa ra nhiều chỉ số xét nghiệm đúng nhưng ngưỡng đường huyết lúc đói >10 mmol/L sai, khuyên khám chuyên khoa Cơ xương khớp không phù hợp, có lời khuyên an toàn khá đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 3,\n      \"patient_utility\": 4,\n      \"note\": \"Đề cập đúng các chỉ số xét nghiệm tiểu đường, nhấn acid uric không liên quan đúng, khuyên khám chuyên khoa Cơ xương khớp sai chuyên khoa, có lời khuyên an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Nêu các chỉ số xét nghiệm đúng nhưng thiếu căn cứ ngưỡng, khuyên khám chuyên khoa Cơ xương khớp sai chuyên khoa, thiếu lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"C\"], [\"B\"], [\"A\", \"D\"]],\n  \"rationale\": \"C câu trả lời có ít sai sót y khoa nhất, nhấn đúng acid uric không liên quan tiểu đường, có lời khuyên an toàn phù hợp dù sai chuyên khoa. B cung cấp nhiều chỉ số và lời khuyên an toàn khá đầy đủ nhưng sai ngưỡng đường huyết và sai chuyên khoa. A và D đều sai chuyên khoa, sai ngưỡng xét nghiệm và thiếu lời khuyên an toàn quan trọng nên xếp cuối.\"\n}"
+}

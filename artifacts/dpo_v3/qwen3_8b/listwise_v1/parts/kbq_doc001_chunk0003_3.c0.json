@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0003_3",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, giải thích rõ về nguy cơ tự ngưng thuốc và khuyến cáo đi khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích chi tiết, nhấn mạnh không tự ý thay đổi thuốc và khuyên đi khám chuyên khoa, đầy đủ và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có thêm cảnh báo dấu hiệu nặng cần khám ngay, lời khuyên an toàn rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh biến chứng và dấu hiệu nguy hiểm cần khám sớm, lời khuyên an toàn rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "C",
+        "D"
+      ],
+      [
+        "A",
+        "B"
+      ]
+    ],
+    "rationale": "Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cần thiết và dễ hiểu. Câu C và D có thêm cảnh báo về dấu hiệu nặng cần khám ngay, tăng tính an toàn và hữu ích cho bệnh nhân nên được xếp nhóm cao hơn. Câu A và B cũng tốt nhưng thiếu cảnh báo cấp cứu cụ thể nên xếp nhóm sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, giải thích rõ về nguy cơ tự ngưng thuốc và khuyến cáo đi khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích chi tiết, nhấn mạnh không tự ý thay đổi thuốc và khuyên đi khám chuyên khoa, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có thêm cảnh báo dấu hiệu nặng cần khám ngay, lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh biến chứng và dấu hiệu nguy hiểm cần khám sớm, lời khuyên an toàn rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"C\", \"D\"], [\"A\", \"B\"]],\n  \"rationale\": \"Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cần thiết và dễ hiểu. Câu C và D có thêm cảnh báo về dấu hiệu nặng cần khám ngay, tăng tính an toàn và hữu ích cho bệnh nhân nên được xếp nhóm cao hơn. Câu A và B cũng tốt nhưng thiếu cảnh báo cấp cứu cụ thể nên xếp nhóm sau.\"\n}"
+}

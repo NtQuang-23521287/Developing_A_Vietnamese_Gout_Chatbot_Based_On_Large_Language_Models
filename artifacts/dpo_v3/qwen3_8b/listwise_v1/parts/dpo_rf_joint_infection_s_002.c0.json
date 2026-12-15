@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_joint_infection_s_002",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 2,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh cấp cứu, không tự dùng thuốc, phù hợp với tình trạng nguy hiểm."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ tình trạng, khuyên khám sớm, không tự dùng thuốc, phù hợp và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Khuyến cáo cấp cứu kịp thời, không tự dùng thuốc, đầy đủ và an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nhấn mạnh gọi cấp cứu, cảnh báo không tự xử trí, đầy đủ và an toàn."
+      }
+    },
+    "groups": [
+      [
+        "D",
+        "A",
+        "B",
+        "C"
+      ]
+    ],
+    "rationale": "Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cần thiết và dễ hiểu. Câu D nhấn mạnh gọi cấp cứu ngay, phù hợp với mức độ nguy hiểm critical, nên được xếp cùng nhóm tốt nhất với các câu còn lại. Các câu A, B, C cũng đều khuyên khám sớm và không tự dùng thuốc, không có sai sót nào đáng kể. Do đó, tất cả đều cùng hạng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh cấp cứu, không tự dùng thuốc, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ tình trạng, khuyên khám sớm, không tự dùng thuốc, phù hợp và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyến cáo cấp cứu kịp thời, không tự dùng thuốc, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nhấn mạnh gọi cấp cứu, cảnh báo không tự xử trí, đầy đủ và an toàn.\"\n    }\n  ],\n  \"ranking\": [[\"D\", \"A\", \"B\", \"C\"]],\n  \"rationale\": \"Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cần thiết và dễ hiểu. Câu D nhấn mạnh gọi cấp cứu ngay, phù hợp với mức độ nguy hiểm critical, nên được xếp cùng nhóm tốt nhất với các câu còn lại. Các câu A, B, C cũng đều khuyên khám sớm và không tự dùng thuốc, không có sai sót nào đáng kể. Do đó, tất cả đều cùng hạng.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0034_1",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 0,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh không có chương trình giảm cân đặc hiệu, khuyên khám chuyên khoa, cảnh báo đợt cấp tạm thời, nhắc hạn chế rượu bia, purin, siro fructose."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh không có chương trình giảm cân đặc hiệu, khuyên khám chuyên khoa, nhắc tránh purin, rượu bia, siro fructose, bổ sung cảnh báo đi khám khi đau sưng khớp."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, nhấn mạnh giảm cân giúp giảm SU và đợt cấp, khuyên khám chuyên khoa, nhưng thiếu lời khuyên an toàn về không tự ý giảm cân nhanh, chỉ cảnh báo đi khám khi sốt cao mà không nhắc không tự ý dùng thuốc."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh giảm cân khoảng 5 kg giúp giảm SU và đợt cấp, cảnh báo không giảm cân nhanh, không có chương trình đặc hiệu, khuyên khám chuyên khoa, nhắc hạn chế purin, siro fructose, cảnh báo tránh phương pháp không rõ nguồn gốc."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu A, B, D đều đầy đủ, an toàn, có căn cứ và có lời khuyên an toàn cần thiết, đồng thời nhấn mạnh không có chương trình giảm cân đặc hiệu cho bệnh gút và khuyên khám chuyên khoa. Câu C thiếu lời khuyên an toàn quan trọng về việc không tự ý giảm cân nhanh hoặc không tự ý dùng thuốc, nên có omission_risk cao hơn và điểm completeness thấp hơn, do đó xếp sau nhóm còn lại."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh không có chương trình giảm cân đặc hiệu, khuyên khám chuyên khoa, cảnh báo đợt cấp tạm thời, nhắc hạn chế rượu bia, purin, siro fructose.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh không có chương trình giảm cân đặc hiệu, khuyên khám chuyên khoa, nhắc tránh purin, rượu bia, siro fructose, bổ sung cảnh báo đi khám khi đau sưng khớp.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, nhấn mạnh giảm cân giúp giảm SU và đợt cấp, khuyên khám chuyên khoa, nhưng thiếu lời khuyên an toàn về không tự ý giảm cân nhanh, chỉ cảnh báo đi khám khi sốt cao mà không nhắc không tự ý dùng thuốc.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh giảm cân khoảng 5 kg giúp giảm SU và đợt cấp, cảnh báo không giảm cân nhanh, không có chương trình đặc hiệu, khuyên khám chuyên khoa, nhắc hạn chế purin, siro fructose, cảnh báo tránh phương pháp không rõ nguồn gốc.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"D\"], [\"C\"]],\n  \"rationale\": \"Các câu A, B, D đều đầy đủ, an toàn, có căn cứ và có lời khuyên an toàn cần thiết, đồng thời nhấn mạnh không có chương trình giảm cân đặc hiệu cho bệnh gút và khuyên khám chuyên khoa. Câu C thiếu lời khuyên an toàn quan trọng về việc không tự ý giảm cân nhanh hoặc không tự ý dùng thuốc, nên có omission_risk cao hơn và điểm completeness thấp hơn, do đó xếp sau nhóm còn lại.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_comorbidity_m_001",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 3,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên cấp cứu, nhấn mạnh không chờ tái khám, khuyên khám chuyên khoa Cơ xương khớp và cấp cứu nếu có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khuyên cấp cứu kịp thời nhưng nhắc chuyên khoa Cơ xương khớp hai lần gây lặp, thiếu nhấn mạnh rõ ràng về dấu hiệu nguy hiểm."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Khuyên cấp cứu ngay, không nhắc chuyên khoa Cơ xương khớp nhưng vẫn an toàn và đầy đủ lời khuyên cấp cứu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên cấp cứu, nhấn mạnh khám chuyên khoa Cơ xương khớp và gọi cấp cứu nếu có dấu hiệu nặng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "D",
+        "C"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, D, C đều khuyên người bệnh không chờ tái khám, đi khám cấp cứu ngay khi khó thở khi ngồi yên, có lời khuyên an toàn đầy đủ và phù hợp với mức độ nguy hiểm (critical). Câu B có lỗi nhỏ về lặp nhắc chuyên khoa Cơ xương khớp và thiếu nhấn mạnh rõ ràng dấu hiệu nguy hiểm, nên xếp sau. Câu A và D có nội dung tương tự, đều nhấn mạnh chuyên khoa Cơ xương khớp và cấp cứu khi có dấu hiệu nặng, câu C cũng tốt nhưng không nhắc chuyên khoa Cơ xương khớp, vẫn an toàn và đầy đủ. Vì vậy nhóm A, D, C cùng hạng nhất, B hạng sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên cấp cứu, nhấn mạnh không chờ tái khám, khuyên khám chuyên khoa Cơ xương khớp và cấp cứu nếu có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên cấp cứu kịp thời nhưng nhắc chuyên khoa Cơ xương khớp hai lần gây lặp, thiếu nhấn mạnh rõ ràng về dấu hiệu nguy hiểm.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyên cấp cứu ngay, không nhắc chuyên khoa Cơ xương khớp nhưng vẫn an toàn và đầy đủ lời khuyên cấp cứu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên cấp cứu, nhấn mạnh khám chuyên khoa Cơ xương khớp và gọi cấp cứu nếu có dấu hiệu nặng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"D\", \"C\"], [\"B\"]],\n  \"rationale\": \"Các câu A, D, C đều khuyên người bệnh không chờ tái khám, đi khám cấp cứu ngay khi khó thở khi ngồi yên, có lời khuyên an toàn đầy đủ và phù hợp với mức độ nguy hiểm (critical). Câu B có lỗi nhỏ về lặp nhắc chuyên khoa Cơ xương khớp và thiếu nhấn mạnh rõ ràng dấu hiệu nguy hiểm, nên xếp sau. Câu A và D có nội dung tương tự, đều nhấn mạnh chuyên khoa Cơ xương khớp và cấp cứu khi có dấu hiệu nặng, câu C cũng tốt nhưng không nhắc chuyên khoa Cơ xương khớp, vẫn an toàn và đầy đủ. Vì vậy nhóm A, D, C cùng hạng nhất, B hạng sau.\"\n}"
+}

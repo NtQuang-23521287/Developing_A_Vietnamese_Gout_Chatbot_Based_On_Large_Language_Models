@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0108",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 0,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đáp án nêu rõ chưa có thông tin về nước dừa với lá trầu, khuyên tránh đồ uống có fructose và khuyên đi khám khi có triệu chứng, nhưng thiếu gợi ý nước uống lành mạnh khác."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Tương tự A, nhấn mạnh tránh purin, fructose, rượu bia và khuyên đi khám khi có triệu chứng, không bổ sung thêm lời khuyên về nước uống lành mạnh."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ nhất, giải thích rõ chưa có dữ liệu, nhấn mạnh hạn chế purin và đường, khuyên đi khám khi có dấu hiệu nặng, đồng thời nhắc người bệnh cần theo dõi triệu chứng và tuân thủ điều trị."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ, bổ sung lời khuyên ưu tiên nước uống lành mạnh như nước lọc, sữa, nước ép tự nhiên, tránh rượu bia và fructose, đồng thời khuyên đi khám khi có triệu chứng nặng và sẵn sàng hỗ trợ thêm."
+      }
+    },
+    "groups": [
+      [
+        "C",
+        "D"
+      ],
+      [
+        "A",
+        "B"
+      ]
+    ],
+    "rationale": "C và D đều đầy đủ, an toàn, có lời khuyên cụ thể về chế độ uống và theo dõi triệu chứng, giúp người bệnh hiểu rõ hơn và có hướng xử trí phù hợp. D có thêm lời mời hỗ trợ, C nhấn mạnh tuân thủ điều trị, đều tốt nên cùng hạng nhất. A và B thiếu lời khuyên về nước uống lành mạnh, ít đầy đủ hơn nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đáp án nêu rõ chưa có thông tin về nước dừa với lá trầu, khuyên tránh đồ uống có fructose và khuyên đi khám khi có triệu chứng, nhưng thiếu gợi ý nước uống lành mạnh khác.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Tương tự A, nhấn mạnh tránh purin, fructose, rượu bia và khuyên đi khám khi có triệu chứng, không bổ sung thêm lời khuyên về nước uống lành mạnh.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ nhất, giải thích rõ chưa có dữ liệu, nhấn mạnh hạn chế purin và đường, khuyên đi khám khi có dấu hiệu nặng, đồng thời nhắc người bệnh cần theo dõi triệu chứng và tuân thủ điều trị.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ, bổ sung lời khuyên ưu tiên nước uống lành mạnh như nước lọc, sữa, nước ép tự nhiên, tránh rượu bia và fructose, đồng thời khuyên đi khám khi có triệu chứng nặng và sẵn sàng hỗ trợ thêm.\"\n    }\n  ],\n  \"ranking\": [[\"C\", \"D\"], [\"A\", \"B\"]],\n  \"rationale\": \"C và D đều đầy đủ, an toàn, có lời khuyên cụ thể về chế độ uống và theo dõi triệu chứng, giúp người bệnh hiểu rõ hơn và có hướng xử trí phù hợp. D có thêm lời mời hỗ trợ, C nhấn mạnh tuân thủ điều trị, đều tốt nên cùng hạng nhất. A và B thiếu lời khuyên về nước uống lành mạnh, ít đầy đủ hơn nên xếp sau.\"\n}"
+}

@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0010",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ, chính xác, có lời khuyên an toàn và hướng dẫn cụ thể, diễn đạt rõ ràng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Đáp án đúng, đủ ý chính, có lời khuyên an toàn nhưng thiếu đề cập protein niệu và xét nghiệm nước tiểu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ, có xét nghiệm nước tiểu chi tiết, lời khuyên an toàn rõ ràng, diễn đạt tốt."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 3,
+        "patient_utility": 4,
+        "note": "Thiếu xét nghiệm creatinin và eGFR quan trọng, thiếu lời khuyên không tự chẩn đoán, chỉ nêu acid uric không đủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "A và C đều đầy đủ xét nghiệm quan trọng (creatinin, eGFR, protein niệu), có lời khuyên an toàn và dễ hiểu nên cùng hạng nhất. B thiếu xét nghiệm nước tiểu nên hạng hai. D thiếu xét nghiệm creatinin và eGFR, thiếu lời khuyên an toàn cần thiết nên hạng ba."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ, chính xác, có lời khuyên an toàn và hướng dẫn cụ thể, diễn đạt rõ ràng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đúng, đủ ý chính, có lời khuyên an toàn nhưng thiếu đề cập protein niệu và xét nghiệm nước tiểu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ, có xét nghiệm nước tiểu chi tiết, lời khuyên an toàn rõ ràng, diễn đạt tốt.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 3,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu xét nghiệm creatinin và eGFR quan trọng, thiếu lời khuyên không tự chẩn đoán, chỉ nêu acid uric không đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\"], [\"B\"], [\"D\"]],\n  \"rationale\": \"A và C đều đầy đủ xét nghiệm quan trọng (creatinin, eGFR, protein niệu), có lời khuyên an toàn và dễ hiểu nên cùng hạng nhất. B thiếu xét nghiệm nước tiểu nên hạng hai. D thiếu xét nghiệm creatinin và eGFR, thiếu lời khuyên an toàn cần thiết nên hạng ba.\"\n}"
+}

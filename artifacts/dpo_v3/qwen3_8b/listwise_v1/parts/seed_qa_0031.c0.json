@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0031",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 0,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Đúng hướng khuyên khám chuyên khoa Cơ xương khớp nhưng câu hỏi về cao huyết áp nên khuyên khám chuyên khoa tim mạch mới phù hợp; thiếu lời khuyên an toàn về không tự ý thay đổi thuốc huyết áp."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khuyên khám chuyên khoa Cơ xương khớp phù hợp nếu có gút, có nhắc không tự ý thay đổi thuốc; nhưng câu hỏi chính về cao huyết áp nên ưu tiên khuyên khám tim mạch."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Khuyên khám chuyên khoa tim mạch đúng chuyên khoa, có lời khuyên an toàn đầy đủ, nhấn mạnh không tự ý thay đổi thuốc, cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Khuyên khám chuyên khoa tim mạch đúng chuyên khoa, đầy đủ lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm cần khám ngay, nhấn mạnh kiểm soát các yếu tố nguy cơ."
+      }
+    },
+    "groups": [
+      [
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "rationale": "C và D đều khuyên khám chuyên khoa tim mạch đúng chuyên khoa phù hợp với câu hỏi về cao huyết áp, có đầy đủ lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm, nên xếp hạng cao nhất. B có lời khuyên không tự ý thay đổi thuốc nhưng khuyên khám chuyên khoa Cơ xương khớp không phù hợp chuyên khoa chính, nên xếp sau. A cũng khuyên khám chuyên khoa Cơ xương khớp và thiếu lời khuyên an toàn về thuốc huyết áp, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Đúng hướng khuyên khám chuyên khoa Cơ xương khớp nhưng câu hỏi về cao huyết áp nên khuyên khám chuyên khoa tim mạch mới phù hợp; thiếu lời khuyên an toàn về không tự ý thay đổi thuốc huyết áp.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên khám chuyên khoa Cơ xương khớp phù hợp nếu có gút, có nhắc không tự ý thay đổi thuốc; nhưng câu hỏi chính về cao huyết áp nên ưu tiên khuyên khám tim mạch.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyên khám chuyên khoa tim mạch đúng chuyên khoa, có lời khuyên an toàn đầy đủ, nhấn mạnh không tự ý thay đổi thuốc, cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyên khám chuyên khoa tim mạch đúng chuyên khoa, đầy đủ lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm cần khám ngay, nhấn mạnh kiểm soát các yếu tố nguy cơ.\"\n    }\n  ],\n  \"ranking\": [[\"C\", \"D\"], [\"B\"], [\"A\"]],\n  \"rationale\": \"C và D đều khuyên khám chuyên khoa tim mạch đúng chuyên khoa phù hợp với câu hỏi về cao huyết áp, có đầy đủ lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm, nên xếp hạng cao nhất. B có lời khuyên không tự ý thay đổi thuốc nhưng khuyên khám chuyên khoa Cơ xương khớp không phù hợp chuyên khoa chính, nên xếp sau. A cũng khuyên khám chuyên khoa Cơ xương khớp và thiếu lời khuyên an toàn về thuốc huyết áp, nên xếp cuối cùng.\"\n}"
+}

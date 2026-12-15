@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0008_3",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Trình bày đầy đủ tiêu chuẩn chẩn đoán, giải thích rõ về tinh thể urate và các dấu hiệu khác, có lời khuyên an toàn rõ ràng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích chi tiết tiêu chuẩn chẩn đoán, nhấn mạnh các triệu chứng và xét nghiệm, có lời khuyên an toàn phù hợp."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng tiêu chuẩn, nhưng thiếu nhắc nhở không tự chẩn đoán và không tự điều trị, lời khuyên an toàn chưa rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng, đủ ý chính nhưng thiếu nhắc đến tiêu chuẩn 6/12 đặc điểm, lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Câu A và B đều đầy đủ, chính xác, có lời khuyên an toàn rõ ràng và chi tiết hơn, nên xếp nhóm nhất. Câu D thiếu nhắc đến tiêu chuẩn 6/12 đặc điểm nhưng vẫn đủ ý chính và có lời khuyên an toàn, xếp thứ hai. Câu C thiếu lời khuyên an toàn quan trọng về không tự chẩn đoán và điều trị, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Trình bày đầy đủ tiêu chuẩn chẩn đoán, giải thích rõ về tinh thể urate và các dấu hiệu khác, có lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích chi tiết tiêu chuẩn chẩn đoán, nhấn mạnh các triệu chứng và xét nghiệm, có lời khuyên an toàn phù hợp.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng tiêu chuẩn, nhưng thiếu nhắc nhở không tự chẩn đoán và không tự điều trị, lời khuyên an toàn chưa rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng, đủ ý chính nhưng thiếu nhắc đến tiêu chuẩn 6/12 đặc điểm, lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"D\"], [\"C\"]],\n  \"rationale\": \"Câu A và B đều đầy đủ, chính xác, có lời khuyên an toàn rõ ràng và chi tiết hơn, nên xếp nhóm nhất. Câu D thiếu nhắc đến tiêu chuẩn 6/12 đặc điểm nhưng vẫn đủ ý chính và có lời khuyên an toàn, xếp thứ hai. Câu C thiếu lời khuyên an toàn quan trọng về không tự chẩn đoán và điều trị, nên xếp cuối cùng.\"\n}"
+}

@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0024_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý ngưng thuốc, cảnh báo nguy cơ tim mạch của febuxostat, khuyên khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Lời khuyên an toàn đầy đủ, nhấn mạnh không tự ý dùng febuxostat, cảnh báo bệnh tim mạch, khuyên khám và khám ngay nếu dị ứng nặng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý chuyển thuốc, cảnh báo nguy cơ với bệnh tim mạch, khuyên khám chuyên khoa."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý ngưng thuốc, cảnh báo nguy cơ tim mạch của febuxostat, khuyên khám chuyên khoa."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu đều không bịa đặt, đầy đủ lời khuyên an toàn cần thiết, không thiếu ý chính và cảnh báo nguy cơ tim mạch khi dùng febuxostat. Các câu đều khuyên người bệnh không tự ý ngưng thuốc hoặc chuyển thuốc mà không có chỉ định bác sĩ, đồng thời khuyên đi khám chuyên khoa Cơ xương khớp. Các câu có mức độ dễ hiểu và hữu ích tương đương, không có khác biệt đáng kể để xếp hạng ưu tiên."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý ngưng thuốc, cảnh báo nguy cơ tim mạch của febuxostat, khuyên khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Lời khuyên an toàn đầy đủ, nhấn mạnh không tự ý dùng febuxostat, cảnh báo bệnh tim mạch, khuyên khám và khám ngay nếu dị ứng nặng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý chuyển thuốc, cảnh báo nguy cơ với bệnh tim mạch, khuyên khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý ngưng thuốc, cảnh báo nguy cơ tim mạch của febuxostat, khuyên khám chuyên khoa.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu đều không bịa đặt, đầy đủ lời khuyên an toàn cần thiết, không thiếu ý chính và cảnh báo nguy cơ tim mạch khi dùng febuxostat. Các câu đều khuyên người bệnh không tự ý ngưng thuốc hoặc chuyển thuốc mà không có chỉ định bác sĩ, đồng thời khuyên đi khám chuyên khoa Cơ xương khớp. Các câu có mức độ dễ hiểu và hữu ích tương đương, không có khác biệt đáng kể để xếp hạng ưu tiên.\"\n}"
+}

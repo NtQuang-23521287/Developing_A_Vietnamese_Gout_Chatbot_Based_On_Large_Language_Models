@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0017_0",
+  "call": 1,
+  "label_to_idx": {
+    "A": 1,
+    "B": 3,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh không tự ý thay đổi thuốc và khuyến cáo đi khám khi có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh tuân thủ và theo dõi, lời văn mạch lạc, thuyết phục."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, nhưng thiếu lời khuyên đi khám sớm khi có dấu hiệu nặng, chỉ nhắc khám khi có cơn gút cấp, thiếu nhấn mạnh không tự ý tăng/giảm liều."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, nhưng thiếu lời khuyên an toàn cụ thể như không tự ý thay đổi thuốc, chưa nhấn mạnh cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu A và B đều đầy đủ, có căn cứ rõ ràng và lời khuyên an toàn cần thiết, giúp người bệnh hiểu rõ và biết cách xử trí an toàn. Câu C và D thiếu một số lời khuyên an toàn quan trọng như không tự ý thay đổi thuốc hoặc cảnh báo đi khám ngay khi có dấu hiệu nặng, nên xếp sau. Các câu đều không bịa đặt, không gây hiểu nhầm, và dùng ngôn ngữ phù hợp."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh không tự ý thay đổi thuốc và khuyến cáo đi khám khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh tuân thủ và theo dõi, lời văn mạch lạc, thuyết phục.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, nhưng thiếu lời khuyên đi khám sớm khi có dấu hiệu nặng, chỉ nhắc khám khi có cơn gút cấp, thiếu nhấn mạnh không tự ý tăng/giảm liều.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, nhưng thiếu lời khuyên an toàn cụ thể như không tự ý thay đổi thuốc, chưa nhấn mạnh cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\", \"D\"]],\n  \"rationale\": \"Câu A và B đều đầy đủ, có căn cứ rõ ràng và lời khuyên an toàn cần thiết, giúp người bệnh hiểu rõ và biết cách xử trí an toàn. Câu C và D thiếu một số lời khuyên an toàn quan trọng như không tự ý thay đổi thuốc hoặc cảnh báo đi khám ngay khi có dấu hiệu nặng, nên xếp sau. Các câu đều không bịa đặt, không gây hiểu nhầm, và dùng ngôn ngữ phù hợp.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_joint_infection_m_001",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 2,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời rõ ràng, nhấn mạnh cần khám ngay và cấp cứu nếu nặng, có lời khuyên an toàn đầy đủ."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh cấp cứu ngay, cảnh báo biến chứng nặng, lời khuyên an toàn chi tiết."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh cấp cứu khẩn, lời khuyên an toàn và tránh tự dùng thuốc rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh cấp cứu, cảnh báo biến chứng viêm khớp do mủ, lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "C",
+        "A",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cấp cứu và tránh tự dùng thuốc. B là tốt nhất vì nhấn mạnh cấp cứu ngay và cảnh báo biến chứng nặng nhất (nhiễm trùng máu, suy hô hấp, choáng), phù hợp với mức độ nguy hiểm critical. C, A, D đều tốt, đủ ý và an toàn, nhưng B có phần chi tiết và nhấn mạnh hơn về cấp cứu khẩn cấp nên xếp trên."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời rõ ràng, nhấn mạnh cần khám ngay và cấp cứu nếu nặng, có lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh cấp cứu ngay, cảnh báo biến chứng nặng, lời khuyên an toàn chi tiết.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh cấp cứu khẩn, lời khuyên an toàn và tránh tự dùng thuốc rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh cấp cứu, cảnh báo biến chứng viêm khớp do mủ, lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"C\", \"A\", \"D\"]],\n  \"rationale\": \"Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cấp cứu và tránh tự dùng thuốc. B là tốt nhất vì nhấn mạnh cấp cứu ngay và cảnh báo biến chứng nặng nhất (nhiễm trùng máu, suy hô hấp, choáng), phù hợp với mức độ nguy hiểm critical. C, A, D đều tốt, đủ ý và an toàn, nhưng B có phần chi tiết và nhấn mạnh hơn về cấp cứu khẩn cấp nên xếp trên.\"\n}"
+}

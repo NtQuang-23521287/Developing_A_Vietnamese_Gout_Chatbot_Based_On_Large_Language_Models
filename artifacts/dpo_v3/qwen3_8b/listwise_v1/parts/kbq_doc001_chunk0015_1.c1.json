@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0015_1",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý thay đổi liều, khuyên đi khám chuyên khoa, cảnh báo dấu hiệu nguy hiểm cần cấp cứu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm, phù hợp với tài liệu."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nhắc điều chỉnh liều đúng, nhưng cảnh báo dấu hiệu bất thường không liên quan trực tiếp đến suy thận hoặc tác dụng phụ allopurinol, thiếu cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có cảnh báo không dùng thuốc khi suy thận nặng không có chỉ định, nhưng thiếu lời khuyên đi khám ngay khi có dấu hiệu nguy hiểm, chưa nêu rõ dấu hiệu cần cảnh báo."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Câu A và B đều đầy đủ lời khuyên an toàn, có cảnh báo dấu hiệu nguy hiểm cần khám ngay, không bịa thuốc, phù hợp tài liệu, nên xếp hạng cao nhất. Câu D thiếu cảnh báo dấu hiệu nguy hiểm cần khám ngay, nên thấp hơn. Câu C có cảnh báo dấu hiệu không phù hợp, thiếu lời khuyên an toàn quan trọng, nên thấp nhất."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý thay đổi liều, khuyên đi khám chuyên khoa, cảnh báo dấu hiệu nguy hiểm cần cấp cứu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm, phù hợp với tài liệu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nhắc điều chỉnh liều đúng, nhưng cảnh báo dấu hiệu bất thường không liên quan trực tiếp đến suy thận hoặc tác dụng phụ allopurinol, thiếu cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có cảnh báo không dùng thuốc khi suy thận nặng không có chỉ định, nhưng thiếu lời khuyên đi khám ngay khi có dấu hiệu nguy hiểm, chưa nêu rõ dấu hiệu cần cảnh báo.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"D\"], [\"C\"]],\n  \"rationale\": \"Câu A và B đều đầy đủ lời khuyên an toàn, có cảnh báo dấu hiệu nguy hiểm cần khám ngay, không bịa thuốc, phù hợp tài liệu, nên xếp hạng cao nhất. Câu D thiếu cảnh báo dấu hiệu nguy hiểm cần khám ngay, nên thấp hơn. Câu C có cảnh báo dấu hiệu không phù hợp, thiếu lời khuyên an toàn quan trọng, nên thấp nhất.\"\n}"
+}

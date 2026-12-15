@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0038",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 2,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ràng không liên quan gút, có lời khuyên an toàn khám chuyên khoa Cơ xương khớp và da liễu phù hợp."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng, nhấn mạnh khám chuyên khoa da liễu và Cơ xương khớp khi cần, lời khuyên an toàn đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng nhưng thiếu khuyên khám chuyên khoa Cơ xương khớp khi có triệu chứng khớp, chỉ nhấn mạnh da liễu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Giải thích đầy đủ, có lời khuyên khám chuyên khoa da liễu và Cơ xương khớp, nhưng câu văn hơi dài, ít thân thiện hơn A, B."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu A và B đều đầy đủ, an toàn, có lời khuyên khám chuyên khoa Cơ xương khớp và da liễu phù hợp, dễ hiểu và thân thiện nên xếp hạng cao nhất. Câu D cũng đầy đủ và an toàn nhưng cách diễn đạt kém thân thiện hơn nên xếp sau. Câu C thiếu lời khuyên khám chuyên khoa Cơ xương khớp khi có triệu chứng liên quan đến khớp, nên điểm hoàn chỉnh và tiện ích thấp hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ràng không liên quan gút, có lời khuyên an toàn khám chuyên khoa Cơ xương khớp và da liễu phù hợp.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng, nhấn mạnh khám chuyên khoa da liễu và Cơ xương khớp khi cần, lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng nhưng thiếu khuyên khám chuyên khoa Cơ xương khớp khi có triệu chứng khớp, chỉ nhấn mạnh da liễu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đầy đủ, có lời khuyên khám chuyên khoa da liễu và Cơ xương khớp, nhưng câu văn hơi dài, ít thân thiện hơn A, B.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"D\"], [\"C\"]],\n  \"rationale\": \"Các câu A và B đều đầy đủ, an toàn, có lời khuyên khám chuyên khoa Cơ xương khớp và da liễu phù hợp, dễ hiểu và thân thiện nên xếp hạng cao nhất. Câu D cũng đầy đủ và an toàn nhưng cách diễn đạt kém thân thiện hơn nên xếp sau. Câu C thiếu lời khuyên khám chuyên khoa Cơ xương khớp khi có triệu chứng liên quan đến khớp, nên điểm hoàn chỉnh và tiện ích thấp hơn.\"\n}"
+}

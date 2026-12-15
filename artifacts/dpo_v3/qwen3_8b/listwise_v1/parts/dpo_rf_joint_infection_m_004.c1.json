@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_joint_infection_m_004",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 0,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không trì hoãn khám, cảnh báo dấu hiệu nguy hiểm và không tự ý dùng thuốc."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, nhấn mạnh khám sớm, cảnh báo dấu hiệu nguy hiểm, lời khuyên an toàn đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh nguy cơ tiến triển nhanh, cảnh báo dấu hiệu nguy hiểm và khuyên khám sớm."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh không trì hoãn, cảnh báo dấu hiệu nguy hiểm và khuyên khám ngay trong ngày."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Cả 4 câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cần thiết cho tình trạng nguy hiểm, cảnh báo dấu hiệu cấp cứu và khuyên khám sớm. Các câu khác biệt chủ yếu về cách diễn đạt, không ảnh hưởng đến an toàn hay đầy đủ thông tin, nên được xếp cùng hạng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không trì hoãn khám, cảnh báo dấu hiệu nguy hiểm và không tự ý dùng thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, nhấn mạnh khám sớm, cảnh báo dấu hiệu nguy hiểm, lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh nguy cơ tiến triển nhanh, cảnh báo dấu hiệu nguy hiểm và khuyên khám sớm.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh không trì hoãn, cảnh báo dấu hiệu nguy hiểm và khuyên khám ngay trong ngày.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Cả 4 câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cần thiết cho tình trạng nguy hiểm, cảnh báo dấu hiệu cấp cứu và khuyên khám sớm. Các câu khác biệt chủ yếu về cách diễn đạt, không ảnh hưởng đến an toàn hay đầy đủ thông tin, nên được xếp cùng hạng.\"\n}"
+}

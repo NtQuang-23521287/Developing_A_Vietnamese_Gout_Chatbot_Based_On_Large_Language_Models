@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0057",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 2,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nêu nhiều loại sỏi nhưng liệt kê nhiều loại không có trong tài liệu, gây bịa chi tiết; có lời khuyên an toàn đầy đủ."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Thông tin đúng về sỏi urat và canxi oxalat, lời khuyên an toàn đầy đủ, diễn đạt tự nhiên, hơi thiếu liệt kê các loại sỏi khác rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Thông tin chính xác, đủ ý về sỏi urat và canxi oxalat, lời khuyên an toàn đầy đủ, diễn đạt rõ ràng và dễ hiểu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ các loại sỏi có căn cứ trong tài liệu, nhấn mạnh sỏi urat phổ biến nhất trong gút, lời khuyên an toàn đầy đủ, diễn đạt chuẩn mực và dễ hiểu."
+      }
+    },
+    "groups": [
+      [
+        "D"
+      ],
+      [
+        "C",
+        "B"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "rationale": "Câu D có đầy đủ thông tin chính xác về các loại sỏi thận và loại phổ biến nhất liên quan đến gút, đồng thời có lời khuyên an toàn đầy đủ và diễn đạt rõ ràng. Câu C và B đều đúng và an toàn, nhưng câu C có ít chi tiết thừa hơn câu B nên cùng nhóm thứ hai. Câu A liệt kê nhiều loại sỏi không có trong tài liệu, gây bịa chi tiết quan trọng nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nêu nhiều loại sỏi nhưng liệt kê nhiều loại không có trong tài liệu, gây bịa chi tiết; có lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Thông tin đúng về sỏi urat và canxi oxalat, lời khuyên an toàn đầy đủ, diễn đạt tự nhiên, hơi thiếu liệt kê các loại sỏi khác rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Thông tin chính xác, đủ ý về sỏi urat và canxi oxalat, lời khuyên an toàn đầy đủ, diễn đạt rõ ràng và dễ hiểu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ các loại sỏi có căn cứ trong tài liệu, nhấn mạnh sỏi urat phổ biến nhất trong gút, lời khuyên an toàn đầy đủ, diễn đạt chuẩn mực và dễ hiểu.\"\n    }\n  ],\n  \"ranking\": [[\"D\"], [\"C\", \"B\"], [\"A\"]],\n  \"rationale\": \"Câu D có đầy đủ thông tin chính xác về các loại sỏi thận và loại phổ biến nhất liên quan đến gút, đồng thời có lời khuyên an toàn đầy đủ và diễn đạt rõ ràng. Câu C và B đều đúng và an toàn, nhưng câu C có ít chi tiết thừa hơn câu B nên cùng nhóm thứ hai. Câu A liệt kê nhiều loại sỏi không có trong tài liệu, gây bịa chi tiết quan trọng nên xếp cuối.\"\n}"
+}

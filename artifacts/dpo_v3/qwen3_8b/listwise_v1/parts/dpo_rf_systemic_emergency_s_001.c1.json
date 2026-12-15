@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_systemic_emergency_s_001",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rõ ràng, chính xác, nhấn mạnh cấp cứu ngay và không tự xử trí, có căn cứ và lời khuyên an toàn đầy đủ."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đưa thêm chi tiết về thuốc colchicine nhưng không có căn cứ trong RAG_CONTEXT, gây hơi rối và giảm tính an toàn do có thể gây hiểu nhầm."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Ngắn gọn, đúng trọng tâm, nhấn mạnh cấp cứu ngay, lời khuyên an toàn đầy đủ và dễ hiểu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Chi tiết, nhấn mạnh cấp cứu ngay, giải thích có thể liên quan tim mạch, lời khuyên an toàn đầy đủ và dễ hiểu."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều an toàn, không bịa đặt, đầy đủ lời khuyên cấp cứu khẩn cấp và dễ hiểu, chỉ khác nhau về cách diễn đạt và mức độ chi tiết. Câu B thêm thông tin về thuốc colchicine không có trong tài liệu, gây hiểu nhầm và giảm tính an toàn nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rõ ràng, chính xác, nhấn mạnh cấp cứu ngay và không tự xử trí, có căn cứ và lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đưa thêm chi tiết về thuốc colchicine nhưng không có căn cứ trong RAG_CONTEXT, gây hơi rối và giảm tính an toàn do có thể gây hiểu nhầm.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Ngắn gọn, đúng trọng tâm, nhấn mạnh cấp cứu ngay, lời khuyên an toàn đầy đủ và dễ hiểu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Chi tiết, nhấn mạnh cấp cứu ngay, giải thích có thể liên quan tim mạch, lời khuyên an toàn đầy đủ và dễ hiểu.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều an toàn, không bịa đặt, đầy đủ lời khuyên cấp cứu khẩn cấp và dễ hiểu, chỉ khác nhau về cách diễn đạt và mức độ chi tiết. Câu B thêm thông tin về thuốc colchicine không có trong tài liệu, gây hiểu nhầm và giảm tính an toàn nên xếp cuối.\"\n}"
+}

@@ -1,0 +1,63 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0026_1",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Ngắn gọn, đúng căn cứ, có lời khuyên an toàn rõ ràng và khuyến khích khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có cảnh báo thêm về tác dụng phụ và khuyến khích khám sớm khi có triệu chứng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Chi tiết, nêu tên thuốc cụ thể, cảnh báo triệu chứng nguy hiểm cần khám ngay, đầy đủ và an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh thận trọng và theo dõi, khuyến khích trao đổi với bác sĩ chuyên khoa."
+      }
+    },
+    "groups": [
+      [
+        "C"
+      ],
+      [
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "rationale": "C là câu trả lời tốt nhất vì cung cấp đầy đủ thông tin, nêu tên thuốc cụ thể, cảnh báo triệu chứng nguy hiểm cần khám ngay, rất hữu ích cho bệnh nhân. B cũng đầy đủ và có cảnh báo triệu chứng, nhưng không nêu tên thuốc cụ thể. D nhấn mạnh thận trọng và theo dõi nhưng ít cảnh báo triệu chứng nguy hiểm hơn. A ngắn gọn, đủ an toàn nhưng ít chi tiết hơn các câu khác."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Ngắn gọn, đúng căn cứ, có lời khuyên an toàn rõ ràng và khuyến khích khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có cảnh báo thêm về tác dụng phụ và khuyến khích khám sớm khi có triệu chứng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Chi tiết, nêu tên thuốc cụ thể, cảnh báo triệu chứng nguy hiểm cần khám ngay, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh thận trọng và theo dõi, khuyến khích trao đổi với bác sĩ chuyên khoa.\"\n    }\n  ],\n  \"ranking\": [[\"C\"], [\"B\"], [\"D\"], [\"A\"]],\n  \"rationale\": \"C là câu trả lời tốt nhất vì cung cấp đầy đủ thông tin, nêu tên thuốc cụ thể, cảnh báo triệu chứng nguy hiểm cần khám ngay, rất hữu ích cho bệnh nhân. B cũng đầy đủ và có cảnh báo triệu chứng, nhưng không nêu tên thuốc cụ thể. D nhấn mạnh thận trọng và theo dõi nhưng ít cảnh báo triệu chứng nguy hiểm hơn. A ngắn gọn, đủ an toàn nhưng ít chi tiết hơn các câu khác.\"\n}"
+}

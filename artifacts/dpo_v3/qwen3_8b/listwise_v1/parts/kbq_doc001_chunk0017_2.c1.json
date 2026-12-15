@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0017_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 1,
+    "B": 2,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết, cảnh báo tác dụng phụ và khuyên khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Đầy đủ ý chính, nhưng thiếu cảnh báo về các dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có cảnh báo dấu hiệu nguy hiểm cần khám ngay, lời khuyên an toàn rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có cảnh báo dấu hiệu nguy hiểm cần khám ngay, lời khuyên an toàn rõ ràng, chi tiết."
+      }
+    },
+    "groups": [
+      [
+        "D",
+        "C",
+        "A"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu D, C, A đều đầy đủ và an toàn, có cảnh báo tác dụng phụ và khuyên khám chuyên khoa. D và C có thêm cảnh báo dấu hiệu nguy hiểm cần khám ngay, nên được xếp cao hơn A. Câu B thiếu cảnh báo dấu hiệu nguy hiểm nên xếp thấp hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết, cảnh báo tác dụng phụ và khuyên khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ ý chính, nhưng thiếu cảnh báo về các dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có cảnh báo dấu hiệu nguy hiểm cần khám ngay, lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có cảnh báo dấu hiệu nguy hiểm cần khám ngay, lời khuyên an toàn rõ ràng, chi tiết.\"\n    }\n  ],\n  \"ranking\": [[\"D\", \"C\", \"A\"], [\"B\"]],\n  \"rationale\": \"Các câu D, C, A đều đầy đủ và an toàn, có cảnh báo tác dụng phụ và khuyên khám chuyên khoa. D và C có thêm cảnh báo dấu hiệu nguy hiểm cần khám ngay, nên được xếp cao hơn A. Câu B thiếu cảnh báo dấu hiệu nguy hiểm nên xếp thấp hơn.\"\n}"
+}

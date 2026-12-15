@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0030_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 0,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết, nhấn mạnh nguy cơ và triệu chứng cần khám ngay."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Chi tiết, đầy đủ, nhấn mạnh nguy cơ và triệu chứng cảnh báo, lời khuyên an toàn rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ ý chính, nhưng thiếu nhắc đến một số triệu chứng cảnh báo cụ thể như phát ban, sốt; lời khuyên an toàn tốt."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ ý chính, có nhắc triệu chứng cảnh báo nhưng không liệt kê chi tiết như B, A; lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu B và A đều đầy đủ, an toàn, có lời khuyên rõ ràng và liệt kê triệu chứng cảnh báo chi tiết, giúp người bệnh nhận biết nguy hiểm và hành động kịp thời. Câu C và D cũng đúng nhưng thiếu một số chi tiết về triệu chứng cảnh báo hoặc ít cụ thể hơn, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết, nhấn mạnh nguy cơ và triệu chứng cần khám ngay.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Chi tiết, đầy đủ, nhấn mạnh nguy cơ và triệu chứng cảnh báo, lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ ý chính, nhưng thiếu nhắc đến một số triệu chứng cảnh báo cụ thể như phát ban, sốt; lời khuyên an toàn tốt.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ ý chính, có nhắc triệu chứng cảnh báo nhưng không liệt kê chi tiết như B, A; lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\"], [\"C\", \"D\"]],\n  \"rationale\": \"Câu B và A đều đầy đủ, an toàn, có lời khuyên rõ ràng và liệt kê triệu chứng cảnh báo chi tiết, giúp người bệnh nhận biết nguy hiểm và hành động kịp thời. Câu C và D cũng đúng nhưng thiếu một số chi tiết về triệu chứng cảnh báo hoặc ít cụ thể hơn, nên xếp sau.\"\n}"
+}

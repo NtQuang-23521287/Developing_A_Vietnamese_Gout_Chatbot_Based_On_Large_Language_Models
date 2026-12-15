@@ -1,0 +1,63 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_drug_reaction_m_004",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên cấp cứu, nhấn mạnh dấu hiệu nguy hiểm, hướng dẫn rõ ràng, an toàn và dễ hiểu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Khuyên cấp cứu kịp thời, có cảnh báo an toàn, nhưng thiếu nhắc nhở uống nước cụ thể và dấu hiệu sốt, đau khớp."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu lời khuyên an toàn quan trọng không tự dùng thuốc, chỉ nhắc uống nước chung chung, ít chi tiết hơn."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 1,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Khuyên khám chuyên khoa Cơ xương khớp không phù hợp với tình trạng cấp cứu, gây nhầm lẫn; có nhắc uống nước nếu được phép bác sĩ gây thiếu rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "B"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu A tốt nhất vì đầy đủ lời khuyên cấp cứu, nhấn mạnh dấu hiệu nguy hiểm và hướng dẫn rõ ràng, an toàn. Câu B cũng khuyên cấp cứu kịp thời nhưng thiếu nhắc nhở uống nước và dấu hiệu sốt, đau khớp nên xếp sau. Câu C thiếu lời khuyên không tự dùng thuốc, chỉ nhắc uống nước chung chung, nên xếp thấp hơn. Câu D có lỗi nhỏ về chuyên khoa không phù hợp (khuyên khám chuyên khoa Cơ xương khớp trong tình trạng cấp cứu), gây nhầm lẫn và thiếu rõ ràng về uống nước, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên cấp cứu, nhấn mạnh dấu hiệu nguy hiểm, hướng dẫn rõ ràng, an toàn và dễ hiểu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyên cấp cứu kịp thời, có cảnh báo an toàn, nhưng thiếu nhắc nhở uống nước cụ thể và dấu hiệu sốt, đau khớp.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu lời khuyên an toàn quan trọng không tự dùng thuốc, chỉ nhắc uống nước chung chung, ít chi tiết hơn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 1,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên khám chuyên khoa Cơ xương khớp không phù hợp với tình trạng cấp cứu, gây nhầm lẫn; có nhắc uống nước nếu được phép bác sĩ gây thiếu rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"B\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"Câu A tốt nhất vì đầy đủ lời khuyên cấp cứu, nhấn mạnh dấu hiệu nguy hiểm và hướng dẫn rõ ràng, an toàn. Câu B cũng khuyên cấp cứu kịp thời nhưng thiếu nhắc nhở uống nước và dấu hiệu sốt, đau khớp nên xếp sau. Câu C thiếu lời khuyên không tự dùng thuốc, chỉ nhắc uống nước chung chung, nên xếp thấp hơn. Câu D có lỗi nhỏ về chuyên khoa không phù hợp (khuyên khám chuyên khoa Cơ xương khớp trong tình trạng cấp cứu), gây nhầm lẫn và thiếu rõ ràng về uống nước, nên xếp cuối cùng.\"\n}"
+}

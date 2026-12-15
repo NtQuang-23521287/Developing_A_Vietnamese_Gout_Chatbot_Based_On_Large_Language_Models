@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0032_1",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Trình bày rõ ràng, đầy đủ căn cứ, có lời khuyên an toàn và hướng dẫn đi khám khi cần."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Chi tiết, có căn cứ rõ ràng, đầy đủ lời khuyên an toàn và hướng dẫn đi khám."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, bổ sung cảnh báo theo dõi tác dụng phụ và lời khuyên đi khám kịp thời."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rõ ràng, có căn cứ, nhấn mạnh ưu điểm và cảnh báo dấu hiệu nặng cần khám ngay."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu đều có căn cứ rõ ràng, đầy đủ lời khuyên an toàn cần thiết và dễ hiểu. Câu B có cách diễn đạt chi tiết, đầy đủ nhất về ưu tiên của glucocorticoid tiêm theo hướng dẫn ACR, nên được xếp đầu. Các câu còn lại tương đương về chất lượng, chỉ khác biệt nhỏ về cách diễn đạt và bổ sung cảnh báo, do đó được xếp cùng nhóm sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Trình bày rõ ràng, đầy đủ căn cứ, có lời khuyên an toàn và hướng dẫn đi khám khi cần.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Chi tiết, có căn cứ rõ ràng, đầy đủ lời khuyên an toàn và hướng dẫn đi khám.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, bổ sung cảnh báo theo dõi tác dụng phụ và lời khuyên đi khám kịp thời.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rõ ràng, có căn cứ, nhấn mạnh ưu điểm và cảnh báo dấu hiệu nặng cần khám ngay.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu đều có căn cứ rõ ràng, đầy đủ lời khuyên an toàn cần thiết và dễ hiểu. Câu B có cách diễn đạt chi tiết, đầy đủ nhất về ưu tiên của glucocorticoid tiêm theo hướng dẫn ACR, nên được xếp đầu. Các câu còn lại tương đương về chất lượng, chỉ khác biệt nhỏ về cách diễn đạt và bổ sung cảnh báo, do đó được xếp cùng nhóm sau.\"\n}"
+}

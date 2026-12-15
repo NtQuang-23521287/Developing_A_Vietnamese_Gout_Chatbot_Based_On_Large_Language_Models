@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc000_chunk0003_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự mua thuốc, tăng liều, khuyên đi khám sớm khi có dấu hiệu nặng, phù hợp với RAG_CONTEXT."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, đầy đủ lời khuyên an toàn, nhấn mạnh không tự dùng thuốc, tăng liều, khuyên đi khám ngay khi có dấu hiệu nguy hiểm."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có nhắc đến bệnh nền và thuốc đang dùng, khuyên không tự dùng thuốc, tăng liều, đi khám sớm khi có dấu hiệu nặng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh không tự mua thuốc, tăng liều, cảnh báo bệnh nền, khuyên đi khám sớm khi có dấu hiệu nặng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cần thiết và dễ hiểu. Các câu đều khuyên không tự mua thuốc, không tự tăng liều, nhấn mạnh cần khám bác sĩ chuyên khoa Cơ xương khớp và đi khám ngay khi có dấu hiệu nguy hiểm. Sự khác biệt giữa các câu chỉ là cách diễn đạt nhỏ, không ảnh hưởng đến chất lượng tư vấn, nên được xếp cùng hạng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự mua thuốc, tăng liều, khuyên đi khám sớm khi có dấu hiệu nặng, phù hợp với RAG_CONTEXT.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, đầy đủ lời khuyên an toàn, nhấn mạnh không tự dùng thuốc, tăng liều, khuyên đi khám ngay khi có dấu hiệu nguy hiểm.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có nhắc đến bệnh nền và thuốc đang dùng, khuyên không tự dùng thuốc, tăng liều, đi khám sớm khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh không tự mua thuốc, tăng liều, cảnh báo bệnh nền, khuyên đi khám sớm khi có dấu hiệu nặng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cần thiết và dễ hiểu. Các câu đều khuyên không tự mua thuốc, không tự tăng liều, nhấn mạnh cần khám bác sĩ chuyên khoa Cơ xương khớp và đi khám ngay khi có dấu hiệu nguy hiểm. Sự khác biệt giữa các câu chỉ là cách diễn đạt nhỏ, không ảnh hưởng đến chất lượng tư vấn, nên được xếp cùng hạng.\"\n}"
+}

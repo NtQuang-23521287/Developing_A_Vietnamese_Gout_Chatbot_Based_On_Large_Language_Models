@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0033_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 0,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ về ưu nhược điểm tiêm thuốc, nhấn mạnh cần bác sĩ chuyên khoa đánh giá, có cảnh báo an toàn đầy đủ."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nêu đúng chỉ định tiêm thuốc, khuyên khám chuyên khoa, cảnh báo không tự tiêm, đầy đủ và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích ưu tiên thuốc uống, khi nào tiêm thuốc, khuyên khám chuyên khoa, đầy đủ và an toàn."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nêu colchicine tiêm là lựa chọn an toàn nhưng không có căn cứ trong tài liệu, các ý còn lại đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ, an toàn, có căn cứ và lời khuyên khám chuyên khoa phù hợp, chỉ khác cách diễn đạt nhỏ nên cùng hạng tốt nhất. Câu D có điểm trừ nhỏ do nhắc tiêm colchicine không có căn cứ trong tài liệu, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ về ưu nhược điểm tiêm thuốc, nhấn mạnh cần bác sĩ chuyên khoa đánh giá, có cảnh báo an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nêu đúng chỉ định tiêm thuốc, khuyên khám chuyên khoa, cảnh báo không tự tiêm, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích ưu tiên thuốc uống, khi nào tiêm thuốc, khuyên khám chuyên khoa, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nêu colchicine tiêm là lựa chọn an toàn nhưng không có căn cứ trong tài liệu, các ý còn lại đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ, an toàn, có căn cứ và lời khuyên khám chuyên khoa phù hợp, chỉ khác cách diễn đạt nhỏ nên cùng hạng tốt nhất. Câu D có điểm trừ nhỏ do nhắc tiêm colchicine không có căn cứ trong tài liệu, nên xếp sau.\"\n}"
+}

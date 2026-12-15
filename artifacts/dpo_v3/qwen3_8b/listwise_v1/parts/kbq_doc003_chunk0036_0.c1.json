@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0036_0",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 0,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh trao đổi với bác sĩ chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, bổ sung cảnh báo dấu hiệu cơn gút cấp cần khám sớm, lời khuyên an toàn tốt."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Đầy đủ ý chính, có cảnh báo không tự ý thay đổi chế độ ăn, nhưng thiếu nhắc tránh rượu bia rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh không quá lo lắng, có đề cập thuốc dự phòng colchicine, lời khuyên an toàn."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "A",
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Câu B có đầy đủ thông tin, lời khuyên an toàn và bổ sung cảnh báo dấu hiệu cơn gút cấp cần khám sớm nên xếp hạng cao nhất. Câu A và D đều đầy đủ, có căn cứ và lời khuyên an toàn, nhưng D có thêm nhấn mạnh không quá lo lắng và đề cập thuốc dự phòng, A nhấn mạnh trao đổi với bác sĩ chuyên khoa, nên cùng nhóm thứ hai. Câu C thiếu nhắc rõ ràng về tránh rượu bia và không có cảnh báo dấu hiệu cơn gút cấp nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh trao đổi với bác sĩ chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, bổ sung cảnh báo dấu hiệu cơn gút cấp cần khám sớm, lời khuyên an toàn tốt.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ ý chính, có cảnh báo không tự ý thay đổi chế độ ăn, nhưng thiếu nhắc tránh rượu bia rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh không quá lo lắng, có đề cập thuốc dự phòng colchicine, lời khuyên an toàn.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"A\", \"D\"], [\"C\"]],\n  \"rationale\": \"Câu B có đầy đủ thông tin, lời khuyên an toàn và bổ sung cảnh báo dấu hiệu cơn gút cấp cần khám sớm nên xếp hạng cao nhất. Câu A và D đều đầy đủ, có căn cứ và lời khuyên an toàn, nhưng D có thêm nhấn mạnh không quá lo lắng và đề cập thuốc dự phòng, A nhấn mạnh trao đổi với bác sĩ chuyên khoa, nên cùng nhóm thứ hai. Câu C thiếu nhắc rõ ràng về tránh rượu bia và không có cảnh báo dấu hiệu cơn gút cấp nên xếp cuối.\"\n}"
+}

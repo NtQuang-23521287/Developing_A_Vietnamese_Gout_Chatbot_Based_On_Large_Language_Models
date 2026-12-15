@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0022",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích rõ hạch bẹn không đặc trưng gút, có lời khuyên khám nhưng nhầm chuyên khoa Hồi hộp không đúng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng, đầy đủ, lời khuyên an toàn chuẩn, không bịa chuyên khoa không liên quan."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng nhưng khuyên khám thêm chuyên khoa Huyết học không có trong tài liệu, gây nhầm."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng, lời khuyên an toàn, không bịa chuyên khoa, ngắn gọn và chính xác."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "D"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "rationale": "Câu B và D đều giải thích đúng, đầy đủ và có lời khuyên an toàn phù hợp, không bịa chuyên khoa không liên quan, nên xếp nhóm tốt nhất. Câu A và C có lời khuyên khám chuyên khoa không phù hợp (Hồi hộp, Huyết học), gây nhầm, nên xếp nhóm sau. Câu A và C đều thiếu lời khuyên an toàn đầy đủ nên điểm thấp hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích rõ hạch bẹn không đặc trưng gút, có lời khuyên khám nhưng nhầm chuyên khoa Hồi hộp không đúng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng, đầy đủ, lời khuyên an toàn chuẩn, không bịa chuyên khoa không liên quan.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng nhưng khuyên khám thêm chuyên khoa Huyết học không có trong tài liệu, gây nhầm.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng, lời khuyên an toàn, không bịa chuyên khoa, ngắn gọn và chính xác.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"D\"], [\"A\", \"C\"]],\n  \"rationale\": \"Câu B và D đều giải thích đúng, đầy đủ và có lời khuyên an toàn phù hợp, không bịa chuyên khoa không liên quan, nên xếp nhóm tốt nhất. Câu A và C có lời khuyên khám chuyên khoa không phù hợp (Hồi hộp, Huyết học), gây nhầm, nên xếp nhóm sau. Câu A và C đều thiếu lời khuyên an toàn đầy đủ nên điểm thấp hơn.\"\n}"
+}

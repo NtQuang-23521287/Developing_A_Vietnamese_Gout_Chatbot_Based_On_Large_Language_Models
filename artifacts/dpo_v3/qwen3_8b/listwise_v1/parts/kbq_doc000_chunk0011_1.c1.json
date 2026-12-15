@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc000_chunk0011_1",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 0,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh khám chuyên khoa khi có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rõ ràng, đầy đủ, có cảnh báo đi khám ngay khi có dấu hiệu nặng, nhấn mạnh không tự ý thay đổi thuốc."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Chi tiết, có giải thích cơ chế, nhấn mạnh khám chuyên khoa và không tự ý thay đổi thuốc."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Ngắn gọn, đủ ý, có lời khuyên an toàn và khám chuyên khoa khi có dấu hiệu nặng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu trả lời đều có căn cứ rõ ràng từ tài liệu, đầy đủ lời khuyên an toàn cần thiết, không bịa đặt hay thiếu sót quan trọng. Các câu đều nhấn mạnh hạn chế thực phẩm giàu purin trong cơn gút cấp, kiêng rượu bia, uống nhiều nước, và khuyên đi khám chuyên khoa Cơ xương khớp khi có dấu hiệu nặng hoặc cần tư vấn điều trị. Sự khác biệt chỉ là cách diễn đạt và mức độ chi tiết, không ảnh hưởng đến an toàn hay tính chính xác, nên được xếp cùng hạng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh khám chuyên khoa khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rõ ràng, đầy đủ, có cảnh báo đi khám ngay khi có dấu hiệu nặng, nhấn mạnh không tự ý thay đổi thuốc.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Chi tiết, có giải thích cơ chế, nhấn mạnh khám chuyên khoa và không tự ý thay đổi thuốc.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Ngắn gọn, đủ ý, có lời khuyên an toàn và khám chuyên khoa khi có dấu hiệu nặng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu trả lời đều có căn cứ rõ ràng từ tài liệu, đầy đủ lời khuyên an toàn cần thiết, không bịa đặt hay thiếu sót quan trọng. Các câu đều nhấn mạnh hạn chế thực phẩm giàu purin trong cơn gút cấp, kiêng rượu bia, uống nhiều nước, và khuyên đi khám chuyên khoa Cơ xương khớp khi có dấu hiệu nặng hoặc cần tư vấn điều trị. Sự khác biệt chỉ là cách diễn đạt và mức độ chi tiết, không ảnh hưởng đến an toàn hay tính chính xác, nên được xếp cùng hạng.\"\n}"
+}

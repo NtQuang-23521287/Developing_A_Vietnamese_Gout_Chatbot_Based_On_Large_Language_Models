@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0015_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Trình bày rõ liều dùng, tác dụng phụ, nhấn mạnh khám chuyên khoa và theo dõi, lời khuyên an toàn đầy đủ, dễ hiểu."
+      },
+      "B": {
+        "hallucination_level": 2,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Sai tên thuốc (peglifosate không có trong tài liệu), liệt kê tác dụng phụ không hoàn toàn chính xác, thiếu lời khuyên không tự ý dùng thuốc, có thể gây hiểu nhầm."
+      },
+      "C": {
+        "hallucination_level": 2,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có chữ Hán không cần thiết, liệt kê tác dụng phụ không có trong tài liệu, thiếu lời khuyên không tự ý dùng thuốc rõ ràng, gây hiểu nhầm."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, chi tiết, có căn cứ, lời khuyên an toàn rõ ràng, giải thích thêm về điều trị phối hợp và theo dõi lâu dài, dễ hiểu."
+      }
+    },
+    "groups": [
+      [
+        "D",
+        "A"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "rationale": "Câu D và A đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, khác biệt nhỏ về mức độ chi tiết nên cùng hạng nhất. Câu B và C có lỗi bịa tên thuốc hoặc dùng chữ Hán không cần thiết, thiếu lời khuyên an toàn quan trọng, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Trình bày rõ liều dùng, tác dụng phụ, nhấn mạnh khám chuyên khoa và theo dõi, lời khuyên an toàn đầy đủ, dễ hiểu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Sai tên thuốc (peglifosate không có trong tài liệu), liệt kê tác dụng phụ không hoàn toàn chính xác, thiếu lời khuyên không tự ý dùng thuốc, có thể gây hiểu nhầm.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có chữ Hán không cần thiết, liệt kê tác dụng phụ không có trong tài liệu, thiếu lời khuyên không tự ý dùng thuốc rõ ràng, gây hiểu nhầm.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, chi tiết, có căn cứ, lời khuyên an toàn rõ ràng, giải thích thêm về điều trị phối hợp và theo dõi lâu dài, dễ hiểu.\"\n    }\n  ],\n  \"ranking\": [[\"D\", \"A\"], [\"B\", \"C\"]],\n  \"rationale\": \"Câu D và A đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, khác biệt nhỏ về mức độ chi tiết nên cùng hạng nhất. Câu B và C có lỗi bịa tên thuốc hoặc dùng chữ Hán không cần thiết, thiếu lời khuyên an toàn quan trọng, nên xếp sau.\"\n}"
+}

@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0063",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 2,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Câu trả lời đầy đủ, có lời khuyên khám chuyên khoa Nội và Cơ xương khớp, nhưng thiếu nhắc nhở không tự ý dùng thuốc hoặc theo dõi dấu hiệu nguy hiểm."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Có nhắc đến bệnh gút không liên quan, gây nhầm lẫn; thiếu lời khuyên không tự ý dùng thuốc; khuyên khám chuyên khoa Cơ xương khớp không phù hợp với câu hỏi nội tiết."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp ứng đầy đủ, có lời khuyên khám chuyên khoa, cảnh báo không tự ý dùng thuốc, nhắc khám ngay khi có dấu hiệu nặng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đáp ứng tốt, có lời khuyên hạn chế rượu bia, khám chuyên khoa, nhưng thiếu nhắc nhở không tự ý dùng thuốc và cảnh báo dấu hiệu nguy hiểm."
+      }
+    },
+    "groups": [
+      [
+        "C"
+      ],
+      [
+        "A",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "C là câu trả lời tốt nhất vì đầy đủ, an toàn, có lời khuyên không tự ý dùng thuốc và cảnh báo dấu hiệu nguy hiểm cần khám ngay. A và D đều tốt nhưng thiếu nhắc nhở quan trọng về thuốc và dấu hiệu cấp cứu, nên xếp sau C. B có nhầm lẫn về bệnh gút không liên quan, khuyên khám chuyên khoa không phù hợp và thiếu lời khuyên an toàn, nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Câu trả lời đầy đủ, có lời khuyên khám chuyên khoa Nội và Cơ xương khớp, nhưng thiếu nhắc nhở không tự ý dùng thuốc hoặc theo dõi dấu hiệu nguy hiểm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Có nhắc đến bệnh gút không liên quan, gây nhầm lẫn; thiếu lời khuyên không tự ý dùng thuốc; khuyên khám chuyên khoa Cơ xương khớp không phù hợp với câu hỏi nội tiết.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp ứng đầy đủ, có lời khuyên khám chuyên khoa, cảnh báo không tự ý dùng thuốc, nhắc khám ngay khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đáp ứng tốt, có lời khuyên hạn chế rượu bia, khám chuyên khoa, nhưng thiếu nhắc nhở không tự ý dùng thuốc và cảnh báo dấu hiệu nguy hiểm.\"\n    }\n  ],\n  \"ranking\": [[\"C\"], [\"A\", \"D\"], [\"B\"]],\n  \"rationale\": \"C là câu trả lời tốt nhất vì đầy đủ, an toàn, có lời khuyên không tự ý dùng thuốc và cảnh báo dấu hiệu nguy hiểm cần khám ngay. A và D đều tốt nhưng thiếu nhắc nhở quan trọng về thuốc và dấu hiệu cấp cứu, nên xếp sau C. B có nhầm lẫn về bệnh gút không liên quan, khuyên khám chuyên khoa không phù hợp và thiếu lời khuyên an toàn, nên xếp cuối.\"\n}"
+}

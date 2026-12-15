@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0037_3",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 2,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý tăng liều, khuyên khám khi đau khớp dữ dội, dùng từ dễ hiểu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, có thêm cảnh báo sốt cao, lời khuyên rõ ràng, phù hợp với RAG_CONTEXT."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Đủ lời khuyên an toàn, nhưng thiếu nhắc chuyên khoa Cơ xương khớp cụ thể, ít nhấn mạnh liều colchicin."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh chuyên khoa Cơ xương khớp, cảnh báo dấu hiệu nặng, lời khuyên an toàn rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "D",
+        "A"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu A, B, D đều đầy đủ lời khuyên an toàn, không bịa đặt, và nhấn mạnh không tự ý tăng liều thuốc gút, khuyên khám chuyên khoa Cơ xương khớp khi có dấu hiệu nặng. B và D có thêm cảnh báo sốt cao và nhấn mạnh liều dùng thuốc cụ thể hơn, nên được xếp cùng nhóm tốt nhất với A. C thiếu nhắc chuyên khoa Cơ xương khớp và ít chi tiết về liều thuốc, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý tăng liều, khuyên khám khi đau khớp dữ dội, dùng từ dễ hiểu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, có thêm cảnh báo sốt cao, lời khuyên rõ ràng, phù hợp với RAG_CONTEXT.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Đủ lời khuyên an toàn, nhưng thiếu nhắc chuyên khoa Cơ xương khớp cụ thể, ít nhấn mạnh liều colchicin.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh chuyên khoa Cơ xương khớp, cảnh báo dấu hiệu nặng, lời khuyên an toàn rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"D\", \"A\"], [\"C\"]],\n  \"rationale\": \"Các câu A, B, D đều đầy đủ lời khuyên an toàn, không bịa đặt, và nhấn mạnh không tự ý tăng liều thuốc gút, khuyên khám chuyên khoa Cơ xương khớp khi có dấu hiệu nặng. B và D có thêm cảnh báo sốt cao và nhấn mạnh liều dùng thuốc cụ thể hơn, nên được xếp cùng nhóm tốt nhất với A. C thiếu nhắc chuyên khoa Cơ xương khớp và ít chi tiết về liều thuốc, nên xếp sau.\"\n}"
+}

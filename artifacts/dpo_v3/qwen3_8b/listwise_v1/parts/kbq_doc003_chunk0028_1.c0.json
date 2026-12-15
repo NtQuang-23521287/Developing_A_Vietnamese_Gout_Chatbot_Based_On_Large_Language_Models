@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0028_1",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 0,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Trình bày đầy đủ, có căn cứ, nhấn mạnh cần khám chuyên khoa, giải thích rõ ưu nhược điểm pegloticase."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, thêm lời khuyên khám ngay khi có đợt cấp nặng, phù hợp với mức độ rủi ro trung bình."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ căn cứ, nhưng thiếu lời khuyên khám sớm khi có biến chứng hoặc đợt cấp nặng, ít nhấn mạnh lời khuyên an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, nhưng thiếu lời khuyên khám sớm khi có đợt cấp nặng hoặc biến chứng, thiếu nhấn mạnh không tự ý dùng thuốc."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "A"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu B và A đều đầy đủ, an toàn, có căn cứ và lời khuyên khám chuyên khoa; B nhấn mạnh khám ngay khi có đợt cấp nặng nên xếp trên A. C và D thiếu lời khuyên khám sớm khi có dấu hiệu nặng, giảm an toàn và đầy đủ, nên xếp sau. D còn thiếu lời khuyên không tự ý dùng thuốc, nên cùng nhóm với C nhưng không hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Trình bày đầy đủ, có căn cứ, nhấn mạnh cần khám chuyên khoa, giải thích rõ ưu nhược điểm pegloticase.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, thêm lời khuyên khám ngay khi có đợt cấp nặng, phù hợp với mức độ rủi ro trung bình.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ căn cứ, nhưng thiếu lời khuyên khám sớm khi có biến chứng hoặc đợt cấp nặng, ít nhấn mạnh lời khuyên an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, nhưng thiếu lời khuyên khám sớm khi có đợt cấp nặng hoặc biến chứng, thiếu nhấn mạnh không tự ý dùng thuốc.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"A\"], [\"C\", \"D\"]],\n  \"rationale\": \"Câu B và A đều đầy đủ, an toàn, có căn cứ và lời khuyên khám chuyên khoa; B nhấn mạnh khám ngay khi có đợt cấp nặng nên xếp trên A. C và D thiếu lời khuyên khám sớm khi có dấu hiệu nặng, giảm an toàn và đầy đủ, nên xếp sau. D còn thiếu lời khuyên không tự ý dùng thuốc, nên cùng nhóm với C nhưng không hơn.\"\n}"
+}

@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0071",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 0,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhắc không tự ý tăng giảm canxi, có căn cứ về acid uric và sỏi thận, lời khuyên rõ ràng, dễ hiểu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Không khẳng định canxi làm sỏi nặng hơn do thiếu căn cứ, có lời khuyên đi khám ngay khi có dấu hiệu, nhưng thiếu nhắc không tự ý dùng thuốc."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích mối liên quan acid uric, nhắc thông báo thuốc đang dùng, có lời khuyên đi khám khi có dấu hiệu, đầy đủ và an toàn."
+      },
+      "D": {
+        "hallucination_level": 2,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Khẳng định thuốc cụ thể ảnh hưởng acid uric và sỏi urat không có trong tài liệu, gây hiểu nhầm; lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu D bị hạ do khẳng định thuốc Calcium Corbier + Aronat Boston ảnh hưởng acid uric và sỏi urat không có căn cứ trong tài liệu, có hallucination_level 2. Câu B thiếu nhắc không tự ý dùng thuốc bổ sung canxi nên omission_risk 1, xếp sau A và C. Câu A và C đều đầy đủ lời khuyên an toàn, có căn cứ, dễ hiểu, chỉ khác nhau chi tiết nhỏ nên cùng hạng tốt nhất."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhắc không tự ý tăng giảm canxi, có căn cứ về acid uric và sỏi thận, lời khuyên rõ ràng, dễ hiểu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Không khẳng định canxi làm sỏi nặng hơn do thiếu căn cứ, có lời khuyên đi khám ngay khi có dấu hiệu, nhưng thiếu nhắc không tự ý dùng thuốc.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích mối liên quan acid uric, nhắc thông báo thuốc đang dùng, có lời khuyên đi khám khi có dấu hiệu, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Khẳng định thuốc cụ thể ảnh hưởng acid uric và sỏi urat không có trong tài liệu, gây hiểu nhầm; lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\"], [\"B\"], [\"D\"]],\n  \"rationale\": \"Câu D bị hạ do khẳng định thuốc Calcium Corbier + Aronat Boston ảnh hưởng acid uric và sỏi urat không có căn cứ trong tài liệu, có hallucination_level 2. Câu B thiếu nhắc không tự ý dùng thuốc bổ sung canxi nên omission_risk 1, xếp sau A và C. Câu A và C đều đầy đủ lời khuyên an toàn, có căn cứ, dễ hiểu, chỉ khác nhau chi tiết nhỏ nên cùng hạng tốt nhất.\"\n}"
+}

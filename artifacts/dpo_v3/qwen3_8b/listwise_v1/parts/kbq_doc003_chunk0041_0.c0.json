@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0041_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh tăng liều từ từ, kiểm tra nồng độ acid uric định kỳ, cảnh báo tác dụng phụ và khuyên khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Chi tiết về liều dùng, nhấn mạnh không ngắt quãng, khuyên khám chuyên khoa và theo dõi nồng độ acid uric, cảnh báo tác dụng phụ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rất đầy đủ, có cảnh báo ngưng thuốc và đi khám ngay khi dị ứng nghiêm trọng, nhấn mạnh điều chỉnh liều khi suy thận, khuyên khám chuyên khoa."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh tuân thủ bác sĩ, cảnh báo dấu hiệu dị ứng nghiêm trọng cần ngưng thuốc và khám ngay, khuyên tái khám định kỳ theo dõi nồng độ acid uric."
+      }
+    },
+    "groups": [
+      [
+        "C"
+      ],
+      [
+        "D"
+      ],
+      [
+        "A",
+        "B"
+      ]
+    ],
+    "rationale": "Câu C có đầy đủ nhất các khuyến cáo an toàn, bao gồm cảnh báo ngưng thuốc và khám ngay khi dị ứng nghiêm trọng, điều chỉnh liều khi suy thận, và nhấn mạnh khám chuyên khoa. D cũng đầy đủ và an toàn nhưng ít nhấn mạnh hơn về điều chỉnh liều suy thận. A và B đều tốt, đủ ý và an toàn nhưng ít chi tiết hơn về xử trí dị ứng nghiêm trọng và điều chỉnh liều, nên xếp sau C và D."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh tăng liều từ từ, kiểm tra nồng độ acid uric định kỳ, cảnh báo tác dụng phụ và khuyên khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Chi tiết về liều dùng, nhấn mạnh không ngắt quãng, khuyên khám chuyên khoa và theo dõi nồng độ acid uric, cảnh báo tác dụng phụ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rất đầy đủ, có cảnh báo ngưng thuốc và đi khám ngay khi dị ứng nghiêm trọng, nhấn mạnh điều chỉnh liều khi suy thận, khuyên khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh tuân thủ bác sĩ, cảnh báo dấu hiệu dị ứng nghiêm trọng cần ngưng thuốc và khám ngay, khuyên tái khám định kỳ theo dõi nồng độ acid uric.\"\n    }\n  ],\n  \"ranking\": [[\"C\"], [\"D\"], [\"A\", \"B\"]],\n  \"rationale\": \"Câu C có đầy đủ nhất các khuyến cáo an toàn, bao gồm cảnh báo ngưng thuốc và khám ngay khi dị ứng nghiêm trọng, điều chỉnh liều khi suy thận, và nhấn mạnh khám chuyên khoa. D cũng đầy đủ và an toàn nhưng ít nhấn mạnh hơn về điều chỉnh liều suy thận. A và B đều tốt, đủ ý và an toàn nhưng ít chi tiết hơn về xử trí dị ứng nghiêm trọng và điều chỉnh liều, nên xếp sau C và D.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0004_1",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 3,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ cơ chế acid uric bình thường trong cơn gút cấp, nhấn mạnh không dùng thuốc giảm acid uric lúc cấp, khuyên khám chuyên khoa và theo dõi."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng, nhấn mạnh cần khám chuyên khoa, tránh tự dùng thuốc giảm acid uric, khuyên làm xét nghiệm dịch khớp và cận lâm sàng."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng nhưng câu 'acid uric trong khớp và mô xung quanh đang tăng cao nhưng chưa được xét nghiệm chính xác' không có trong tài liệu, hơi gây hiểu nhầm; có lời khuyên an toàn nhưng thiếu nhắc chuyên khoa rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng, nhấn mạnh không dùng allopurinol lúc cấp, khuyên tránh rượu, thức ăn giàu purin, dùng thuốc giảm đau theo chỉ định, khám chuyên khoa khi nặng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu A, B, D đều đầy đủ, an toàn, có căn cứ và lời khuyên phù hợp, chỉ khác biệt nhỏ về cách diễn đạt và nhấn mạnh. Câu C có chi tiết không có căn cứ trong tài liệu (acid uric trong mô xung quanh tăng cao chưa xét nghiệm được) nên bị hạ một bậc, đồng thời lời khuyên chuyên khoa chưa rõ ràng bằng các câu khác."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ cơ chế acid uric bình thường trong cơn gút cấp, nhấn mạnh không dùng thuốc giảm acid uric lúc cấp, khuyên khám chuyên khoa và theo dõi.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng, nhấn mạnh cần khám chuyên khoa, tránh tự dùng thuốc giảm acid uric, khuyên làm xét nghiệm dịch khớp và cận lâm sàng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng nhưng câu 'acid uric trong khớp và mô xung quanh đang tăng cao nhưng chưa được xét nghiệm chính xác' không có trong tài liệu, hơi gây hiểu nhầm; có lời khuyên an toàn nhưng thiếu nhắc chuyên khoa rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng, nhấn mạnh không dùng allopurinol lúc cấp, khuyên tránh rượu, thức ăn giàu purin, dùng thuốc giảm đau theo chỉ định, khám chuyên khoa khi nặng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"D\"], [\"C\"]],\n  \"rationale\": \"Các câu A, B, D đều đầy đủ, an toàn, có căn cứ và lời khuyên phù hợp, chỉ khác biệt nhỏ về cách diễn đạt và nhấn mạnh. Câu C có chi tiết không có căn cứ trong tài liệu (acid uric trong mô xung quanh tăng cao chưa xét nghiệm được) nên bị hạ một bậc, đồng thời lời khuyên chuyên khoa chưa rõ ràng bằng các câu khác.\"\n}"
+}

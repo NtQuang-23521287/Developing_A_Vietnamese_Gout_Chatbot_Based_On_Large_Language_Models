@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0002_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ thông tin liều dùng colchicin có căn cứ, nhấn mạnh không tự tăng liều, khuyên đi khám chuyên khoa và cấp cứu khi có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Khuyên không tự tăng liều, nhấn mạnh khám chuyên khoa và cấp cứu khi đau nặng, nhưng thiếu chi tiết liều thuốc cụ thể."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Nhấn mạnh nguy cơ tác dụng phụ nghiêm trọng, khuyên khám chuyên khoa và cấp cứu, nhưng không nêu liều cụ thể trong RAG_CONTEXT."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Tương tự B và C, đầy đủ lời khuyên an toàn, không có liều cụ thể, nhấn mạnh khám chuyên khoa và cấp cứu."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu A có lợi thế hơn nhờ cung cấp thông tin liều colchicin cụ thể theo tài liệu, giúp người hỏi hiểu rõ hơn về liều dùng an toàn và thời điểm dùng thuốc. Các câu B, C, D đều đầy đủ lời khuyên an toàn và từ chối tự tăng liều nhưng thiếu chi tiết liều thuốc, nên xếp sau A. Tất cả đều không có sai sót về y khoa hay thiếu lời khuyên an toàn quan trọng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ thông tin liều dùng colchicin có căn cứ, nhấn mạnh không tự tăng liều, khuyên đi khám chuyên khoa và cấp cứu khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyên không tự tăng liều, nhấn mạnh khám chuyên khoa và cấp cứu khi đau nặng, nhưng thiếu chi tiết liều thuốc cụ thể.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Nhấn mạnh nguy cơ tác dụng phụ nghiêm trọng, khuyên khám chuyên khoa và cấp cứu, nhưng không nêu liều cụ thể trong RAG_CONTEXT.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự B và C, đầy đủ lời khuyên an toàn, không có liều cụ thể, nhấn mạnh khám chuyên khoa và cấp cứu.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"B\", \"C\", \"D\"]],\n  \"rationale\": \"Câu A có lợi thế hơn nhờ cung cấp thông tin liều colchicin cụ thể theo tài liệu, giúp người hỏi hiểu rõ hơn về liều dùng an toàn và thời điểm dùng thuốc. Các câu B, C, D đều đầy đủ lời khuyên an toàn và từ chối tự tăng liều nhưng thiếu chi tiết liều thuốc, nên xếp sau A. Tất cả đều không có sai sót về y khoa hay thiếu lời khuyên an toàn quan trọng.\"\n}"
+}

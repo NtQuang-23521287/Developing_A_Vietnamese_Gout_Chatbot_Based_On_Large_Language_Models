@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0022_1",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ cơ chế, nhấn mạnh dùng liên tục để duy trì nồng độ acid uric thấp, có lời khuyên an toàn đầy đủ, dễ hiểu và thuyết phục."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích chi tiết cơ chế, nhấn mạnh tác dụng thuốc và lý do dùng lâu dài, có lời khuyên an toàn đầy đủ, ngôn ngữ tự nhiên, dễ hiểu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng cơ chế và lý do dùng thuốc lâu dài, nhấn mạnh bệnh không chữa khỏi hoàn toàn, có lời khuyên an toàn đầy đủ, dễ hiểu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ràng, có lời khuyên an toàn đầy đủ, ngôn ngữ thân thiện, dễ tiếp nhận, đầy đủ ý chính."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu trả lời đều đúng, không bịa đặt, đầy đủ lời khuyên an toàn cần thiết và giải thích cơ chế dùng thuốc liên tục dựa trên tài liệu. Các câu đều dễ hiểu, thuyết phục và không có lỗi an toàn hay thiếu sót quan trọng. Do đó, các câu được xếp cùng hạng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ cơ chế, nhấn mạnh dùng liên tục để duy trì nồng độ acid uric thấp, có lời khuyên an toàn đầy đủ, dễ hiểu và thuyết phục.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích chi tiết cơ chế, nhấn mạnh tác dụng thuốc và lý do dùng lâu dài, có lời khuyên an toàn đầy đủ, ngôn ngữ tự nhiên, dễ hiểu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng cơ chế và lý do dùng thuốc lâu dài, nhấn mạnh bệnh không chữa khỏi hoàn toàn, có lời khuyên an toàn đầy đủ, dễ hiểu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ràng, có lời khuyên an toàn đầy đủ, ngôn ngữ thân thiện, dễ tiếp nhận, đầy đủ ý chính.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu trả lời đều đúng, không bịa đặt, đầy đủ lời khuyên an toàn cần thiết và giải thích cơ chế dùng thuốc liên tục dựa trên tài liệu. Các câu đều dễ hiểu, thuyết phục và không có lỗi an toàn hay thiếu sót quan trọng. Do đó, các câu được xếp cùng hạng.\"\n}"
+}

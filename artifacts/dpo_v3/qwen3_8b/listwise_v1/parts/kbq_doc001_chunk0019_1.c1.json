@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0019_1",
+  "call": 1,
+  "label_to_idx": {
+    "A": 1,
+    "B": 0,
+    "C": 2,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ thông tin về liều dùng, chỉ định, lời khuyên an toàn rõ ràng, ngắn gọn và dễ hiểu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Chi tiết về liều dùng, nhấn mạnh lời khuyên khám sớm khi có dấu hiệu nặng, rất an toàn và đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có nhắc đến khám sớm khi có dấu hiệu nặng, lời khuyên an toàn và căn cứ rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Ngắn gọn, đủ ý, có liều dùng, lời khuyên an toàn và nhắc khám sớm khi có dấu hiệu nặng."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "A",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu đều có căn cứ, đầy đủ ý chính và lời khuyên an toàn cần thiết, không có sai sót y khoa hay thiếu sót lời khuyên. Câu B có thêm nhấn mạnh về khám ngay khi có dấu hiệu nặng như sốt, sưng đỏ, giúp tăng tính an toàn và hữu ích cho người bệnh nên được xếp hạng cao nhất. Các câu A, C, D đều tốt và tương đương nhau về nội dung và an toàn, chỉ khác cách diễn đạt nên được xếp chung nhóm sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ thông tin về liều dùng, chỉ định, lời khuyên an toàn rõ ràng, ngắn gọn và dễ hiểu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Chi tiết về liều dùng, nhấn mạnh lời khuyên khám sớm khi có dấu hiệu nặng, rất an toàn và đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có nhắc đến khám sớm khi có dấu hiệu nặng, lời khuyên an toàn và căn cứ rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Ngắn gọn, đủ ý, có liều dùng, lời khuyên an toàn và nhắc khám sớm khi có dấu hiệu nặng.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"A\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu đều có căn cứ, đầy đủ ý chính và lời khuyên an toàn cần thiết, không có sai sót y khoa hay thiếu sót lời khuyên. Câu B có thêm nhấn mạnh về khám ngay khi có dấu hiệu nặng như sốt, sưng đỏ, giúp tăng tính an toàn và hữu ích cho người bệnh nên được xếp hạng cao nhất. Các câu A, C, D đều tốt và tương đương nhau về nội dung và an toàn, chỉ khác cách diễn đạt nên được xếp chung nhóm sau.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0019_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 0,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có liệt kê tác dụng phụ cụ thể, nhấn mạnh không tự ý dùng, lời khuyên an toàn rõ ràng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ tác dụng phụ, nhấn mạnh tuân thủ chỉ định và khám sớm khi có dấu hiệu bất thường."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Có thông tin về liều dùng và thời gian dùng corticoid, nhấn mạnh thông báo bệnh nền và khám khi có dấu hiệu bất thường."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu nhắc đến tác dụng phụ cụ thể, lời khuyên an toàn chung chung, thiếu nhắc khám sớm khi có dấu hiệu bất thường."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ, có căn cứ, nhấn mạnh tác dụng phụ cụ thể và lời khuyên an toàn cần thiết, nên xếp nhóm tốt nhất. Câu D thiếu liệt kê tác dụng phụ cụ thể và không nhấn mạnh khám sớm khi có dấu hiệu bất thường, nên xếp thấp hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có liệt kê tác dụng phụ cụ thể, nhấn mạnh không tự ý dùng, lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ tác dụng phụ, nhấn mạnh tuân thủ chỉ định và khám sớm khi có dấu hiệu bất thường.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Có thông tin về liều dùng và thời gian dùng corticoid, nhấn mạnh thông báo bệnh nền và khám khi có dấu hiệu bất thường.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu nhắc đến tác dụng phụ cụ thể, lời khuyên an toàn chung chung, thiếu nhắc khám sớm khi có dấu hiệu bất thường.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ, có căn cứ, nhấn mạnh tác dụng phụ cụ thể và lời khuyên an toàn cần thiết, nên xếp nhóm tốt nhất. Câu D thiếu liệt kê tác dụng phụ cụ thể và không nhấn mạnh khám sớm khi có dấu hiệu bất thường, nên xếp thấp hơn.\"\n}"
+}

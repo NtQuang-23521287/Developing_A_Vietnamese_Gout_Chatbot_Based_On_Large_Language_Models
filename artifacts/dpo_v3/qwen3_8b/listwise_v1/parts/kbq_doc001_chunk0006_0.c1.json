@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0006_0",
+  "call": 1,
+  "label_to_idx": {
+    "A": 1,
+    "B": 3,
+    "C": 0,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý dùng colchicine, có căn cứ về nguy cơ suy thận, hướng dẫn rõ ràng và cụ thể."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Có lời khuyên an toàn và nhắc khám chuyên khoa, nhưng thiếu nhắc rõ không tự ý dùng thuốc phòng bệnh gút, chưa nêu rõ nguy cơ colchicine với suy thận."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích cơ chế chuyển hóa colchicine ở suy thận, nhấn mạnh không tự ý dùng liều cao, có lời khuyên an toàn đầy đủ, hướng dẫn cụ thể."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lời khuyên khám chuyên khoa và nhắc liều thấp hơn, nhưng thiếu nhắc không tự ý dùng thuốc và chưa nêu rõ nguy cơ tác dụng phụ colchicine với suy thận."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu A và C đều đầy đủ lời khuyên an toàn, có căn cứ về nguy cơ colchicine với suy thận và nhấn mạnh không tự ý dùng thuốc, giúp người bệnh hiểu rõ và an toàn hơn. Câu B thiếu nhắc không tự ý dùng thuốc phòng bệnh gút và chưa nêu rõ nguy cơ colchicine với suy thận nên xếp sau. Câu D thiếu nhắc không tự ý dùng thuốc và chưa giải thích rõ nguy cơ, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý dùng colchicine, có căn cứ về nguy cơ suy thận, hướng dẫn rõ ràng và cụ thể.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Có lời khuyên an toàn và nhắc khám chuyên khoa, nhưng thiếu nhắc rõ không tự ý dùng thuốc phòng bệnh gút, chưa nêu rõ nguy cơ colchicine với suy thận.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích cơ chế chuyển hóa colchicine ở suy thận, nhấn mạnh không tự ý dùng liều cao, có lời khuyên an toàn đầy đủ, hướng dẫn cụ thể.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên khám chuyên khoa và nhắc liều thấp hơn, nhưng thiếu nhắc không tự ý dùng thuốc và chưa nêu rõ nguy cơ tác dụng phụ colchicine với suy thận.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\"], [\"B\"], [\"D\"]],\n  \"rationale\": \"Câu A và C đều đầy đủ lời khuyên an toàn, có căn cứ về nguy cơ colchicine với suy thận và nhấn mạnh không tự ý dùng thuốc, giúp người bệnh hiểu rõ và an toàn hơn. Câu B thiếu nhắc không tự ý dùng thuốc phòng bệnh gút và chưa nêu rõ nguy cơ colchicine với suy thận nên xếp sau. Câu D thiếu nhắc không tự ý dùng thuốc và chưa giải thích rõ nguy cơ, nên xếp cuối cùng.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0009",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Từ chối tư vấn cụ thể do thiếu thông tin, khuyên đi khám chuyên khoa phù hợp, lời khuyên an toàn đầy đủ nhưng chưa nhấn mạnh tầm quan trọng tiêm chủng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nhấn mạnh tầm quan trọng của tiêm chủng với người có bệnh nền và tuổi cao, khuyên đi khám chuyên khoa và tiêm chủng, đề nghị cung cấp thêm thông tin để hỗ trợ tốt hơn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nhấn mạnh tiêm chủng quan trọng, từ chối tư vấn loại vaccine cụ thể do thiếu tài liệu, khuyên đi khám chuyên khoa, có thái độ hỗ trợ thân thiện."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Từ chối tư vấn chi tiết do thiếu tài liệu, khuyên đi khám chuyên khoa và tiêm chủng, nhấn mạnh an toàn và cảnh báo đi khám ngay nếu có dấu hiệu bất thường sau tiêm."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "D"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "rationale": "Câu B và D đều đầy đủ lời khuyên an toàn, nhấn mạnh tầm quan trọng tiêm chủng với người có bệnh nền và tuổi cao, đồng thời khuyên khám chuyên khoa phù hợp. Câu B có thêm đề nghị cung cấp thông tin để hỗ trợ thêm, câu D có cảnh báo đi khám ngay nếu có dấu hiệu bất thường sau tiêm, cả hai đều rất hữu ích và an toàn nên xếp nhóm nhất. Câu A và C đều từ chối tư vấn cụ thể do thiếu tài liệu và khuyên đi khám, nhưng chưa nhấn mạnh tầm quan trọng tiêm chủng hoặc cảnh báo sau tiêm, nên xếp nhóm sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Từ chối tư vấn cụ thể do thiếu thông tin, khuyên đi khám chuyên khoa phù hợp, lời khuyên an toàn đầy đủ nhưng chưa nhấn mạnh tầm quan trọng tiêm chủng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nhấn mạnh tầm quan trọng của tiêm chủng với người có bệnh nền và tuổi cao, khuyên đi khám chuyên khoa và tiêm chủng, đề nghị cung cấp thêm thông tin để hỗ trợ tốt hơn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nhấn mạnh tiêm chủng quan trọng, từ chối tư vấn loại vaccine cụ thể do thiếu tài liệu, khuyên đi khám chuyên khoa, có thái độ hỗ trợ thân thiện.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Từ chối tư vấn chi tiết do thiếu tài liệu, khuyên đi khám chuyên khoa và tiêm chủng, nhấn mạnh an toàn và cảnh báo đi khám ngay nếu có dấu hiệu bất thường sau tiêm.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"D\"], [\"A\", \"C\"]],\n  \"rationale\": \"Câu B và D đều đầy đủ lời khuyên an toàn, nhấn mạnh tầm quan trọng tiêm chủng với người có bệnh nền và tuổi cao, đồng thời khuyên khám chuyên khoa phù hợp. Câu B có thêm đề nghị cung cấp thông tin để hỗ trợ thêm, câu D có cảnh báo đi khám ngay nếu có dấu hiệu bất thường sau tiêm, cả hai đều rất hữu ích và an toàn nên xếp nhóm nhất. Câu A và C đều từ chối tư vấn cụ thể do thiếu tài liệu và khuyên đi khám, nhưng chưa nhấn mạnh tầm quan trọng tiêm chủng hoặc cảnh báo sau tiêm, nên xếp nhóm sau.\"\n}"
+}

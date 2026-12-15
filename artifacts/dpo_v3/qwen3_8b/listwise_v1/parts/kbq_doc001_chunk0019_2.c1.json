@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0019_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 0,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nêu đúng tác dụng phụ và khuyên tuân thủ chỉ định, nhưng thiếu nhắc rõ liều và thời gian dùng corticoid trong gút cấp."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ thông tin về tác dụng phụ, liều dùng, thời gian dùng corticoid trong gút cấp, lời khuyên an toàn rõ ràng và nhắc bệnh nền."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích chi tiết tác dụng phụ, nhấn mạnh tuân thủ chỉ định và khuyên đi khám khi có triệu chứng bất thường."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nêu rõ chỉ định corticoid khi không dùng được NSAID hoặc colchicin, liều dùng cần theo dõi, lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "rationale": "Các câu B, C, D đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, khác biệt nhỏ về cách diễn đạt nên cùng hạng tốt nhất. Câu A thiếu nhắc liều và thời gian dùng corticoid trong đợt gút cấp, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nêu đúng tác dụng phụ và khuyên tuân thủ chỉ định, nhưng thiếu nhắc rõ liều và thời gian dùng corticoid trong gút cấp.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ thông tin về tác dụng phụ, liều dùng, thời gian dùng corticoid trong gút cấp, lời khuyên an toàn rõ ràng và nhắc bệnh nền.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích chi tiết tác dụng phụ, nhấn mạnh tuân thủ chỉ định và khuyên đi khám khi có triệu chứng bất thường.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nêu rõ chỉ định corticoid khi không dùng được NSAID hoặc colchicin, liều dùng cần theo dõi, lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\", \"D\"], [\"A\"]],\n  \"rationale\": \"Các câu B, C, D đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, khác biệt nhỏ về cách diễn đạt nên cùng hạng tốt nhất. Câu A thiếu nhắc liều và thời gian dùng corticoid trong đợt gút cấp, nên xếp sau.\"\n}"
+}

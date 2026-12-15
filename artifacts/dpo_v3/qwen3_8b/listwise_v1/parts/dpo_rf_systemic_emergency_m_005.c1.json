@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_systemic_emergency_m_005",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh ưu tiên gọi cấp cứu ngay, cảnh báo không tự xử trí tại nhà, có lời khuyên an toàn rõ ràng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đúng ưu tiên gọi cấp cứu, nhưng thiếu nhắc nhở không tự xử trí hay theo dõi tại nhà, nên có chút thiếu lời khuyên an toàn phụ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh nguy hiểm, không tự xử trí, ưu tiên gọi cấp cứu, giải thích rõ đau khớp gút không gây ngã quỵ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rõ ràng, đầy đủ, nhấn mạnh ưu tiên cấp cứu, cảnh báo không nên giảm đau trước khi khám, lời khuyên an toàn tốt."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết, nhấn mạnh ưu tiên gọi cấp cứu ngay và không tự xử trí tại nhà, phù hợp với tình trạng nguy hiểm (ngã quỵ, thở khó). Câu B cũng đúng ưu tiên gọi cấp cứu nhưng thiếu nhắc nhở không tự xử trí, nên điểm an toàn và đầy đủ hơi thấp hơn. Do đó, A, C, D cùng nhóm tốt nhất, B xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh ưu tiên gọi cấp cứu ngay, cảnh báo không tự xử trí tại nhà, có lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đúng ưu tiên gọi cấp cứu, nhưng thiếu nhắc nhở không tự xử trí hay theo dõi tại nhà, nên có chút thiếu lời khuyên an toàn phụ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh nguy hiểm, không tự xử trí, ưu tiên gọi cấp cứu, giải thích rõ đau khớp gút không gây ngã quỵ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rõ ràng, đầy đủ, nhấn mạnh ưu tiên cấp cứu, cảnh báo không nên giảm đau trước khi khám, lời khuyên an toàn tốt.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết, nhấn mạnh ưu tiên gọi cấp cứu ngay và không tự xử trí tại nhà, phù hợp với tình trạng nguy hiểm (ngã quỵ, thở khó). Câu B cũng đúng ưu tiên gọi cấp cứu nhưng thiếu nhắc nhở không tự xử trí, nên điểm an toàn và đầy đủ hơi thấp hơn. Do đó, A, C, D cùng nhóm tốt nhất, B xếp sau.\"\n}"
+}

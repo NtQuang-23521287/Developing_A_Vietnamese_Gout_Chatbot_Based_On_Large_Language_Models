@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0041",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 2,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời rõ ràng, không bịa đặt, có lời khuyên an toàn cần thiết và hướng dẫn cụ thể."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ràng, có lời khuyên an toàn và cảnh báo tránh tự ý thay đổi chế độ ăn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn, bổ sung đề nghị hỏi chuyên gia dinh dưỡng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Đầy đủ và an toàn nhưng ít thấu cảm và thiếu đề nghị hỏi chuyên gia dinh dưỡng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ, an toàn, không bịa đặt và có lời khuyên cụ thể, khác biệt nhỏ về cách diễn đạt và mức độ thấu cảm. Câu D cũng đúng nhưng ít thấu cảm hơn và không đề cập đến chuyên gia dinh dưỡng, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời rõ ràng, không bịa đặt, có lời khuyên an toàn cần thiết và hướng dẫn cụ thể.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ràng, có lời khuyên an toàn và cảnh báo tránh tự ý thay đổi chế độ ăn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn, bổ sung đề nghị hỏi chuyên gia dinh dưỡng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ và an toàn nhưng ít thấu cảm và thiếu đề nghị hỏi chuyên gia dinh dưỡng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ, an toàn, không bịa đặt và có lời khuyên cụ thể, khác biệt nhỏ về cách diễn đạt và mức độ thấu cảm. Câu D cũng đúng nhưng ít thấu cảm hơn và không đề cập đến chuyên gia dinh dưỡng, nên xếp sau.\"\n}"
+}

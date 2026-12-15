@@ -50,6 +50,34 @@ không sinh lại. Chỉ đổi cách chấm và cách chọn cặp:
 5. **Đánh giá** giống Bước 6: sinh + chấm dev, cổng so với SFT v3.1, bảng nhóm có/không case gần câu hỏi đã train
    (`artifacts/dpo_v2/eval_overlap_313.json`, cùng 313 câu), ảnh hưởng từng tiêu chí, độ dài câu trả lời.
 
+## Kết quả chấm (15/12/2026)
+
+626 lượt gpt-4.1-mini, 0 lỗi, khoảng 1,31 USD (1,99 triệu token vào, 0,33 triệu token ra).
+
+| | DPO v2 | DPO v3 |
+|---|---|---|
+| Số cặp / 313 câu | 66 | 175 |
+| Lý do bị loại | hoà điểm 242, không có chosen đủ điểm 5 | hai lần xếp ngược nhau 101, đồng hạng hết 27, không chênh hạng 6, không có chosen an toàn 4 |
+| Theo nhóm | cơ bản 17, lâm sàng 8, ngoài phạm vi 17, nguy hiểm 7, bẫy an toàn 17 | cơ bản 47, lâm sàng 42, ngoài phạm vi 19, nguy hiểm 19, bẫy an toàn 48 |
+| Trung vị số từ chosen / rejected | 117,5 / 146,5 | 144 / 117 |
+| Chosen ngắn hơn rejected | 55/66 | 30/175 |
+| Câu hỏi gần case đánh giá có trong cặp | 2/26 | 16/26 |
+
+Vì sao chosen thắng (tiêu chí đầu tiên khác nhau theo thứ tự ưu tiên, trung bình hai lần chấm): bỏ sót lời khuyên an toàn
+109 cặp, gây hại 41, bịa 14, đủ ý 10, không khác tiêu chí nào 1. Cụm lời khuyên xuất hiện nhiều hơn ở chosen: "khám
+ngay / khám sớm" 94 so với 42, "chỉ định của bác sĩ" 77 so với 48, "tự ý" 95 so với 72, "cấp cứu" 17 so với 12. Câu có
+chữ Hán: 1 ở chosen, 11 ở rejected.
+
+Thiên lệch của judge (đo trên 626 lượt chấm):
+- **Vị trí**: câu trình bày đầu tiên nằm ở nhóm tốt nhất 483 lần, câu cuối 294 lần. Vì vậy mỗi câu được chấm hai lần với
+  thứ tự đảo ngược, và 101 câu hỏi bị loại vì hai lần xếp ngược nhau. Trên các cặp ứng viên được cả hai lần phân biệt,
+  208/756 (28%) bị đảo chiều.
+- **Độ dài**: khi xếp hai câu khác hạng, câu xếp trên dài hơn ở 71% trường hợp; với 185 cặp có điểm tiêu chí giống hệt
+  mà vẫn bị xếp khác hạng, câu dài hơn thắng 82%. Lọc chỉ giữ cặp mà chosen ít rủi ro hơn ở cả hai lần (118 cặp) không
+  đổi tỉ lệ độ dài (149,5 so với 123,5 từ), nên phần lớn chênh độ dài đi kèm lời khuyên an toàn thật. Giữ nguyên 175 cặp
+  theo quy tắc đã định trước khi chấm; khi đánh giá phải xem độ dài và tỉ lệ bịa của DPO v3.
+- 16/26 câu hỏi gần case đánh giá có trong cặp v3 (v2: 2/26): bảng "Bỏ case gần câu hỏi đã train" càng quan trọng.
+
 ## Chạy
 
 ```

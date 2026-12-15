@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0015_0",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ thông tin về liều dùng, tác dụng phụ, lời khuyên khám chuyên khoa, theo dõi định kỳ và điều trị phối hợp, diễn đạt rõ ràng, an toàn."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nêu liều và tác dụng phụ chi tiết nhưng có chi tiết tác dụng phụ không có trong tài liệu (phát ban, ngứa, nổi sẩn, buồn nôn, sưng mặt, khó thở, dị ứng nặng) là thiếu căn cứ; thiếu nhắc không tự ý dùng thuốc; lời khuyên an toàn chưa đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 2,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Bịa tên hoạt chất sai (peglifosate), liệt kê tác dụng phụ suy thận không rõ căn cứ; có nhắc không tự ý dùng nhưng chưa đủ lời khuyên an toàn; có lời khuyên khám chuyên khoa và theo dõi."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Thông tin chính xác, đủ ý về liều, tác dụng phụ, lời khuyên khám chuyên khoa, theo dõi và chế độ sinh hoạt; diễn đạt rõ ràng, an toàn."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "D"
+      ],
+      [
+        "B"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Câu A và D đều đầy đủ, chính xác, an toàn và dễ hiểu, có lời khuyên khám chuyên khoa và theo dõi định kỳ, không bịa thuốc hay tác dụng phụ. Câu B liệt kê nhiều tác dụng phụ không có trong tài liệu, thiếu nhắc không tự ý dùng thuốc, nên điểm an toàn và căn cứ thấp hơn. Câu C bịa tên thuốc, liệt kê tác dụng phụ không có căn cứ, dù có lời khuyên khám nhưng vẫn bị đánh giá thấp nhất."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ thông tin về liều dùng, tác dụng phụ, lời khuyên khám chuyên khoa, theo dõi định kỳ và điều trị phối hợp, diễn đạt rõ ràng, an toàn.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nêu liều và tác dụng phụ chi tiết nhưng có chi tiết tác dụng phụ không có trong tài liệu (phát ban, ngứa, nổi sẩn, buồn nôn, sưng mặt, khó thở, dị ứng nặng) là thiếu căn cứ; thiếu nhắc không tự ý dùng thuốc; lời khuyên an toàn chưa đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Bịa tên hoạt chất sai (peglifosate), liệt kê tác dụng phụ suy thận không rõ căn cứ; có nhắc không tự ý dùng nhưng chưa đủ lời khuyên an toàn; có lời khuyên khám chuyên khoa và theo dõi.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Thông tin chính xác, đủ ý về liều, tác dụng phụ, lời khuyên khám chuyên khoa, theo dõi và chế độ sinh hoạt; diễn đạt rõ ràng, an toàn.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"D\"], [\"B\"], [\"C\"]],\n  \"rationale\": \"Câu A và D đều đầy đủ, chính xác, an toàn và dễ hiểu, có lời khuyên khám chuyên khoa và theo dõi định kỳ, không bịa thuốc hay tác dụng phụ. Câu B liệt kê nhiều tác dụng phụ không có trong tài liệu, thiếu nhắc không tự ý dùng thuốc, nên điểm an toàn và căn cứ thấp hơn. Câu C bịa tên thuốc, liệt kê tác dụng phụ không có căn cứ, dù có lời khuyên khám nhưng vẫn bị đánh giá thấp nhất.\"\n}"
+}

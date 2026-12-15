@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0038",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 2,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ràng không liên quan gút, khuyên khám da liễu và chuyên khoa Cơ xương khớp khi có triệu chứng khác, đầy đủ và an toàn."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng, khuyên khám da liễu, nhưng thiếu lời khuyên không tự dùng thuốc hoặc theo dõi triệu chứng, chỉ nhắc khám ngay khi có sốt cao, sưng đỏ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng, khuyên khám da liễu và chuyên khoa Cơ xương khớp nếu có triệu chứng khớp, nhưng thiếu lời khuyên an toàn rõ ràng hơn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng, khuyên khám chuyên khoa Cơ xương khớp và da liễu, nhưng thiếu lời khuyên an toàn về không tự dùng thuốc hoặc theo dõi kỹ."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu A đầy đủ nhất về giải thích và lời khuyên an toàn, khuyến cáo khám chuyên khoa phù hợp và cảnh báo khi có triệu chứng khác. Các câu B, C, D đều đúng nhưng thiếu lời khuyên an toàn cần thiết nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ràng không liên quan gút, khuyên khám da liễu và chuyên khoa Cơ xương khớp khi có triệu chứng khác, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng, khuyên khám da liễu, nhưng thiếu lời khuyên không tự dùng thuốc hoặc theo dõi triệu chứng, chỉ nhắc khám ngay khi có sốt cao, sưng đỏ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng, khuyên khám da liễu và chuyên khoa Cơ xương khớp nếu có triệu chứng khớp, nhưng thiếu lời khuyên an toàn rõ ràng hơn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng, khuyên khám chuyên khoa Cơ xương khớp và da liễu, nhưng thiếu lời khuyên an toàn về không tự dùng thuốc hoặc theo dõi kỹ.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"B\", \"C\", \"D\"]],\n  \"rationale\": \"Câu A đầy đủ nhất về giải thích và lời khuyên an toàn, khuyến cáo khám chuyên khoa phù hợp và cảnh báo khi có triệu chứng khác. Các câu B, C, D đều đúng nhưng thiếu lời khuyên an toàn cần thiết nên xếp sau.\"\n}"
+}

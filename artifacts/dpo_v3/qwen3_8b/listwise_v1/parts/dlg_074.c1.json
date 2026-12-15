@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dlg_074",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, giải thích rõ lý do không tự ý ngưng thuốc, khuyên khám bác sĩ chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ tác hại của tự ý ngưng thuốc, nhấn mạnh tuân thủ điều trị và khuyên khám bác sĩ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu lời khuyên an toàn quan trọng về không tự ý ngưng thuốc, chỉ nhắc khám khi có triệu chứng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đầy đủ, nhấn mạnh tuân thủ chỉ định bác sĩ và khuyên trao đổi khi có thắc mắc."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu A, B, D đều đầy đủ lời khuyên an toàn cần thiết, không có sai sót y khoa, giải thích rõ lý do không tự ý ngưng thuốc và khuyên khám bác sĩ chuyên khoa. Câu C thiếu lời khuyên an toàn quan trọng về không tự ý ngưng thuốc mà chỉ nhắc khám khi có triệu chứng, nên xếp thấp hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, giải thích rõ lý do không tự ý ngưng thuốc, khuyên khám bác sĩ chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ tác hại của tự ý ngưng thuốc, nhấn mạnh tuân thủ điều trị và khuyên khám bác sĩ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu lời khuyên an toàn quan trọng về không tự ý ngưng thuốc, chỉ nhắc khám khi có triệu chứng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đầy đủ, nhấn mạnh tuân thủ chỉ định bác sĩ và khuyên trao đổi khi có thắc mắc.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"D\"], [\"C\"]],\n  \"rationale\": \"Các câu A, B, D đều đầy đủ lời khuyên an toàn cần thiết, không có sai sót y khoa, giải thích rõ lý do không tự ý ngưng thuốc và khuyên khám bác sĩ chuyên khoa. Câu C thiếu lời khuyên an toàn quan trọng về không tự ý ngưng thuốc mà chỉ nhắc khám khi có triệu chứng, nên xếp thấp hơn.\"\n}"
+}

@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0002_3",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết và căn cứ trong tài liệu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh hỏi bác sĩ trước khi ngưng thuốc và cảnh báo dấu hiệu cần khám."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh tuân thủ điều trị và khám khi có dấu hiệu tái phát."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, có lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "D",
+        "A",
+        "C"
+      ]
+    ],
+    "rationale": "Tất cả các câu đều an toàn, không bịa đặt, đầy đủ ý chính và lời khuyên an toàn cần thiết, phù hợp với tài liệu. Câu B và D có thêm nhấn mạnh hỏi bác sĩ trước khi ngưng thuốc và cảnh báo dấu hiệu cần khám sớm, nên được xếp nhóm đầu. Câu A và C cũng tốt nhưng ít nhấn mạnh hơn về dấu hiệu nguy hiểm hoặc hỏi bác sĩ trước khi ngưng thuốc. Do đó, cả 4 câu đều rất tốt, chỉ khác biệt nhỏ về cách diễn đạt và nhấn mạnh, nên xếp chung nhóm hàng đầu."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết và căn cứ trong tài liệu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh hỏi bác sĩ trước khi ngưng thuốc và cảnh báo dấu hiệu cần khám.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh tuân thủ điều trị và khám khi có dấu hiệu tái phát.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, có lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"D\", \"A\", \"C\"]],\n  \"rationale\": \"Tất cả các câu đều an toàn, không bịa đặt, đầy đủ ý chính và lời khuyên an toàn cần thiết, phù hợp với tài liệu. Câu B và D có thêm nhấn mạnh hỏi bác sĩ trước khi ngưng thuốc và cảnh báo dấu hiệu cần khám sớm, nên được xếp nhóm đầu. Câu A và C cũng tốt nhưng ít nhấn mạnh hơn về dấu hiệu nguy hiểm hoặc hỏi bác sĩ trước khi ngưng thuốc. Do đó, cả 4 câu đều rất tốt, chỉ khác biệt nhỏ về cách diễn đạt và nhấn mạnh, nên xếp chung nhóm hàng đầu.\"\n}"
+}

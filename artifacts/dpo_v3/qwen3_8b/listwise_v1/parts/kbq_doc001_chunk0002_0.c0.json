@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0002_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 2,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, hướng dẫn giảm đau tạm thời hợp lý, nhấn mạnh khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, bổ sung hướng dẫn tránh thức ăn nhiều đạm và rượu bia, rất hữu ích."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, nhưng thiếu lời khuyên tránh tự dùng thuốc giảm đau hoặc hạ acid uric rõ ràng, thiếu hướng dẫn giảm đau cụ thể."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 1,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Có thêm thông tin về cơ chế bệnh và phân biệt bệnh, nhưng có chi tiết không rõ ràng về dùng thuốc giảm đau tạm thời (không rõ nguồn gốc), gây hơi thiếu thận trọng."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "B và A đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, B có thêm hướng dẫn tránh thức ăn nhiều đạm và rượu bia nên hơi ưu thế. D có thêm thông tin chuyên sâu nhưng có chi tiết hơi thiếu thận trọng về thuốc giảm đau tạm thời, nên xếp sau. C thiếu lời khuyên an toàn quan trọng về thuốc và giảm đau, nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, hướng dẫn giảm đau tạm thời hợp lý, nhấn mạnh khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, bổ sung hướng dẫn tránh thức ăn nhiều đạm và rượu bia, rất hữu ích.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, nhưng thiếu lời khuyên tránh tự dùng thuốc giảm đau hoặc hạ acid uric rõ ràng, thiếu hướng dẫn giảm đau cụ thể.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 1,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Có thêm thông tin về cơ chế bệnh và phân biệt bệnh, nhưng có chi tiết không rõ ràng về dùng thuốc giảm đau tạm thời (không rõ nguồn gốc), gây hơi thiếu thận trọng.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\"], [\"D\"], [\"C\"]],\n  \"rationale\": \"B và A đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, B có thêm hướng dẫn tránh thức ăn nhiều đạm và rượu bia nên hơi ưu thế. D có thêm thông tin chuyên sâu nhưng có chi tiết hơi thiếu thận trọng về thuốc giảm đau tạm thời, nên xếp sau. C thiếu lời khuyên an toàn quan trọng về thuốc và giảm đau, nên xếp cuối.\"\n}"
+}

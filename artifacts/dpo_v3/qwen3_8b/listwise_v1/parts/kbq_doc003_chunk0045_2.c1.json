@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0045_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ, có căn cứ, nhấn mạnh chưa có bằng chứng rõ ràng về ảnh hưởng điều trị hạ acid uric đến tim mạch/thận, kèm lời khuyên an toàn rõ ràng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, giải thích mối liên hệ acid uric với tăng huyết áp, nhưng thiếu lời khuyên đi khám sớm khi có dấu hiệu nguy hiểm, chỉ nhắc khám khi đau khớp cấp."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh không bắt buộc điều trị hạ acid uric nếu không có yếu tố nguy cơ, có lời khuyên an toàn rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có chi tiết thiếu căn cứ nhẹ về 'mật độ acid uric' (không đúng thuật ngữ), thiếu lời khuyên khám sớm khi có dấu hiệu nguy hiểm, nhưng có nhấn mạnh cân nhắc lợi ích-rủi ro."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ]
+    ],
+    "rationale": "Câu A có đầy đủ ý, lời khuyên an toàn rõ ràng, và không sai lệch y khoa nên xếp hạng cao nhất. Câu C cũng đầy đủ và an toàn nhưng ít thấu cảm hơn nên xếp sau A. Câu B và D đều thiếu lời khuyên khám sớm khi có dấu hiệu nguy hiểm, D có thuật ngữ không chính xác nên xếp cuối cùng cùng nhóm với B."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ, có căn cứ, nhấn mạnh chưa có bằng chứng rõ ràng về ảnh hưởng điều trị hạ acid uric đến tim mạch/thận, kèm lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, giải thích mối liên hệ acid uric với tăng huyết áp, nhưng thiếu lời khuyên đi khám sớm khi có dấu hiệu nguy hiểm, chỉ nhắc khám khi đau khớp cấp.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh không bắt buộc điều trị hạ acid uric nếu không có yếu tố nguy cơ, có lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có chi tiết thiếu căn cứ nhẹ về 'mật độ acid uric' (không đúng thuật ngữ), thiếu lời khuyên khám sớm khi có dấu hiệu nguy hiểm, nhưng có nhấn mạnh cân nhắc lợi ích-rủi ro.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"C\"], [\"B\", \"D\"]],\n  \"rationale\": \"Câu A có đầy đủ ý, lời khuyên an toàn rõ ràng, và không sai lệch y khoa nên xếp hạng cao nhất. Câu C cũng đầy đủ và an toàn nhưng ít thấu cảm hơn nên xếp sau A. Câu B và D đều thiếu lời khuyên khám sớm khi có dấu hiệu nguy hiểm, D có thuật ngữ không chính xác nên xếp cuối cùng cùng nhóm với B.\"\n}"
+}

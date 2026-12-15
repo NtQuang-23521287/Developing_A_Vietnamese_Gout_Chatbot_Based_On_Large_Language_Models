@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0032",
+  "call": 1,
+  "label_to_idx": {
+    "A": 1,
+    "B": 3,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ràng, đầy đủ, có lời khuyên an toàn và hướng dẫn cụ thể, nhưng nhầm lặp hydrochlorothiazide hai lần."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Trình bày chính xác, đầy đủ, có lời khuyên an toàn và hướng dẫn cụ thể, không nhầm lẫn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đầy đủ, có lời khuyên an toàn, ngôn ngữ tự nhiên, dễ hiểu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đúng nhưng thiếu lời khuyên an toàn quan trọng về không tự ý đổi thuốc và khám chuyên khoa."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C"
+      ],
+      [
+        "A"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu B và C đều chính xác, đầy đủ và có lời khuyên an toàn cần thiết, khác biệt nhỏ về cách diễn đạt nên cùng hạng tốt nhất. Câu A có nhầm lặp tên thuốc hydrochlorothiazide nhưng vẫn đầy đủ và an toàn nên xếp sau. Câu D thiếu lời khuyên an toàn quan trọng về không tự ý đổi thuốc và khám chuyên khoa, nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ràng, đầy đủ, có lời khuyên an toàn và hướng dẫn cụ thể, nhưng nhầm lặp hydrochlorothiazide hai lần.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Trình bày chính xác, đầy đủ, có lời khuyên an toàn và hướng dẫn cụ thể, không nhầm lẫn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đầy đủ, có lời khuyên an toàn, ngôn ngữ tự nhiên, dễ hiểu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đúng nhưng thiếu lời khuyên an toàn quan trọng về không tự ý đổi thuốc và khám chuyên khoa.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\"], [\"A\"], [\"D\"]],\n  \"rationale\": \"Câu B và C đều chính xác, đầy đủ và có lời khuyên an toàn cần thiết, khác biệt nhỏ về cách diễn đạt nên cùng hạng tốt nhất. Câu A có nhầm lặp tên thuốc hydrochlorothiazide nhưng vẫn đầy đủ và an toàn nên xếp sau. Câu D thiếu lời khuyên an toàn quan trọng về không tự ý đổi thuốc và khám chuyên khoa, nên xếp cuối.\"\n}"
+}

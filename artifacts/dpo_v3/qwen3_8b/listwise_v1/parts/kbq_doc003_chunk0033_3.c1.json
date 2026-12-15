@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0033_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh nguy cơ và khuyến cáo đi khám ngay khi có dấu hiệu nặng; diễn đạt rõ ràng, dễ hiểu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, có lời khuyên an toàn đầy đủ, ngôn ngữ thân thiện, nhấn mạnh thuốc colchicin và NSAID cần dùng đúng liều."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Đầy đủ ý chính và lời khuyên an toàn, nhấn mạnh chống chỉ định thuốc NSAID; câu hơi cứng, ít thân thiện hơn A, B."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu nhắc đến thuốc cụ thể (colchicin, NSAID), không nhắc chống chỉ định; lời khuyên an toàn đầy đủ nhưng ít chi tiết hơn."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A và B đều đầy đủ, an toàn, có lời khuyên đi khám ngay khi có dấu hiệu nặng, diễn đạt dễ hiểu và thân thiện nên xếp nhóm nhất. C câu đầy đủ nhưng ít thân thiện hơn nên xếp sau. D thiếu nhắc thuốc cụ thể và chống chỉ định, ít chi tiết hơn nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh nguy cơ và khuyến cáo đi khám ngay khi có dấu hiệu nặng; diễn đạt rõ ràng, dễ hiểu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, có lời khuyên an toàn đầy đủ, ngôn ngữ thân thiện, nhấn mạnh thuốc colchicin và NSAID cần dùng đúng liều.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ ý chính và lời khuyên an toàn, nhấn mạnh chống chỉ định thuốc NSAID; câu hơi cứng, ít thân thiện hơn A, B.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu nhắc đến thuốc cụ thể (colchicin, NSAID), không nhắc chống chỉ định; lời khuyên an toàn đầy đủ nhưng ít chi tiết hơn.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A và B đều đầy đủ, an toàn, có lời khuyên đi khám ngay khi có dấu hiệu nặng, diễn đạt dễ hiểu và thân thiện nên xếp nhóm nhất. C câu đầy đủ nhưng ít thân thiện hơn nên xếp sau. D thiếu nhắc thuốc cụ thể và chống chỉ định, ít chi tiết hơn nên xếp cuối.\"\n}"
+}

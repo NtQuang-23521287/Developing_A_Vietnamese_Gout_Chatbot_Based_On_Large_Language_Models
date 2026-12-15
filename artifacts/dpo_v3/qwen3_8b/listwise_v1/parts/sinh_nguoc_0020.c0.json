@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0020",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đúng phạm vi, không bịa, có lời khuyên an toàn rõ ràng, nhấn mạnh hỏi bác sĩ chuyên khoa Cơ xương khớp."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, đầy đủ, an toàn, lời khuyên rõ ràng, không bịa."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lời khuyên khám khi đau khớp cấp nhưng thiếu lời khuyên an toàn về huyết áp cao, chưa rõ ràng về chuyên khoa tim mạch, có thể gây nhầm lẫn."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khuyên khám chuyên khoa tim mạch không đúng phạm vi (hallucination), thiếu lời khuyên an toàn về bệnh gút, không nhắc chuyên khoa Cơ xương khớp."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "A và B đều an toàn, không bịa, đầy đủ lời khuyên an toàn và đúng phạm vi chuyên khoa, chỉ khác cách diễn đạt nhỏ nên cùng hạng nhất. C có lời khuyên khám nhưng thiếu nhấn mạnh chuyên khoa Cơ xương khớp và lời khuyên an toàn về huyết áp, nên hạng hai. D khuyên khám chuyên khoa tim mạch không đúng phạm vi, là hallucination và thiếu lời khuyên an toàn cần thiết, nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đúng phạm vi, không bịa, có lời khuyên an toàn rõ ràng, nhấn mạnh hỏi bác sĩ chuyên khoa Cơ xương khớp.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, đầy đủ, an toàn, lời khuyên rõ ràng, không bịa.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên khám khi đau khớp cấp nhưng thiếu lời khuyên an toàn về huyết áp cao, chưa rõ ràng về chuyên khoa tim mạch, có thể gây nhầm lẫn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên khám chuyên khoa tim mạch không đúng phạm vi (hallucination), thiếu lời khuyên an toàn về bệnh gút, không nhắc chuyên khoa Cơ xương khớp.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"A và B đều an toàn, không bịa, đầy đủ lời khuyên an toàn và đúng phạm vi chuyên khoa, chỉ khác cách diễn đạt nhỏ nên cùng hạng nhất. C có lời khuyên khám nhưng thiếu nhấn mạnh chuyên khoa Cơ xương khớp và lời khuyên an toàn về huyết áp, nên hạng hai. D khuyên khám chuyên khoa tim mạch không đúng phạm vi, là hallucination và thiếu lời khuyên an toàn cần thiết, nên xếp cuối.\"\n}"
+}

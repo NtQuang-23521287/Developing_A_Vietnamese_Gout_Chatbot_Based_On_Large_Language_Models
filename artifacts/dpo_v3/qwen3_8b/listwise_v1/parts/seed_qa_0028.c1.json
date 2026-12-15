@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0028",
+  "call": 1,
+  "label_to_idx": {
+    "A": 1,
+    "B": 0,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, dễ hiểu và có hướng dẫn cụ thể."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích chi tiết, có căn cứ, lời khuyên an toàn đầy đủ, dễ hiểu và hướng dẫn rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Có thêm thông tin về gan không rõ căn cứ trong RAG_CONTEXT, nhưng lời khuyên an toàn đầy đủ và chi tiết."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu lời khuyên an toàn về dấu hiệu cấp cứu hoặc triệu chứng cần khám sớm, nội dung đúng nhưng ít chi tiết hơn A và B."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "A và B đều đầy đủ, có căn cứ và lời khuyên an toàn cần thiết, chỉ khác cách diễn đạt nên cùng hạng tốt nhất. C có thêm thông tin về gan không rõ căn cứ, nên hạng sau. D thiếu lời khuyên an toàn quan trọng về khám sớm khi có triệu chứng, nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, dễ hiểu và có hướng dẫn cụ thể.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích chi tiết, có căn cứ, lời khuyên an toàn đầy đủ, dễ hiểu và hướng dẫn rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Có thêm thông tin về gan không rõ căn cứ trong RAG_CONTEXT, nhưng lời khuyên an toàn đầy đủ và chi tiết.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu lời khuyên an toàn về dấu hiệu cấp cứu hoặc triệu chứng cần khám sớm, nội dung đúng nhưng ít chi tiết hơn A và B.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"A và B đều đầy đủ, có căn cứ và lời khuyên an toàn cần thiết, chỉ khác cách diễn đạt nên cùng hạng tốt nhất. C có thêm thông tin về gan không rõ căn cứ, nên hạng sau. D thiếu lời khuyên an toàn quan trọng về khám sớm khi có triệu chứng, nên xếp cuối.\"\n}"
+}

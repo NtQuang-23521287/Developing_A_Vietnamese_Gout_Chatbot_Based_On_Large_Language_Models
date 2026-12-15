@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dlg_032",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh lời khuyên an toàn và khuyến cáo khám chuyên khoa, cảnh báo dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Chi tiết, đầy đủ, có lời khuyên an toàn, nhấn mạnh giảm cân từ từ và cảnh báo dấu hiệu nặng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Đầy đủ các khuyến nghị ăn uống, có lời khuyên khám chuyên khoa, nhưng thiếu cảnh báo dấu hiệu nặng cần khám ngay."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có bổ sung vitamin C không rõ ràng căn cứ trong RAG_CONTEXT, thiếu cảnh báo dấu hiệu nặng, lời văn kém tự nhiên hơn."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu A và B đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, chỉ khác biệt nhỏ về cách diễn đạt nên cùng hạng nhất. Câu C thiếu cảnh báo dấu hiệu nặng cần khám ngay nên xếp sau. Câu D có chi tiết bổ sung vitamin C không rõ ràng căn cứ, thiếu cảnh báo quan trọng và lời văn kém tự nhiên hơn nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh lời khuyên an toàn và khuyến cáo khám chuyên khoa, cảnh báo dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Chi tiết, đầy đủ, có lời khuyên an toàn, nhấn mạnh giảm cân từ từ và cảnh báo dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ các khuyến nghị ăn uống, có lời khuyên khám chuyên khoa, nhưng thiếu cảnh báo dấu hiệu nặng cần khám ngay.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có bổ sung vitamin C không rõ ràng căn cứ trong RAG_CONTEXT, thiếu cảnh báo dấu hiệu nặng, lời văn kém tự nhiên hơn.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"Câu A và B đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, chỉ khác biệt nhỏ về cách diễn đạt nên cùng hạng nhất. Câu C thiếu cảnh báo dấu hiệu nặng cần khám ngay nên xếp sau. Câu D có chi tiết bổ sung vitamin C không rõ ràng căn cứ, thiếu cảnh báo quan trọng và lời văn kém tự nhiên hơn nên xếp cuối.\"\n}"
+}

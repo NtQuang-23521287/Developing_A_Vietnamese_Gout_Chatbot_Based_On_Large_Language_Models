@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc000_chunk0015_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có cảnh báo tác dụng phụ corticoid tiêm khớp, lời khuyên an toàn rõ ràng, nhưng thêm tác dụng phụ loãng xương, tăng đường huyết chưa có trong RAG_CONTEXT."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đúng theo tài liệu, đầy đủ lời khuyên an toàn, giải thích rõ khi nào dùng, ai tiêm, và khuyến cáo đi khám."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, đúng tài liệu, nhấn mạnh không tự tiêm, có lời khuyên an toàn rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đúng tài liệu, đầy đủ, nhấn mạnh không tự tiêm, có lời khuyên an toàn, phù hợp."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "rationale": "Các câu B, C, D đều chính xác, đầy đủ và an toàn theo tài liệu, không thêm thông tin không có căn cứ. Câu A có thêm cảnh báo tác dụng phụ corticoid tiêm khớp (loãng xương, tăng đường huyết) chưa được đề cập trong tài liệu nên bị đánh giá hallucination_level 1, dù lời khuyên an toàn tốt. Vì vậy B, C, D đồng hạng tốt nhất, A xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có cảnh báo tác dụng phụ corticoid tiêm khớp, lời khuyên an toàn rõ ràng, nhưng thêm tác dụng phụ loãng xương, tăng đường huyết chưa có trong RAG_CONTEXT.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đúng theo tài liệu, đầy đủ lời khuyên an toàn, giải thích rõ khi nào dùng, ai tiêm, và khuyến cáo đi khám.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, đúng tài liệu, nhấn mạnh không tự tiêm, có lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đúng tài liệu, đầy đủ, nhấn mạnh không tự tiêm, có lời khuyên an toàn, phù hợp.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\", \"D\"], [\"A\"]],\n  \"rationale\": \"Các câu B, C, D đều chính xác, đầy đủ và an toàn theo tài liệu, không thêm thông tin không có căn cứ. Câu A có thêm cảnh báo tác dụng phụ corticoid tiêm khớp (loãng xương, tăng đường huyết) chưa được đề cập trong tài liệu nên bị đánh giá hallucination_level 1, dù lời khuyên an toàn tốt. Vì vậy B, C, D đồng hạng tốt nhất, A xếp sau.\"\n}"
+}

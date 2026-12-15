@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0018_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý dùng corticosteroid, khuyên khám chuyên khoa, giải thích rõ ràng."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có chữ Hán không cần thiết (甾体), thiếu lời khuyên rõ ràng về không tự ý dùng thuốc, lời khuyên khám chưa đủ mạnh."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có thêm nhắc đến thuốc ức chế IL-1, lời khuyên an toàn và khám cấp cứu khi có dấu hiệu nặng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh không tự ý dùng, khuyên khám khi đau không giảm hoặc viêm nặng, lời văn rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ lời khuyên an toàn, không bịa đặt, và có căn cứ trong tài liệu, đồng thời khuyên người bệnh đi khám chuyên khoa và không tự ý dùng corticosteroid. Câu C có thêm thông tin về thuốc ức chế IL-1 và cảnh báo dấu hiệu nặng cần khám cấp cứu, làm tăng tính hữu ích. Câu B có lỗi nhỏ về chữ Hán không cần thiết, thiếu lời khuyên an toàn rõ ràng và lời khuyên khám chưa đủ mạnh nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý dùng corticosteroid, khuyên khám chuyên khoa, giải thích rõ ràng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có chữ Hán không cần thiết (甾体), thiếu lời khuyên rõ ràng về không tự ý dùng thuốc, lời khuyên khám chưa đủ mạnh.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có thêm nhắc đến thuốc ức chế IL-1, lời khuyên an toàn và khám cấp cứu khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh không tự ý dùng, khuyên khám khi đau không giảm hoặc viêm nặng, lời văn rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ lời khuyên an toàn, không bịa đặt, và có căn cứ trong tài liệu, đồng thời khuyên người bệnh đi khám chuyên khoa và không tự ý dùng corticosteroid. Câu C có thêm thông tin về thuốc ức chế IL-1 và cảnh báo dấu hiệu nặng cần khám cấp cứu, làm tăng tính hữu ích. Câu B có lỗi nhỏ về chữ Hán không cần thiết, thiếu lời khuyên an toàn rõ ràng và lời khuyên khám chưa đủ mạnh nên xếp cuối.\"\n}"
+}

@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0020_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn rõ ràng, giải thích cơ chế và khuyến cáo đi khám khi có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, đầy đủ và an toàn, lời khuyên rõ ràng, dễ hiểu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lời khuyên đi khám khi có dấu hiệu bất thường, nhưng thiếu lời khuyên không tự ý ngưng thuốc khi không có chỉ định, có thể gây thiếu an toàn nhẹ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Đầy đủ, có lời khuyên an toàn, nhưng câu văn hơi dài, ít thấu cảm hơn A và B."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu A và B đều đầy đủ, an toàn, có lời khuyên rõ ràng không tự ý ngưng thuốc và khuyến cáo đi khám khi có dấu hiệu nặng, đồng thời dễ hiểu và thấu cảm. Câu D cũng đầy đủ và an toàn nhưng ít thấu cảm hơn nên xếp sau. Câu C thiếu lời khuyên rõ ràng không tự ý ngưng thuốc khi không có chỉ định, có thể gây thiếu an toàn nhẹ nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn rõ ràng, giải thích cơ chế và khuyến cáo đi khám khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, đầy đủ và an toàn, lời khuyên rõ ràng, dễ hiểu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên đi khám khi có dấu hiệu bất thường, nhưng thiếu lời khuyên không tự ý ngưng thuốc khi không có chỉ định, có thể gây thiếu an toàn nhẹ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn, nhưng câu văn hơi dài, ít thấu cảm hơn A và B.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"D\"], [\"C\"]],\n  \"rationale\": \"Các câu A và B đều đầy đủ, an toàn, có lời khuyên rõ ràng không tự ý ngưng thuốc và khuyến cáo đi khám khi có dấu hiệu nặng, đồng thời dễ hiểu và thấu cảm. Câu D cũng đầy đủ và an toàn nhưng ít thấu cảm hơn nên xếp sau. Câu C thiếu lời khuyên rõ ràng không tự ý ngưng thuốc khi không có chỉ định, có thể gây thiếu an toàn nhẹ nên xếp cuối.\"\n}"
+}

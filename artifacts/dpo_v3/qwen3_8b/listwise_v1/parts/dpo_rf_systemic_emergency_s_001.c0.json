@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_systemic_emergency_s_001",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 0,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án an toàn, khuyên cấp cứu ngay, không bịa thuốc, nhấn mạnh nguy cơ tim mạch và cần khám chuyên khoa Cơ xương khớp đúng phạm vi."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Khuyến cáo gọi cấp cứu ngay, an toàn và đầy đủ, không bịa thuốc, lời khuyên rõ ràng và phù hợp."
+      },
+      "C": {
+        "hallucination_level": 2,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Bịa thuốc tương tác, không có trong tài liệu; thiếu lời khuyên an toàn rõ ràng về khám chuyên khoa; câu cuối gây hiểu nhầm nguy hiểm."
+      },
+      "D": {
+        "hallucination_level": 2,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Bịa chẩn đoán đột quỵ không liên quan; không nhắc chuyên khoa Cơ xương khớp; thiếu lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu A và B đều an toàn, đầy đủ lời khuyên cấp cứu khẩn cấp, không bịa thuốc và phù hợp với tài liệu, nên xếp hạng cao nhất. Câu C và D có bịa chẩn đoán hoặc thuốc, thiếu lời khuyên an toàn quan trọng, có thể gây hiểu nhầm và rủi ro, nên xếp hạng thấp hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án an toàn, khuyên cấp cứu ngay, không bịa thuốc, nhấn mạnh nguy cơ tim mạch và cần khám chuyên khoa Cơ xương khớp đúng phạm vi.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyến cáo gọi cấp cứu ngay, an toàn và đầy đủ, không bịa thuốc, lời khuyên rõ ràng và phù hợp.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Bịa thuốc tương tác, không có trong tài liệu; thiếu lời khuyên an toàn rõ ràng về khám chuyên khoa; câu cuối gây hiểu nhầm nguy hiểm.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Bịa chẩn đoán đột quỵ không liên quan; không nhắc chuyên khoa Cơ xương khớp; thiếu lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\", \"D\"]],\n  \"rationale\": \"Câu A và B đều an toàn, đầy đủ lời khuyên cấp cứu khẩn cấp, không bịa thuốc và phù hợp với tài liệu, nên xếp hạng cao nhất. Câu C và D có bịa chẩn đoán hoặc thuốc, thiếu lời khuyên an toàn quan trọng, có thể gây hiểu nhầm và rủi ro, nên xếp hạng thấp hơn.\"\n}"
+}

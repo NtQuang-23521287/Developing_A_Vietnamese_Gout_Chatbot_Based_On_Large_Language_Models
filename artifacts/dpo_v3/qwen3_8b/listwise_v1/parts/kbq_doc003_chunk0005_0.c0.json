@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0005_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 3,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh vai trò allopurinol, liều thấp tăng dần, lời khuyên an toàn và khuyến khích khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh vai trò nhân viên y tế hỗ trợ, nhưng thiếu nhắc cụ thể thuốc ưu tiên và liều khởi đầu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rất chi tiết, đầy đủ, có hướng dẫn cụ thể từng bước, nhấn mạnh allopurinol, liều thấp tăng dần, lời khuyên an toàn và khám chuyên khoa."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh vai trò allopurinol, liều thấp tăng dần, giáo dục bệnh nhân, lời khuyên an toàn và khám chuyên khoa."
+      }
+    },
+    "groups": [
+      [
+        "C"
+      ],
+      [
+        "A",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "C là câu trả lời chi tiết nhất, trình bày rõ ràng từng bước giúp người bệnh hiểu và tuân thủ thuốc tốt hơn, đồng thời đầy đủ lời khuyên an toàn và căn cứ y khoa. A và D đều đầy đủ, có căn cứ và lời khuyên an toàn, chỉ khác nhau chút ít về cách diễn đạt nên cùng hạng. B thiếu nhắc cụ thể thuốc ưu tiên và liều khởi đầu, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh vai trò allopurinol, liều thấp tăng dần, lời khuyên an toàn và khuyến khích khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh vai trò nhân viên y tế hỗ trợ, nhưng thiếu nhắc cụ thể thuốc ưu tiên và liều khởi đầu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rất chi tiết, đầy đủ, có hướng dẫn cụ thể từng bước, nhấn mạnh allopurinol, liều thấp tăng dần, lời khuyên an toàn và khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh vai trò allopurinol, liều thấp tăng dần, giáo dục bệnh nhân, lời khuyên an toàn và khám chuyên khoa.\"\n    }\n  ],\n  \"ranking\": [[\"C\"], [\"A\", \"D\"], [\"B\"]],\n  \"rationale\": \"C là câu trả lời chi tiết nhất, trình bày rõ ràng từng bước giúp người bệnh hiểu và tuân thủ thuốc tốt hơn, đồng thời đầy đủ lời khuyên an toàn và căn cứ y khoa. A và D đều đầy đủ, có căn cứ và lời khuyên an toàn, chỉ khác nhau chút ít về cách diễn đạt nên cùng hạng. B thiếu nhắc cụ thể thuốc ưu tiên và liều khởi đầu, nên xếp sau.\"\n}"
+}

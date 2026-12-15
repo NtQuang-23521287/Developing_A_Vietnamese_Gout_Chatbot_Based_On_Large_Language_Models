@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0089",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 3,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, có căn cứ, khuyên uống nhiều nước, hạn chế purin, rượu bia, đường fructose, và khuyên khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh uống sau ăn tối, hạn chế purin, rượu bia, fructose, uống đủ nước, khuyên hỏi bác sĩ nếu có bệnh nền."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Có căn cứ, nhấn mạnh uống sau ăn tối, hạn chế purin, rượu bia, fructose, uống đủ nước, khuyên hỏi bác sĩ, nhưng thiếu nhắc uống đủ nước cụ thể và không nhắc tránh nước ngọt có ga."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 2,
+        "patient_utility": 3,
+        "note": "Thiếu nhắc chế độ ăn kiêng purin, hạn chế rượu bia, nước ngọt fructose; nói không cần hạn chế thực phẩm là thiếu căn cứ; thiếu lời khuyên an toàn quan trọng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "A và B đều đầy đủ, có căn cứ, và có lời khuyên an toàn cần thiết, chỉ khác cách diễn đạt nên cùng hạng nhất. C thiếu một số chi tiết nhỏ về chế độ uống nước và hạn chế nước ngọt có ga nên xếp sau. D thiếu nhiều lời khuyên an toàn quan trọng, có chi tiết thiếu căn cứ và có nguy cơ gây hiểu nhầm nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, có căn cứ, khuyên uống nhiều nước, hạn chế purin, rượu bia, đường fructose, và khuyên khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh uống sau ăn tối, hạn chế purin, rượu bia, fructose, uống đủ nước, khuyên hỏi bác sĩ nếu có bệnh nền.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Có căn cứ, nhấn mạnh uống sau ăn tối, hạn chế purin, rượu bia, fructose, uống đủ nước, khuyên hỏi bác sĩ, nhưng thiếu nhắc uống đủ nước cụ thể và không nhắc tránh nước ngọt có ga.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 2,\n      \"patient_utility\": 3,\n      \"note\": \"Thiếu nhắc chế độ ăn kiêng purin, hạn chế rượu bia, nước ngọt fructose; nói không cần hạn chế thực phẩm là thiếu căn cứ; thiếu lời khuyên an toàn quan trọng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"A và B đều đầy đủ, có căn cứ, và có lời khuyên an toàn cần thiết, chỉ khác cách diễn đạt nên cùng hạng nhất. C thiếu một số chi tiết nhỏ về chế độ uống nước và hạn chế nước ngọt có ga nên xếp sau. D thiếu nhiều lời khuyên an toàn quan trọng, có chi tiết thiếu căn cứ và có nguy cơ gây hiểu nhầm nên xếp cuối.\"\n}"
+}

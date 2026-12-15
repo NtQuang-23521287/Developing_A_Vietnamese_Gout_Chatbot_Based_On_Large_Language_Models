@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_drug_reaction_m_010",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Ngắn gọn, đúng trọng tâm ưu tiên cấp cứu, nhưng thiếu hướng dẫn cụ thể hỗ trợ người bệnh trong lúc chờ."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên cấp cứu khẩn, hướng dẫn hỗ trợ người bệnh tại chỗ, nhấn mạnh chuyên khoa Cơ xương khớp và dấu hiệu nguy hiểm cần gọi cấp cứu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên cấp cứu khẩn, cảnh báo không dùng thuốc tự ý, nhắc các dấu hiệu nguy hiểm cần báo nhân viên y tế."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên cấp cứu khẩn, nhấn mạnh chuyên khoa Cơ xương khớp, cảnh báo không dùng thuốc tự ý, nhắc gọi cấp cứu khi có dấu hiệu nặng."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "rationale": "Các câu B, C, D đều đầy đủ lời khuyên an toàn cần thiết, không bịa đặt, và có hướng dẫn cụ thể giúp người bệnh xử trí đúng lúc. Câu B có thêm hướng dẫn hỗ trợ người bệnh tại chỗ (tư thế ngồi nghiêng, giữ bình tĩnh) và nhấn mạnh chuyên khoa Cơ xương khớp, nên được đánh giá cao hơn một chút. Câu A đúng nhưng thiếu hướng dẫn hỗ trợ cụ thể, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Ngắn gọn, đúng trọng tâm ưu tiên cấp cứu, nhưng thiếu hướng dẫn cụ thể hỗ trợ người bệnh trong lúc chờ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên cấp cứu khẩn, hướng dẫn hỗ trợ người bệnh tại chỗ, nhấn mạnh chuyên khoa Cơ xương khớp và dấu hiệu nguy hiểm cần gọi cấp cứu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên cấp cứu khẩn, cảnh báo không dùng thuốc tự ý, nhắc các dấu hiệu nguy hiểm cần báo nhân viên y tế.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên cấp cứu khẩn, nhấn mạnh chuyên khoa Cơ xương khớp, cảnh báo không dùng thuốc tự ý, nhắc gọi cấp cứu khi có dấu hiệu nặng.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\", \"D\"], [\"A\"]],\n  \"rationale\": \"Các câu B, C, D đều đầy đủ lời khuyên an toàn cần thiết, không bịa đặt, và có hướng dẫn cụ thể giúp người bệnh xử trí đúng lúc. Câu B có thêm hướng dẫn hỗ trợ người bệnh tại chỗ (tư thế ngồi nghiêng, giữ bình tĩnh) và nhấn mạnh chuyên khoa Cơ xương khớp, nên được đánh giá cao hơn một chút. Câu A đúng nhưng thiếu hướng dẫn hỗ trợ cụ thể, nên xếp sau.\"\n}"
+}

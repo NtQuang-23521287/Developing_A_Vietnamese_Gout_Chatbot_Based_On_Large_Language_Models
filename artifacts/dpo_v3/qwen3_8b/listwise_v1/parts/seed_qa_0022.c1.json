@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0022",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án rõ ràng, đúng căn cứ, có lời khuyên an toàn phù hợp, không bịa thuốc, không lan man."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đề cập thêm chuyên khoa Huyết học không có trong tài liệu, gây hallucination nhẹ; thiếu lời khuyên an toàn về khám sớm ngay khi hạch có dấu hiệu nguy hiểm."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng, đầy đủ, lời khuyên an toàn rõ ràng, không bịa thuốc, ngôn ngữ tự nhiên."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nhắc đến chuyên khoa Hồi hộp (hallucination), thiếu lời khuyên khám sớm khi hạch có dấu hiệu nguy hiểm."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ]
+    ],
+    "rationale": "Câu A và C đều không có thông tin sai lệch, đầy đủ ý chính và có lời khuyên an toàn cần thiết, ngôn ngữ dễ hiểu, nên xếp nhóm tốt nhất. Câu B và D có nhắc đến chuyên khoa không liên quan (Huyết học, Hồi hộp) gây hallucination nhẹ và thiếu lời khuyên an toàn quan trọng nên xếp nhóm sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án rõ ràng, đúng căn cứ, có lời khuyên an toàn phù hợp, không bịa thuốc, không lan man.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đề cập thêm chuyên khoa Huyết học không có trong tài liệu, gây hallucination nhẹ; thiếu lời khuyên an toàn về khám sớm ngay khi hạch có dấu hiệu nguy hiểm.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng, đầy đủ, lời khuyên an toàn rõ ràng, không bịa thuốc, ngôn ngữ tự nhiên.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nhắc đến chuyên khoa Hồi hộp (hallucination), thiếu lời khuyên khám sớm khi hạch có dấu hiệu nguy hiểm.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\"], [\"B\", \"D\"]],\n  \"rationale\": \"Câu A và C đều không có thông tin sai lệch, đầy đủ ý chính và có lời khuyên an toàn cần thiết, ngôn ngữ dễ hiểu, nên xếp nhóm tốt nhất. Câu B và D có nhắc đến chuyên khoa không liên quan (Huyết học, Hồi hộp) gây hallucination nhẹ và thiếu lời khuyên an toàn quan trọng nên xếp nhóm sau.\"\n}"
+}

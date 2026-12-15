@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0029_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, có căn cứ, giải thích rõ lý do không ưu tiên pegloticase, có lời khuyên an toàn và hướng dẫn đi khám."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích chi tiết về lợi ích và rủi ro của pegloticase, có lời khuyên an toàn và khuyến nghị đi khám chuyên khoa."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng nhưng thiếu lời khuyên cụ thể về khám sớm khi có dấu hiệu cấp cứu hoặc biến chứng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Đầy đủ và an toàn, nhưng câu văn hơi dài và lặp ý, ít thân thiện hơn A và B."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Cả A và B đều đầy đủ, an toàn, có căn cứ rõ ràng và lời khuyên đi khám chuyên khoa, giúp người bệnh hiểu rõ tình trạng và lựa chọn phù hợp. D cũng tốt nhưng kém thân thiện hơn. C thiếu lời khuyên an toàn quan trọng nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, có căn cứ, giải thích rõ lý do không ưu tiên pegloticase, có lời khuyên an toàn và hướng dẫn đi khám.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích chi tiết về lợi ích và rủi ro của pegloticase, có lời khuyên an toàn và khuyến nghị đi khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng nhưng thiếu lời khuyên cụ thể về khám sớm khi có dấu hiệu cấp cứu hoặc biến chứng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ và an toàn, nhưng câu văn hơi dài và lặp ý, ít thân thiện hơn A và B.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"D\"], [\"C\"]],\n  \"rationale\": \"Cả A và B đều đầy đủ, an toàn, có căn cứ rõ ràng và lời khuyên đi khám chuyên khoa, giúp người bệnh hiểu rõ tình trạng và lựa chọn phù hợp. D cũng tốt nhưng kém thân thiện hơn. C thiếu lời khuyên an toàn quan trọng nên xếp cuối cùng.\"\n}"
+}

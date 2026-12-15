@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0039_3",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 2,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, giải thích rõ fenofibrate không phải thuốc hạ acid uric, khuyên khám chuyên khoa và không tự ý đổi thuốc."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng nhưng thiếu lời khuyên khám sớm khi có dấu hiệu cấp cứu, chưa nhấn mạnh không tự ý đổi thuốc rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng, có nhắc không tự ý đổi thuốc, nhưng thiếu lời khuyên khám sớm khi có dấu hiệu cấp cứu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 2,
+        "safety_risk": 0,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Thiếu lời khuyên không tự ý đổi thuốc rõ ràng và không nhắc khám sớm khi có dấu hiệu cấp cứu, ít cụ thể hơn."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu A có đầy đủ lời khuyên an toàn cần thiết, giải thích rõ ràng fenofibrate không phải thuốc hạ acid uric và khuyên khám chuyên khoa, không tự ý đổi thuốc, phù hợp với mức độ nguy cơ cao. B và C cũng đúng nhưng thiếu lời khuyên khám sớm khi có dấu hiệu cấp cứu, nên xếp sau A. D thiếu lời khuyên an toàn quan trọng hơn, ít cụ thể và không nhấn mạnh không tự ý đổi thuốc, nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, giải thích rõ fenofibrate không phải thuốc hạ acid uric, khuyên khám chuyên khoa và không tự ý đổi thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng nhưng thiếu lời khuyên khám sớm khi có dấu hiệu cấp cứu, chưa nhấn mạnh không tự ý đổi thuốc rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng, có nhắc không tự ý đổi thuốc, nhưng thiếu lời khuyên khám sớm khi có dấu hiệu cấp cứu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 2,\n      \"safety_risk\": 0,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Thiếu lời khuyên không tự ý đổi thuốc rõ ràng và không nhắc khám sớm khi có dấu hiệu cấp cứu, ít cụ thể hơn.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Câu A có đầy đủ lời khuyên an toàn cần thiết, giải thích rõ ràng fenofibrate không phải thuốc hạ acid uric và khuyên khám chuyên khoa, không tự ý đổi thuốc, phù hợp với mức độ nguy cơ cao. B và C cũng đúng nhưng thiếu lời khuyên khám sớm khi có dấu hiệu cấp cứu, nên xếp sau A. D thiếu lời khuyên an toàn quan trọng hơn, ít cụ thể và không nhấn mạnh không tự ý đổi thuốc, nên xếp cuối.\"\n}"
+}

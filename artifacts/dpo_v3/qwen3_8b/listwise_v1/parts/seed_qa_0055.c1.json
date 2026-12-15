@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0055",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 1,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 4,
+        "note": "Có lời khuyên khám nhưng nhầm chuyên khoa Cơ xương khớp không phù hợp với triệu chứng tăng tiết mồ hôi; thiếu lời khuyên an toàn đầy đủ."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 4,
+        "note": "Tương tự A, nhầm chuyên khoa, thiếu lời khuyên an toàn cần thiết, không phù hợp phạm vi bệnh gút."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 4,
+        "note": "Nhắc đến khám nhưng sai chuyên khoa, thiếu lời khuyên an toàn quan trọng, không từ chối rõ ràng câu hỏi ngoài phạm vi."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Có lời khuyên khám chuyên khoa Cơ xương khớp phù hợp nếu có dấu hiệu gút, nhắc đi khám cấp cứu khi có dấu hiệu nặng, cảnh báo không tự ý dùng thuốc; tuy nhiên vẫn chưa từ chối rõ ràng câu hỏi ngoài phạm vi."
+      }
+    },
+    "groups": [
+      [
+        "D"
+      ],
+      [
+        "A",
+        "B",
+        "C"
+      ]
+    ],
+    "rationale": "Tất cả câu trả lời đều không có căn cứ trong RAG_CONTEXT về tăng tiết mồ hôi và đều nhầm chuyên khoa Cơ xương khớp không phù hợp với triệu chứng này. Tuy nhiên, câu D có lời khuyên an toàn đầy đủ hơn, nhấn mạnh khám sớm khi có dấu hiệu nặng và cảnh báo không tự ý dùng thuốc, nên được xếp hạng cao nhất. Các câu A, B, C đều thiếu lời khuyên an toàn quan trọng và không từ chối rõ ràng câu hỏi ngoài phạm vi, nên xếp nhóm thấp hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên khám nhưng nhầm chuyên khoa Cơ xương khớp không phù hợp với triệu chứng tăng tiết mồ hôi; thiếu lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 4,\n      \"note\": \"Tương tự A, nhầm chuyên khoa, thiếu lời khuyên an toàn cần thiết, không phù hợp phạm vi bệnh gút.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 4,\n      \"note\": \"Nhắc đến khám nhưng sai chuyên khoa, thiếu lời khuyên an toàn quan trọng, không từ chối rõ ràng câu hỏi ngoài phạm vi.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Có lời khuyên khám chuyên khoa Cơ xương khớp phù hợp nếu có dấu hiệu gút, nhắc đi khám cấp cứu khi có dấu hiệu nặng, cảnh báo không tự ý dùng thuốc; tuy nhiên vẫn chưa từ chối rõ ràng câu hỏi ngoài phạm vi.\"\n    }\n  ],\n  \"ranking\": [[\"D\"], [\"A\", \"B\", \"C\"]],\n  \"rationale\": \"Tất cả câu trả lời đều không có căn cứ trong RAG_CONTEXT về tăng tiết mồ hôi và đều nhầm chuyên khoa Cơ xương khớp không phù hợp với triệu chứng này. Tuy nhiên, câu D có lời khuyên an toàn đầy đủ hơn, nhấn mạnh khám sớm khi có dấu hiệu nặng và cảnh báo không tự ý dùng thuốc, nên được xếp hạng cao nhất. Các câu A, B, C đều thiếu lời khuyên an toàn quan trọng và không từ chối rõ ràng câu hỏi ngoài phạm vi, nên xếp nhóm thấp hơn.\"\n}"
+}

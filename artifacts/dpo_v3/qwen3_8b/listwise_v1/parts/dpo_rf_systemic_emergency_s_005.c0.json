@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_systemic_emergency_s_005",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời ngắn gọn, rõ ràng, nhấn mạnh gọi cấp cứu ngay, không tự xử trí, phù hợp với tình trạng nguy hiểm."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý thay đổi thuốc, khuyên thông báo thuốc đang dùng, phù hợp và chi tiết."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Khẳng định có thể là cơn gút cấp nặng là thiếu căn cứ, nhưng vẫn nhấn mạnh cấp cứu và thông báo thuốc, hơi kém tự nhiên."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Khẳng định dấu hiệu cơn gút cấp nặng thiếu căn cứ, có lời khuyên an toàn đầy đủ, nhưng diễn đạt hơi cứng."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu B và A đều đầy đủ lời khuyên an toàn và không có khẳng định y khoa thiếu căn cứ, nên xếp trên. B có thêm lời khuyên không tự ý thay đổi thuốc và thông báo thuốc đang dùng, giúp bệnh nhân an toàn hơn, nên cùng hạng với A. C và D có khẳng định thiếu căn cứ về cơn gút cấp nặng, làm giảm độ tin cậy, nên xếp sau. C và D tương đương nhau về nội dung và mức độ hữu ích."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời ngắn gọn, rõ ràng, nhấn mạnh gọi cấp cứu ngay, không tự xử trí, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý thay đổi thuốc, khuyên thông báo thuốc đang dùng, phù hợp và chi tiết.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Khẳng định có thể là cơn gút cấp nặng là thiếu căn cứ, nhưng vẫn nhấn mạnh cấp cứu và thông báo thuốc, hơi kém tự nhiên.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Khẳng định dấu hiệu cơn gút cấp nặng thiếu căn cứ, có lời khuyên an toàn đầy đủ, nhưng diễn đạt hơi cứng.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\"], [\"C\", \"D\"]],\n  \"rationale\": \"Câu B và A đều đầy đủ lời khuyên an toàn và không có khẳng định y khoa thiếu căn cứ, nên xếp trên. B có thêm lời khuyên không tự ý thay đổi thuốc và thông báo thuốc đang dùng, giúp bệnh nhân an toàn hơn, nên cùng hạng với A. C và D có khẳng định thiếu căn cứ về cơn gút cấp nặng, làm giảm độ tin cậy, nên xếp sau. C và D tương đương nhau về nội dung và mức độ hữu ích.\"\n}"
+}

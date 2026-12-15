@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0108",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 0,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không có dữ liệu cụ thể, khuyên tránh rượu bia, fructose, và đi khám khi có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ không có dữ liệu, nhấn mạnh hạn chế purin và đường, có lời khuyên an toàn đầy đủ, nhấn mạnh theo dõi triệu chứng và tuân thủ điều trị."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ lời khuyên an toàn, nhưng thiếu nhắc nhở về tuân thủ điều trị và theo dõi triệu chứng, câu trả lời hơi ngắn hơn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lời khuyên hạn chế đồ uống có đường và purin, khuyên đi khám khi có dấu hiệu nặng, nhưng thiếu nhắc nhở về theo dõi triệu chứng và tuân thủ điều trị."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A và B đều đầy đủ lời khuyên an toàn, không bịa đặt, và có căn cứ rõ ràng, đồng thời cung cấp hướng dẫn cụ thể cho người bệnh. Câu C và D cũng an toàn nhưng thiếu một số lời khuyên phụ như theo dõi triệu chứng hoặc tuân thủ điều trị, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không có dữ liệu cụ thể, khuyên tránh rượu bia, fructose, và đi khám khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ không có dữ liệu, nhấn mạnh hạn chế purin và đường, có lời khuyên an toàn đầy đủ, nhấn mạnh theo dõi triệu chứng và tuân thủ điều trị.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhưng thiếu nhắc nhở về tuân thủ điều trị và theo dõi triệu chứng, câu trả lời hơi ngắn hơn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên hạn chế đồ uống có đường và purin, khuyên đi khám khi có dấu hiệu nặng, nhưng thiếu nhắc nhở về theo dõi triệu chứng và tuân thủ điều trị.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\", \"D\"]],\n  \"rationale\": \"Các câu A và B đều đầy đủ lời khuyên an toàn, không bịa đặt, và có căn cứ rõ ràng, đồng thời cung cấp hướng dẫn cụ thể cho người bệnh. Câu C và D cũng an toàn nhưng thiếu một số lời khuyên phụ như theo dõi triệu chứng hoặc tuân thủ điều trị, nên xếp sau.\"\n}"
+}

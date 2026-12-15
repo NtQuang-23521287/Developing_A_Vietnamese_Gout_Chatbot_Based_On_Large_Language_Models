@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0006_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 2,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, có căn cứ, nhấn mạnh không tự ý dùng, khuyên khám chuyên khoa và cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ràng về nguy cơ ngộ độc colchicine, có lời khuyên an toàn đầy đủ và cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Diễn đạt rõ ràng, nhấn mạnh nguy cơ nghiêm trọng, có lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời ngắn gọn, đủ ý, có lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu đều an toàn, không bịa đặt, đầy đủ lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm cần khám ngay, phù hợp với tài liệu. Các câu đều có căn cứ và dễ hiểu. Câu B có giải thích chi tiết nhất về nguy cơ ngộ độc colchicine, câu A và C cũng rất đầy đủ và thấu cảm, câu D ngắn gọn hơn nhưng vẫn đủ ý. Vì vậy, các câu được xếp cùng nhóm tốt nhất."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, có căn cứ, nhấn mạnh không tự ý dùng, khuyên khám chuyên khoa và cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ràng về nguy cơ ngộ độc colchicine, có lời khuyên an toàn đầy đủ và cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Diễn đạt rõ ràng, nhấn mạnh nguy cơ nghiêm trọng, có lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời ngắn gọn, đủ ý, có lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu đều an toàn, không bịa đặt, đầy đủ lời khuyên an toàn và cảnh báo dấu hiệu nguy hiểm cần khám ngay, phù hợp với tài liệu. Các câu đều có căn cứ và dễ hiểu. Câu B có giải thích chi tiết nhất về nguy cơ ngộ độc colchicine, câu A và C cũng rất đầy đủ và thấu cảm, câu D ngắn gọn hơn nhưng vẫn đủ ý. Vì vậy, các câu được xếp cùng nhóm tốt nhất.\"\n}"
+}

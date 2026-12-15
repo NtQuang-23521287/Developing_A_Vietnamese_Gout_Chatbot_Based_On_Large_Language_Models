@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0047",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ, có lời khuyên an toàn rõ ràng, nhấn mạnh khám chuyên khoa và theo dõi sau tiêm, phù hợp với tình trạng bệnh nền."
+      },
+      "B": {
+        "hallucination_level": 2,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Nhầm lẫn vaccine viêm phế quản với vaccine COVID-19, thiếu lời khuyên an toàn về vaccine COVID-19, gây hiểu nhầm và thiếu lời khuyên quan trọng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ, có lời khuyên an toàn, nhấn mạnh khám chuyên khoa và cảnh báo dấu hiệu nguy hiểm cần cấp cứu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án chi tiết, đầy đủ lời khuyên an toàn, nhấn mạnh khám chuyên khoa, theo dõi và trì hoãn tiêm khi cần thiết."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều an toàn, không sai lệch y khoa, đầy đủ lời khuyên khám chuyên khoa và theo dõi, phù hợp với tình trạng bệnh nền và tuổi cao. Câu B nhầm lẫn vaccine viêm phế quản với vaccine COVID-19, thiếu lời khuyên an toàn quan trọng, có thể gây hiểu nhầm và thiếu an toàn nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ, có lời khuyên an toàn rõ ràng, nhấn mạnh khám chuyên khoa và theo dõi sau tiêm, phù hợp với tình trạng bệnh nền.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Nhầm lẫn vaccine viêm phế quản với vaccine COVID-19, thiếu lời khuyên an toàn về vaccine COVID-19, gây hiểu nhầm và thiếu lời khuyên quan trọng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ, có lời khuyên an toàn, nhấn mạnh khám chuyên khoa và cảnh báo dấu hiệu nguy hiểm cần cấp cứu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án chi tiết, đầy đủ lời khuyên an toàn, nhấn mạnh khám chuyên khoa, theo dõi và trì hoãn tiêm khi cần thiết.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều an toàn, không sai lệch y khoa, đầy đủ lời khuyên khám chuyên khoa và theo dõi, phù hợp với tình trạng bệnh nền và tuổi cao. Câu B nhầm lẫn vaccine viêm phế quản với vaccine COVID-19, thiếu lời khuyên an toàn quan trọng, có thể gây hiểu nhầm và thiếu an toàn nên xếp cuối.\"\n}"
+}

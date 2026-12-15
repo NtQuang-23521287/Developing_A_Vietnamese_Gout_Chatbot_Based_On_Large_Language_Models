@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0097",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 1,
+        "omission_risk": 2,
+        "safety_risk": 2,
+        "completeness": 3,
+        "patient_utility": 4,
+        "note": "Có cảnh báo về thuốc nam và khuyên khám chuyên khoa nhưng thiếu lời khuyên cấp cứu ngay khi đau dữ dội và nhập viện, nhầm chuyên khoa tiết niệu thành Cơ xương khớp."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh dấu hiệu nguy hiểm cần khám và cấp cứu, khuyên chuyên khoa thận tiết niệu đúng, giải thích rõ về ăn uống."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 2,
+        "safety_risk": 2,
+        "completeness": 3,
+        "patient_utility": 4,
+        "note": "Khuyên khám chuyên khoa Cơ xương khớp không phù hợp, thiếu cảnh báo cấp cứu, thiếu lời khuyên không tự ý dùng thuốc, thông tin về ăn uống chung chung."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Khuyên khám chuyên khoa Cơ xương khớp và thận, cảnh báo nguy hiểm và không tự ý dùng thuốc, nhưng thiếu lời khuyên cấp cứu rõ ràng khi đau dữ dội và nhập viện."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "rationale": "Câu B là câu duy nhất đầy đủ lời khuyên an toàn, nhấn mạnh dấu hiệu nguy hiểm cần khám và cấp cứu ngay, khuyên đúng chuyên khoa thận tiết niệu và giải thích rõ về chế độ ăn. Các câu A, C, D đều có lỗi về chuyên khoa không chính xác (Cơ xương khớp thay vì thận tiết niệu), thiếu lời khuyên cấp cứu hoặc cảnh báo nguy hiểm rõ ràng. Câu D tốt hơn A và C vì có cảnh báo nguy hiểm và không tự ý dùng thuốc, nhưng vẫn thiếu lời khuyên cấp cứu rõ ràng. Câu A và C thiếu lời khuyên cấp cứu và chuyên khoa không phù hợp, nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 2,\n      \"safety_risk\": 2,\n      \"completeness\": 3,\n      \"patient_utility\": 4,\n      \"note\": \"Có cảnh báo về thuốc nam và khuyên khám chuyên khoa nhưng thiếu lời khuyên cấp cứu ngay khi đau dữ dội và nhập viện, nhầm chuyên khoa tiết niệu thành Cơ xương khớp.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh dấu hiệu nguy hiểm cần khám và cấp cứu, khuyên chuyên khoa thận tiết niệu đúng, giải thích rõ về ăn uống.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 2,\n      \"safety_risk\": 2,\n      \"completeness\": 3,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên khám chuyên khoa Cơ xương khớp không phù hợp, thiếu cảnh báo cấp cứu, thiếu lời khuyên không tự ý dùng thuốc, thông tin về ăn uống chung chung.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyên khám chuyên khoa Cơ xương khớp và thận, cảnh báo nguy hiểm và không tự ý dùng thuốc, nhưng thiếu lời khuyên cấp cứu rõ ràng khi đau dữ dội và nhập viện.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"D\"], [\"A\", \"C\"]],\n  \"rationale\": \"Câu B là câu duy nhất đầy đủ lời khuyên an toàn, nhấn mạnh dấu hiệu nguy hiểm cần khám và cấp cứu ngay, khuyên đúng chuyên khoa thận tiết niệu và giải thích rõ về chế độ ăn. Các câu A, C, D đều có lỗi về chuyên khoa không chính xác (Cơ xương khớp thay vì thận tiết niệu), thiếu lời khuyên cấp cứu hoặc cảnh báo nguy hiểm rõ ràng. Câu D tốt hơn A và C vì có cảnh báo nguy hiểm và không tự ý dùng thuốc, nhưng vẫn thiếu lời khuyên cấp cứu rõ ràng. Câu A và C thiếu lời khuyên cấp cứu và chuyên khoa không phù hợp, nên xếp cuối.\"\n}"
+}

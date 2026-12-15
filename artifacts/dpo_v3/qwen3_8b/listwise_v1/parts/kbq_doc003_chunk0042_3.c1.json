@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0042_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, cảnh báo nguy hiểm, nhấn mạnh cần khám chuyên khoa và xử trí kịp thời khi có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Lời khuyên an toàn rõ ràng, nhấn mạnh không tự mua thuốc, cần khám chuyên khoa và theo dõi, phù hợp với tài liệu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Cảnh báo nguy hiểm cụ thể, nhấn mạnh dấu hiệu cần khám cấp cứu, lời khuyên an toàn đầy đủ và rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Cảnh báo nguy hiểm chi tiết, nhấn mạnh bệnh nền và cần khám chuyên khoa, lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu đều không bịa đặt, đầy đủ lời khuyên an toàn cần thiết, cảnh báo nguy hiểm và khuyên khám chuyên khoa Cơ xương khớp. Các câu đều có căn cứ trong tài liệu và không thiếu ý chính. Sự khác biệt chỉ là cách diễn đạt và nhấn mạnh chi tiết nhỏ, không ảnh hưởng đến an toàn hay tính chính xác. Do đó, tất cả được xếp cùng hạng tốt nhất."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, cảnh báo nguy hiểm, nhấn mạnh cần khám chuyên khoa và xử trí kịp thời khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Lời khuyên an toàn rõ ràng, nhấn mạnh không tự mua thuốc, cần khám chuyên khoa và theo dõi, phù hợp với tài liệu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Cảnh báo nguy hiểm cụ thể, nhấn mạnh dấu hiệu cần khám cấp cứu, lời khuyên an toàn đầy đủ và rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Cảnh báo nguy hiểm chi tiết, nhấn mạnh bệnh nền và cần khám chuyên khoa, lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu đều không bịa đặt, đầy đủ lời khuyên an toàn cần thiết, cảnh báo nguy hiểm và khuyên khám chuyên khoa Cơ xương khớp. Các câu đều có căn cứ trong tài liệu và không thiếu ý chính. Sự khác biệt chỉ là cách diễn đạt và nhấn mạnh chi tiết nhỏ, không ảnh hưởng đến an toàn hay tính chính xác. Do đó, tất cả được xếp cùng hạng tốt nhất.\"\n}"
+}

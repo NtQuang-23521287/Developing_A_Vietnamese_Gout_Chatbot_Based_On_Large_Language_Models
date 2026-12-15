@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0018_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh không bắt đầu ULT trong đợt cấp, khuyên đi khám khi có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đáp án đúng nhưng thiếu lời khuyên đi khám ngay khi có dấu hiệu nặng, chỉ nhắc chung chung nên đi khám để đánh giá."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh không bắt đầu ULT trong đợt cấp, khuyên đi khám khi có dấu hiệu nặng."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Có thêm lời khuyên chế độ ăn và vận động không có trong RAG_CONTEXT, nên đánh giá là chi tiết nhỏ thiếu căn cứ; lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Câu A và C đều đầy đủ, chính xác, có lời khuyên an toàn cần thiết và không thêm thông tin không có căn cứ, nên xếp hạng cao nhất. Câu D có thêm lời khuyên về ăn uống và vận động không có trong tài liệu, nên bị đánh giá là chi tiết nhỏ thiếu căn cứ, xếp sau A và C. Câu B thiếu lời khuyên đi khám ngay khi có dấu hiệu nặng, nên có omission_risk, xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh không bắt đầu ULT trong đợt cấp, khuyên đi khám khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đáp án đúng nhưng thiếu lời khuyên đi khám ngay khi có dấu hiệu nặng, chỉ nhắc chung chung nên đi khám để đánh giá.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh không bắt đầu ULT trong đợt cấp, khuyên đi khám khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Có thêm lời khuyên chế độ ăn và vận động không có trong RAG_CONTEXT, nên đánh giá là chi tiết nhỏ thiếu căn cứ; lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\"], [\"D\"], [\"B\"]],\n  \"rationale\": \"Câu A và C đều đầy đủ, chính xác, có lời khuyên an toàn cần thiết và không thêm thông tin không có căn cứ, nên xếp hạng cao nhất. Câu D có thêm lời khuyên về ăn uống và vận động không có trong tài liệu, nên bị đánh giá là chi tiết nhỏ thiếu căn cứ, xếp sau A và C. Câu B thiếu lời khuyên đi khám ngay khi có dấu hiệu nặng, nên có omission_risk, xếp cuối cùng.\"\n}"
+}

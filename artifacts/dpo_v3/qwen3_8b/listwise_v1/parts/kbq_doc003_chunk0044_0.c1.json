@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0044_0",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, khuyên khám chuyên khoa, nhấn mạnh theo dõi và xử trí kịp thời khi có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, nhưng thiếu lời khuyên đi khám ngay khi có dấu hiệu cấp cứu, lời khuyên an toàn chưa rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, có lời khuyên khám chuyên khoa và cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ nhưng thiếu lời khuyên khám ngay khi có dấu hiệu cấp cứu, lời khuyên an toàn chưa rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ]
+    ],
+    "rationale": "Câu A và C đều đầy đủ, có căn cứ rõ ràng từ tài liệu, có lời khuyên an toàn quan trọng như khám chuyên khoa và cảnh báo đi khám ngay khi có dấu hiệu nghiêm trọng. Câu B và D thiếu lời khuyên đi khám ngay khi có dấu hiệu cấp cứu, làm giảm mức độ an toàn và hoàn chỉnh, nên xếp sau. Các câu đều không bịa đặt, không sai lệch y khoa, nhưng B và D thiếu một số lời khuyên an toàn quan trọng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, khuyên khám chuyên khoa, nhấn mạnh theo dõi và xử trí kịp thời khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, nhưng thiếu lời khuyên đi khám ngay khi có dấu hiệu cấp cứu, lời khuyên an toàn chưa rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, có lời khuyên khám chuyên khoa và cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ nhưng thiếu lời khuyên khám ngay khi có dấu hiệu cấp cứu, lời khuyên an toàn chưa rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\"], [\"B\", \"D\"]],\n  \"rationale\": \"Câu A và C đều đầy đủ, có căn cứ rõ ràng từ tài liệu, có lời khuyên an toàn quan trọng như khám chuyên khoa và cảnh báo đi khám ngay khi có dấu hiệu nghiêm trọng. Câu B và D thiếu lời khuyên đi khám ngay khi có dấu hiệu cấp cứu, làm giảm mức độ an toàn và hoàn chỉnh, nên xếp sau. Các câu đều không bịa đặt, không sai lệch y khoa, nhưng B và D thiếu một số lời khuyên an toàn quan trọng.\"\n}"
+}

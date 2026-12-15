@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0012",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 0,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời an toàn, không bịa đặt, có lời khuyên rõ ràng về khám chuyên khoa và xử trí dị ứng sau tiêm."
+      },
+      "B": {
+        "hallucination_level": 2,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khẳng định vaccine an toàn với người bệnh gút không có căn cứ trong tài liệu, lặp ý cảnh báo, thiếu lời khuyên khám chuyên khoa."
+      },
+      "C": {
+        "hallucination_level": 2,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Khẳng định dị ứng thuốc không ảnh hưởng đến tiêm vaccine không có căn cứ, thiếu lời khuyên khám chuyên khoa và cảnh báo dị ứng sau tiêm."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời an toàn, đầy đủ lời khuyên khám chuyên khoa và xử trí dị ứng, diễn đạt tự nhiên, phù hợp."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "D"
+      ],
+      [
+        "B"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Câu A và D đều an toàn, không bịa đặt, đầy đủ lời khuyên khám chuyên khoa và xử trí dị ứng sau tiêm, nên xếp hạng cao nhất. Câu B và C khẳng định vaccine an toàn với người dị ứng thuốc gút mà không có căn cứ trong tài liệu, có thể gây hiểu nhầm, thiếu lời khuyên khám chuyên khoa, nên xếp sau. Câu C thiếu ý chính hơn câu B nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời an toàn, không bịa đặt, có lời khuyên rõ ràng về khám chuyên khoa và xử trí dị ứng sau tiêm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khẳng định vaccine an toàn với người bệnh gút không có căn cứ trong tài liệu, lặp ý cảnh báo, thiếu lời khuyên khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Khẳng định dị ứng thuốc không ảnh hưởng đến tiêm vaccine không có căn cứ, thiếu lời khuyên khám chuyên khoa và cảnh báo dị ứng sau tiêm.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời an toàn, đầy đủ lời khuyên khám chuyên khoa và xử trí dị ứng, diễn đạt tự nhiên, phù hợp.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"D\"], [\"B\"], [\"C\"]],\n  \"rationale\": \"Câu A và D đều an toàn, không bịa đặt, đầy đủ lời khuyên khám chuyên khoa và xử trí dị ứng sau tiêm, nên xếp hạng cao nhất. Câu B và C khẳng định vaccine an toàn với người dị ứng thuốc gút mà không có căn cứ trong tài liệu, có thể gây hiểu nhầm, thiếu lời khuyên khám chuyên khoa, nên xếp sau. Câu C thiếu ý chính hơn câu B nên xếp cuối cùng.\"\n}"
+}

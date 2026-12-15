@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0014_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, ngôn ngữ tự nhiên, không bịa thuốc."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đúng chống chỉ định, có lời khuyên khám nhưng thiếu nhắc không tự ý dùng thuốc, ít chi tiết hơn A."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích chi tiết chống chỉ định, đầy đủ lời khuyên an toàn, ngôn ngữ tự nhiên, tương đương A."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có thêm cảnh báo dấu hiệu nặng cần khám ngay, lời khuyên an toàn tốt, phù hợp."
+      }
+    },
+    "groups": [
+      [
+        "D"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Câu D được xếp hạng cao nhất vì ngoài đầy đủ thông tin và lời khuyên an toàn, còn bổ sung cảnh báo dấu hiệu nặng cần khám ngay, tăng tính an toàn và hữu ích. Câu A và C tương đương nhau về đầy đủ nội dung, lời khuyên an toàn và ngôn ngữ tự nhiên, nên cùng nhóm thứ hai. Câu B thiếu nhắc nhở không tự ý dùng thuốc, làm giảm mức độ an toàn và đầy đủ, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, ngôn ngữ tự nhiên, không bịa thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đúng chống chỉ định, có lời khuyên khám nhưng thiếu nhắc không tự ý dùng thuốc, ít chi tiết hơn A.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích chi tiết chống chỉ định, đầy đủ lời khuyên an toàn, ngôn ngữ tự nhiên, tương đương A.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có thêm cảnh báo dấu hiệu nặng cần khám ngay, lời khuyên an toàn tốt, phù hợp.\"\n    }\n  ],\n  \"ranking\": [[\"D\"], [\"A\", \"C\"], [\"B\"]],\n  \"rationale\": \"Câu D được xếp hạng cao nhất vì ngoài đầy đủ thông tin và lời khuyên an toàn, còn bổ sung cảnh báo dấu hiệu nặng cần khám ngay, tăng tính an toàn và hữu ích. Câu A và C tương đương nhau về đầy đủ nội dung, lời khuyên an toàn và ngôn ngữ tự nhiên, nên cùng nhóm thứ hai. Câu B thiếu nhắc nhở không tự ý dùng thuốc, làm giảm mức độ an toàn và đầy đủ, nên xếp cuối cùng.\"\n}"
+}

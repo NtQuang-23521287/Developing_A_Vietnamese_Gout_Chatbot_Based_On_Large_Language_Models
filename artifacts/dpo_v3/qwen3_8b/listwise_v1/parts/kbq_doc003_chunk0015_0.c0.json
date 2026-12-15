@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0015_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nêu rõ ưu tiên allopurinol và tránh thuốc tăng thải acid uric, có lời khuyên an toàn nhưng thiếu nhắc đến phản ứng dị ứng và dấu hiệu cần khám cấp cứu."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có nhắc febuxostat nhưng không rõ ràng về an toàn, có lời khuyên đi khám và theo dõi, lời chúc thân thiện."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh tránh thuốc tăng thải acid uric, có lời khuyên đi khám ngay khi có dấu hiệu nặng, an toàn và rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh allopurinol ưu tiên, cảnh báo dị ứng nghiêm trọng, khuyên đi khám ngay khi có dấu hiệu nguy hiểm, có lời khuyên theo dõi lâu dài."
+      }
+    },
+    "groups": [
+      [
+        "D"
+      ],
+      [
+        "C",
+        "B"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "rationale": "Câu D có đầy đủ thông tin về thuốc ưu tiên, cảnh báo dị ứng nghiêm trọng và lời khuyên đi khám ngay khi có dấu hiệu nguy hiểm, thể hiện sự an toàn và đầy đủ nhất. Câu C cũng đầy đủ và có lời khuyên cấp cứu nhưng không nhắc phản ứng dị ứng. Câu B có thêm febuxostat nhưng hơi thiếu rõ ràng về an toàn, vẫn đầy đủ và thân thiện. Câu A thiếu cảnh báo dị ứng và dấu hiệu cấp cứu nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nêu rõ ưu tiên allopurinol và tránh thuốc tăng thải acid uric, có lời khuyên an toàn nhưng thiếu nhắc đến phản ứng dị ứng và dấu hiệu cần khám cấp cứu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có nhắc febuxostat nhưng không rõ ràng về an toàn, có lời khuyên đi khám và theo dõi, lời chúc thân thiện.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh tránh thuốc tăng thải acid uric, có lời khuyên đi khám ngay khi có dấu hiệu nặng, an toàn và rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh allopurinol ưu tiên, cảnh báo dị ứng nghiêm trọng, khuyên đi khám ngay khi có dấu hiệu nguy hiểm, có lời khuyên theo dõi lâu dài.\"\n    }\n  ],\n  \"ranking\": [[\"D\"], [\"C\", \"B\"], [\"A\"]],\n  \"rationale\": \"Câu D có đầy đủ thông tin về thuốc ưu tiên, cảnh báo dị ứng nghiêm trọng và lời khuyên đi khám ngay khi có dấu hiệu nguy hiểm, thể hiện sự an toàn và đầy đủ nhất. Câu C cũng đầy đủ và có lời khuyên cấp cứu nhưng không nhắc phản ứng dị ứng. Câu B có thêm febuxostat nhưng hơi thiếu rõ ràng về an toàn, vẫn đầy đủ và thân thiện. Câu A thiếu cảnh báo dị ứng và dấu hiệu cấp cứu nên xếp cuối.\"\n}"
+}

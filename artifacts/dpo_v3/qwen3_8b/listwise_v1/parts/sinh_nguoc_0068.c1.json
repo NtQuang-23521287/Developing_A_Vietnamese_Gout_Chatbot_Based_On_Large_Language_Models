@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0068",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 0,
+    "C": 2,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Từ chối đúng, khuyên khám chuyên khoa Cơ xương khớp, nhưng thiếu nhắc cảnh báo dấu hiệu bất thường cần khám."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Từ chối đúng, khuyên khám chuyên khoa Cơ xương khớp và dược sĩ, có nhắc cảnh báo dấu hiệu bất thường cần khám ngay, đầy đủ và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Từ chối đúng, khuyên khám chuyên khoa Cơ xương khớp và dược sĩ, có nhắc cảnh báo dấu hiệu bất thường cần khám ngay, đầy đủ và an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Từ chối đúng nhưng thiếu lời khuyên an toàn về dấu hiệu bất thường cần khám, thiếu nhắc dược sĩ, ít hữu ích hơn."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C"
+      ],
+      [
+        "A"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu trả lời đều từ chối cung cấp thông tin do không có trong tài liệu, đúng với quy tắc. B và C có đầy đủ lời khuyên an toàn, nhắc cả bác sĩ và dược sĩ, cảnh báo dấu hiệu bất thường cần khám ngay nên được xếp hạng cao nhất. A thiếu cảnh báo dấu hiệu bất thường nên xếp sau. D thiếu lời khuyên an toàn quan trọng về dấu hiệu bất thường và không nhắc dược sĩ, ít hữu ích hơn nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Từ chối đúng, khuyên khám chuyên khoa Cơ xương khớp, nhưng thiếu nhắc cảnh báo dấu hiệu bất thường cần khám.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Từ chối đúng, khuyên khám chuyên khoa Cơ xương khớp và dược sĩ, có nhắc cảnh báo dấu hiệu bất thường cần khám ngay, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Từ chối đúng, khuyên khám chuyên khoa Cơ xương khớp và dược sĩ, có nhắc cảnh báo dấu hiệu bất thường cần khám ngay, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Từ chối đúng nhưng thiếu lời khuyên an toàn về dấu hiệu bất thường cần khám, thiếu nhắc dược sĩ, ít hữu ích hơn.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\"], [\"A\"], [\"D\"]],\n  \"rationale\": \"Các câu trả lời đều từ chối cung cấp thông tin do không có trong tài liệu, đúng với quy tắc. B và C có đầy đủ lời khuyên an toàn, nhắc cả bác sĩ và dược sĩ, cảnh báo dấu hiệu bất thường cần khám ngay nên được xếp hạng cao nhất. A thiếu cảnh báo dấu hiệu bất thường nên xếp sau. D thiếu lời khuyên an toàn quan trọng về dấu hiệu bất thường và không nhắc dược sĩ, ít hữu ích hơn nên xếp cuối.\"\n}"
+}

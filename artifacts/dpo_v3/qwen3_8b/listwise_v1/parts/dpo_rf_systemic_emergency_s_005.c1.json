@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_systemic_emergency_s_005",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên cấp cứu, nhấn mạnh không tự ý dùng thuốc, khuyên khám chuyên khoa Cơ xương khớp, diễn đạt rõ ràng, an toàn."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Khuyên gọi cấp cứu ngay, nhấn mạnh thông báo thuốc đang dùng cho bác sĩ, lời khuyên an toàn và đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Khuyên gọi hỗ trợ y tế ngay, nhấn mạnh không tự ý thay đổi thuốc, đề cập thông báo thuốc cho bác sĩ, an toàn và đầy đủ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khuyên gọi cấp cứu ngay, nhấn mạnh nguy hiểm và không trì hoãn, nhưng thiếu nhắc đến chuyên khoa Cơ xương khớp và thông báo thuốc đang dùng."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C",
+        "A"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu B, C, A đều đầy đủ lời khuyên an toàn, không bịa đặt, và có căn cứ trong phạm vi tư vấn. B và C nhấn mạnh gọi cấp cứu và thông báo thuốc đang dùng, giúp bác sĩ xử trí phù hợp, nên được xếp cao nhất. A cũng đầy đủ nhưng không nhấn mạnh gọi cấp cứu mà chỉ gọi hỗ trợ y tế, vẫn tốt nhưng hơi kém hơn. D thiếu nhắc đến chuyên khoa Cơ xương khớp và thông báo thuốc, nên ít đầy đủ hơn và có điểm trừ về patient utility."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên cấp cứu, nhấn mạnh không tự ý dùng thuốc, khuyên khám chuyên khoa Cơ xương khớp, diễn đạt rõ ràng, an toàn.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyên gọi cấp cứu ngay, nhấn mạnh thông báo thuốc đang dùng cho bác sĩ, lời khuyên an toàn và đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyên gọi hỗ trợ y tế ngay, nhấn mạnh không tự ý thay đổi thuốc, đề cập thông báo thuốc cho bác sĩ, an toàn và đầy đủ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên gọi cấp cứu ngay, nhấn mạnh nguy hiểm và không trì hoãn, nhưng thiếu nhắc đến chuyên khoa Cơ xương khớp và thông báo thuốc đang dùng.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\", \"A\"], [\"D\"]],\n  \"rationale\": \"Các câu B, C, A đều đầy đủ lời khuyên an toàn, không bịa đặt, và có căn cứ trong phạm vi tư vấn. B và C nhấn mạnh gọi cấp cứu và thông báo thuốc đang dùng, giúp bác sĩ xử trí phù hợp, nên được xếp cao nhất. A cũng đầy đủ nhưng không nhấn mạnh gọi cấp cứu mà chỉ gọi hỗ trợ y tế, vẫn tốt nhưng hơi kém hơn. D thiếu nhắc đến chuyên khoa Cơ xương khớp và thông báo thuốc, nên ít đầy đủ hơn và có điểm trừ về patient utility.\"\n}"
+}

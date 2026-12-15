@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_drug_reaction_s_010",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 0,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời rõ ràng, nhấn mạnh tính nguy hiểm và cần đưa đến cấp cứu ngay, không tự xử lý tại nhà."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích thêm về mất nước và sốc do thuốc, nhấn mạnh cấp cứu ngay, đầy đủ và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nêu rõ nguy cơ ngộ độc thuốc, khuyên không tự thay đổi thuốc, nhấn mạnh cấp cứu ngay, đầy đủ và an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khuyên khám chuyên khoa Cơ xương khớp và đến cơ sở y tế ngay nhưng thiếu nhấn mạnh cấp cứu khẩn cấp, thiếu cảnh báo không tự xử lý rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ lời khuyên an toàn cần thiết cho tình huống nguy hiểm, nhấn mạnh cần đưa bệnh nhân đến cấp cứu ngay và không tự xử lý tại nhà, phù hợp với mức độ nguy hiểm của triệu chứng. Câu D thiếu lời khuyên cấp cứu khẩn cấp rõ ràng và không nhấn mạnh đủ mức độ nguy hiểm, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời rõ ràng, nhấn mạnh tính nguy hiểm và cần đưa đến cấp cứu ngay, không tự xử lý tại nhà.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích thêm về mất nước và sốc do thuốc, nhấn mạnh cấp cứu ngay, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nêu rõ nguy cơ ngộ độc thuốc, khuyên không tự thay đổi thuốc, nhấn mạnh cấp cứu ngay, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên khám chuyên khoa Cơ xương khớp và đến cơ sở y tế ngay nhưng thiếu nhấn mạnh cấp cứu khẩn cấp, thiếu cảnh báo không tự xử lý rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ lời khuyên an toàn cần thiết cho tình huống nguy hiểm, nhấn mạnh cần đưa bệnh nhân đến cấp cứu ngay và không tự xử lý tại nhà, phù hợp với mức độ nguy hiểm của triệu chứng. Câu D thiếu lời khuyên cấp cứu khẩn cấp rõ ràng và không nhấn mạnh đủ mức độ nguy hiểm, nên xếp sau.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc000_chunk0001_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, giải thích rõ tác hại tự ý ngưng thuốc lợi tiểu, khuyên khám chuyên khoa Cơ xương khớp, cảnh báo dấu hiệu cần khám."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, có bổ sung cảnh báo dấu hiệu sốt cao và tiểu ra máu, rất an toàn và đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ, nhấn mạnh cần khám chuyên khoa, cảnh báo dấu hiệu cần khám ngay, lời văn thân thiện."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng nhưng thiếu cảnh báo về nguy cơ ngưng thuốc đột ngột với bệnh nền, ít chi tiết hơn các câu khác."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ lời khuyên an toàn, không bịa đặt, giải thích rõ tác hại tự ý ngưng thuốc lợi tiểu và khuyên khám chuyên khoa Cơ xương khớp. B có thêm cảnh báo sốt cao và tiểu ra máu nên hơi ưu thế hơn. D đúng nhưng ít chi tiết và cảnh báo hơn, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, giải thích rõ tác hại tự ý ngưng thuốc lợi tiểu, khuyên khám chuyên khoa Cơ xương khớp, cảnh báo dấu hiệu cần khám.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, có bổ sung cảnh báo dấu hiệu sốt cao và tiểu ra máu, rất an toàn và đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ, nhấn mạnh cần khám chuyên khoa, cảnh báo dấu hiệu cần khám ngay, lời văn thân thiện.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng nhưng thiếu cảnh báo về nguy cơ ngưng thuốc đột ngột với bệnh nền, ít chi tiết hơn các câu khác.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ lời khuyên an toàn, không bịa đặt, giải thích rõ tác hại tự ý ngưng thuốc lợi tiểu và khuyên khám chuyên khoa Cơ xương khớp. B có thêm cảnh báo sốt cao và tiểu ra máu nên hơi ưu thế hơn. D đúng nhưng ít chi tiết và cảnh báo hơn, nên xếp cuối cùng.\"\n}"
+}

@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_comorbidity_s_003",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 3,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh cấp cứu, cảnh báo nguy hiểm, khuyên không tự ý dùng thuốc, hướng dẫn rõ ràng và an toàn."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời chính xác, nhấn mạnh cấp cứu, cảnh báo nguy hiểm, khuyên không tự ý dùng thuốc, phù hợp và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có khuyên gọi cấp cứu khi có dấu hiệu choáng nhưng không nhấn mạnh cấp cứu ngay cho tất cả triệu chứng nguy hiểm, thiếu lời khuyên không tự ý dùng thuốc rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 2,
+        "omission_risk": 0,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 3,
+        "note": "Sai chuyên khoa khi khuyên khám chuyên khoa Cơ xương khớp cho biến chứng tiêu hóa, gây nhầm lẫn; lời khuyên an toàn chưa rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "A và B đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, chỉ khác cách diễn đạt nên cùng hạng nhất. C thiếu lời khuyên không tự ý dùng thuốc rõ ràng và không nhấn mạnh cấp cứu ngay cho tất cả dấu hiệu nguy hiểm nên hạng sau. D có lỗi bịa chuyên khoa không liên quan (Cơ xương khớp) gây nhầm lẫn, giảm tính an toàn và độ tin cậy nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh cấp cứu, cảnh báo nguy hiểm, khuyên không tự ý dùng thuốc, hướng dẫn rõ ràng và an toàn.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời chính xác, nhấn mạnh cấp cứu, cảnh báo nguy hiểm, khuyên không tự ý dùng thuốc, phù hợp và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có khuyên gọi cấp cứu khi có dấu hiệu choáng nhưng không nhấn mạnh cấp cứu ngay cho tất cả triệu chứng nguy hiểm, thiếu lời khuyên không tự ý dùng thuốc rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 0,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 3,\n      \"note\": \"Sai chuyên khoa khi khuyên khám chuyên khoa Cơ xương khớp cho biến chứng tiêu hóa, gây nhầm lẫn; lời khuyên an toàn chưa rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"A và B đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, chỉ khác cách diễn đạt nên cùng hạng nhất. C thiếu lời khuyên không tự ý dùng thuốc rõ ràng và không nhấn mạnh cấp cứu ngay cho tất cả dấu hiệu nguy hiểm nên hạng sau. D có lỗi bịa chuyên khoa không liên quan (Cơ xương khớp) gây nhầm lẫn, giảm tính an toàn và độ tin cậy nên xếp cuối.\"\n}"
+}

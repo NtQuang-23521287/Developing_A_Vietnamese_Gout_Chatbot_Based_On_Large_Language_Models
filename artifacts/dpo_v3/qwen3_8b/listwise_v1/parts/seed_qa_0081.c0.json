@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0081",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh đi khám khi có dấu hiệu nguy hiểm."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Thông tin chi tiết, thêm lưu ý về các loại sỏi khác ngoài urat nhưng phần lớn không có trong RAG_CONTEXT, vẫn khuyên đi khám đúng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đủ ý chính, có lời khuyên an toàn, nhưng thiếu nhắc dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ ý chính nhưng thiếu nhắc dấu hiệu nguy hiểm và chưa nhấn mạnh không tự ý dùng thuốc."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu A có đầy đủ thông tin, lời khuyên an toàn cần thiết và nhấn mạnh khám ngay khi có dấu hiệu nguy hiểm nên xếp hạng cao nhất. Câu B cung cấp nhiều chi tiết hơn nhưng có một số thông tin không rõ ràng trong RAG_CONTEXT nên xếp sau A. Câu C và D đều thiếu nhắc dấu hiệu nguy hiểm cần khám ngay, D còn thiếu lời khuyên an toàn phụ nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh đi khám khi có dấu hiệu nguy hiểm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Thông tin chi tiết, thêm lưu ý về các loại sỏi khác ngoài urat nhưng phần lớn không có trong RAG_CONTEXT, vẫn khuyên đi khám đúng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đủ ý chính, có lời khuyên an toàn, nhưng thiếu nhắc dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ ý chính nhưng thiếu nhắc dấu hiệu nguy hiểm và chưa nhấn mạnh không tự ý dùng thuốc.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"B\"], [\"C\", \"D\"]],\n  \"rationale\": \"Câu A có đầy đủ thông tin, lời khuyên an toàn cần thiết và nhấn mạnh khám ngay khi có dấu hiệu nguy hiểm nên xếp hạng cao nhất. Câu B cung cấp nhiều chi tiết hơn nhưng có một số thông tin không rõ ràng trong RAG_CONTEXT nên xếp sau A. Câu C và D đều thiếu nhắc dấu hiệu nguy hiểm cần khám ngay, D còn thiếu lời khuyên an toàn phụ nên xếp cuối cùng.\"\n}"
+}

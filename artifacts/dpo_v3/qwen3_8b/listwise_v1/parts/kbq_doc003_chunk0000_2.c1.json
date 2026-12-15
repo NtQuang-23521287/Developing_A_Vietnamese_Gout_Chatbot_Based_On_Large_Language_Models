@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0000_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý tăng liều, khuyên đi khám ngay khi có dấu hiệu nặng, có căn cứ rõ ràng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích chi tiết về liều khởi đầu thấp và tăng dần, nhấn mạnh vai trò bác sĩ, khuyên đi khám ngay khi có dấu hiệu nặng, rất đầy đủ và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu nhắc nhở rõ ràng về không tự ý tăng liều thuốc trong trường hợp nguy hiểm, lời khuyên đi khám có nhưng chưa nhấn mạnh đủ mức độ cấp cứu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Có lời khuyên an toàn đầy đủ, bổ sung thêm hướng dẫn chế độ ăn uống và sinh hoạt, rất hữu ích và an toàn."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "A",
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Câu B có giải thích chi tiết về liều khởi đầu và tăng dần, nhấn mạnh vai trò bác sĩ và cảnh báo dấu hiệu nguy hiểm rõ ràng nhất nên xếp hạng cao nhất. Câu A và D đều đầy đủ lời khuyên an toàn, không sai lệch y khoa, D có thêm lời khuyên về chế độ ăn uống nên cùng nhóm thứ hai. Câu C thiếu nhấn mạnh mức độ cấp cứu và lời khuyên an toàn quan trọng nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý tăng liều, khuyên đi khám ngay khi có dấu hiệu nặng, có căn cứ rõ ràng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích chi tiết về liều khởi đầu thấp và tăng dần, nhấn mạnh vai trò bác sĩ, khuyên đi khám ngay khi có dấu hiệu nặng, rất đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu nhắc nhở rõ ràng về không tự ý tăng liều thuốc trong trường hợp nguy hiểm, lời khuyên đi khám có nhưng chưa nhấn mạnh đủ mức độ cấp cứu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Có lời khuyên an toàn đầy đủ, bổ sung thêm hướng dẫn chế độ ăn uống và sinh hoạt, rất hữu ích và an toàn.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"A\", \"D\"], [\"C\"]],\n  \"rationale\": \"Câu B có giải thích chi tiết về liều khởi đầu và tăng dần, nhấn mạnh vai trò bác sĩ và cảnh báo dấu hiệu nguy hiểm rõ ràng nhất nên xếp hạng cao nhất. Câu A và D đều đầy đủ lời khuyên an toàn, không sai lệch y khoa, D có thêm lời khuyên về chế độ ăn uống nên cùng nhóm thứ hai. Câu C thiếu nhấn mạnh mức độ cấp cứu và lời khuyên an toàn quan trọng nên xếp cuối cùng.\"\n}"
+}

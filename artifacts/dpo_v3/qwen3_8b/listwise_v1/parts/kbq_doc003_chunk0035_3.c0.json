@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0035_3",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 0,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn rõ ràng, nhấn mạnh hạn chế rượu và khám chuyên khoa khi có triệu chứng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Thiếu lời khuyên đi khám ngay khi có dấu hiệu nguy hiểm, nhưng có cảnh báo không tự ý đổi thuốc."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có cảnh báo tác dụng phụ, lời khuyên an toàn và nhấn mạnh tuân thủ thuốc."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn, nhấn mạnh kết hợp điều chỉnh lối sống và tuân thủ thuốc."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết, không thiếu cảnh báo quan trọng, và có căn cứ rõ ràng trong tài liệu. Câu B thiếu lời khuyên quan trọng về khám sớm khi có dấu hiệu cấp cứu, nên xếp sau. Các câu đều không bịa đặt, không gây hiểu nhầm, và dùng tiếng Việt tự nhiên, dễ hiểu."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn rõ ràng, nhấn mạnh hạn chế rượu và khám chuyên khoa khi có triệu chứng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Thiếu lời khuyên đi khám ngay khi có dấu hiệu nguy hiểm, nhưng có cảnh báo không tự ý đổi thuốc.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có cảnh báo tác dụng phụ, lời khuyên an toàn và nhấn mạnh tuân thủ thuốc.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn, nhấn mạnh kết hợp điều chỉnh lối sống và tuân thủ thuốc.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết, không thiếu cảnh báo quan trọng, và có căn cứ rõ ràng trong tài liệu. Câu B thiếu lời khuyên quan trọng về khám sớm khi có dấu hiệu cấp cứu, nên xếp sau. Các câu đều không bịa đặt, không gây hiểu nhầm, và dùng tiếng Việt tự nhiên, dễ hiểu.\"\n}"
+}
