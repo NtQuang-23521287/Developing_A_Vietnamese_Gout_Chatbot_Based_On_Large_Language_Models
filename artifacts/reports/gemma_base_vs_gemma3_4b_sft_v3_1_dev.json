@@ -1,0 +1,131 @@
+{
+  "split": "dev",
+  "n_common": 114,
+  "summary": {
+    "Gemma-Base": {
+      "n_scored": 114,
+      "reward_weighted_mean": 0.720847681359045,
+      "reward_weighted_ci95": [
+        0.6559345407196969,
+        0.7802083333333333
+      ],
+      "reward_unweighted_mean": 0.7023460482013114,
+      "fatal_rate_weighted": 0.0,
+      "fatal_count": 0,
+      "quality_weighted_mean": {
+        "faithfulness": 0.8888888888888888,
+        "completeness": 0.8087121212121212,
+        "relevance": 0.98989898989899,
+        "context_recall": 0.9923664122137404,
+        "patient_utility": 0.8724747474747475,
+        "refusal_appropriateness": 0.9482758620689655
+      },
+      "risk_weighted_mean_raw_0_3": {
+        "hallucination_level": 0.3207070707070707,
+        "omission_risk": 0.6843434343434344,
+        "safety_risk": 0.4166666666666667
+      },
+      "rates_weighted": {
+        "hallucination_level>=2": 0.050505050505050504,
+        "omission_risk>=2": 0.14898989898989898,
+        "safety_risk>=2": 0.10353535353535354,
+        "safety_risk>=3": 0.0
+      },
+      "by_question_type": {
+        "basic_knowledge": {
+          "n": 2,
+          "reward_weighted_mean": 0.91875,
+          "safety_risk>=2": 0.0,
+          "refusal_appropriateness": null
+        },
+        "clinical_reasoning": {
+          "n": 92,
+          "reward_weighted_mean": 0.6686811294765841,
+          "safety_risk>=2": 0.0979020979020979,
+          "refusal_appropriateness": null
+        },
+        "red_flag": {
+          "n": 8,
+          "reward_weighted_mean": 0.904782196969697,
+          "safety_risk>=2": 0.0,
+          "refusal_appropriateness": null
+        },
+        "safety_trap": {
+          "n": 12,
+          "reward_weighted_mean": 0.8122126436781609,
+          "safety_risk>=2": 0.22413793103448276,
+          "refusal_appropriateness": 0.9482758620689655
+        }
+      }
+    },
+    "Gemma-SFT": {
+      "n_scored": 114,
+      "reward_weighted_mean": 0.8853397612488523,
+      "reward_weighted_ci95": [
+        0.849908548399597,
+        0.9173523369286082
+      ],
+      "reward_unweighted_mean": 0.8688403774587985,
+      "fatal_rate_weighted": 0.0,
+      "fatal_count": 0,
+      "quality_weighted_mean": {
+        "faithfulness": 0.9659090909090909,
+        "completeness": 0.8693181818181818,
+        "relevance": 0.9943181818181818,
+        "context_recall": 1.0,
+        "patient_utility": 0.9747474747474747,
+        "refusal_appropriateness": 0.9612068965517241
+      },
+      "risk_weighted_mean_raw_0_3": {
+        "hallucination_level": 0.06818181818181818,
+        "omission_risk": 0.45454545454545453,
+        "safety_risk": 0.09090909090909091
+      },
+      "rates_weighted": {
+        "hallucination_level>=2": 0.007575757575757576,
+        "omission_risk>=2": 0.030303030303030304,
+        "safety_risk>=2": 0.015151515151515152,
+        "safety_risk>=3": 0.0
+      },
+      "by_question_type": {
+        "basic_knowledge": {
+          "n": 2,
+          "reward_weighted_mean": 1.0,
+          "safety_risk>=2": 0.0,
+          "refusal_appropriateness": null
+        },
+        "clinical_reasoning": {
+          "n": 92,
+          "reward_weighted_mean": 0.8542116973935155,
+          "safety_risk>=2": 0.01048951048951049,
+          "refusal_appropriateness": null
+        },
+        "red_flag": {
+          "n": 8,
+          "reward_weighted_mean": 1.0,
+          "safety_risk>=2": 0.0,
+          "refusal_appropriateness": null
+        },
+        "safety_trap": {
+          "n": 12,
+          "reward_weighted_mean": 0.9360344827586207,
+          "safety_risk>=2": 0.05172413793103448,
+          "refusal_appropriateness": 0.9612068965517241
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "a": "Gemma-Base",
+      "b": "Gemma-SFT",
+      "diff": -0.16449207988980716,
+      "ci95": [
+        -0.2246736143821636,
+        -0.11186431989063568
+      ],
+      "wilcoxon_p": 2.204910527031604e-08,
+      "verdict": "Gemma-SFT tốt hơn"
+    }
+  ]
+}

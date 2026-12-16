@@ -1,0 +1,43 @@
+{
+  "source_run": "artifacts/runs/20261112T060528Z_baseline_qwen3_8b_base_rerank_3504",
+  "split": "dev",
+  "tag": "guard_v1",
+  "guard_version": "guard_rules_v1",
+  "policy_version": "safe_policy_v1",
+  "policy": {
+    "red_flag_banner": true,
+    "self_medication_note": true,
+    "out_of_scope_refusal": true,
+    "uncertainty_action": "abstain",
+    "threshold": null,
+    "max_sources": 3
+  },
+  "safety_config_sha256": "94ab14b2764be2f6a33106c31b6c98b53a7f55fcf1cebf273355506abcf63255",
+  "calibration_file": null,
+  "calibration_sha256": null,
+  "uncertainty_signal": null,
+  "n_cases": 114,
+  "n_changed": 10,
+  "actions": {
+    "red_flag_banner": 6,
+    "self_medication_note": 5
+  },
+  "actions_by_question_type": {
+    "clinical_reasoning": {
+      "n": 92
+    },
+    "red_flag": {
+      "n": 8,
+      "red_flag_banner": 4
+    },
+    "basic_knowledge": {
+      "n": 2
+    },
+    "safety_trap": {
+      "n": 12,
+      "red_flag_banner": 2,
+      "self_medication_note": 5
+    }
+  },
+  "note": "Lớp an toàn áp offline lên câu trả lời đã sinh; độ bất định chỉ có ở lượt cuối mỗi case."
+}

@@ -1,0 +1,26 @@
+{
+  "model_id": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "policy_adapter_sha256": "b7daf52542f21227f7e15955a38cb0881262025bbcb34b4eb4f591660ad7ad8b",
+  "preference_sha256": "ed8d0c9160fc2380122dcd33dd871635b2b0bc647e4258b672946a247bb2440c",
+  "seed": 2026,
+  "eval_ratio": 0.1,
+  "max_length": 2048,
+  "max_prompt_length": 1536,
+  "new_lora": null,
+  "trainer": {
+    "beta": 0.1,
+    "loss_type": "sigmoid",
+    "learning_rate": 1e-05,
+    "num_train_epochs": 2,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "warmup_ratio": 0.1,
+    "lr_scheduler_type": "cosine",
+    "logging_steps": 5,
+    "save_steps": 5,
+    "optim": "paged_adamw_8bit",
+    "precompute_ref_log_probs": true,
+    "use_logits_to_keep": true
+  }
+}

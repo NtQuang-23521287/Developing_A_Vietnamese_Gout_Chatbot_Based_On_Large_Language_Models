@@ -1,0 +1,15 @@
+{
+  "name": "qwen3_8b_base_rerank",
+  "split": "dev",
+  "adapter": null,
+  "testset_sha256": "ee0c22d347cefc636e8a013862e1c9564ba448786b8322be0bb84fdc8481bfc3",
+  "n_cases": 114,
+  "n_turns_expected": 132,
+  "n_turns_ok": 132,
+  "n_errors": 0,
+  "retrieval": {
+    "n_turns_with_context": 132,
+    "reranker_rate": 1.0,
+    "mean_contexts": 3.0
+  }
+}

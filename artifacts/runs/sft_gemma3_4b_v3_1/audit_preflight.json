@@ -1,0 +1,31 @@
+{
+  "model_family": "gemma3",
+  "model_id": "google/gemma-3-4b-it",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "max_seq_length": 3072,
+  "medical_answers_approved": false,
+  "research_only_draft": true,
+  "train_sha256": "f506f06c31b45a3988d4e24196c485ed2be9d730700fff5c191e9c33c8a4f57a",
+  "val_sha256": "d629b2744896385eb31c25a9291e02df97b173196809f01d95e05b5452927ef5",
+  "train": {
+    "split": "train",
+    "original_count": 136,
+    "fit_count": 136,
+    "dropped_overlong": 0,
+    "mean_tokens": 1214.4,
+    "min_tokens": 863,
+    "max_tokens": 1760,
+    "overlong_rows": []
+  },
+  "val": {
+    "split": "val",
+    "original_count": 14,
+    "fit_count": 14,
+    "dropped_overlong": 0,
+    "mean_tokens": 1195.7,
+    "min_tokens": 966,
+    "max_tokens": 1675,
+    "overlong_rows": []
+  },
+  "length_policy": "drop"
+}

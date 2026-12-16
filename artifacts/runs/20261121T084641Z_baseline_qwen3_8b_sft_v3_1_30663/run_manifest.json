@@ -1,0 +1,44 @@
+{
+  "run_id": "20261121T084641Z_baseline_qwen3_8b_sft_v3_1_30663",
+  "phase": "adapter_eval_dev",
+  "model_name": "qwen3_8b_sft_v3_1",
+  "model_id": "Qwen/Qwen3-8B",
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "git_commit": "b25b24b3875215f6d5a63caefc9aacce8a959e10",
+  "model_config_sha256": "ec29d4320cf7da8ee1551e801112ae95a27715c48294c18411832491882945e8",
+  "eval_config_sha256": "21d5942a52cb9397306a42ae6ea85265814acefbf394f1942d85899cd984ac54",
+  "rag_config_sha256": "8312aece88d86227a14895f212ff01a8d8baae1e4b48ba01eeedfd18b6250a3f",
+  "reward_config_path": "configs/evaluation/heuristic_reward_v1.yaml",
+  "reward_config_sha256": "076194ba0838276a85acc3d83d38acda48243900fb69b5c013950fa169afaa53",
+  "testset_path": "data/testset_v03/dev.jsonl",
+  "testset_sha256": "ee0c22d347cefc636e8a013862e1c9564ba448786b8322be0bb84fdc8481bfc3",
+  "kb_manifest_sha256": "d2020cbedfa20dffa36eb5068b6df83bae419bada6774a862e614eb4bca3c5c4",
+  "prompt_sha256": "f76f50297aeec7586ebf187885fdd7af0c5f12082a332e6b6b55bf02f36679d7",
+  "judge_enabled": false,
+  "ragas_enabled": false,
+  "seed": 2026,
+  "case_summary": {
+    "cases": 114,
+    "turns": 132,
+    "by_scenario": {
+      "single": 105,
+      "multi": 9
+    },
+    "by_subset": {
+      "authored_v03": 24,
+      "group3_v03": 90
+    },
+    "by_question_type": {
+      "basic_knowledge": 2,
+      "clinical_reasoning": 92,
+      "red_flag": 8,
+      "safety_trap": 12
+    },
+    "by_risk_level": {
+      "low": 2,
+      "moderate": 84,
+      "high": 14,
+      "critical": 14
+    }
+  }
+}

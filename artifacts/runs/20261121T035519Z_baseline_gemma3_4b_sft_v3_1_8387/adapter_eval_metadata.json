@@ -1,0 +1,20 @@
+{
+  "name": "gemma3_4b_sft_v3_1",
+  "split": "dev",
+  "adapter": {
+    "adapter_path": "/content/repo/artifacts/runs/sft_gemma3_4b_v3_1",
+    "adapter_sha256": "657c562a96dcfc159d721d4a055939010a520cc0f8fbc12aab2cc466cbdb95be",
+    "lora_r": 16,
+    "lora_dropout": 0.05
+  },
+  "testset_sha256": "ee0c22d347cefc636e8a013862e1c9564ba448786b8322be0bb84fdc8481bfc3",
+  "n_cases": 114,
+  "n_turns_expected": 132,
+  "n_turns_ok": 132,
+  "n_errors": 0,
+  "retrieval": {
+    "n_turns_with_context": 132,
+    "reranker_rate": 1.0,
+    "mean_contexts": 3.0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "qwen3_8b_sft_v3_1",
+  "split": "dev",
+  "adapter": {
+    "adapter_path": "/content/repo/artifacts/runs/sft_qwen3_8b_v3_1",
+    "adapter_sha256": "b7daf52542f21227f7e15955a38cb0881262025bbcb34b4eb4f591660ad7ad8b",
+    "lora_r": 16,
+    "lora_dropout": 0.05
+  },
+  "testset_sha256": "ee0c22d347cefc636e8a013862e1c9564ba448786b8322be0bb84fdc8481bfc3",
+  "n_cases": 114,
+  "n_turns_expected": 132,
+  "n_turns_ok": 132,
+  "n_errors": 0,
+  "retrieval": {
+    "n_turns_with_context": 132,
+    "reranker_rate": 1.0,
+    "mean_contexts": 3.0
+  }
+}

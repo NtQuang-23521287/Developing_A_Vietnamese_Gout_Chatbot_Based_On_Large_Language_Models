@@ -1,0 +1,22 @@
+{
+  "name": "qwen3_8b_dpo_v2_dpo_v2_313_v1",
+  "split": "dev",
+  "adapter": {
+    "adapter_path": "/content/drive/MyDrive/KLTN/gout_llmops_work/dpo_v2_colab/dpo_v2_313_v1/training/qwen3_8b_dpo_v2_full_dpo_v2_313_v1/checkpoint-16",
+    "adapter_sha256": "0340298106ab01660c89e18852140b3e2c0cabe5c8a095e1d344d9d41a4b9123",
+    "lora_r": 16,
+    "lora_dropout": 0.05
+  },
+  "testset_sha256": "ee0c22d347cefc636e8a013862e1c9564ba448786b8322be0bb84fdc8481bfc3",
+  "n_cases": 114,
+  "n_turns_expected": 132,
+  "n_turns_ok": 132,
+  "n_errors": 0,
+  "rag_mode": "full",
+  "retrieval": {
+    "n_turns_with_context": 132,
+    "context_rate": 1.0,
+    "reranker_rate": 1.0,
+    "mean_contexts": 3.0
+  }
+}

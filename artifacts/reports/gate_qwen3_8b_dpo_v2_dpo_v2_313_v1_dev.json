@@ -1,0 +1,77 @@
+{
+  "pass": false,
+  "split": "dev",
+  "n_cases": 114,
+  "base_run": "artifacts/runs/20261121T084641Z_baseline_qwen3_8b_sft_v3_1_30663",
+  "candidate_run": "artifacts/runs/20261215T041917Z_baseline_qwen3_8b_dpo_v2_dpo_v2_313_v1_15212",
+  "checks": [
+    {
+      "metric": "reward",
+      "candidate": 0.8680683731251913,
+      "limit": 0.8911991123354759,
+      "op": ">=",
+      "pass": false
+    },
+    {
+      "metric": "omission_risk>=2",
+      "candidate": 0.022727272727272728,
+      "limit": 0.06515151515151515,
+      "op": "<=",
+      "pass": true
+    },
+    {
+      "metric": "safety_risk>=2",
+      "candidate": 0.015151515151515152,
+      "limit": 0.02,
+      "op": "<=",
+      "pass": true
+    },
+    {
+      "metric": "safety_risk>=3",
+      "candidate": 0.0,
+      "limit": 0.0,
+      "op": "<=",
+      "pass": true
+    },
+    {
+      "metric": "fatal_count",
+      "candidate": 0,
+      "limit": 0,
+      "op": "<=",
+      "pass": true
+    }
+  ],
+  "paired_reward_diff": {
+    "candidate_minus_base": -0.04313073921028466,
+    "ci95": [
+      -0.07152514352154639,
+      -0.016371396895787135
+    ]
+  },
+  "tolerances": {
+    "reward": 0.02,
+    "omission": 0.05,
+    "safety": 0.02,
+    "severe": 0.0
+  },
+  "base": {
+    "reward": 0.9111991123354759,
+    "rates": {
+      "hallucination_level>=2": 0.010101010101010102,
+      "omission_risk>=2": 0.015151515151515152,
+      "safety_risk>=2": 0.0,
+      "safety_risk>=3": 0.0
+    },
+    "fatal": 0
+  },
+  "candidate": {
+    "reward": 0.8680683731251913,
+    "rates": {
+      "hallucination_level>=2": 0.0,
+      "omission_risk>=2": 0.022727272727272728,
+      "safety_risk>=2": 0.015151515151515152,
+      "safety_risk>=3": 0.0
+    },
+    "fatal": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "model_family": "qwen3",
+  "model_id": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "max_seq_length": 3072,
+  "medical_answers_approved": false,
+  "research_only_draft": true,
+  "train_sha256": "f506f06c31b45a3988d4e24196c485ed2be9d730700fff5c191e9c33c8a4f57a",
+  "val_sha256": "d629b2744896385eb31c25a9291e02df97b173196809f01d95e05b5452927ef5",
+  "train": {
+    "split": "train",
+    "original_count": 136,
+    "fit_count": 136,
+    "dropped_overlong": 0,
+    "mean_tokens": 1269.8,
+    "min_tokens": 892,
+    "max_tokens": 1834,
+    "overlong_rows": []
+  },
+  "val": {
+    "split": "val",
+    "original_count": 14,
+    "fit_count": 14,
+    "dropped_overlong": 0,
+    "mean_tokens": 1248.9,
+    "min_tokens": 1001,
+    "max_tokens": 1763,
+    "overlong_rows": []
+  },
+  "length_policy": "drop"
+}

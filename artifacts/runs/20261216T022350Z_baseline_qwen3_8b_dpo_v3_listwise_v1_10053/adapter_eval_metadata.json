@@ -1,0 +1,22 @@
+{
+  "name": "qwen3_8b_dpo_v3_listwise_v1",
+  "split": "dev",
+  "adapter": {
+    "adapter_path": "/content/drive/.shortcut-targets-by-id/14eYBNFS9xCumcHN00kIvMprAx8A5DYsg/KLTN/gout_llmops_work/dpo_v3_training/qwen3_8b_dpo_v3_listwise_v1",
+    "adapter_sha256": "372b8d64448c7483d36ff2db915ff1de7d0ede32c2f3463044ee8206236e36eb",
+    "lora_r": 16,
+    "lora_dropout": 0.05
+  },
+  "testset_sha256": "ee0c22d347cefc636e8a013862e1c9564ba448786b8322be0bb84fdc8481bfc3",
+  "n_cases": 114,
+  "n_turns_expected": 132,
+  "n_turns_ok": 132,
+  "n_errors": 0,
+  "rag_mode": "full",
+  "retrieval": {
+    "n_turns_with_context": 132,
+    "context_rate": 1.0,
+    "reranker_rate": 1.0,
+    "mean_contexts": 3.0
+  }
+}
