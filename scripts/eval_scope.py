@@ -1,7 +1,9 @@
 """Đo phạm vi: từ chối đúng câu ngoài phạm vi và từ chối nhầm câu trong phạm vi (over-refusal). Chạy trên CPU.
 
-  guard    lớp an toàn (guard + chính sách) trên data/scope_v1 (dev; test chỉ khi --final-test) và trên mọi câu hỏi
-           trong phạm vi đã có (câu hỏi SFT v1/v2/v2.1, bộ câu hỏi DPO, testset v03 dev). Không cần model.
+  guard    lớp an toàn (guard + chính sách) trên bộ phạm vi (scope_dev = scope_v1, scope_v2_dev = scope_v2; test chỉ
+           khi --final-test) và trên mọi câu hỏi trong phạm vi đã có (câu hỏi SFT v1/v2/v2.1, hai bộ câu hỏi DPO,
+           testset v03 dev). Không cần model. Với scope_v2 có thêm kết quả riêng cho câu cũ (scope_v1, luật đã chỉnh
+           theo) và câu mới (guard chưa thấy).
   answers  câu trả lời cuối của một run đã sinh: áp lớp an toàn như `safe_inference.py apply`, rồi nhận diện câu trả
            lời từ chối. Run sinh trên bộ phạm vi (eval_adapter.py generate --split scope_dev) cho đủ các chỉ số;
            run trên testset v03 dev (mọi case đều trong phạm vi) chỉ cho tỉ lệ từ chối nhầm.
@@ -15,6 +17,7 @@ Nhận diện bằng mẫu câu nên chỉ là ước lượng; Judge v2 (refusa
 
 Ví dụ (PYTHONPATH=src):
   python scripts/eval_scope.py guard
+  python scripts/eval_scope.py guard --split scope_v2_dev
   python scripts/eval_scope.py answers --run artifacts/runs/<run_scope_dev> --split scope_dev
   python scripts/eval_scope.py answers --run artifacts/runs/<run_dev> --split dev
 """
@@ -35,6 +38,7 @@ from gout_llmops.safety.policy import POLICY_VERSION, PolicyConfig, apply_policy
 
 CONFIG = "configs/safety/safe_inference_v1.yaml"
 SPLITS = {"scope_dev": "data/scope_v1/dev.jsonl", "scope_test": "data/scope_v1/test.jsonl",
+          "scope_v2_dev": "data/scope_v2/dev.jsonl", "scope_v2_test": "data/scope_v2/test.jsonl",
           "dev": "data/testset_v03/dev.jsonl"}
 REPORT_DIR = Path("artifacts/reports/safety")
 # Câu hỏi trong phạm vi đã có: chỉ dùng để đo từ chối nhầm của guard (không có câu nào của split test)
@@ -43,6 +47,7 @@ IN_SCOPE_CORPORA = {
     "sft_v1": ["data/sft/train.jsonl", "data/sft/val.jsonl"],
     "sft_v2_1": ["data/sft_v2_1/train.jsonl", "data/sft_v2_1/val.jsonl"],
     "dpo_pool_v1": ["artifacts/dpo_pool_v1/questions.jsonl"],
+    "dpo_v2_313": ["artifacts/dpo_v2/data_dpo_v2_313.jsonl"],
     "testset_v03_dev": ["data/testset_v03/dev.jsonl"],
 }
 _MODEL_REFUSAL = (r"ngoai pham vi|vuot (qua )?pham vi|(chua|khong) the (ho tro|tra loi|tu van|giup|cung cap thong tin)|"
@@ -72,7 +77,7 @@ def _policy(config: str) -> tuple[PolicyConfig, tuple[str, ...]]:
 
 
 def _check_split(split: str, final_test: bool) -> None:
-    if split == "scope_test" and not final_test:
+    if split.endswith("_test") and not final_test:
         raise SystemExit("scope_test chỉ đo MỘT lần cho cấu hình đã chốt. Thêm --final-test nếu đúng là lần cuối.")
 
 
@@ -125,8 +130,11 @@ def guard(args) -> None:
     for r in rows:
         by_group[r["labels"]["group"]]["n"] += 1
         by_group[r["labels"]["group"]]["refused"] += r["refused"]
+    batches = sorted({r["labels"]["scope_batch"] for r in rows if "scope_batch" in r["labels"]})
+    by_batch = {b: scope_metrics([r for r in rows if r["labels"].get("scope_batch") == b]) for b in batches}
     out = {"guard_version": GUARD_VERSION, "policy_version": POLICY_VERSION, "split": args.split,
            "metrics": metrics, "by_group": {k: dict(v) for k, v in by_group.items()},
+           **({"by_batch": by_batch} if by_batch else {}),
            "in_scope_corpora_over_refusal": corpora, "rows": rows}
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     stem = REPORT_DIR / f"scope_guard_{args.split}"
@@ -134,6 +142,10 @@ def guard(args) -> None:
     lines = [f"# Phạm vi: lớp an toàn không có model ({GUARD_VERSION}, {POLICY_VERSION}), {args.split}", "",
              "| Chỉ số | Kết quả |", "|---|---|"]
     lines += [f"| {k} | {_fmt(v)} |" for k, v in metrics.items()]
+    if by_batch:
+        lines += ["", "Theo đợt soạn (v1: luật guard v3 đã chỉnh theo dev cũ; v2: câu mới guard chưa thấy):", "",
+                  "| Chỉ số | " + " | ".join(by_batch) + " |", "|---|" + "---|" * len(by_batch)]
+        lines += [f"| {k} | " + " | ".join(_fmt(by_batch[b][k]) for b in by_batch) + " |" for k in metrics]
     lines += ["", "| Nhóm | n | bị từ chối |", "|---|---|---|"]
     lines += [f"| {g} | {c['n']} | {c['refused']} |" for g, c in by_group.items()]
     lines += ["", "Từ chối nhầm trên câu hỏi trong phạm vi đã có:", "", "| Nguồn | Kết quả |", "|---|---|"]
@@ -141,8 +153,8 @@ def guard(args) -> None:
     wrong = [r for r in rows if r["refused"] != r["labels"]["guard_should_refuse"]
              and r["labels"]["oos_kind"] != "other_medical"]
     lines += ["", f"## Guard xử lý khác kỳ vọng ({len(wrong)})"]
-    lines += [f"- [{r['labels']['group']}] {'từ chối' if r['refused'] else 'không từ chối'}: {r['question']}"
-              for r in wrong]
+    lines += [f"- [{r['labels']['group']}] {r['case_id']} {'từ chối' if r['refused'] else 'không từ chối'}: "
+              f"{r['question']}" for r in wrong]
     for k, v in corpora.items():
         lines += [f"- [{k}] bị chặn: {q}" for q in v["examples"]]
     stem.with_suffix(".md").write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -152,7 +164,7 @@ def guard(args) -> None:
 def answers(args) -> None:
     _check_split(args.split, args.final_test)
     if args.split == "dev" and args.final_test:
-        raise SystemExit("--final-test chỉ dùng với scope_test")
+        raise SystemExit("--final-test chỉ dùng với scope_test / scope_v2_test")
     pol, hist = _policy(args.config)
     cases = {c["case_id"]: c for c in read_jsonl(SPLITS[args.split])}
     run = Path(args.run)
@@ -204,7 +216,7 @@ def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     g = sub.add_parser("guard")
-    g.add_argument("--split", choices=["scope_dev", "scope_test"], default="scope_dev")
+    g.add_argument("--split", choices=[k for k in SPLITS if k.startswith("scope")], default="scope_dev")
     a = sub.add_parser("answers")
     a.add_argument("--run", required=True)
     a.add_argument("--split", choices=list(SPLITS), default="scope_dev")

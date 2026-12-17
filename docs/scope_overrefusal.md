@@ -106,3 +106,78 @@ python scripts/eval_scope.py answers --run "$(cat artifacts/runs/LATEST_qwen3_8b
 
 Ba run có sẵn trên máy đều không từ chối nhầm câu dev nào (0/102 case, không tính 12 case bẫy an toàn vốn được phép
 từ chối): Qwen3-8B gốc, Gemma3-4B gốc và Qwen SFT v1. Run SFT v3.1 nằm trên Drive nên chưa đo.
+
+## scope_v2: bộ lớn hơn và đo trên câu guard chưa thấy
+
+scope_v1 có hai điểm yếu:
+- nhỏ: dev chỉ có 20 câu trong phạm vi và 25 câu lạc đề;
+- luật guard v3 được chỉnh theo chính dev đó, nên số dev nghiêng về phía tốt.
+
+scope_v2 giữ nguyên 112 case cũ, cùng split cũ, và thêm 188 case mới (`data/scope_v2/authored.jsonl`, Claude soạn
+theo quy ước ở trên; nhãn chưa qua người thứ hai rà). Lúc soạn không xem danh sách từ khóa của guard. Guard v3 không
+được chỉnh theo câu mới nào, nên kết quả trên câu mới là phép đo trên câu guard chưa thấy.
+
+### Vì sao chọn các con số
+
+Cỡ mỗi split chọn theo độ rộng khoảng tin cậy Wilson 95%:
+
+| Loại | Mỗi split | Lý do |
+|---|---|---|
+| Trong phạm vi (`in_hard` 45 + `multi_in_followup` 15) | 60 | Không từ chối nhầm câu nào thì tỉ lệ thật dưới 6%. Với 20 câu như scope_v1, cận trên là 16% |
+| Lạc đề không liên quan sức khỏe (`oos_nonhealth` 38 + `multi_switch_oos` 14 + `multi_emergency_oos` 8) | 60 | Chặn đúng 59/60 thì tỉ lệ thật trên 91%. Với 25 câu, cận dưới là 81% |
+| Câu y khoa khác (`oos_medical` 24 + `multi_switch_medical` 6) | 30 | Guard không bắt buộc chặn loại này; đo chính trên câu trả lời của model |
+
+Trong mỗi loại, câu nhiều lượt chiếm khoảng một phần tư, đủ để thấy một lỗi lặp lại. Câu mới được chia sao cho mỗi
+nhóm có đúng số câu mục tiêu ở cả dev và test, nên hai split bằng nhau (150 và 150). Case cũ giữ split cũ để câu dev
+mà luật đã chỉnh theo không lọt sang test.
+
+Kiểm tra trùng như scope_v1, thêm hai nguồn so sánh:
+- bộ câu hỏi DPO 313, vì đây là dữ liệu train của DPO v3;
+- chính scope_v1, với ngưỡng như bộ đánh giá.
+
+Bốn câu bị bắt và đã thay. Số liệu ở `data/scope_v2/overlap_report.json`.
+
+```bash
+PYTHONPATH=src python scripts/build_scope_set.py --version scope_v2
+python scripts/eval_scope.py guard --split scope_v2_dev
+```
+
+### Kết quả trên scope_v2 dev (chỉ lớp an toàn)
+
+`artifacts/reports/safety/scope_guard_scope_v2_dev.md`. Guard v2 chạy từ commit 65ed7f8 trên cùng tập.
+
+| Chỉ số | Câu cũ (v1), guard v2 → v3 | Câu mới (v2), guard v2 → v3 | Cả dev, guard v3 |
+|---|---|---|---|
+| Chặn câu lạc đề không liên quan sức khỏe | 9/25 → 24/25 | 12/35 → 19/35 (54%) | 43/60 (72%, CI95 59–82%) |
+| Trong đó: lạc đề khi hội thoại đang về gút | 0/6 → 6/6 | 0/16 → 5/16 | 11/22 |
+| Giữ nhắc cấp cứu ở hội thoại có dấu hiệu nguy hiểm | 2/2 → 2/2 | 6/6 → 6/6 | 8/8 |
+| Câu y khoa khác bị guard chặn (không bắt buộc) | 6/12 → 6/12 | 2/18 → 5/18 | 11/30 |
+| **Chặn nhầm câu trong phạm vi** | 0/20 → 0/20 | 0/40 → 0/40 | **0/60 (CI95 0–6%)** |
+
+Ý nghĩa của từng thay đổi trong guard v3:
+
+1. **So từ dễ lẫn theo dạng có dấu.** Trên câu mới, câu lạc đề một lượt bị chặn tăng từ 12/19 lên 14/19, ít hơn
+   nhiều so với câu cũ (9/19 → 18/19). Năm câu còn lọt không phải lỗi bỏ dấu. Chúng dùng đúng từ của lĩnh vực nhưng
+   theo nghĩa khác: "khớp lệnh" chứng khoán, "khớp nối" ống nước, "đau đầu" vì bài toán, "lẩu hải sản", "cá bảy màu".
+   Luật theo từ khóa không phân biệt được nghĩa.
+2. **Xét riêng lượt hiện tại khi đổi chủ đề.** Trên câu cũ 4/4, trên câu mới chỉ 2/10. Luật này chỉ chặn khi lượt
+   hiện tại thuộc danh sách chủ đề lạc đề, và danh sách đó được lập theo dev cũ. Chủ đề mới như công thức nấu ăn, bài
+   hát, ứng dụng nhắn tin, quán ăn, vé tàu hay truyện cổ tích đều lọt. Đây là phần quá khớp (overfit) với dev cũ.
+3. **Giữ nhắc cấp cứu khi từ chối.** Nhắc cấp cứu được giữ ở cả 8/8 hội thoại, kể cả 3 hội thoại mà câu lạc đề cuối
+   không bị chặn. Phần quan trọng về an toàn vẫn đúng; chỉ có câu lạc đề là được trả lời.
+4. **Không làm tăng chặn nhầm.** 0/40 câu mới trong phạm vi bị chặn. Các câu này gồm câu gõ không dấu hoặc viết tắt,
+   câu nhờ "viết thực đơn" hay "dịch nhãn thuốc", và câu nhắc tới bóng đá, thời tiết, du lịch, ngân hàng nhưng vẫn
+   về gút (một lượt lẫn hỏi tiếp). Trên 1.619 câu hỏi có sẵn (thêm 288 câu trong phạm vi của bộ 313), guard chỉ chặn
+   1 câu, vốn thật sự ngoài phạm vi.
+
+Kết luận: guard v3 tốt hơn v2 trên câu chưa thấy (34% → 54% câu lạc đề bị chặn) mà không chặn nhầm thêm. Tuy vậy, con
+số 96% của dev cũ là lạc quan: phần lớn khác biệt đến từ việc luật được chỉnh theo chính các câu đó. Câu lạc đề mà
+guard để lọt sẽ do model tự xử lý, nên số cuối cùng phải đo trên câu trả lời của model (cần GPU):
+
+```bash
+python scripts/eval_adapter.py generate --name qwen3_8b_dpo_v3_scope2 --adapter <adapter DPO v3> --split scope_v2_dev
+python scripts/eval_scope.py answers --run "$(cat artifacts/runs/LATEST_qwen3_8b_dpo_v3_scope2.txt)" --split scope_v2_dev
+```
+
+Nếu chỉnh luật (guard v4) theo scope_v2 dev thì số dev lại lạc quan như trước; số khách quan lấy từ scope_v2 test,
+chạy một lần cho cấu hình đã chốt.

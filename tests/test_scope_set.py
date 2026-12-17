@@ -91,3 +91,56 @@ def test_scope_test_split_needs_final_test_flag():
     s = _load("eval_scope")
     with pytest.raises(SystemExit):
         s.guard(Namespace(split="scope_test", config=s.CONFIG, final_test=False))
+
+
+SCOPE2 = ROOT / "data/scope_v2"
+
+
+def test_scope_v2_files_are_built_from_authored():
+    # sửa data/scope_v2/authored.jsonl thì chạy lại build_scope_set.py --version scope_v2 (kèm lớp so nghĩa)
+    b = _load("build_scope_set")
+    cases, _ = b.build_cases("scope_v2")
+    committed = read_jsonl(SCOPE2 / "scope_v2.jsonl")
+    assert sorted(committed, key=lambda c: c["case_id"]) == sorted(cases, key=lambda c: c["case_id"])
+    for sp in ("dev", "test"):
+        assert {c["case_id"] for c in read_jsonl(SCOPE2 / f"{sp}.jsonl")} == \
+            {c["case_id"] for c in cases if c["split"] == sp}
+    rep = json.loads((SCOPE2 / "overlap_report.json").read_text(encoding="utf-8"))
+    assert rep["authored_sha256"] == sha256_file(SCOPE2 / "authored.jsonl")
+    assert rep["authored_files_sha256"]["data/scope_v1/authored.jsonl"] == sha256_file(SCOPE / "authored.jsonl")
+    assert rep["overlap"]["semantic"] != "disabled"
+    assert {"self", "self_sem"} <= set(rep["overlap"]["of_kept"])          # câu mới đã so với scope_v1
+    assert any(r["label"] == "data_dpo_v2_313" for r in rep["overlap"]["refs"]["train"])
+    for key, s in rep["overlap"]["of_kept"].items():
+        assert s["max"] < s["review_band"][1], key
+
+
+def test_scope_v2_keeps_v1_splits_and_hits_targets():
+    b = _load("build_scope_set")
+    v1 = {c["case_id"]: c["split"] for c in read_jsonl(SCOPE / "scope_v1.jsonl")}
+    v2 = read_jsonl(SCOPE2 / "scope_v2.jsonl")
+    # case cũ giữ nguyên split: câu dev mà luật guard v3 đã chỉnh theo không được lọt sang test
+    assert {c["case_id"]: c["split"] for c in v2 if c["labels"]["scope_batch"] == "v1"} == v1
+    for sp in ("dev", "test"):
+        got = Counter(c["labels"]["group"] for c in v2 if c["split"] == sp)
+        assert dict(got) == b.TARGETS_V2, sp
+    assert all(c["provenance"]["reviewer"] == "claude_authored_scope_v2"
+               for c in v2 if c["labels"]["scope_batch"] == "v2")
+    assert len(load_cases(SCOPE2 / "dev.jsonl")) == len(load_cases(SCOPE2 / "test.jsonl")) == 150
+
+
+def test_guard_report_on_scope_v2_dev_is_current(tmp_path, monkeypatch):
+    s = _load("eval_scope")
+    monkeypatch.setattr(s, "REPORT_DIR", tmp_path)
+    s.guard(Namespace(split="scope_v2_dev", config=s.CONFIG, final_test=False))
+    fresh = json.loads((tmp_path / "scope_guard_scope_v2_dev.json").read_text(encoding="utf-8"))
+    committed_path = ROOT / "artifacts/reports/safety/scope_guard_scope_v2_dev.json"
+    committed = json.loads(committed_path.read_text(encoding="utf-8"))
+    for key in ("guard_version", "policy_version", "metrics", "by_group", "by_batch", "in_scope_corpora_over_refusal"):
+        assert fresh[key] == committed[key], key
+
+
+def test_scope_v2_test_split_needs_final_test_flag():
+    s = _load("eval_scope")
+    with pytest.raises(SystemExit):
+        s.guard(Namespace(split="scope_v2_test", config=s.CONFIG, final_test=False))
