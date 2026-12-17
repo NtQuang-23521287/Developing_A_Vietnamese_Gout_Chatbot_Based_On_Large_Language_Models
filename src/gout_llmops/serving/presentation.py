@@ -1,11 +1,19 @@
 """Phần hiển thị dùng chung cho giao diện (không phụ thuộc Streamlit, để unit test).
 
+Giao diện hiện theo vai trò đăng nhập (serving/auth.py):
+  - người dùng (khách, hoặc tài khoản cá nhân để lưu lịch sử trò chuyện): người bệnh và người nhà. Lời lẽ dễ hiểu,
+    không có thuật ngữ kỹ thuật (guard, policy, adapter, điểm reranker, thời gian sinh), cỡ chữ lớn hơn, luôn có khung
+    "khi nào cần đi cấp cứu";
+  - bác sĩ: nghiệm thu (Đạt / Chưa đạt, sửa câu trả lời), xem được lớp an toàn đã làm gì;
+  - nhóm phát triển: trạng thái API, cấu hình đang chạy, nhãn kỹ thuật dưới câu trả lời.
+
 Khối HTML ở đây được chèn bằng st.markdown(..., unsafe_allow_html=True): mọi chữ lấy từ dữ liệu đều qua html.escape.
 Màu chữ của khối HTML hoặc là trắng trên nền đậm, hoặc là `inherit` trên nền trong suốt, nên đọc được ở cả giao diện
 sáng lẫn tối (màu chủ đạo của Streamlit đặt ở .streamlit/config.toml).
 """
 from __future__ import annotations
 
+import re
 from html import escape
 from typing import Any, NamedTuple
 
@@ -49,6 +57,57 @@ GREETING = ("Xin chào 👋 Mình là trợ lý thông tin bệnh gút. Mình tr
             "nguồn, và nhắc bạn đi khám khi có dấu hiệu nguy hiểm. Bạn chọn một câu hỏi gợi ý hoặc tự nhập câu "
             "hỏi nhé.")
 WAITING = "Đang tra cứu tài liệu và soạn câu trả lời…"
+
+# ----------------------------------------------------------------------------- chế độ người dùng
+MODE_LABELS = {"review": "Chế độ nghiệm thu (bác sĩ)", "dev": "Chế độ nhóm phát triển"}
+USER_WAITING = "Mình đang tìm trong tài liệu và soạn câu trả lời, thường mất khoảng nửa phút…"
+USER_PLACEHOLDER = "Nhập câu hỏi của bạn về bệnh gút…"
+USER_ERROR = "Xin lỗi, mình chưa trả lời được lúc này. Bạn thử gửi lại câu hỏi sau ít phút nhé."
+USER_OFFLINE = "Trợ lý tạm thời chưa hoạt động. Bạn vui lòng quay lại sau ít phút."
+USER_LOADING = "Trợ lý đang khởi động, bạn chờ trong giây lát nhé. Trang sẽ tự cập nhật khi sẵn sàng."
+MOCK_NOTE = "Đây là bản chạy thử giao diện: câu trả lời chỉ để minh hoạ, chưa phải từ mô hình thật."
+# Theo các luật "cấp cứu" của lớp an toàn (safety/guard.py), viết lại cho người bệnh đọc.
+EMERGENCY_SIGNS: tuple[str, ...] = (
+    "Sốt cao, rét run, nhất là khi khớp sưng nóng đỏ",
+    "Đau ngực, khó thở, ngất",
+    "Lú lẫn, nói khó, méo miệng, yếu tay chân",
+    "Nổi ban, phồng rộp, bong da hoặc loét miệng sau khi dùng thuốc",
+    "Nôn ra máu, đi ngoài phân đen",
+    "Tiểu ra máu, tiểu rất ít hoặc không tiểu được",
+    "Đang uống colchicine mà tiêu chảy, nôn nhiều hoặc yếu cơ",
+)
+ABOUT = ("Trợ lý trả lời dựa trên tài liệu hướng dẫn chẩn đoán và điều trị bệnh gút, và ghi nguồn bên dưới mỗi câu "
+         "trả lời. Trợ lý chỉ trả lời câu hỏi về bệnh gút, acid uric, ăn uống và thuốc điều trị gút. Trợ lý không "
+         "khám bệnh, không kê đơn; mọi thay đổi thuốc cần hỏi bác sĩ điều trị.")
+
+
+# ----------------------------------------------------------------------------- tài khoản, lịch sử trò chuyện
+LOGIN_FAILED = "Sai tên đăng nhập hoặc mật khẩu."
+SAVE_TITLE = "Lưu lại các cuộc trò chuyện"
+SAVE_BODY = "Đăng nhập hoặc tạo tài khoản để xem lại và hỏi tiếp các cuộc trò chuyện cũ."
+GUEST_NOTE = "Không có tài khoản vẫn hỏi được, nhưng cuộc trò chuyện sẽ mất khi tải lại trang."
+CONSENT = ("Tôi đồng ý cho lưu các cuộc trò chuyện của tôi trên máy chủ của nhóm thực hiện đề tài, để xem lại sau. "
+           "Tôi xoá được từng cuộc trò chuyện bất cứ lúc nào.")
+STAFF_NOTE = "Tài khoản bác sĩ và nhóm phát triển do nhóm cấp, không tự tạo được."
+NO_HISTORY = "Chưa có cuộc trò chuyện nào. Câu hỏi đầu tiên của bạn sẽ được lưu ở đây."
+
+
+def save_prompt_html() -> str:
+    return f'<div class="gout-save"><b>💾 {SAVE_TITLE}</b><span>{SAVE_BODY}</span></div>'
+
+
+def account_html(name: str, role_label: str) -> str:
+    return (f'<div class="gout-account"><span>👤</span><div><b>{escape(name)}</b>'
+            f'<small>{escape(role_label)}</small></div></div>')
+
+
+def user_source_label(label: str) -> str:
+    """Tên nguồn cho người bệnh: bỏ tên file. Hai PDF trong nước chưa xác minh nhà phát hành nên không ghi tên cơ
+    quan, chỉ đánh số."""
+    m = re.search(r"\(gout_guideline_(\d+)\.pdf\)", label or "")
+    if m:
+        return f"Tài liệu hướng dẫn chẩn đoán và điều trị bệnh gút (tài liệu {m.group(1)})"
+    return re.sub(r"\s*\([^()]*\.(pdf|txt|docx?)\)", "", label or "").strip() or "Tài liệu hướng dẫn điều trị"
 
 
 # ----------------------------------------------------------------------------- lớp an toàn -> lời cho người xem
@@ -125,6 +184,14 @@ def snippet(text: str, limit: int = 500) -> str:
     return t if len(t) <= limit else t[:limit].rsplit(" ", 1)[0] + "…"
 
 
+def user_snippet(text: str, limit: int = 300) -> str:
+    """Đoạn trích cho người đọc: đoạn tài liệu thường bị cắt giữa chữ ("ng không dùng…"), bỏ mẩu chữ dở ở đầu."""
+    t = " ".join((text or "").split())
+    if t[:1].islower() and " " in t[:20]:
+        t = "…" + t.split(" ", 1)[1]
+    return snippet(t, limit)
+
+
 def short_latency(seconds: float | None) -> str:
     if seconds is None:
         return ""
@@ -140,15 +207,31 @@ def relevance(score: float | None) -> float | None:
 
 
 # ----------------------------------------------------------------------------- khối HTML
-def hero_html(compact: bool = False) -> str:
+USER_CHIPS = ("📚 Dựa trên tài liệu hướng dẫn điều trị", "🚑 Nhắc đi khám khi có dấu hiệu nguy hiểm",
+              "💬 Hỏi tiếp nhiều câu liền nhau")
+DEV_CHIPS = ("📚 Trả lời theo tài liệu, ghi rõ nguồn", "🛡️ Có lớp an toàn", "💬 Hỏi nối tiếp nhiều lượt")
+SUBTITLE = "Giải đáp thắc mắc về bệnh gút: ăn uống, thuốc, cơn đau và khi nào cần đi khám."
+
+
+def hero_html(compact: bool = False, user: bool = False) -> str:
     if compact:
         return ('<div class="gout-hero gout-hero-compact"><div class="gout-hero-title">'
                 '<span class="gout-hero-mini">🩺</span>Trợ lý thông tin bệnh gút</div></div>')
-    chips = "".join(f"<span>{c}</span>" for c in ("📚 Trả lời theo tài liệu, ghi rõ nguồn", "🛡️ Có lớp an toàn",
-                                                   "💬 Hỏi nối tiếp nhiều lượt"))
+    chips = "".join(f"<span>{c}</span>" for c in (USER_CHIPS if user else DEV_CHIPS))
+    sub = f'<div class="gout-hero-sub">{escape(SUBTITLE)}</div>' if user else ""
     return ('<div class="gout-hero"><div class="gout-hero-icon">🩺</div>'
-            '<div class="gout-hero-title">Trợ lý thông tin bệnh gút</div>'
+            f'<div class="gout-hero-title">Trợ lý thông tin bệnh gút</div>{sub}'
             f'<div class="gout-hero-chips">{chips}</div></div>')
+
+
+def emergency_box_html(signs: tuple[str, ...] = EMERGENCY_SIGNS) -> str:
+    items = "".join(f"<li>{escape(x)}</li>" for x in signs)
+    return ('<div class="gout-sos"><b>🚑 Gọi 115 hoặc đến cơ sở y tế ngay nếu có:</b>'
+            f'<ul>{items}</ul><a class="gout-call gout-call-block" href="tel:115">📞 Gọi 115</a></div>')
+
+
+def mode_html(mode: str) -> str:
+    return f'<div class="gout-mode">{escape(MODE_LABELS.get(mode, ""))}</div>' if mode in MODE_LABELS else ""
 
 
 def note_html(text: str = DISCLAIMER) -> str:
@@ -172,8 +255,13 @@ def waiting_html(text: str = WAITING) -> str:
             f'<span class="gout-shimmer">{escape(text)}</span></div>')
 
 
-BRAND_HTML = ('<div class="gout-brand"><span class="gout-logo">🩺</span><div>Trợ lý bệnh gút'
-              '<small>Chatbot RAG tiếng Việt</small></div></div>')
+def brand_html(subtitle: str = "Chatbot RAG tiếng Việt") -> str:
+    return (f'<div class="gout-brand"><span class="gout-logo">🩺</span><div>Trợ lý bệnh gút'
+            f'<small>{escape(subtitle)}</small></div></div>')
+
+
+BRAND_HTML = brand_html()
+USER_BRAND_HTML = brand_html("Thông tin sức khoẻ để tham khảo")
 
 
 def stats_html(questions: int, alerts: int) -> str:
@@ -197,6 +285,13 @@ def status_html(health: dict[str, Any]) -> str:
 
 
 # ----------------------------------------------------------------------------- CSS
+# Chỉ chèn ở chế độ người dùng: chữ trong khung chat to và thoáng hơn (nhiều người bệnh gút lớn tuổi).
+USER_CSS = """<style>
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] li { font-size: 1.06rem; line-height: 1.7; }
+[data-testid="stChatInput"] textarea { font-size: 1.05rem; }
+</style>"""
+
 # Bộ chọn dựa trên data-testid / aria-label của Streamlit 1.65 và lớp st-key-<key> của container có key.
 CSS = """<style>
 @keyframes gout-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
@@ -234,8 +329,49 @@ CSS = """<style>
 .gout-hero-compact::after { display: none; }
 .gout-hero-compact .gout-hero-title { font-size: 1.12rem; margin: 0; display: flex; align-items: center; gap: 10px; }
 .gout-hero-mini { display: inline-block; animation: gout-float 4.5s ease-in-out infinite; }
+.gout-hero-sub { position: relative; z-index: 1; margin: -6px 92px 14px 0; font-size: 1.02rem; line-height: 1.5;
+  opacity: .92; }
 .gout-note { display: flex; gap: 8px; align-items: flex-start; margin: 12px 4px 4px; font-size: .84rem;
   line-height: 1.5; opacity: .78; }
+.gout-demo { margin: 8px 4px 0; padding: 8px 12px; border-radius: 12px; font-size: .86rem;
+  background: rgba(245, 158, 11, .13); border: 1px solid rgba(245, 158, 11, .45); }
+
+.gout-sos { padding: 12px 14px; border-radius: 14px; margin: .4rem 0 .9rem; font-size: .9rem; line-height: 1.5;
+  background: rgba(239, 68, 68, .09); border: 1px solid rgba(239, 68, 68, .35); }
+.gout-sos ul { margin: 6px 0 10px; padding-left: 1.1rem; }
+.gout-sos li { margin: 2px 0; }
+a.gout-call.gout-call-block { display: block; text-align: center; background: #dc2626; color: #fff; }
+a.gout-call.gout-call-block:hover { color: #fff; background: #b91c1c; transform: none; }
+.gout-account { display: flex; align-items: center; gap: 10px; margin-bottom: .6rem; }
+/* gợi ý phím tắt tiếng Anh của Streamlit ("Press Enter to submit form") */
+[data-testid="InputInstructions"] { display: none; }
+.gout-account span { font-size: 1.3rem; }
+.gout-account b { display: block; line-height: 1.3; }
+.gout-account small { display: block; font-size: .78rem; opacity: .75; }
+.gout-save { padding: 12px 14px; border-radius: 14px; margin: .2rem 0 .5rem; font-size: .9rem; line-height: 1.5;
+  background: rgba(13, 148, 136, .08); border: 1px solid rgba(13, 148, 136, .3); }
+.gout-save b, .gout-save span { display: block; }
+.gout-save span { opacity: .8; margin-top: 2px; }
+.gout-group { font-size: .76rem; font-weight: 600; letter-spacing: .02em; opacity: .6; margin: .7rem 0 .35rem 4px; }
+
+/* ----- danh sách cuộc trò chuyện ở thanh bên: một dòng một cuộc, chữ dài thì cắt "…" ----- */
+.st-key-conv-list { gap: 2px; }
+.st-key-conv-list [data-testid="stHorizontalBlock"] { gap: 0; align-items: center; }
+.st-key-conv-list :is([class*="st-key-conv_open_"], [class*="st-key-conv_cur_"]) button { justify-content: flex-start;
+  text-align: left; min-height: 2.1rem; padding: 3px 10px; border-radius: 10px; }
+.st-key-conv-list :is([class*="st-key-conv_open_"], [class*="st-key-conv_cur_"]) button > div,
+.st-key-conv-list :is([class*="st-key-conv_open_"], [class*="st-key-conv_cur_"]) button > div span {
+  justify-content: flex-start; min-width: 0; max-width: 100%; overflow: hidden; }
+.st-key-conv-list :is([class*="st-key-conv_open_"], [class*="st-key-conv_cur_"]) button > div { width: 100%; }
+.st-key-conv-list :is([class*="st-key-conv_open_"], [class*="st-key-conv_cur_"]) button p { text-align: left;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.st-key-conv-list [class*="st-key-conv_open_"] button:hover { background: rgba(13, 148, 136, .10); }
+.st-key-conv-list [class*="st-key-conv_cur_"] button { background: rgba(13, 148, 136, .16); font-weight: 600; }
+.st-key-conv-list [data-testid="stPopoverButton"] { padding: 4px; }
+.st-key-conv-list [data-testid="stPopoverButton"] div[aria-hidden="true"] { display: none; }   /* mũi tên ⌄ */
+
+.gout-mode { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: .8rem; font-weight: 600;
+  margin-bottom: .8rem; background: rgba(124, 58, 237, .14); border: 1px solid rgba(124, 58, 237, .4); }
 
 /* ----- nút gợi ý ở màn hình đầu: cả nút là một thẻ ----- */
 [class*="st-key-example_"] button { justify-content: flex-start; align-items: center; gap: 12px; text-align: left;
@@ -322,6 +458,7 @@ a.gout-call:hover { transform: scale(1.05); color: #991b1b; text-decoration: non
   .gout-hero { padding: 18px 18px 16px; border-radius: 18px; }
   .gout-hero-icon { font-size: 2.2rem; right: 16px; top: 14px; }
   .gout-hero-title { font-size: 1.35rem; margin-right: 50px; }
+  .gout-hero-sub { margin-right: 0; font-size: .95rem; }
   .gout-hero-chips span { font-size: .78rem; padding: 4px 10px; }
   [class*="st-key-example_"] button { min-height: 0; }
   .gout-alert { flex-wrap: wrap; }

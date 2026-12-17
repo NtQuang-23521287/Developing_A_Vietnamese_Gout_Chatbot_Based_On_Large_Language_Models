@@ -54,3 +54,11 @@ checkpoints/
 logs/
 bin/
 artifacts/feedback/
+
+# Tài khoản bác sĩ / nhóm của giao diện chatbot (mật khẩu đã băm, vẫn không đưa lên git)
+.streamlit/ui_users.json
+.streamlit/ui_users.tmp
+.streamlit/ui_sessions.json
+.streamlit/ui_sessions.tmp
+# Lịch sử trò chuyện của người dùng đã đăng nhập (dữ liệu sức khoẻ cá nhân)
+artifacts/conversations/
