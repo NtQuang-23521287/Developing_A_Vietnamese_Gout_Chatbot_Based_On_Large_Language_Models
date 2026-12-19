@@ -8,7 +8,7 @@
 #
 # Giao diện ở http://<máy chủ>:8501 (đổi cổng bằng UI_PORT). API không mở ra ngoài, chỉ giao diện gọi tới.
 # Mô hình nạp xong khi `docker compose ps` báo api "(healthy)"; trước đó giao diện báo "Trợ lý đang khởi động".
-# Tài khoản, lịch sử trò chuyện, phiếu nghiệm thu nằm trong volume chatbot-state; mô hình tải về nằm trong hf-cache.
+# Tài khoản, lịch sử trò chuyện, phiếu đánh giá nằm trong volume chatbot-state; mô hình tải về nằm trong hf-cache.
 name: gout-chatbot
 
 services:

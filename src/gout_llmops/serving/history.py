@@ -4,7 +4,7 @@ Mỗi cuộc trò chuyện là một file JSON: <thư mục>/<tên đăng nhập
 (không đưa lên git; đổi bằng GOUT_UI_HISTORY; notebook 05 chép lên Drive). Một file gồm:
   id, title (câu hỏi đầu, rút gọn; người dùng đổi được), created_at, updated_at (giờ UTC),
   messages (đúng như st.session_state.messages: câu hỏi, câu trả lời cuối kèm nguồn và kết quả lớp an toàn),
-  feedback ({message_id: feedback_id}: câu nào bác sĩ đã nghiệm thu).
+  feedback ({message_id: feedback_id}: câu nào đã lưu đánh giá).
 Chỉ giao diện đọc và ghi các file này; người dùng chỉ thấy thư mục của chính mình.
 """
 from __future__ import annotations

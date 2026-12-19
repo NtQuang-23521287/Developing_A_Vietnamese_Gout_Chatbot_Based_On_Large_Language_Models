@@ -56,7 +56,7 @@ chỉ sống khi tiến trình còn chạy. Log ở `logs/chatbot_{api,ui,tunnel
 |---|---|
 | `GET /health` | `status`: `loading` / `ready` / `error`; khi ready kèm mô hình, adapter, cách truy xuất, phiên bản guard và policy |
 | `POST /api/chat` | vào `{question, history}`; ra `answer` (câu cuối), `answer_raw` (trước lớp an toàn), `safety` (hành động, cờ, luật, mức độ), `sources`, `latency_seconds` |
-| `POST /api/feedback` | nghiệm thu: `verdict` = `dat` / `chua_dat`; chưa đạt thì cần `corrected_answer` hoặc `note` |
+| `POST /api/feedback` | phiếu đánh giá: `verdict` = `dat` / `chua_dat`; chưa đạt thì cần `corrected_answer` hoặc `note` |
 
 Mô hình được nạp ở luồng nền; trong lúc nạp `/api/chat` trả 503. Mô hình sinh tuần tự (một câu hỏi một lúc), nên
 nhiều người dùng cùng lúc sẽ phải chờ nhau.
@@ -64,21 +64,22 @@ nhiều người dùng cùng lúc sẽ phải chờ nhau.
 ## Giao diện
 
 Giao diện dành cho người dùng cuối (người bệnh, người nhà) và làm theo cách của ChatGPT: mở link là hỏi được ngay,
-không cần tài khoản; muốn lưu lịch sử thì đăng nhập hoặc tự tạo tài khoản. Bác sĩ nghiệm thu và nhóm phát triển dùng
-cùng giao diện nhưng phải đăng nhập bằng tài khoản do nhóm cấp, để màn hình người bệnh không có thuật ngữ kỹ thuật và
-người ngoài không ghi được phiếu nghiệm thu.
+không cần tài khoản; muốn lưu lịch sử thì đăng nhập hoặc tự tạo tài khoản. Nhóm phát triển dùng cùng giao diện nhưng
+phải đăng nhập bằng tài khoản do nhóm cấp, để màn hình người bệnh không có thuật ngữ kỹ thuật và người ngoài không ghi
+được phiếu đánh giá. Không có vai trò bác sĩ riêng: bác sĩ góp ý theo từng phần việc của nhóm (ví dụ vòng duyệt dữ
+liệu SFT, `docs/sft_v2_doctor_review.md`), không chấm từng câu trả lời trên giao diện; khi xem chatbot, bác sĩ mở link
+như người dùng.
 
 | Vai trò | Vào bằng | Thấy gì |
 |---|---|---|
 | khách | mở link, **không cần tài khoản** | câu trả lời, cảnh báo khi có dấu hiệu nguy hiểm, nguồn tham khảo ghi bằng tên tài liệu, khung "khi nào cần đi cấp cứu" có nút Gọi 115. Không lưu gì: tải lại trang là mất cuộc trò chuyện |
 | tài khoản cá nhân | tự tạo ở "Tạo tài khoản" (thanh bên) | như khách, thêm danh sách cuộc trò chuyện cũ ở thanh bên |
-| bác sĩ | tài khoản `bac_si` do nhóm cấp | như tài khoản cá nhân, thêm ô Đạt / Chưa đạt, câu trả lời sửa lại, công tắc "lớp an toàn đã làm gì"; tên người nghiệm thu lấy từ tài khoản |
-| nhóm | tài khoản `nhom` do nhóm cấp | thêm trạng thái API, cấu hình đang chạy (mô hình, adapter, guard, policy), nhãn dưới câu trả lời (số nguồn, thời gian trả lời), độ liên quan của nguồn, chi tiết lớp an toàn, chế độ nghiệm thu |
+| nhóm | tài khoản `nhom` do nhóm cấp | thêm trạng thái API, cấu hình đang chạy (mô hình, adapter, guard, policy), nhãn dưới câu trả lời (số nguồn, thời gian trả lời), độ liên quan của nguồn, chi tiết lớp an toàn; công tắc "Ghi đánh giá câu trả lời" (tắt sẵn) |
 
 Lịch sử trò chuyện (`src/gout_llmops/serving/history.py`), như ChatGPT và Gemini:
 - Thanh bên liệt kê các cuộc trò chuyện, mới nhất trước, nhóm theo Hôm nay / Hôm qua / 7 ngày qua / 30 ngày qua / Cũ
   hơn (theo giờ máy người xem). Bấm vào để mở lại và hỏi tiếp; nút "⋯" để đổi tên hoặc xoá.
-- Tên mặc định là câu hỏi đầu tiên. Cuộc trò chuyện được ghi sau mỗi câu trả lời và sau mỗi lần bác sĩ lưu nghiệm thu.
+- Tên mặc định là câu hỏi đầu tiên. Cuộc trò chuyện được ghi sau mỗi câu trả lời và sau mỗi lần lưu đánh giá.
 - Khách đang hỏi dở mà đăng nhập hoặc tạo tài khoản thì cuộc trò chuyện đó được lưu luôn vào tài khoản.
 - Mỗi cuộc là một file JSON `<thư mục>/<tên đăng nhập>/<mã>.json` (mặc định `artifacts/conversations/`, đổi bằng
   `GOUT_UI_HISTORY`, không đưa lên git), gồm câu hỏi, câu trả lời cuối, nguồn và kết quả lớp an toàn.
@@ -89,9 +90,10 @@ Lịch sử trò chuyện (`src/gout_llmops/serving/history.py`), như ChatGPT v
 Tài khoản (`src/gout_llmops/serving/auth.py`):
 - Lưu ở `.streamlit/ui_users.json` (đổi bằng `GOUT_UI_USERS`), không đưa lên git. Mật khẩu băm PBKDF2-SHA256
   200.000 vòng, có salt riêng. Tên đăng nhập 3–32 ký tự, chữ không dấu, số, `.`, `_`, `-`; mật khẩu ít nhất 8 ký tự.
-- Tự đăng ký chỉ tạo được tài khoản cá nhân. Tài khoản bác sĩ, nhóm: `python scripts/ui_users.py add bacsi --role
-  bac_si --name "BS. ..."` (hỏi mật khẩu). Xoá: `remove`; xem danh sách (cả tài khoản cá nhân): `list`.
-- Notebook 05 tạo sẵn `bacsi` và `nhom` từ Colab Secrets `UI_DOCTOR_PASSWORD`, `UI_TEAM_PASSWORD`.
+- Tự đăng ký chỉ tạo được tài khoản cá nhân. Tài khoản nhóm: `python scripts/ui_users.py add quang --role nhom
+  --name "Quang"` (hỏi mật khẩu). Xoá: `remove`; xem danh sách (cả tài khoản cá nhân): `list`.
+- Notebook 05 tạo sẵn `nhom` từ Colab Secret `UI_TEAM_PASSWORD`. Tài khoản vai trò `bac_si` của bản cũ (đã bỏ) còn
+  trong file thì bị bỏ qua khi đọc, không đăng nhập được.
 - "Giữ đăng nhập trên máy này" (bật sẵn): cookie `gout_phien` 30 ngày chứa một mã ngẫu nhiên; máy chủ chỉ lưu bản
   băm SHA-256 của mã ở `.streamlit/ui_sessions.json` (`GOUT_UI_SESSIONS`). Tải lại trang hay mở tab mới vẫn còn đăng
   nhập. "Đăng xuất" xoá mã ở cả trình duyệt và máy chủ. Trên Colab, link công khai đổi mỗi lần chạy nên phải đăng
@@ -155,10 +157,10 @@ docker compose logs tunnel | grep trycloudflare               # lấy link
 docker compose --profile gpu --profile mock --profile tunnel down   # dừng; dữ liệu trong volume vẫn còn
 ```
 
-Tài khoản bác sĩ, nhóm (mật khẩu được hỏi, không ghi trên dòng lệnh):
+Tài khoản nhóm (mật khẩu được hỏi, không ghi trên dòng lệnh):
 
 ```bash
-docker compose exec ui python scripts/ui_users.py add bacsi --role bac_si --name "BS. ..."
+docker compose exec ui python scripts/ui_users.py add nhom --role nhom
 docker compose exec ui python scripts/ui_users.py list
 ```
 
@@ -166,14 +168,14 @@ docker compose exec ui python scripts/ui_users.py list
 |---|---|
 | Giao diện | cổng 8501 (đổi bằng `UI_PORT`); là cổng duy nhất mở ra ngoài |
 | API | chỉ trong mạng nội bộ của compose (`http://api:8000`); ở chế độ thử là service `api-mock` cùng tên mạng `api` |
-| Tài khoản, phiên đăng nhập, lịch sử trò chuyện, phiếu nghiệm thu | volume `chatbot-state` (`/state` trong container) |
+| Tài khoản, phiên đăng nhập, lịch sử trò chuyện, phiếu đánh giá | volume `chatbot-state` (`/state` trong container) |
 | Mô hình tải về | volume `hf-cache` |
 | `HF_TOKEN` (không bắt buộc) | biến môi trường khi chạy `docker compose`, hoặc file `.env` cạnh `compose.yaml` |
 
 Những gì **không** vào image: `.dockerignore` là danh sách trắng (chỉ `src/`, `configs/`, `prompts/`, KB, adapter,
-`.streamlit/config.toml`, `scripts/ui_users.py`), nên dữ liệu, `.env`, tài khoản, lịch sử, phiếu nghiệm thu, `.git`
+`.streamlit/config.toml`, `scripts/ui_users.py`), nên dữ liệu, `.env`, tài khoản, lịch sử, phiếu đánh giá, `.git`
 không bao giờ bị đóng vào image. Container chạy bằng người dùng thường (uid 1000), mã nguồn chỉ đọc; chỉ ghi được
-`/state` và cache mô hình. Lấy dữ liệu ra (ví dụ phiếu nghiệm thu):
+`/state` và cache mô hình. Lấy dữ liệu ra (ví dụ phiếu đánh giá):
 `docker compose cp api:/state/feedback/feedback.jsonl ./feedback.jsonl`.
 
 `tests/test_docker.py` kiểm tra các chỗ phải khớp nhau: adapter trong `serve_v1.yaml`, `ARG ADAPTER_DIR` của
@@ -181,16 +183,17 @@ Dockerfile và `.dockerignore`; phiên bản thư viện đủ so với `pyproje
 chỉ giao diện mở cổng. Đổi adapter thì sửa cả ba chỗ (test sẽ báo nếu quên).
 
 Đã kiểm tra trên máy không GPU (2026-12-19): build hai image; chạy `--profile mock`: API trả lời, câu cấp cứu bật cảnh
-báo đỏ, câu "giá vàng" bị từ chối, phiếu nghiệm thu ghi vào volume; trên trình duyệt: hỏi khi chưa đăng nhập, tạo tài
+báo đỏ, câu "giá vàng" bị từ chối, phiếu đánh giá ghi vào volume; trên trình duyệt: hỏi khi chưa đăng nhập, tạo tài
 khoản (cuộc trò chuyện đang dở được lưu), tải lại trang vẫn còn đăng nhập. Image `api` build được (17 phút, phần lớn là tải torch), `pip check`
 không báo xung đột, đúng phiên bản thư viện như trên, import đủ các module của đường chạy thật, kiểm tra đúng sha256
 của adapter; thay adapter bằng con trỏ LFS thì build dừng ở bước kiểm tra. **Chưa chạy với GPU** (máy kiểm tra không
 có GPU): nạp mô hình và sinh câu trả lời trong container chưa được thử.
 
-## Dữ liệu nghiệm thu
+## Phiếu đánh giá (không bắt buộc)
 
-Mỗi đánh giá (tài khoản bác sĩ hoặc nhóm) là một dòng trong `artifacts/feedback/feedback.jsonl` (không đưa lên git; notebook 05 chép lên Drive):
-câu hỏi, lịch sử, câu trả lời cuối và câu trả lời gốc, kết luận, câu trả lời sửa lại, ghi chú, người nghiệm thu,
+Không có vòng nghiệm thu từng câu trên giao diện. Tài khoản nhóm bật "Ghi đánh giá câu trả lời" khi muốn ghi lại nhận
+xét về một câu trả lời (ví dụ lúc thử các câu khó, hoặc ghi lại góp ý của bác sĩ). Mỗi đánh giá là một dòng trong
+`artifacts/feedback/feedback.jsonl` (không đưa lên git; notebook 05 chép lên Drive):
+câu hỏi, lịch sử, câu trả lời cuối và câu trả lời gốc, kết luận, câu trả lời sửa lại, ghi chú, người đánh giá,
 hành động của lớp an toàn, chunk đã dùng, và cấu hình đang chạy (mô hình, adapter, phiên bản guard và policy).
-Câu "Chưa đạt" kèm câu trả lời sửa lại dùng được làm cặp chosen/rejected cho vòng DPO tiếp theo, và để đo mức đồng
-thuận giữa bác sĩ và Judge v2.
+Câu "Chưa đạt" kèm câu trả lời sửa lại dùng được làm cặp chosen/rejected nếu sau này làm thêm một vòng DPO.

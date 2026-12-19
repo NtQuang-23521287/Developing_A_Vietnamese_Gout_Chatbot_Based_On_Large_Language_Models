@@ -8,10 +8,9 @@ hoặc tự tạo tài khoản thì cuộc trò chuyện được lưu (serving/
   - người dùng (khách hoặc tài khoản cá nhân): người bệnh và người nhà. Chỉ có câu trả lời (đã qua lớp an toàn), cảnh
     báo khi có dấu hiệu nguy hiểm, nguồn tham khảo ghi bằng tên tài liệu, khung "khi nào cần đi cấp cứu". Không có
     thuật ngữ kỹ thuật, trạng thái máy chủ hay cấu hình mô hình;
-  - bác sĩ (tài khoản do nhóm cấp): nghiệm thu Đạt / Chưa đạt và sửa câu trả lời (đề cương, Giai đoạn 5 bước 3), xem
-    được lớp an toàn đã làm gì; tên người nghiệm thu lấy từ tài khoản;
   - nhóm (tài khoản do nhóm cấp): trạng thái API, cấu hình, nhãn kỹ thuật (thời gian trả lời, độ liên quan của
-    nguồn), chi tiết lớp an toàn và chế độ nghiệm thu.
+    nguồn), chi tiết lớp an toàn; bật khi cần ô ghi đánh giá Đạt / Chưa đạt, câu trả lời sửa lại (tên người đánh giá
+    lấy từ tài khoản). Không có vai trò bác sĩ: bác sĩ góp ý theo từng phần việc, không chấm từng câu trên giao diện.
 
 Màu và phông chữ ở .streamlit/config.toml (sáng/tối theo máy người xem); CSS và các khối HTML ở presentation.py.
 Câu trả lời mới hiện dần từng chữ (tắt bằng GOUT_UI_TYPING=0). Đó chỉ là hiệu ứng hiển thị: API trả về khi mô hình đã
@@ -190,7 +189,7 @@ def auth_page() -> None:
 if st.session_state.get("auth_page") and not HISTORY:
     auth_page()
     st.stop()
-MODE = "dev" if auth.can(SESSION, "system") else "review" if auth.can(SESSION, "review") else "user"
+MODE = "dev" if auth.can(SESSION, "system") else "user"
 USER = MODE == "user"
 if USER:
     st.html(USER_CSS)
@@ -248,11 +247,11 @@ def typewriter(text: str) -> Iterator[str]:
 
 
 def render_sources(sources: list[dict[str, Any]]) -> None:
-    if MODE != "dev":                  # bác sĩ thấy nguồn đúng như người bệnh thấy, đoạn trích dài hơn
+    if USER:
         with st.expander(f"Nguồn tham khảo ({len(sources)})", icon=":material/menu_book:"):
             for s in sources:
                 st.markdown(f"**{s['rank']}. {user_source_label(s['label'])}**")
-                st.caption(f"“{user_snippet(s.get('text', ''), 300 if USER else 600)}”")
+                st.caption(f"“{user_snippet(s.get('text', ''), 300)}”")
         return
     with st.expander(f"Nguồn tài liệu đã dùng ({len(sources)})", icon=":material/menu_book:"):
         for s in sources:
@@ -297,10 +296,10 @@ def render_feedback(msg: dict[str, Any], reviewer: str) -> None:
     if not mid:
         return
     if mid in st.session_state.feedback_saved:
-        st.markdown(":green-badge[:material/task_alt: Đã lưu đánh giá nghiệm thu]")
+        st.markdown(":green-badge[:material/task_alt: Đã lưu đánh giá]")
         return
     with st.form(key=f"fb_{mid}"):
-        st.markdown("**🩺 Nghiệm thu câu trả lời**")
+        st.markdown("**📝 Đánh giá câu trả lời**")
         verdict = st.radio("Đánh giá", list(VERDICT_LABELS), format_func=VERDICT_LABELS.get, horizontal=True,
                            key=f"v_{mid}")
         corrected = st.text_area("Câu trả lời sửa lại (bắt buộc nếu chưa đạt, hoặc ghi lý do bên dưới)",
@@ -319,7 +318,7 @@ def render_feedback(msg: dict[str, Any], reviewer: str) -> None:
                 st.session_state.feedback_saved[mid] = res.get("feedback_id")
                 save_conversation()
                 st.success("Đã lưu đánh giá.")
-                st.toast("Đã lưu đánh giá nghiệm thu", icon="✅")
+                st.toast("Đã lưu đánh giá", icon="✅")
             except Exception as e:  # noqa: BLE001
                 st.error(f"Chưa lưu được: {e}")
 
@@ -356,7 +355,7 @@ def new_chat() -> None:
 
 # ----------------------------------------------------------------------------- lịch sử trò chuyện
 def save_conversation() -> None:
-    """Người đã đăng nhập: ghi cuộc trò chuyện sau mỗi câu trả lời và mỗi lần nghiệm thu. Khách: không ghi gì."""
+    """Người đã đăng nhập: ghi cuộc trò chuyện sau mỗi câu trả lời và mỗi lần lưu đánh giá. Khách: không ghi gì."""
     if not HISTORY or not st.session_state.messages:
         return
     user, cid = SESSION["username"], st.session_state.get("conv_id")
@@ -448,15 +447,12 @@ with st.sidebar:
         st.markdown(emergency_box_html(), unsafe_allow_html=True)
         with st.expander("Về trợ lý này", icon=":material/info:"):
             st.markdown(ABOUT)
-    elif MODE == "review":
-        st.divider()
-        show_details = st.toggle("Hiện lớp an toàn đã làm gì", value=False)
-        review_mode = True
     else:
         st.divider()
         show_details = st.toggle("Hiện chi tiết lớp an toàn", value=False)
-        review_mode = st.toggle("Chế độ nghiệm thu (bác sĩ)", value=False,
-                                help="Đánh giá Đạt / Chưa đạt và sửa câu trả lời; kết quả lưu trên máy chủ.")
+        review_mode = st.toggle("Ghi đánh giá câu trả lời", value=False,
+                                help="Không bắt buộc. Đánh dấu Đạt / Chưa đạt, sửa câu trả lời, ghi chú; kết quả lưu "
+                                     "trên máy chủ (feedback.jsonl).")
         if ready:
             with st.expander("Cấu hình đang chạy", icon=":material/tune:"):
                 rows = [("🧠", "Mô hình", f"`{health.get('model')}`")]
@@ -467,7 +463,7 @@ with st.sidebar:
                          ("🛡️", "Lớp an toàn", f"`{health.get('guard_version')}`, `{health.get('policy_version')}`"
                           + ("" if health.get("uncertainty_refusal") else "; từ chối theo độ bất định đang tắt"))]
                 st.caption("  \n".join(f"{icon} **{name}:** {value}" for icon, name, value in rows))
-    reviewer = SESSION.get("name") or ""          # người nghiệm thu = tài khoản đang đăng nhập
+    reviewer = SESSION.get("name") or ""          # người đánh giá = tài khoản đang đăng nhập
     if SESSION.get("username"):
         st.divider()
         st.markdown(account_html(SESSION["name"], auth.ROLES[SESSION["role"]]), unsafe_allow_html=True)

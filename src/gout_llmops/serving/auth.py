@@ -4,9 +4,11 @@ thì lưu lịch sử trò chuyện).
 Vai trò:
   - nguoi_dung: khách, không có tài khoản. Hỏi đáp bình thường, không lưu lịch sử (tải lại trang là mất).
   - ca_nhan:    tài khoản người bệnh, người nhà tự tạo ở trang "Tạo tài khoản". Lưu và mở lại cuộc trò chuyện cũ.
-  - bac_si:     bác sĩ nghiệm thu: thêm ô Đạt / Chưa đạt, sửa câu trả lời, xem lớp an toàn đã làm gì.
-  - nhom:       nhóm phát triển: thêm trạng thái API, cấu hình đang chạy, nhãn kỹ thuật dưới câu trả lời.
-Tài khoản bác sĩ và nhóm chỉ tạo được bằng scripts/ui_users.py (hoặc notebook 05), không tự đăng ký được.
+  - nhom:       nhóm phát triển: thêm trạng thái API, cấu hình đang chạy, nhãn kỹ thuật dưới câu trả lời, chi tiết
+                lớp an toàn và (bật khi cần) ô ghi đánh giá Đạt / Chưa đạt.
+Tài khoản nhóm chỉ tạo được bằng scripts/ui_users.py (hoặc notebook 05), không tự đăng ký được.
+Không có vai trò bác sĩ riêng: bác sĩ góp ý theo từng phần việc của nhóm, không chấm từng câu trên giao diện. Tài khoản
+vai trò bac_si cũ (đã bỏ) còn trong file thì bị bỏ qua khi đọc, không đăng nhập được nữa.
 
 Tài khoản nằm trong một file JSON trên máy chủ (mặc định .streamlit/ui_users.json, không đưa lên git; đổi bằng
 GOUT_UI_USERS). Mật khẩu chỉ lưu dạng băm PBKDF2-SHA256 có salt.
@@ -14,7 +16,7 @@ GOUT_UI_USERS). Mật khẩu chỉ lưu dạng băm PBKDF2-SHA256 có salt.
 "Giữ đăng nhập": một mã ngẫu nhiên lưu ở cookie trình duyệt (30 ngày); máy chủ chỉ giữ bản băm SHA-256 của mã trong
 .streamlit/ui_sessions.json (GOUT_UI_SESSIONS). Đăng xuất là xoá mã ở cả hai phía.
 
-Giới hạn (đủ cho demo và nghiệm thu, không phải hệ thống đăng nhập thật):
+Giới hạn (đủ cho demo, không phải hệ thống đăng nhập thật):
   - không khoá tài khoản khi nhập sai nhiều lần, không giới hạn số tài khoản tạo mới, không có "quên mật khẩu";
   - cookie do JavaScript đặt nên không có cờ HttpOnly;
   - API (cổng 8000) chỉ nghe trên 127.0.0.1, nên người ngoài chỉ vào được qua giao diện; phân quyền nằm ở giao diện.
@@ -36,16 +38,15 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_USERS_FILE = ROOT / ".streamlit" / "ui_users.json"
 DEFAULT_SESSIONS_FILE = ROOT / ".streamlit" / "ui_sessions.json"
-ROLES: dict[str, str] = {"nguoi_dung": "Khách", "ca_nhan": "Tài khoản cá nhân", "bac_si": "Bác sĩ",
-                         "nhom": "Nhóm phát triển"}
+ROLES: dict[str, str] = {"nguoi_dung": "Khách", "ca_nhan": "Tài khoản cá nhân", "nhom": "Nhóm phát triển"}
 SELF_SERVICE_ROLE = "ca_nhan"                       # vai trò duy nhất tự đăng ký được
-STAFF_ROLES = ("bac_si", "nhom")
+STAFF_ROLES = ("nhom",)
+RETIRED_ROLES = frozenset({"bac_si"})               # vai trò đã bỏ: tài khoản cũ bị bỏ qua khi đọc
 ACCOUNT_ROLES = (SELF_SERVICE_ROLE, *STAFF_ROLES)
 # Quyền của từng vai trò. Giao diện chỉ hỏi can(role, quyền), không so tên vai trò trực tiếp.
 PERMISSIONS: dict[str, frozenset[str]] = {
     "nguoi_dung": frozenset(),
     "ca_nhan": frozenset({"history"}),
-    "bac_si": frozenset({"history", "review", "safety_details"}),
     "nhom": frozenset({"history", "review", "safety_details", "system"}),
 }
 USERNAME_RE = re.compile(r"[a-z0-9][a-z0-9_.-]{2,31}")
@@ -106,7 +107,7 @@ def load_users(path: str | Path | None = None) -> dict[str, dict[str, Any]]:
     if not p.is_file():
         return {}
     data = json.loads(p.read_text(encoding="utf-8"))
-    users = data.get("users", data)
+    users = {u: r for u, r in data.get("users", data).items() if r.get("role") not in RETIRED_ROLES}
     bad = [u for u, r in users.items() if r.get("role") not in ACCOUNT_ROLES or not {"salt", "hash"} <= set(r)]
     if bad:
         raise ValueError(f"{p}: tài khoản sai định dạng: {bad}")

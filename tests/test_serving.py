@@ -250,12 +250,11 @@ class _Resp:
             raise RuntimeError(self.status_code)
 
 
-STAFF = {"bac_si": {"username": "bs_lan", "role": "bac_si", "name": "BS. Lan"},
-         "nhom": {"username": "nhom", "role": "nhom", "name": "nhom"}}
+STAFF = {"nhom": {"username": "nhom", "role": "nhom", "name": "Nhóm"}}
 
 
 def _app_test(monkeypatch, svc=None, mode="nguoi_dung", users=None, data=None):
-    """mode: vai trò đã đăng nhập sẵn (nguoi_dung = khách / bac_si / nhom), None = mở trang lần đầu như người thật.
+    """mode: vai trò đã đăng nhập sẵn (nguoi_dung = khách / nhom), None = mở trang lần đầu như người thật.
     data: thư mục cho lịch sử trò chuyện và mã giữ đăng nhập (mặc định một thư mục tạm)."""
     st = pytest.importorskip("streamlit")
     requests = pytest.importorskip("requests")
@@ -292,7 +291,7 @@ def _md(elements) -> str:
 
 # Chữ kỹ thuật không được hiện ra màn hình người bệnh (chế độ mặc định)
 TECH_WORDS = ("API", "guard", "policy", "adapter", "reranker", "mock", "Lớp an toàn", "lớp an toàn", "giây",
-              "Độ liên quan", ".pdf", "scripts/", "logs/", "Chế độ nghiệm thu")
+              "Độ liên quan", ".pdf", "scripts/", "logs/", "Chế độ nhóm", "Ghi đánh giá")
 
 
 def _all_text(at) -> str:
@@ -304,26 +303,31 @@ def _all_text(at) -> str:
 
 
 def test_auth_hashes_and_checks_roles(tmp_path):
-    rec = auth.make_user("bac_si", "mat-khau-1", "BS. Lan")
+    rec = auth.make_user("nhom", "mat-khau-1", "Quang")
     assert "mat-khau-1" not in str(rec) and auth.verify_password("mat-khau-1", rec)
     assert not auth.verify_password("sai", rec)
-    path = auth.save_users({"BS_Lan": rec}, tmp_path / "users.json")
+    path = auth.save_users({"Quang": rec}, tmp_path / "users.json")
     users = auth.load_users(path)
-    assert list(users) == ["bs_lan"] and oct(path.stat().st_mode & 0o777) == "0o600"
-    assert auth.authenticate(users, " BS_lan ", "mat-khau-1") == {"username": "bs_lan", "role": "bac_si",
-                                                                  "name": "BS. Lan"}
-    assert auth.authenticate(users, "bs_lan", "sai") is None and auth.authenticate(users, "ai_do", "x") is None
+    assert list(users) == ["quang"] and oct(path.stat().st_mode & 0o777) == "0o600"
+    assert auth.authenticate(users, " QUANG ", "mat-khau-1") == {"username": "quang", "role": "nhom", "name": "Quang"}
+    assert auth.authenticate(users, "quang", "sai") is None and auth.authenticate(users, "ai_do", "x") is None
     assert auth.load_users(tmp_path / "khong_co.json") == {}
     with pytest.raises(ValueError):
         auth.make_user("nguoi_dung", "abcdefgh")                 # khách không có tài khoản
     with pytest.raises(ValueError):
         auth.make_user("ca_nhan", "ngan")                        # mật khẩu dưới 8 ký tự
+    with pytest.raises(ValueError):
+        auth.make_user("bac_si", "abcdefgh")                     # vai trò bác sĩ đã bỏ
+    old = {"bacsi": {**rec, "role": "bac_si"}, "quang": rec}    # file tài khoản cũ trên Drive còn bacsi
+    path = auth.save_users(old, tmp_path / "old.json")
+    assert list(auth.load_users(path)) == ["quang"]              # đọc được, bacsi bị bỏ qua, không đăng nhập được
     (tmp_path / "bad.json").write_text('{"users": {"x": {"role": "admin", "salt": "", "hash": ""}}}')
     with pytest.raises(ValueError):
         auth.load_users(tmp_path / "bad.json")
-    guest, doctor, team = auth.guest(), {"role": "bac_si"}, {"role": "nhom"}
+    guest, team = auth.guest(), {"role": "nhom"}
     assert not auth.can(guest, "review") and not auth.can(None, "review")
-    assert auth.can(doctor, "review") and not auth.can(doctor, "system") and auth.can(team, "system")
+    assert auth.can(team, "review") and auth.can(team, "system") and not auth.can({"role": "bac_si"}, "review")
+    assert set(auth.ROLES) == {"nguoi_dung", "ca_nhan", "nhom"} and auth.STAFF_ROLES == ("nhom",)
     personal = {"role": "ca_nhan"}
     assert auth.can(personal, "history") and not auth.can(personal, "review") and not auth.can(guest, "history")
 
@@ -392,12 +396,14 @@ def test_ui_users_script(tmp_path, monkeypatch):
     spec.loader.exec_module(mod)
     f = str(tmp_path / "u.json")
     monkeypatch.setenv("PW", "mot-mat-khau")
-    mod.main(["--file", f, "add", "BacSi", "--role", "bac_si", "--name", "BS. A", "--password-env", "PW"])
-    assert auth.authenticate(auth.load_users(f), "bacsi", "mot-mat-khau")["name"] == "BS. A"
+    mod.main(["--file", f, "add", "Quang", "--role", "nhom", "--name", "Quang", "--password-env", "PW"])
+    assert auth.authenticate(auth.load_users(f), "quang", "mot-mat-khau")["name"] == "Quang"
+    with pytest.raises(SystemExit):                              # không còn vai trò bác sĩ
+        mod.main(["--file", f, "add", "bacsi", "--role", "bac_si", "--password-env", "PW"])
     monkeypatch.setenv("PW", "ngan")
     with pytest.raises(SystemExit):                              # mật khẩu dưới 8 ký tự
         mod.main(["--file", f, "add", "nhom", "--role", "nhom", "--password-env", "PW"])
-    mod.main(["--file", f, "remove", "bacsi"])
+    mod.main(["--file", f, "remove", "quang"])
     assert auth.load_users(f) == {}
 
 
@@ -533,10 +539,10 @@ def test_ui_guest_chats_then_signs_up_and_keeps_history(monkeypatch, svc, tmp_pa
 
 def test_ui_staff_login(monkeypatch, svc, tmp_path):
     users = tmp_path / "users.json"
-    auth.save_users({"bs_lan": auth.make_user("bac_si", "mat-khau-1", "BS. Lan")}, users)
+    auth.save_users({"quang": auth.make_user("nhom", "mat-khau-1", "Quang")}, users)
     at = _app_test(monkeypatch, svc, mode=None, users=users, data=tmp_path).run()
     at.button(key="to_login").click().run()
-    at.text_input(key="login_user").set_value("bs_lan")
+    at.text_input(key="login_user").set_value("quang")
     at.text_input(key="login_password").set_value("sai-mat-khau")
     at.button(key="login_submit").click().run()
     assert any("Sai tên đăng nhập" in e.value for e in at.error) and not at.chat_input
@@ -545,17 +551,19 @@ def test_ui_staff_login(monkeypatch, svc, tmp_path):
     at.button(key="login_submit").click().run()
     assert not at.exception and len(at.chat_input) == 1
     sidebar = _md(at.sidebar.markdown)
-    assert "BS. Lan" in sidebar and "Chế độ nghiệm thu (bác sĩ)" in sidebar
+    assert "Quang" in sidebar and "Chế độ nhóm phát triển" in sidebar
     assert not (tmp_path / "sessions.json").exists()
 
 
 def test_ui_review_mode_saves_feedback(monkeypatch, svc, mock_settings):
-    at = _app_test(monkeypatch, svc, mode="bac_si").run()
-    assert "Chế độ nghiệm thu (bác sĩ)" in _md(at.sidebar.markdown) and len(at.sidebar.toggle) == 1
-    at.sidebar.toggle[0].set_value(True).run()                                 # lớp an toàn đã làm gì
+    at = _app_test(monkeypatch, svc, mode="nhom").run()
+    toggles = {t.label: t for t in at.sidebar.toggle}
+    assert set(toggles) == {"Hiện chi tiết lớp an toàn", "Ghi đánh giá câu trả lời"}
     at.chat_input[0].set_value("Bệnh gút là gì?").run()
+    assert not at.exception and not at.radio                                   # mặc định không có ô đánh giá
+    toggles["Hiện chi tiết lớp an toàn"].set_value(True)
+    toggles["Ghi đánh giá câu trả lời"].set_value(True).run()
     assert not at.exception and "Lớp an toàn đã làm gì" in [e.label for e in at.expander]
-    assert "Nguồn tham khảo (3)" in [e.label for e in at.expander]              # nguồn như người bệnh thấy
     mid = next(r.key for r in at.radio if r.key and r.key.startswith("v_"))[2:]
     at.radio(key=f"v_{mid}").set_value("chua_dat")
     save = next(b for b in at.button if b.label == "Lưu đánh giá")
@@ -566,6 +574,6 @@ def test_ui_review_mode_saves_feedback(monkeypatch, svc, mock_settings):
     assert not at.exception and any("Đã lưu đánh giá" in s.value for s in at.success)
     rows = [json.loads(x) for x in Path(mock_settings.feedback_path).read_text(encoding="utf-8").splitlines()]
     assert rows[-1]["verdict"] == "chua_dat" and rows[-1]["note"] == "Thiếu liều dùng"
-    assert rows[-1]["reviewer"] == "BS. Lan"                                   # lấy từ tài khoản đăng nhập
+    assert rows[-1]["reviewer"] == "Nhóm"                                      # lấy từ tài khoản đăng nhập
     at.run()
-    assert "Đã lưu đánh giá nghiệm thu" in _md(at.chat_message[2].markdown)
+    assert "Đã lưu đánh giá" in _md(at.chat_message[2].markdown)
