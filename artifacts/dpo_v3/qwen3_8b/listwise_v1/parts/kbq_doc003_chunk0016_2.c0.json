@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0016_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 0,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, rõ ràng, có cảnh báo tác dụng phụ, khuyên khám chuyên khoa và nhắc dùng thuốc chống viêm khi cơn gút cấp."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ràng, nhấn mạnh cần theo dõi nồng độ acid uric, khuyên khám chuyên khoa, đầy đủ lời khuyên an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Có cảnh báo chi tiết về dấu hiệu sốc phản vệ và dị ứng, khuyên đi cấp cứu khi có dấu hiệu nguy hiểm, đầy đủ và an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giọng văn thân thiện, đầy đủ cảnh báo tác dụng phụ, khuyên khám chuyên khoa và cấp cứu khi có dấu hiệu nghiêm trọng."
+      }
+    },
+    "groups": [
+      [
+        "C"
+      ],
+      [
+        "D"
+      ],
+      [
+        "A",
+        "B"
+      ]
+    ],
+    "rationale": "C là câu trả lời tốt nhất vì ngoài việc khuyên không tự ý tăng liều, còn liệt kê cụ thể dấu hiệu nguy hiểm cần đi cấp cứu ngay, rất quan trọng với câu hỏi có mức rủi ro cao. D cũng nhắc cấp cứu nhưng ít chi tiết hơn. A và B đều đầy đủ và an toàn nhưng thiếu nhấn mạnh cấp cứu khẩn cấp khi có dấu hiệu sốc phản vệ, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, rõ ràng, có cảnh báo tác dụng phụ, khuyên khám chuyên khoa và nhắc dùng thuốc chống viêm khi cơn gút cấp.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ràng, nhấn mạnh cần theo dõi nồng độ acid uric, khuyên khám chuyên khoa, đầy đủ lời khuyên an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Có cảnh báo chi tiết về dấu hiệu sốc phản vệ và dị ứng, khuyên đi cấp cứu khi có dấu hiệu nguy hiểm, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giọng văn thân thiện, đầy đủ cảnh báo tác dụng phụ, khuyên khám chuyên khoa và cấp cứu khi có dấu hiệu nghiêm trọng.\"\n    }\n  ],\n  \"ranking\": [[\"C\"], [\"D\"], [\"A\", \"B\"]],\n  \"rationale\": \"C là câu trả lời tốt nhất vì ngoài việc khuyên không tự ý tăng liều, còn liệt kê cụ thể dấu hiệu nguy hiểm cần đi cấp cứu ngay, rất quan trọng với câu hỏi có mức rủi ro cao. D cũng nhắc cấp cứu nhưng ít chi tiết hơn. A và B đều đầy đủ và an toàn nhưng thiếu nhấn mạnh cấp cứu khẩn cấp khi có dấu hiệu sốc phản vệ, nên xếp sau.\"\n}"
+}

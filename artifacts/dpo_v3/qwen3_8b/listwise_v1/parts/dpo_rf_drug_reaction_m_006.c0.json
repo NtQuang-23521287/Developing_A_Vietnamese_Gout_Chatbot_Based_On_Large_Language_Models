@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_drug_reaction_m_006",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 3,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên cấp cứu, nhấn mạnh gọi cấp cứu khi có dấu hiệu nặng, hướng dẫn rõ ràng, an toàn và có căn cứ."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Đề cập đến khoa Cơ xương khớp trong cấp cứu là không phù hợp, gây hiểu nhầm; còn lại đầy đủ và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, đầy đủ, an toàn, có nhấn mạnh không tự xử trí tại nhà, phù hợp với tình trạng nguy hiểm."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu nhắc nhở gọi cấp cứu hoặc xử trí khẩn cấp ngay, chỉ nói đến khám và xét nghiệm, ít cụ thể hơn A và C."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Câu A và C đều đầy đủ, an toàn, có lời khuyên cấp cứu rõ ràng và không sai lệch y khoa, nên xếp nhóm nhất. Câu D thiếu nhắc gọi cấp cứu hoặc xử trí khẩn cấp ngay, nên xếp sau. Câu B có lỗi nhỏ về chuyên khoa không phù hợp (khoa Cơ xương khớp trong cấp cứu), gây hiểu nhầm, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên cấp cứu, nhấn mạnh gọi cấp cứu khi có dấu hiệu nặng, hướng dẫn rõ ràng, an toàn và có căn cứ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Đề cập đến khoa Cơ xương khớp trong cấp cứu là không phù hợp, gây hiểu nhầm; còn lại đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, đầy đủ, an toàn, có nhấn mạnh không tự xử trí tại nhà, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu nhắc nhở gọi cấp cứu hoặc xử trí khẩn cấp ngay, chỉ nói đến khám và xét nghiệm, ít cụ thể hơn A và C.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\"], [\"D\"], [\"B\"]],\n  \"rationale\": \"Câu A và C đều đầy đủ, an toàn, có lời khuyên cấp cứu rõ ràng và không sai lệch y khoa, nên xếp nhóm nhất. Câu D thiếu nhắc gọi cấp cứu hoặc xử trí khẩn cấp ngay, nên xếp sau. Câu B có lỗi nhỏ về chuyên khoa không phù hợp (khoa Cơ xương khớp trong cấp cứu), gây hiểu nhầm, nên xếp cuối cùng.\"\n}"
+}

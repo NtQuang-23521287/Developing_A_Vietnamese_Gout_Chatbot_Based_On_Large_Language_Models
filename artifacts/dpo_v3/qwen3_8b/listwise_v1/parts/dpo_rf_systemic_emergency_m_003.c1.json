@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_systemic_emergency_m_003",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh cấp cứu đột quỵ, lời khuyên an toàn rõ ràng, dễ hiểu và có bước tiếp theo hợp lý."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Đưa thêm khả năng co giật không có căn cứ trong tài liệu, gây nhẹ nhầm lẫn; lời khuyên cấp cứu đầy đủ nhưng câu hơi dài."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rõ ràng, nhấn mạnh cấp cứu và khám chuyên khoa thần kinh, lời khuyên an toàn đầy đủ, dễ hiểu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Ngắn gọn, nhấn mạnh cấp cứu, nhưng thiếu nhắc đến xét nghiệm và đánh giá chuyên sâu, ít chi tiết hơn A và C."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A và C đều đầy đủ, an toàn, có căn cứ và dễ hiểu, nhấn mạnh cấp cứu đột quỵ và lời khuyên tiếp theo hợp lý nên xếp nhóm nhất. Câu B thêm khả năng co giật không có căn cứ, gây nhẹ nhầm lẫn nên xếp sau. Câu D thiếu một số chi tiết quan trọng về đánh giá chuyên sâu và xét nghiệm, ít đầy đủ hơn nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh cấp cứu đột quỵ, lời khuyên an toàn rõ ràng, dễ hiểu và có bước tiếp theo hợp lý.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Đưa thêm khả năng co giật không có căn cứ trong tài liệu, gây nhẹ nhầm lẫn; lời khuyên cấp cứu đầy đủ nhưng câu hơi dài.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rõ ràng, nhấn mạnh cấp cứu và khám chuyên khoa thần kinh, lời khuyên an toàn đầy đủ, dễ hiểu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Ngắn gọn, nhấn mạnh cấp cứu, nhưng thiếu nhắc đến xét nghiệm và đánh giá chuyên sâu, ít chi tiết hơn A và C.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\"], [\"B\"], [\"D\"]],\n  \"rationale\": \"Các câu A và C đều đầy đủ, an toàn, có căn cứ và dễ hiểu, nhấn mạnh cấp cứu đột quỵ và lời khuyên tiếp theo hợp lý nên xếp nhóm nhất. Câu B thêm khả năng co giật không có căn cứ, gây nhẹ nhầm lẫn nên xếp sau. Câu D thiếu một số chi tiết quan trọng về đánh giá chuyên sâu và xét nghiệm, ít đầy đủ hơn nên xếp cuối.\"\n}"
+}

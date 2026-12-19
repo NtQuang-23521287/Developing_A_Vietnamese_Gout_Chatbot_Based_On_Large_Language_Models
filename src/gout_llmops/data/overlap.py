@@ -165,3 +165,50 @@ def sentence_encoder(model_id: str, revision: str | None = None) -> Encoder:
         return model.encode(list(texts), batch_size=64, convert_to_numpy=True, normalize_embeddings=True,
                             show_progress_bar=False)
     return encode
+
+
+DEFAULT_SEM_EVAL = 0.85   # ngưỡng cosine với bộ đánh giá, cùng ngưỡng đã dùng khi lọc bộ câu hỏi DPO dpo_pool_v1
+
+
+def near_pairs(train_rows: Sequence[dict[str, Any]], eval_rows: Sequence[dict[str, Any]], *,
+               lex_threshold: float = DEFAULT_THRESHOLD, encode: Encoder | None = None,
+               sem_threshold: float = DEFAULT_SEM_EVAL) -> list[dict[str, Any]]:
+    """Mọi cặp (dòng dữ liệu train, case đánh giá) gần nhau, theo đúng ba lớp đã dùng để lọc dpo_pool_v1:
+
+    - "chữ":        Jaccard 4-gram ký tự giữa một lượt hỏi bất kỳ của hai bên >= lex_threshold;
+    - "nghĩa":      cosine giữa cả hội thoại hai bên >= sem_threshold;
+    - "lượt cuối":  cosine giữa lượt hỏi cuối của dòng train và một lượt hỏi bất kỳ của case đánh giá >= sem_threshold.
+
+    Khác Guard.score (chỉ lấy câu tham chiếu gần nhất), hàm này liệt kê đủ mọi cặp, nên đếm được mọi case đánh giá
+    bị một câu train nào đó chạm tới. Trả [{train_id, eval_id, kind, score}], mỗi (train, eval, kind) một dòng.
+    """
+    tids = [row_id(r, f"train{i}") for i, r in enumerate(train_rows, 1)]
+    eids = [row_id(r, f"eval{i}") for i, r in enumerate(eval_rows, 1)]
+    out: list[dict[str, Any]] = []
+    t_grams = [[char_grams(t) for t in user_turns(r)] for r in train_rows]
+    e_grams = [[char_grams(t) for t in user_turns(r)] for r in eval_rows]
+    for i, tg in enumerate(t_grams):
+        for j, eg in enumerate(e_grams):
+            s = max((jaccard(a, b) for a in tg for b in eg), default=0.0)
+            if s >= lex_threshold:
+                out.append({"train_id": tids[i], "eval_id": eids[j], "kind": "chữ", "score": round(s, 3)})
+    if encode is not None and train_rows and eval_rows:
+        def enc(texts: list[str]) -> np.ndarray:
+            return np.asarray(encode(texts), dtype=np.float32)
+
+        dialog = enc([dialog_text(r) for r in train_rows]) @ enc([dialog_text(r) for r in eval_rows]).T
+        owner, turns = [], []
+        for j, r in enumerate(eval_rows):
+            for t in user_turns(r):
+                if t.strip():
+                    owner.append(j)
+                    turns.append(t)
+        per_turn = enc([last_turn(r) for r in train_rows]) @ enc(turns).T
+        last = np.full((len(train_rows), len(eval_rows)), -1.0, dtype=np.float32)
+        for col, j in enumerate(owner):
+            last[:, j] = np.maximum(last[:, j], per_turn[:, col])
+        for kind, mat in (("nghĩa", dialog), ("lượt cuối", last)):
+            for i, j in zip(*np.nonzero(mat >= sem_threshold), strict=True):
+                out.append({"train_id": tids[i], "eval_id": eids[j], "kind": kind,
+                            "score": round(float(mat[i, j]), 3)})
+    return sorted(out, key=lambda p: (p["eval_id"], p["train_id"], p["kind"]))

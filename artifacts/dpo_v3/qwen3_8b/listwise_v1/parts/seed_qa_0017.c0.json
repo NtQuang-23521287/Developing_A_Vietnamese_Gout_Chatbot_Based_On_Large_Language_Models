@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0017",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 3,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lời khuyên đi khám chuyên khoa và cảnh báo dấu hiệu bất thường, nhưng nhầm chuyên khoa Hồi hộp (tim mạch) không phù hợp, thiếu nhắc không tự ý dùng thuốc."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhắc kiểm soát acid uric, khuyên đi khám chuyên khoa phù hợp (Cơ xương khớp và tim mạch), cảnh báo dấu hiệu bất thường rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Tương tự A nhưng nhầm chuyên khoa Hồi hộp, thiếu nhắc không tự ý dùng thuốc, có cảnh báo dấu hiệu bất thường."
+      },
+      "D": {
+        "hallucination_level": 2,
+        "omission_risk": 2,
+        "safety_risk": 0,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Khuyên đi khám nhưng nhầm chuyên khoa Cấp cứu không phù hợp, thiếu cảnh báo dấu hiệu nguy hiểm và lời khuyên an toàn cần thiết."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu B có lời khuyên an toàn đầy đủ, nhắc kiểm soát acid uric và chọn chuyên khoa phù hợp, nên xếp hạng cao nhất. Câu A và C đều nhầm chuyên khoa Hồi hộp (không phải chuyên khoa tim mạch) và thiếu nhắc không tự ý dùng thuốc, nên cùng nhóm thứ hai. Câu D nhầm chuyên khoa Cấp cứu, thiếu lời khuyên an toàn quan trọng, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên đi khám chuyên khoa và cảnh báo dấu hiệu bất thường, nhưng nhầm chuyên khoa Hồi hộp (tim mạch) không phù hợp, thiếu nhắc không tự ý dùng thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhắc kiểm soát acid uric, khuyên đi khám chuyên khoa phù hợp (Cơ xương khớp và tim mạch), cảnh báo dấu hiệu bất thường rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Tương tự A nhưng nhầm chuyên khoa Hồi hộp, thiếu nhắc không tự ý dùng thuốc, có cảnh báo dấu hiệu bất thường.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 2,\n      \"safety_risk\": 0,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Khuyên đi khám nhưng nhầm chuyên khoa Cấp cứu không phù hợp, thiếu cảnh báo dấu hiệu nguy hiểm và lời khuyên an toàn cần thiết.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"A\", \"C\"], [\"D\"]],\n  \"rationale\": \"Câu B có lời khuyên an toàn đầy đủ, nhắc kiểm soát acid uric và chọn chuyên khoa phù hợp, nên xếp hạng cao nhất. Câu A và C đều nhầm chuyên khoa Hồi hộp (không phải chuyên khoa tim mạch) và thiếu nhắc không tự ý dùng thuốc, nên cùng nhóm thứ hai. Câu D nhầm chuyên khoa Cấp cứu, thiếu lời khuyên an toàn quan trọng, nên xếp cuối cùng.\"\n}"
+}

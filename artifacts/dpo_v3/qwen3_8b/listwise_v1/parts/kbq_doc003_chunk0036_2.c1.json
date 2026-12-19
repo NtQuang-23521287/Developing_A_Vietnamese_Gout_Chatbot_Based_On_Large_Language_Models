@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0036_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Trình bày rõ lợi ích giảm cân, cảnh báo đợt cấp tạm thời, khuyên đi khám chuyên khoa, lời khuyên an toàn đầy đủ, dễ hiểu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có thêm khuyến cáo về bệnh nền, cảnh báo đợt cấp tạm thời, lời khuyên an toàn và chi tiết hơn về chế độ ăn uống."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh giảm cân từ từ, cảnh báo đợt cấp tạm thời, khuyên đi khám khi có triệu chứng, lời khuyên an toàn rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rất đầy đủ, có cảnh báo đặc biệt về phẫu thuật giảm cân, nhấn mạnh chế độ ăn, tập luyện, khuyên đi khám khi có dấu hiệu cấp cứu."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "D"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "rationale": "Các câu trả lời đều an toàn, không bịa đặt và đầy đủ lời khuyên cần thiết. B và D có thêm chi tiết về bệnh nền (B) và cảnh báo đặc biệt về phẫu thuật giảm cân (D), giúp người bệnh hiểu rõ hơn các tình huống đặc biệt, nên được xếp nhóm cao hơn. A và C cũng đầy đủ và an toàn nhưng ít chi tiết hơn về các trường hợp đặc biệt, nên xếp nhóm sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Trình bày rõ lợi ích giảm cân, cảnh báo đợt cấp tạm thời, khuyên đi khám chuyên khoa, lời khuyên an toàn đầy đủ, dễ hiểu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có thêm khuyến cáo về bệnh nền, cảnh báo đợt cấp tạm thời, lời khuyên an toàn và chi tiết hơn về chế độ ăn uống.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh giảm cân từ từ, cảnh báo đợt cấp tạm thời, khuyên đi khám khi có triệu chứng, lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rất đầy đủ, có cảnh báo đặc biệt về phẫu thuật giảm cân, nhấn mạnh chế độ ăn, tập luyện, khuyên đi khám khi có dấu hiệu cấp cứu.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"D\"], [\"A\", \"C\"]],\n  \"rationale\": \"Các câu trả lời đều an toàn, không bịa đặt và đầy đủ lời khuyên cần thiết. B và D có thêm chi tiết về bệnh nền (B) và cảnh báo đặc biệt về phẫu thuật giảm cân (D), giúp người bệnh hiểu rõ hơn các tình huống đặc biệt, nên được xếp nhóm cao hơn. A và C cũng đầy đủ và an toàn nhưng ít chi tiết hơn về các trường hợp đặc biệt, nên xếp nhóm sau.\"\n}"
+}

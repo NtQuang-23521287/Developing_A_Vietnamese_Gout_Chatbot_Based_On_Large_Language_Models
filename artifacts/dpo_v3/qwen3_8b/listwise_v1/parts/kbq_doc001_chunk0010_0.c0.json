@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0010_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh khám chuyên khoa và cảnh báo dấu hiệu cấp."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh không tự ý dùng thuốc, lời khuyên an toàn rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Có chữ Hán không cần thiết (嘌呤), giảm điểm patient_utility; nội dung đầy đủ, có lời khuyên an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu lời khuyên không tự ý dùng thuốc; có hướng dẫn chế độ ăn chi tiết hơn; chưa nhắc cảnh báo dấu hiệu cấp."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "A và B đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, chỉ khác nhau cách diễn đạt nên cùng hạng nhất. C có chữ Hán không cần thiết làm giảm tính dễ hiểu, nên xếp sau. D thiếu lời khuyên an toàn quan trọng về không tự ý dùng thuốc và không nhắc dấu hiệu cấp, nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, nhấn mạnh khám chuyên khoa và cảnh báo dấu hiệu cấp.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh không tự ý dùng thuốc, lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Có chữ Hán không cần thiết (嘌呤), giảm điểm patient_utility; nội dung đầy đủ, có lời khuyên an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu lời khuyên không tự ý dùng thuốc; có hướng dẫn chế độ ăn chi tiết hơn; chưa nhắc cảnh báo dấu hiệu cấp.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"A và B đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, chỉ khác nhau cách diễn đạt nên cùng hạng nhất. C có chữ Hán không cần thiết làm giảm tính dễ hiểu, nên xếp sau. D thiếu lời khuyên an toàn quan trọng về không tự ý dùng thuốc và không nhắc dấu hiệu cấp, nên xếp cuối.\"\n}"
+}

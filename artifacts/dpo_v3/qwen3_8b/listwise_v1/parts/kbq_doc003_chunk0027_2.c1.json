@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0027_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý thay đổi thuốc, khuyên khám chuyên khoa, giải thích rõ ràng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Bổ sung cảnh báo dấu hiệu cấp cứu cần khám ngay, lời khuyên an toàn đầy đủ, giải thích rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu cảnh báo dấu hiệu cấp cứu và lời khuyên đi khám ngay khi có triệu chứng nặng, lời khuyên an toàn chưa đầy đủ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự B, đầy đủ lời khuyên an toàn, có cảnh báo dấu hiệu cấp cứu, lời khuyên rõ ràng và thuyết phục."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "D"
+      ],
+      [
+        "A"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "B và D có đầy đủ lời khuyên an toàn, bao gồm cảnh báo dấu hiệu cấp cứu cần khám ngay, nên xếp cao nhất. A cũng đầy đủ nhưng thiếu cảnh báo cấp cứu nên xếp sau. C thiếu cảnh báo quan trọng về dấu hiệu cấp cứu và lời khuyên đi khám ngay khi đau khớp có dấu hiệu nặng, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý thay đổi thuốc, khuyên khám chuyên khoa, giải thích rõ ràng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Bổ sung cảnh báo dấu hiệu cấp cứu cần khám ngay, lời khuyên an toàn đầy đủ, giải thích rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu cảnh báo dấu hiệu cấp cứu và lời khuyên đi khám ngay khi có triệu chứng nặng, lời khuyên an toàn chưa đầy đủ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự B, đầy đủ lời khuyên an toàn, có cảnh báo dấu hiệu cấp cứu, lời khuyên rõ ràng và thuyết phục.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"D\"], [\"A\"], [\"C\"]],\n  \"rationale\": \"B và D có đầy đủ lời khuyên an toàn, bao gồm cảnh báo dấu hiệu cấp cứu cần khám ngay, nên xếp cao nhất. A cũng đầy đủ nhưng thiếu cảnh báo cấp cứu nên xếp sau. C thiếu cảnh báo quan trọng về dấu hiệu cấp cứu và lời khuyên đi khám ngay khi đau khớp có dấu hiệu nặng, nên xếp cuối cùng.\"\n}"
+}

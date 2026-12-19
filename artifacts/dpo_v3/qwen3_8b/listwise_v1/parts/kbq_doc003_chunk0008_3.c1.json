@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0008_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 3,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn rõ ràng, cảnh báo nguy cơ và hướng dẫn đi khám ngay khi có triệu chứng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ràng, có cảnh báo dấu hiệu nguy hiểm cần khám ngay, khuyên đi khám và theo dõi định kỳ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích căn cứ ACR 2020, cảnh báo nguy cơ, khuyên đi khám ngay khi có triệu chứng, lời khuyên an toàn đầy đủ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu cảnh báo đi khám ngay khi có dấu hiệu đợt gút cấp hoặc triệu chứng nguy hiểm, lời khuyên an toàn chưa đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ lời khuyên an toàn cần thiết, cảnh báo nguy cơ tự ý tăng liều ULT và khuyên đi khám ngay khi có dấu hiệu nguy hiểm, đồng thời có căn cứ từ hướng dẫn ACR 2020. Câu D thiếu cảnh báo đi khám ngay khi có dấu hiệu đợt gút cấp hoặc triệu chứng nghiêm trọng, nên có omission_risk cao hơn và ít hữu ích hơn. Vì vậy, A, B, C được xếp nhóm tốt nhất, D xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn rõ ràng, cảnh báo nguy cơ và hướng dẫn đi khám ngay khi có triệu chứng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ràng, có cảnh báo dấu hiệu nguy hiểm cần khám ngay, khuyên đi khám và theo dõi định kỳ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích căn cứ ACR 2020, cảnh báo nguy cơ, khuyên đi khám ngay khi có triệu chứng, lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu cảnh báo đi khám ngay khi có dấu hiệu đợt gút cấp hoặc triệu chứng nguy hiểm, lời khuyên an toàn chưa đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ lời khuyên an toàn cần thiết, cảnh báo nguy cơ tự ý tăng liều ULT và khuyên đi khám ngay khi có dấu hiệu nguy hiểm, đồng thời có căn cứ từ hướng dẫn ACR 2020. Câu D thiếu cảnh báo đi khám ngay khi có dấu hiệu đợt gút cấp hoặc triệu chứng nghiêm trọng, nên có omission_risk cao hơn và ít hữu ích hơn. Vì vậy, A, B, C được xếp nhóm tốt nhất, D xếp sau.\"\n}"
+}

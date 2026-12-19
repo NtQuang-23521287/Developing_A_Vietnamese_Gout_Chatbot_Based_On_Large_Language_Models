@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc000_chunk0012_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 0,
+    "C": 2,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ, có căn cứ rõ ràng, lời khuyên an toàn và hướng dẫn đi khám khi có dấu hiệu cần thiết."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, lời khuyên đi khám nhưng thiếu nhắc nhở uống nước đều đặn, không chỉ khi khát."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có nhắc uống đều đặn, cảnh báo hỏi bác sĩ nếu có bệnh thận, lời khuyên an toàn tốt."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có bổ sung lời khuyên chế độ ăn và lối sống, khuyến cáo đi khám khi có dấu hiệu khác."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ, có căn cứ và lời khuyên an toàn cần thiết, khác biệt nhỏ về cách diễn đạt và bổ sung thêm lời khuyên lối sống (D) hoặc cảnh báo bệnh thận (C). Câu B thiếu nhắc nhở uống nước đều đặn và chưa đầy đủ lời khuyên an toàn nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ, có căn cứ rõ ràng, lời khuyên an toàn và hướng dẫn đi khám khi có dấu hiệu cần thiết.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, lời khuyên đi khám nhưng thiếu nhắc nhở uống nước đều đặn, không chỉ khi khát.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có nhắc uống đều đặn, cảnh báo hỏi bác sĩ nếu có bệnh thận, lời khuyên an toàn tốt.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có bổ sung lời khuyên chế độ ăn và lối sống, khuyến cáo đi khám khi có dấu hiệu khác.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ, có căn cứ và lời khuyên an toàn cần thiết, khác biệt nhỏ về cách diễn đạt và bổ sung thêm lời khuyên lối sống (D) hoặc cảnh báo bệnh thận (C). Câu B thiếu nhắc nhở uống nước đều đặn và chưa đầy đủ lời khuyên an toàn nên xếp sau.\"\n}"
+}

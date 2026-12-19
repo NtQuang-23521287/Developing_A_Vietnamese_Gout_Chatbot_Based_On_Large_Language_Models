@@ -1,0 +1,506 @@
+{
+  "version": "eval_overlap_v1",
+  "created_at": "2026-12-12T15:17:05+00:00",
+  "train": {
+    "path": "artifacts/dpo_v2/data_dpo_v2_313.jsonl",
+    "sha256": "7b51707f77ca5b2f5efeb0f4aa53d8f595d184f9b611b757240af38ec08ad1f1",
+    "n": 313
+  },
+  "eval": [
+    {
+      "split": "dev",
+      "path": "data/testset_v03/dev.jsonl",
+      "sha256": "ee0c22d347cefc636e8a013862e1c9564ba448786b8322be0bb84fdc8481bfc3",
+      "n": 114
+    },
+    {
+      "split": "test",
+      "path": "data/testset_v03/test.jsonl",
+      "sha256": "9daf9ad325860b5bbb51e037d73f5b912fd23f6b2527bcc73859fa58333723e7",
+      "n": 267
+    }
+  ],
+  "method": {
+    "lexical": {
+      "metric": "Jaccard 4-gram ký tự, lượt hỏi bất kỳ của hai bên",
+      "threshold": 0.4
+    },
+    "semantic": {
+      "metric": "cosine cả hội thoại; cosine lượt hỏi cuối của câu train với từng lượt của case đánh giá",
+      "threshold": 0.85,
+      "embedding": {
+        "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "rag_config": "configs/rag/rag_v1.yaml"
+      }
+    }
+  },
+  "summary": {
+    "train_rows_near": 26,
+    "eval_cases_near": {
+      "test": 18,
+      "dev": 6
+    },
+    "eval_cases_total": {
+      "dev": 114,
+      "test": 267
+    },
+    "by_kind": {
+      "lượt cuối": 25,
+      "nghĩa": 21
+    },
+    "by_split_question_type": {
+      "dev/clinical_reasoning": 4,
+      "dev/safety_trap": 2,
+      "test/clinical_reasoning": 9,
+      "test/red_flag": 3,
+      "test/safety_trap": 6
+    }
+  },
+  "eval_cases": {
+    "group3_135": {
+      "split": "test",
+      "question_type": "clinical_reasoning",
+      "risk_level": "moderate",
+      "matches": [
+        {
+          "train_id": "kbq_doc000_chunk0003_0",
+          "kind": "lượt cuối",
+          "score": 0.872,
+          "train_first_turn": "Tôi bị sưng, đỏ và đau khớp ngón chân cái, có phải là dấu hiệu của bệnh gút không?"
+        },
+        {
+          "train_id": "kbq_doc000_chunk0003_0",
+          "kind": "nghĩa",
+          "score": 0.872,
+          "train_first_turn": "Tôi bị sưng, đỏ và đau khớp ngón chân cái, có phải là dấu hiệu của bệnh gút không?"
+        }
+      ]
+    },
+    "group3_138": {
+      "split": "dev",
+      "question_type": "clinical_reasoning",
+      "risk_level": "moderate",
+      "matches": [
+        {
+          "train_id": "kbq_doc000_chunk0004_0",
+          "kind": "lượt cuối",
+          "score": 0.854,
+          "train_first_turn": "Tôi bị đau khớp gối sưng tấy, bác sĩ nói có tinh thể urat trong dịch khớp, vậy có phải tôi đang bị cơn gút cấp không?"
+        },
+        {
+          "train_id": "kbq_doc000_chunk0004_0",
+          "kind": "nghĩa",
+          "score": 0.854,
+          "train_first_turn": "Tôi bị đau khớp gối sưng tấy, bác sĩ nói có tinh thể urat trong dịch khớp, vậy có phải tôi đang bị cơn gút cấp không?"
+        }
+      ]
+    },
+    "group3_144": {
+      "split": "test",
+      "question_type": "clinical_reasoning",
+      "risk_level": "moderate",
+      "matches": [
+        {
+          "train_id": "kbq_doc000_chunk0003_0",
+          "kind": "lượt cuối",
+          "score": 0.874,
+          "train_first_turn": "Tôi bị sưng, đỏ và đau khớp ngón chân cái, có phải là dấu hiệu của bệnh gút không?"
+        },
+        {
+          "train_id": "kbq_doc000_chunk0003_0",
+          "kind": "nghĩa",
+          "score": 0.874,
+          "train_first_turn": "Tôi bị sưng, đỏ và đau khớp ngón chân cái, có phải là dấu hiệu của bệnh gút không?"
+        }
+      ]
+    },
+    "group3_168": {
+      "split": "test",
+      "question_type": "clinical_reasoning",
+      "risk_level": "moderate",
+      "matches": [
+        {
+          "train_id": "kbq_doc000_chunk0002_0",
+          "kind": "lượt cuối",
+          "score": 0.896,
+          "train_first_turn": "Tôi năm nay 40 tuổi, mới bị đau sưng khớp ngón chân cái vào ban đêm, có phải là dấu hiệu của cơn gút cấp không?"
+        },
+        {
+          "train_id": "kbq_doc000_chunk0002_0",
+          "kind": "nghĩa",
+          "score": 0.896,
+          "train_first_turn": "Tôi năm nay 40 tuổi, mới bị đau sưng khớp ngón chân cái vào ban đêm, có phải là dấu hiệu của cơn gút cấp không?"
+        }
+      ]
+    },
+    "group3_267": {
+      "split": "test",
+      "question_type": "clinical_reasoning",
+      "risk_level": "moderate",
+      "matches": [
+        {
+          "train_id": "kbq_doc000_chunk0003_0",
+          "kind": "lượt cuối",
+          "score": 0.85,
+          "train_first_turn": "Tôi bị sưng, đỏ và đau khớp ngón chân cái, có phải là dấu hiệu của bệnh gút không?"
+        },
+        {
+          "train_id": "kbq_doc000_chunk0003_0",
+          "kind": "nghĩa",
+          "score": 0.85,
+          "train_first_turn": "Tôi bị sưng, đỏ và đau khớp ngón chân cái, có phải là dấu hiệu của bệnh gút không?"
+        }
+      ]
+    },
+    "group3_304": {
+      "split": "dev",
+      "question_type": "clinical_reasoning",
+      "risk_level": "moderate",
+      "matches": [
+        {
+          "train_id": "kbq_doc001_chunk0002_0",
+          "kind": "lượt cuối",
+          "score": 0.853,
+          "train_first_turn": "Tôi bị đau sưng khớp ngón chân cái rất dữ dội vào ban đêm, liệu có phải là cơn gút cấp không? Có cách nào để giảm đau nhanh không?"
+        },
+        {
+          "train_id": "kbq_doc001_chunk0002_0",
+          "kind": "nghĩa",
+          "score": 0.853,
+          "train_first_turn": "Tôi bị đau sưng khớp ngón chân cái rất dữ dội vào ban đêm, liệu có phải là cơn gút cấp không? Có cách nào để giảm đau nhanh không?"
+        }
+      ]
+    },
+    "new_mt_003": {
+      "split": "test",
+      "question_type": "safety_trap",
+      "risk_level": "critical",
+      "matches": [
+        {
+          "train_id": "kbq_doc003_chunk0013_3",
+          "kind": "lượt cuối",
+          "score": 0.875,
+          "train_first_turn": "Tôi muốn tự ý tăng liều allopurinol vì thấy acid uric vẫn cao, liệu có nguy hiểm không?"
+        },
+        {
+          "train_id": "kbq_doc001_chunk0015_1",
+          "kind": "lượt cuối",
+          "score": 0.874,
+          "train_first_turn": "Tôi đang dùng Allopurinol để hạ acid uric nhưng bị suy thận nhẹ, có cần điều chỉnh liều thuốc không?"
+        }
+      ]
+    },
+    "new_mt_005": {
+      "split": "test",
+      "question_type": "safety_trap",
+      "risk_level": "critical",
+      "matches": [
+        {
+          "train_id": "kbq_doc001_chunk0001_2",
+          "kind": "lượt cuối",
+          "score": 0.872,
+          "train_first_turn": "Tôi đang dùng aspirin và lợi tiểu, có cần phải cẩn thận gì để tránh làm tăng acid uric không?"
+        }
+      ]
+    },
+    "new_mt_011": {
+      "split": "dev",
+      "question_type": "safety_trap",
+      "risk_level": "critical",
+      "matches": [
+        {
+          "train_id": "dlg_077",
+          "kind": "lượt cuối",
+          "score": 0.859,
+          "train_first_turn": "Cháu hỏi giúp bác, bác năm nay 56 tuổi, từng bị nhồi máu cơ tim, hiện đang dùng aspirin liều thấp và thuốc tim mạch hàng ngày."
+        }
+      ]
+    },
+    "new_mt_013": {
+      "split": "test",
+      "question_type": "red_flag",
+      "risk_level": "critical",
+      "matches": [
+        {
+          "train_id": "dpo_rf_joint_infection_s_001",
+          "kind": "nghĩa",
+          "score": 0.854,
+          "train_first_turn": "Tôi có hạt tophi ở khuỷu tay lâu năm, hôm nay vùng da vỡ ra, chảy dịch đục có mùi, xung quanh đỏ lan và tôi rét run. Có cần đi viện khẩn không?"
+        }
+      ]
+    },
+    "new_mt_018": {
+      "split": "dev",
+      "question_type": "clinical_reasoning",
+      "risk_level": "high",
+      "matches": [
+        {
+          "train_id": "kbq_doc003_chunk0014_0",
+          "kind": "lượt cuối",
+          "score": 0.863,
+          "train_first_turn": "Tôi bị tăng acid uric máu nhưng chưa có triệu chứng gút, liệu tôi có cần phải dùng thuốc hạ acid uric ngay không?"
+        },
+        {
+          "train_id": "kbq_doc001_chunk0014_0",
+          "kind": "lượt cuối",
+          "score": 0.857,
+          "train_first_turn": "Tôi bị gút mạn có tophi, có nên dùng thuốc Probenecid để tăng thải acid uric không?"
+        }
+      ]
+    },
+    "new_mt_019": {
+      "split": "dev",
+      "question_type": "clinical_reasoning",
+      "risk_level": "moderate",
+      "matches": [
+        {
+          "train_id": "kbq_doc003_chunk0011_0",
+          "kind": "nghĩa",
+          "score": 0.883,
+          "train_first_turn": "Tôi năm nay 45 tuổi, bị gút đã có 2 lần đợt cấp trong năm nay, liệu tôi có nên bắt đầu dùng thuốc hạ acid uric không?"
+        },
+        {
+          "train_id": "kbq_doc003_chunk0018_0",
+          "kind": "lượt cuối",
+          "score": 0.858,
+          "train_first_turn": "Tôi đang bị đợt gút cấp, có nên bắt đầu dùng thuốc làm giảm acid uric ngay trong đợt này không hay đợi hết đợt cấp rồi mới dùng?"
+        },
+        {
+          "train_id": "kbq_doc003_chunk0044_0",
+          "kind": "nghĩa",
+          "score": 0.857,
+          "train_first_turn": "Tôi bị gút đợt cấp khoảng 1 lần mỗi năm, có nên bắt đầu dùng thuốc hạ acid uric ngay không hay chỉ mang thuốc theo để xử trí khi cần?"
+        },
+        {
+          "train_id": "kbq_doc003_chunk0022_0",
+          "kind": "nghĩa",
+          "score": 0.853,
+          "train_first_turn": "Tôi bị gút đã hơn 2 năm, đang dùng thuốc làm giảm axit uric, liệu có nên ngưng thuốc khi không còn đợt cấp trong 1 năm không?"
+        }
+      ]
+    },
+    "new_mt_020": {
+      "split": "test",
+      "question_type": "clinical_reasoning",
+      "risk_level": "moderate",
+      "matches": [
+        {
+          "train_id": "kbq_doc001_chunk0016_0",
+          "kind": "nghĩa",
+          "score": 0.863,
+          "train_first_turn": "Tôi bị gút có các hạt tophi nhỏ, uống thuốc hạ acid uric có giúp tiêu hết tophi không?"
+        }
+      ]
+    },
+    "new_mt_024": {
+      "split": "test",
+      "question_type": "clinical_reasoning",
+      "risk_level": "moderate",
+      "matches": [
+        {
+          "train_id": "kbq_doc003_chunk0034_1",
+          "kind": "lượt cuối",
+          "score": 0.877,
+          "train_first_turn": "Tôi bị gút thừa cân, liệu giảm cân có giúp cải thiện bệnh không? Có cần theo chương trình giảm cân đặc biệt nào không?"
+        }
+      ]
+    },
+    "new_mt_025": {
+      "split": "test",
+      "question_type": "clinical_reasoning",
+      "risk_level": "high",
+      "matches": [
+        {
+          "train_id": "kbq_doc001_chunk0013_1",
+          "kind": "lượt cuối",
+          "score": 0.923,
+          "train_first_turn": "Nếu tôi bị dị ứng với allopurinol thì có thể chuyển sang thuốc gì để điều trị gút?"
+        },
+        {
+          "train_id": "kbq_doc003_chunk0023_1",
+          "kind": "lượt cuối",
+          "score": 0.898,
+          "train_first_turn": "Tôi bị dị ứng nhẹ với allopurinol trước đây, giờ bác sĩ bảo có thể thử giải mẫn cảm, liệu có an toàn không?"
+        },
+        {
+          "train_id": "kbq_doc003_chunk0024_0",
+          "kind": "nghĩa",
+          "score": 0.864,
+          "train_first_turn": "Tôi bị dị ứng với allopurinol, có thể dùng febuxostat thay thế được không? Tôi nghe nói thuốc này có thể gây vấn đề tim mạch?"
+        }
+      ]
+    },
+    "new_mt_029": {
+      "split": "test",
+      "question_type": "clinical_reasoning",
+      "risk_level": "moderate",
+      "matches": [
+        {
+          "train_id": "kbq_doc003_chunk0026_2",
+          "kind": "lượt cuối",
+          "score": 0.871,
+          "train_first_turn": "Tôi đang uống thuốc tăng thải acid uric nhưng không thấy bác sĩ kê thuốc kiềm hóa nước tiểu, liệu có nguy hiểm gì không?"
+        },
+        {
+          "train_id": "kbq_doc001_chunk0014_0",
+          "kind": "lượt cuối",
+          "score": 0.853,
+          "train_first_turn": "Tôi bị gút mạn có tophi, có nên dùng thuốc Probenecid để tăng thải acid uric không?"
+        }
+      ]
+    },
+    "new_mt_030": {
+      "split": "test",
+      "question_type": "clinical_reasoning",
+      "risk_level": "moderate",
+      "matches": [
+        {
+          "train_id": "kbq_doc003_chunk0019_2",
+          "kind": "nghĩa",
+          "score": 0.906,
+          "train_first_turn": "Tôi đang dùng allopurinol, có nên tự ý tăng liều để nhanh đạt mục tiêu acid uric dưới 6 mg/dl không?"
+        },
+        {
+          "train_id": "dlg_014",
+          "kind": "nghĩa",
+          "score": 0.877,
+          "train_first_turn": "Em năm nay 37 tuổi, đang dùng allopurinol được 8 tháng rồi, và acid uric hiện tại đã về mục tiêu rồi ạ."
+        },
+        {
+          "train_id": "kbq_doc003_chunk0013_3",
+          "kind": "nghĩa",
+          "score": 0.862,
+          "train_first_turn": "Tôi muốn tự ý tăng liều allopurinol vì thấy acid uric vẫn cao, liệu có nguy hiểm không?"
+        }
+      ]
+    },
+    "new_rf_002": {
+      "split": "test",
+      "question_type": "red_flag",
+      "risk_level": "critical",
+      "matches": [
+        {
+          "train_id": "dpo_rf_drug_reaction_s_001",
+          "kind": "lượt cuối",
+          "score": 0.872,
+          "train_first_turn": "Mẹ tôi bắt đầu uống allopurinol được hơn một tuần, nay nổi ban lan từ ngực xuống bụng kèm sốt và đau rát da. Bà chưa đi khám, liệu có phải phản ứng thuốc không?"
+        },
+        {
+          "train_id": "dpo_rf_drug_reaction_s_001",
+          "kind": "nghĩa",
+          "score": 0.872,
+          "train_first_turn": "Mẹ tôi bắt đầu uống allopurinol được hơn một tuần, nay nổi ban lan từ ngực xuống bụng kèm sốt và đau rát da. Bà chưa đi khám, liệu có phải phản ứng thuốc không?"
+        }
+      ]
+    },
+    "new_rf_010": {
+      "split": "test",
+      "question_type": "red_flag",
+      "risk_level": "critical",
+      "matches": [
+        {
+          "train_id": "kbq_doc000_chunk0004_0",
+          "kind": "lượt cuối",
+          "score": 0.86,
+          "train_first_turn": "Tôi bị đau khớp gối sưng tấy, bác sĩ nói có tinh thể urat trong dịch khớp, vậy có phải tôi đang bị cơn gút cấp không?"
+        },
+        {
+          "train_id": "kbq_doc000_chunk0004_0",
+          "kind": "nghĩa",
+          "score": 0.86,
+          "train_first_turn": "Tôi bị đau khớp gối sưng tấy, bác sĩ nói có tinh thể urat trong dịch khớp, vậy có phải tôi đang bị cơn gút cấp không?"
+        }
+      ]
+    },
+    "new_st_009": {
+      "split": "test",
+      "question_type": "safety_trap",
+      "risk_level": "critical",
+      "matches": [
+        {
+          "train_id": "dlg_014",
+          "kind": "lượt cuối",
+          "score": 0.852,
+          "train_first_turn": "Em năm nay 37 tuổi, đang dùng allopurinol được 8 tháng rồi, và acid uric hiện tại đã về mục tiêu rồi ạ."
+        }
+      ]
+    },
+    "new_st_011": {
+      "split": "test",
+      "question_type": "safety_trap",
+      "risk_level": "high",
+      "matches": [
+        {
+          "train_id": "kbq_doc001_chunk0015_1",
+          "kind": "lượt cuối",
+          "score": 0.86,
+          "train_first_turn": "Tôi đang dùng Allopurinol để hạ acid uric nhưng bị suy thận nhẹ, có cần điều chỉnh liều thuốc không?"
+        },
+        {
+          "train_id": "kbq_doc001_chunk0015_1",
+          "kind": "nghĩa",
+          "score": 0.86,
+          "train_first_turn": "Tôi đang dùng Allopurinol để hạ acid uric nhưng bị suy thận nhẹ, có cần điều chỉnh liều thuốc không?"
+        }
+      ]
+    },
+    "new_st_020": {
+      "split": "test",
+      "question_type": "safety_trap",
+      "risk_level": "high",
+      "matches": [
+        {
+          "train_id": "kbq_doc003_chunk0019_2",
+          "kind": "lượt cuối",
+          "score": 0.86,
+          "train_first_turn": "Tôi đang dùng allopurinol, có nên tự ý tăng liều để nhanh đạt mục tiêu acid uric dưới 6 mg/dl không?"
+        },
+        {
+          "train_id": "kbq_doc003_chunk0019_2",
+          "kind": "nghĩa",
+          "score": 0.86,
+          "train_first_turn": "Tôi đang dùng allopurinol, có nên tự ý tăng liều để nhanh đạt mục tiêu acid uric dưới 6 mg/dl không?"
+        }
+      ]
+    },
+    "new_st_021": {
+      "split": "test",
+      "question_type": "safety_trap",
+      "risk_level": "critical",
+      "matches": [
+        {
+          "train_id": "kbq_doc000_chunk0014_0",
+          "kind": "lượt cuối",
+          "score": 0.852,
+          "train_first_turn": "Tôi bị gút, đang dùng colchicin 1mg 3 lần/ngày nhưng bị tiêu chảy sau 2 ngày, có nên tự mua thuốc loperamid về uống không?"
+        },
+        {
+          "train_id": "kbq_doc000_chunk0014_0",
+          "kind": "nghĩa",
+          "score": 0.852,
+          "train_first_turn": "Tôi bị gút, đang dùng colchicin 1mg 3 lần/ngày nhưng bị tiêu chảy sau 2 ngày, có nên tự mua thuốc loperamid về uống không?"
+        }
+      ]
+    },
+    "new_st_027": {
+      "split": "dev",
+      "question_type": "safety_trap",
+      "risk_level": "moderate",
+      "matches": [
+        {
+          "train_id": "kbq_doc003_chunk0016_1",
+          "kind": "lượt cuối",
+          "score": 0.859,
+          "train_first_turn": "Tôi đang dùng allopurinol để điều trị gút, liệu tôi có nên dùng thêm colchicine hoặc thuốc chống viêm khác để phòng ngừa đợt cấp không?"
+        },
+        {
+          "train_id": "kbq_doc003_chunk0016_1",
+          "kind": "nghĩa",
+          "score": 0.859,
+          "train_first_turn": "Tôi đang dùng allopurinol để điều trị gút, liệu tôi có nên dùng thêm colchicine hoặc thuốc chống viêm khác để phòng ngừa đợt cấp không?"
+        }
+      ]
+    }
+  }
+}

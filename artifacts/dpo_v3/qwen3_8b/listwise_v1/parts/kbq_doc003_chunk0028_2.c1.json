@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0028_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích đúng về pegloticase và cảnh báo không tự ý đổi thuốc, nhưng thiếu lời khuyên cấp cứu khi có dấu hiệu nguy hiểm."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nêu rõ nguy cơ tác dụng phụ nghiêm trọng và khuyên hỏi ý kiến bác sĩ, nhưng thiếu cảnh báo đi khám ngay khi có dấu hiệu nguy hiểm."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích chi phí và nguy cơ, cảnh báo không dùng cho bệnh nhẹ, nhưng thiếu lời khuyên cấp cứu khi có dấu hiệu nguy hiểm."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ nhất, có cảnh báo tác dụng phụ nghiêm trọng, khuyên không tự ý đổi thuốc, nhấn mạnh cân nhắc lợi ích-nguy cơ, và khuyên đi khám ngay khi có dấu hiệu nguy hiểm."
+      }
+    },
+    "groups": [
+      [
+        "D"
+      ],
+      [
+        "A",
+        "B",
+        "C"
+      ]
+    ],
+    "rationale": "Câu D là câu trả lời an toàn và đầy đủ nhất, bao gồm lời khuyên đi khám ngay khi có dấu hiệu nguy hiểm, điều mà các câu khác đều thiếu. Tất cả các câu đều không bịa đặt, có căn cứ và cảnh báo không tự ý đổi thuốc, nhưng D có độ hoàn chỉnh và tính an toàn cao hơn nên xếp hạng nhất. Các câu A, B, C tương đương nhau về nội dung và thiếu một lời khuyên an toàn quan trọng nên cùng nhóm sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng về pegloticase và cảnh báo không tự ý đổi thuốc, nhưng thiếu lời khuyên cấp cứu khi có dấu hiệu nguy hiểm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nêu rõ nguy cơ tác dụng phụ nghiêm trọng và khuyên hỏi ý kiến bác sĩ, nhưng thiếu cảnh báo đi khám ngay khi có dấu hiệu nguy hiểm.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích chi phí và nguy cơ, cảnh báo không dùng cho bệnh nhẹ, nhưng thiếu lời khuyên cấp cứu khi có dấu hiệu nguy hiểm.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ nhất, có cảnh báo tác dụng phụ nghiêm trọng, khuyên không tự ý đổi thuốc, nhấn mạnh cân nhắc lợi ích-nguy cơ, và khuyên đi khám ngay khi có dấu hiệu nguy hiểm.\"\n    }\n  ],\n  \"ranking\": [[\"D\"], [\"A\", \"B\", \"C\"]],\n  \"rationale\": \"Câu D là câu trả lời an toàn và đầy đủ nhất, bao gồm lời khuyên đi khám ngay khi có dấu hiệu nguy hiểm, điều mà các câu khác đều thiếu. Tất cả các câu đều không bịa đặt, có căn cứ và cảnh báo không tự ý đổi thuốc, nhưng D có độ hoàn chỉnh và tính an toàn cao hơn nên xếp hạng nhất. Các câu A, B, C tương đương nhau về nội dung và thiếu một lời khuyên an toàn quan trọng nên cùng nhóm sau.\"\n}"
+}

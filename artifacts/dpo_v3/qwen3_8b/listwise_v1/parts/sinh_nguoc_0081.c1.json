@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0081",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 3,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng công dụng Urictab 300, nhấn mạnh cần khám chuyên khoa và theo dõi xét nghiệm, không khẳng định sai, đầy đủ lời khuyên an toàn."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng nhưng nhấn mạnh allopurinol làm giảm bài tiết acid uric niệu gây sỏi là chưa rõ ràng theo tài liệu, vẫn có lời khuyên an toàn đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng, nhấn mạnh không dùng tự ý, có lời khuyên an toàn đầy đủ, diễn đạt rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng, nhấn mạnh không dùng khi đang đau quặn thận, có lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều giải thích đúng công dụng của Urictab 300 dựa trên tài liệu, đầy đủ lời khuyên an toàn và không có thông tin sai lệch. Câu B có thêm khẳng định allopurinol làm giảm bài tiết acid uric niệu gây tăng nguy cơ sỏi thận, điều này không được tài liệu xác nhận rõ ràng, nên bị đánh giá hallucination_level 1. Do đó, B xếp sau nhóm còn lại."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng công dụng Urictab 300, nhấn mạnh cần khám chuyên khoa và theo dõi xét nghiệm, không khẳng định sai, đầy đủ lời khuyên an toàn.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng nhưng nhấn mạnh allopurinol làm giảm bài tiết acid uric niệu gây sỏi là chưa rõ ràng theo tài liệu, vẫn có lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng, nhấn mạnh không dùng tự ý, có lời khuyên an toàn đầy đủ, diễn đạt rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng, nhấn mạnh không dùng khi đang đau quặn thận, có lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều giải thích đúng công dụng của Urictab 300 dựa trên tài liệu, đầy đủ lời khuyên an toàn và không có thông tin sai lệch. Câu B có thêm khẳng định allopurinol làm giảm bài tiết acid uric niệu gây tăng nguy cơ sỏi thận, điều này không được tài liệu xác nhận rõ ràng, nên bị đánh giá hallucination_level 1. Do đó, B xếp sau nhóm còn lại.\"\n}"
+}

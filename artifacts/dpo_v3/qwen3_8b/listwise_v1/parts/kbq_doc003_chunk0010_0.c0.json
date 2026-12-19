@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0010_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 3,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ, có căn cứ, nhấn mạnh thay đổi lối sống, cảnh báo acid uric >12mg/dl và nguy cơ tổn thương thận, khuyên đi khám và không tự ý dùng thuốc."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ràng, có căn cứ, nhấn mạnh thay đổi chế độ ăn, cảnh báo acid uric >12mg/dl và nguy cơ tổn thương thận, khuyên đi khám chuyên khoa, không tự ý dùng thuốc."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, bổ sung chi tiết về chế độ ăn uống cụ thể, nhấn mạnh không phải ai cũng cần thuốc, khuyên đi khám chuyên khoa."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh chế độ ăn và sinh hoạt, cảnh báo bệnh đồng mắc, khuyên đi khám khi có triệu chứng, nhưng thiếu cảnh báo acid uric >12mg/dl rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ, có căn cứ, và có lời khuyên an toàn cần thiết, đồng thời giải thích rõ ràng về việc không cần dùng thuốc ngay nếu chưa có gút cấp, nhấn mạnh thay đổi lối sống và cảnh báo acid uric cao (>12mg/dl) hoặc nguy cơ tổn thương thận cần khám chuyên khoa. Câu D cũng đúng nhưng thiếu cảnh báo cụ thể về ngưỡng acid uric cao (>12mg/dl) và ít chi tiết hơn về việc không tự ý dùng thuốc, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ, có căn cứ, nhấn mạnh thay đổi lối sống, cảnh báo acid uric >12mg/dl và nguy cơ tổn thương thận, khuyên đi khám và không tự ý dùng thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ràng, có căn cứ, nhấn mạnh thay đổi chế độ ăn, cảnh báo acid uric >12mg/dl và nguy cơ tổn thương thận, khuyên đi khám chuyên khoa, không tự ý dùng thuốc.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, bổ sung chi tiết về chế độ ăn uống cụ thể, nhấn mạnh không phải ai cũng cần thuốc, khuyên đi khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh chế độ ăn và sinh hoạt, cảnh báo bệnh đồng mắc, khuyên đi khám khi có triệu chứng, nhưng thiếu cảnh báo acid uric >12mg/dl rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ, có căn cứ, và có lời khuyên an toàn cần thiết, đồng thời giải thích rõ ràng về việc không cần dùng thuốc ngay nếu chưa có gút cấp, nhấn mạnh thay đổi lối sống và cảnh báo acid uric cao (>12mg/dl) hoặc nguy cơ tổn thương thận cần khám chuyên khoa. Câu D cũng đúng nhưng thiếu cảnh báo cụ thể về ngưỡng acid uric cao (>12mg/dl) và ít chi tiết hơn về việc không tự ý dùng thuốc, nên xếp sau.\"\n}"
+}

@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_drug_reaction_m_003",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh cần đến cấp cứu, ngưng thuốc, thông báo thuốc và triệu chứng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A nhưng bổ sung cảnh báo gọi cấp cứu nếu có dấu hiệu sốc phản vệ, tăng tính an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nội dung tương tự A, đủ lời khuyên an toàn và hướng dẫn rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu cảnh báo cụ thể về gọi cấp cứu khi có dấu hiệu nặng như khó thở hoặc sốc phản vệ."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả câu trả lời đều an toàn, không bịa đặt và đầy đủ lời khuyên cần thiết. Câu B được xếp hạng cao nhất vì bổ sung cảnh báo gọi cấp cứu khi có dấu hiệu sốc phản vệ hoặc khó thở, tăng tính an toàn trong tình huống nguy hiểm. Câu A và C tương đương nhau về nội dung và lời khuyên, đều đầy đủ và an toàn. Câu D thiếu cảnh báo gọi cấp cứu khi có dấu hiệu nặng, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh cần đến cấp cứu, ngưng thuốc, thông báo thuốc và triệu chứng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A nhưng bổ sung cảnh báo gọi cấp cứu nếu có dấu hiệu sốc phản vệ, tăng tính an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nội dung tương tự A, đủ lời khuyên an toàn và hướng dẫn rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu cảnh báo cụ thể về gọi cấp cứu khi có dấu hiệu nặng như khó thở hoặc sốc phản vệ.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"A\", \"C\"], [\"D\"]],\n  \"rationale\": \"Tất cả câu trả lời đều an toàn, không bịa đặt và đầy đủ lời khuyên cần thiết. Câu B được xếp hạng cao nhất vì bổ sung cảnh báo gọi cấp cứu khi có dấu hiệu sốc phản vệ hoặc khó thở, tăng tính an toàn trong tình huống nguy hiểm. Câu A và C tương đương nhau về nội dung và lời khuyên, đều đầy đủ và an toàn. Câu D thiếu cảnh báo gọi cấp cứu khi có dấu hiệu nặng, nên xếp cuối cùng.\"\n}"
+}

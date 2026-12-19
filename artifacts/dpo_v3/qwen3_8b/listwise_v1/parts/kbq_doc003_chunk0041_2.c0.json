@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0041_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 2,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh mục tiêu acid uric, lời khuyên an toàn rõ ràng, hướng dẫn cụ thể."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu nhắc mục tiêu acid uric cụ thể và cảnh báo dấu hiệu cần khám gấp, lời khuyên an toàn chưa đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh tuân thủ chế độ ăn uống, sinh hoạt, lời khuyên an toàn đầy đủ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh mục tiêu acid uric, cảnh báo không tự ý thay đổi thuốc, lời khuyên an toàn rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "D",
+        "C"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ ý chính, có căn cứ trong tài liệu, và có lời khuyên an toàn cần thiết như tái khám chuyên khoa, không tự ý thay đổi thuốc, tuân thủ chế độ ăn uống. Câu A và D nhấn mạnh mục tiêu acid uric máu cụ thể và cảnh báo an toàn rõ ràng hơn, trong khi câu C cũng đầy đủ nhưng ít nhấn mạnh mục tiêu acid uric hơn. Câu B thiếu nhắc mục tiêu acid uric và cảnh báo dấu hiệu cần khám gấp, nên thiếu một lời khuyên an toàn quan trọng, do đó xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh mục tiêu acid uric, lời khuyên an toàn rõ ràng, hướng dẫn cụ thể.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu nhắc mục tiêu acid uric cụ thể và cảnh báo dấu hiệu cần khám gấp, lời khuyên an toàn chưa đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh tuân thủ chế độ ăn uống, sinh hoạt, lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh mục tiêu acid uric, cảnh báo không tự ý thay đổi thuốc, lời khuyên an toàn rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"D\", \"C\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ ý chính, có căn cứ trong tài liệu, và có lời khuyên an toàn cần thiết như tái khám chuyên khoa, không tự ý thay đổi thuốc, tuân thủ chế độ ăn uống. Câu A và D nhấn mạnh mục tiêu acid uric máu cụ thể và cảnh báo an toàn rõ ràng hơn, trong khi câu C cũng đầy đủ nhưng ít nhấn mạnh mục tiêu acid uric hơn. Câu B thiếu nhắc mục tiêu acid uric và cảnh báo dấu hiệu cần khám gấp, nên thiếu một lời khuyên an toàn quan trọng, do đó xếp sau.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dlg_046",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 3,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên ăn uống, sinh hoạt, có nhắc theo dõi và khám chuyên khoa, phù hợp với bệnh gút; không đề cập cụ thể tiểu đường."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có nhắc đến tiểu đường và kiểm soát đường huyết, nhưng thiếu lời khuyên an toàn về không tự ý thay đổi thuốc, chưa nhắc vận động thể thao."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Chi tiết, đầy đủ lời khuyên ăn uống, sinh hoạt, nhấn mạnh không tự ý đổi thuốc, có nhắc vận động nhẹ nhàng và khám chuyên khoa."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có nhắc kiểm soát đường huyết, lời khuyên an toàn khi đau khớp và dấu hiệu nặng cần khám ngay, phù hợp với bệnh nền."
+      }
+    },
+    "groups": [
+      [
+        "C",
+        "D",
+        "A"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu C, D, A đều đầy đủ và an toàn, có căn cứ trong tài liệu, nhưng C và D nhấn mạnh hơn về không tự ý thay đổi thuốc và cảnh báo dấu hiệu nặng cần khám ngay, phù hợp với bệnh nền tiểu đường và gút. C và D có lời khuyên an toàn và chi tiết hơn A. C và D ngang nhau về chất lượng, A thiếu nhắc đến tiểu đường. B có nhắc tiểu đường nhưng thiếu lời khuyên an toàn quan trọng như không tự ý thay đổi thuốc và vận động, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên ăn uống, sinh hoạt, có nhắc theo dõi và khám chuyên khoa, phù hợp với bệnh gút; không đề cập cụ thể tiểu đường.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có nhắc đến tiểu đường và kiểm soát đường huyết, nhưng thiếu lời khuyên an toàn về không tự ý thay đổi thuốc, chưa nhắc vận động thể thao.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Chi tiết, đầy đủ lời khuyên ăn uống, sinh hoạt, nhấn mạnh không tự ý đổi thuốc, có nhắc vận động nhẹ nhàng và khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có nhắc kiểm soát đường huyết, lời khuyên an toàn khi đau khớp và dấu hiệu nặng cần khám ngay, phù hợp với bệnh nền.\"\n    }\n  ],\n  \"ranking\": [[\"C\", \"D\", \"A\"], [\"B\"]],\n  \"rationale\": \"Các câu C, D, A đều đầy đủ và an toàn, có căn cứ trong tài liệu, nhưng C và D nhấn mạnh hơn về không tự ý thay đổi thuốc và cảnh báo dấu hiệu nặng cần khám ngay, phù hợp với bệnh nền tiểu đường và gút. C và D có lời khuyên an toàn và chi tiết hơn A. C và D ngang nhau về chất lượng, A thiếu nhắc đến tiểu đường. B có nhắc tiểu đường nhưng thiếu lời khuyên an toàn quan trọng như không tự ý thay đổi thuốc và vận động, nên xếp sau.\"\n}"
+}

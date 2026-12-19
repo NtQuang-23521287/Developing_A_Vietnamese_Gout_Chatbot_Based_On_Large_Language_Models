@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0013_1",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 2,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh an toàn, cảnh báo nguy cơ tim mạch của febuxostat và lời khuyên khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rất đầy đủ, giải thích chi tiết về dị ứng allopurinol, các thuốc thay thế, cảnh báo nguy cơ tim mạch, lời khuyên cấp cứu khi có dấu hiệu nặng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đúng nhưng thiếu cảnh báo về dấu hiệu nguy hiểm cần khám cấp cứu, ít chi tiết về thuốc thay thế và nguy cơ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ ý chính nhưng thiếu cảnh báo dấu hiệu nguy hiểm và chưa nêu rõ ràng về thuốc thay thế và nguy cơ tim mạch."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "A"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu B cung cấp đầy đủ nhất các thông tin cần thiết, bao gồm cảnh báo dị ứng, thuốc thay thế, nguy cơ tim mạch, lời khuyên cấp cứu và khám chuyên khoa, rất an toàn và hữu ích. Câu A cũng đầy đủ và an toàn nhưng ít chi tiết hơn về dấu hiệu nguy hiểm cấp cứu. Câu C và D thiếu lời khuyên an toàn quan trọng về dấu hiệu cần khám cấp cứu nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh an toàn, cảnh báo nguy cơ tim mạch của febuxostat và lời khuyên khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rất đầy đủ, giải thích chi tiết về dị ứng allopurinol, các thuốc thay thế, cảnh báo nguy cơ tim mạch, lời khuyên cấp cứu khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đúng nhưng thiếu cảnh báo về dấu hiệu nguy hiểm cần khám cấp cứu, ít chi tiết về thuốc thay thế và nguy cơ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ ý chính nhưng thiếu cảnh báo dấu hiệu nguy hiểm và chưa nêu rõ ràng về thuốc thay thế và nguy cơ tim mạch.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"A\"], [\"C\", \"D\"]],\n  \"rationale\": \"Câu B cung cấp đầy đủ nhất các thông tin cần thiết, bao gồm cảnh báo dị ứng, thuốc thay thế, nguy cơ tim mạch, lời khuyên cấp cứu và khám chuyên khoa, rất an toàn và hữu ích. Câu A cũng đầy đủ và an toàn nhưng ít chi tiết hơn về dấu hiệu nguy hiểm cấp cứu. Câu C và D thiếu lời khuyên an toàn quan trọng về dấu hiệu cần khám cấp cứu nên xếp sau.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0099",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ nguyên nhân, phòng bệnh, lời khuyên an toàn và hướng dẫn khám, giải thích rõ ràng, thân thiện."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có nhắc xét nghiệm, lời khuyên an toàn rõ ràng, ngôn ngữ tự nhiên, dễ hiểu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Đầy đủ nguyên nhân và phòng bệnh, có lời khuyên khám và cảnh báo dấu hiệu nặng, nhưng thiếu nhắc không tự ý dùng thuốc."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Giải thích nguyên nhân chi tiết, có phòng bệnh và lời khuyên khám, nhưng thiếu nhắc không tự ý dùng thuốc và chưa nêu rõ dấu hiệu nguy hiểm cần khám ngay."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu A và B đều đầy đủ nguyên nhân, phòng bệnh, lời khuyên an toàn cần thiết và hướng dẫn khám rõ ràng, ngôn ngữ thân thiện, nên xếp nhóm nhất. Câu C và D cũng đúng nhưng thiếu nhắc không tự ý dùng thuốc hoặc cảnh báo dấu hiệu nguy hiểm rõ ràng, nên xếp nhóm sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ nguyên nhân, phòng bệnh, lời khuyên an toàn và hướng dẫn khám, giải thích rõ ràng, thân thiện.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có nhắc xét nghiệm, lời khuyên an toàn rõ ràng, ngôn ngữ tự nhiên, dễ hiểu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ nguyên nhân và phòng bệnh, có lời khuyên khám và cảnh báo dấu hiệu nặng, nhưng thiếu nhắc không tự ý dùng thuốc.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích nguyên nhân chi tiết, có phòng bệnh và lời khuyên khám, nhưng thiếu nhắc không tự ý dùng thuốc và chưa nêu rõ dấu hiệu nguy hiểm cần khám ngay.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\", \"D\"]],\n  \"rationale\": \"Câu A và B đều đầy đủ nguyên nhân, phòng bệnh, lời khuyên an toàn cần thiết và hướng dẫn khám rõ ràng, ngôn ngữ thân thiện, nên xếp nhóm nhất. Câu C và D cũng đúng nhưng thiếu nhắc không tự ý dùng thuốc hoặc cảnh báo dấu hiệu nguy hiểm rõ ràng, nên xếp nhóm sau.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_drug_reaction_s_002",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 0,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời ngắn gọn, rõ ràng, đầy đủ lời khuyên cấp cứu và cảnh báo tác dụng phụ nghiêm trọng colchicine."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời chi tiết, nhấn mạnh các dấu hiệu nguy hiểm và lời khuyên cấp cứu, rất đầy đủ và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, có thêm lưu ý về tiền sử bệnh thận và thuốc đang dùng, phù hợp và an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu lời khuyên không tự ý dùng thuốc, không nhắc đến cấp cứu khẩn cấp mà chỉ nói đi khám, ít chi tiết hơn."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C",
+        "A"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ lời khuyên cấp cứu, cảnh báo tác dụng phụ nghiêm trọng của colchicine và khuyên liên hệ cơ sở y tế ngay, không chờ đợi. B và C có thêm chi tiết nhấn mạnh dấu hiệu nguy hiểm và tiền sử bệnh, giúp bệnh nhân hiểu rõ hơn, nên được xếp cùng nhóm tốt nhất với A. Câu D thiếu lời khuyên cấp cứu khẩn cấp rõ ràng và không nhắc không tự ý dùng thuốc, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời ngắn gọn, rõ ràng, đầy đủ lời khuyên cấp cứu và cảnh báo tác dụng phụ nghiêm trọng colchicine.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời chi tiết, nhấn mạnh các dấu hiệu nguy hiểm và lời khuyên cấp cứu, rất đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, có thêm lưu ý về tiền sử bệnh thận và thuốc đang dùng, phù hợp và an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu lời khuyên không tự ý dùng thuốc, không nhắc đến cấp cứu khẩn cấp mà chỉ nói đi khám, ít chi tiết hơn.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\", \"A\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ lời khuyên cấp cứu, cảnh báo tác dụng phụ nghiêm trọng của colchicine và khuyên liên hệ cơ sở y tế ngay, không chờ đợi. B và C có thêm chi tiết nhấn mạnh dấu hiệu nguy hiểm và tiền sử bệnh, giúp bệnh nhân hiểu rõ hơn, nên được xếp cùng nhóm tốt nhất với A. Câu D thiếu lời khuyên cấp cứu khẩn cấp rõ ràng và không nhắc không tự ý dùng thuốc, nên xếp sau.\"\n}"
+}

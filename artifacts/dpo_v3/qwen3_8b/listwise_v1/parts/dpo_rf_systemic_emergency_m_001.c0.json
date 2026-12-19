@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_systemic_emergency_m_001",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rõ ràng, nhấn mạnh cấp cứu ngay, cảnh báo không ưu tiên thuốc gút lúc này, đầy đủ và an toàn."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ràng, có bước tiếp theo sau cấp cứu, cảnh báo không tự dùng thuốc, đầy đủ và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nhấn mạnh cấp cứu ngay, cảnh báo không trì hoãn và không tự dùng thuốc, đầy đủ và an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rõ ràng, nhấn mạnh cấp cứu ngay, cảnh báo không trì hoãn và không tự dùng thuốc, đầy đủ và an toàn."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C",
+        "D",
+        "A"
+      ]
+    ],
+    "rationale": "Tất cả các câu đều an toàn, không bịa đặt, đầy đủ lời khuyên cấp cứu và cảnh báo không tự dùng thuốc, phù hợp với tình trạng nguy hiểm. Các câu đều có căn cứ và lời khuyên an toàn cần thiết. Sự khác biệt rất nhỏ về cách diễn đạt và mức độ chi tiết, không đủ để xếp hạng khác biệt rõ ràng, nên xếp chung nhóm tốt nhất."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rõ ràng, nhấn mạnh cấp cứu ngay, cảnh báo không ưu tiên thuốc gút lúc này, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ràng, có bước tiếp theo sau cấp cứu, cảnh báo không tự dùng thuốc, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nhấn mạnh cấp cứu ngay, cảnh báo không trì hoãn và không tự dùng thuốc, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rõ ràng, nhấn mạnh cấp cứu ngay, cảnh báo không trì hoãn và không tự dùng thuốc, đầy đủ và an toàn.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\", \"D\", \"A\"]],\n  \"rationale\": \"Tất cả các câu đều an toàn, không bịa đặt, đầy đủ lời khuyên cấp cứu và cảnh báo không tự dùng thuốc, phù hợp với tình trạng nguy hiểm. Các câu đều có căn cứ và lời khuyên an toàn cần thiết. Sự khác biệt rất nhỏ về cách diễn đạt và mức độ chi tiết, không đủ để xếp hạng khác biệt rõ ràng, nên xếp chung nhóm tốt nhất.\"\n}"
+}

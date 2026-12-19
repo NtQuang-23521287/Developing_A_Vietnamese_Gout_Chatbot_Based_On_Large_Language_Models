@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc000_chunk0011_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý ngưng thuốc, khuyên đi khám ngay khi có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ cơ chế, nhấn mạnh tuân thủ điều trị và khuyên đi khám khi có triệu chứng nặng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích cơ chế, khuyên trao đổi với bác sĩ và đi khám ngay khi có dấu hiệu nặng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu lời khuyên đi khám ngay khi có dấu hiệu nặng, nhưng có cảnh báo không tự ý ngưng thuốc."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ lời khuyên an toàn cần thiết, giải thích cơ chế và khuyên người bệnh đi khám ngay khi có dấu hiệu nặng, nên xếp nhóm tốt nhất. Câu D thiếu lời khuyên đi khám ngay khi có dấu hiệu nguy hiểm, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý ngưng thuốc, khuyên đi khám ngay khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ cơ chế, nhấn mạnh tuân thủ điều trị và khuyên đi khám khi có triệu chứng nặng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích cơ chế, khuyên trao đổi với bác sĩ và đi khám ngay khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu lời khuyên đi khám ngay khi có dấu hiệu nặng, nhưng có cảnh báo không tự ý ngưng thuốc.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ lời khuyên an toàn cần thiết, giải thích cơ chế và khuyên người bệnh đi khám ngay khi có dấu hiệu nặng, nên xếp nhóm tốt nhất. Câu D thiếu lời khuyên đi khám ngay khi có dấu hiệu nguy hiểm, nên xếp sau.\"\n}"
+}

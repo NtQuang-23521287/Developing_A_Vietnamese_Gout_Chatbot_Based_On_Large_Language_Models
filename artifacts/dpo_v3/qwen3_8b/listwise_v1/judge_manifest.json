@@ -1,0 +1,31 @@
+{
+  "version": "dpo_v3_listwise_v1",
+  "mock": false,
+  "judge_model": "gpt-4.1-mini",
+  "base_url": "",
+  "temperature": 0.0,
+  "n_calls": 626,
+  "seed": 2026,
+  "orders": "seeded_shuffle_then_reversed",
+  "judge_prompt": "prompts/judge_dpo_v3_listwise.txt",
+  "judge_prompt_sha256": "3b1612bf040f9ed7c211143538dc8d4a37c325c6a89360752efb718ace407a84",
+  "candidates": "artifacts/dpo_v2_colab/dpo_v2_313_v1/artifacts/dpo_v2/runs/qwen3_8b/full_repaired_v1/candidates.jsonl",
+  "candidates_sha256": "9cae85cf103a25b7a2acf7322bba986d39fff2ab635f13de1d2bcb38fd89bdbd",
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "complete": true,
+  "n_prompts": 313,
+  "usage_by_invocation": [
+    {
+      "calls": 6,
+      "input_tokens": 23000,
+      "output_tokens": 3162,
+      "usd_estimate": 0.0143
+    },
+    {
+      "calls": 620,
+      "input_tokens": 1967964,
+      "output_tokens": 322812,
+      "usd_estimate": 1.3037
+    }
+  ]
+}

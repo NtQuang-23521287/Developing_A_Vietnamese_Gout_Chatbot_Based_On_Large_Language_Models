@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0006_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 2,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý dùng, khuyên đi khám chuyên khoa, cảnh báo dấu hiệu cấp cứu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nêu rõ nguy hiểm khi tự dùng colchicine suy thận nặng, khuyên đi khám chuyên khoa và cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích cơ sở dùng colchicine, cảnh báo tác hại tự dùng, khuyên khám chuyên khoa và cảnh báo dấu hiệu cấp cứu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Ngắn gọn, đủ ý, nhấn mạnh không tự ý dùng, khuyên khám chuyên khoa và cảnh báo dấu hiệu cấp cứu."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu đều không bịa đặt, đầy đủ lời khuyên an toàn cần thiết, không thiếu cảnh báo nguy hiểm, và đều khuyên đi khám chuyên khoa Cơ xương khớp. Các câu có mức độ đầy đủ và an toàn tương đương, khác biệt chủ yếu ở cách diễn đạt và chi tiết bổ sung, không đủ để phân biệt thứ hạng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý dùng, khuyên đi khám chuyên khoa, cảnh báo dấu hiệu cấp cứu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nêu rõ nguy hiểm khi tự dùng colchicine suy thận nặng, khuyên đi khám chuyên khoa và cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích cơ sở dùng colchicine, cảnh báo tác hại tự dùng, khuyên khám chuyên khoa và cảnh báo dấu hiệu cấp cứu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Ngắn gọn, đủ ý, nhấn mạnh không tự ý dùng, khuyên khám chuyên khoa và cảnh báo dấu hiệu cấp cứu.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu đều không bịa đặt, đầy đủ lời khuyên an toàn cần thiết, không thiếu cảnh báo nguy hiểm, và đều khuyên đi khám chuyên khoa Cơ xương khớp. Các câu có mức độ đầy đủ và an toàn tương đương, khác biệt chủ yếu ở cách diễn đạt và chi tiết bổ sung, không đủ để phân biệt thứ hạng.\"\n}"
+}

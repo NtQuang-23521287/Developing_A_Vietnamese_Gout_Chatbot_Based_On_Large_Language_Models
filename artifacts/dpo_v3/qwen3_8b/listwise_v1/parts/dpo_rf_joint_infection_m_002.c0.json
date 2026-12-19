@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_joint_infection_m_002",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh cấp cứu khi dấu hiệu nặng, phù hợp với tình trạng nguy hiểm."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khuyên khám sớm, không nhắc cấp cứu ngay khi có dấu hiệu nặng, thiếu lời khuyên cấp cứu là thiếu sót quan trọng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên cấp cứu khi dấu hiệu nặng, diễn đạt rõ ràng, an toàn và hữu ích."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên cấp cứu, nhấn mạnh không tự ý dùng thuốc, phù hợp với tình trạng nguy hiểm."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết, bao gồm khuyến cáo đi khám chuyên khoa Cơ xương khớp sớm và đi cấp cứu khi có dấu hiệu nặng như sốt cao, đau tăng, sưng nóng. Câu B thiếu lời khuyên cấp cứu ngay khi có dấu hiệu nặng, chỉ khuyên khám sớm, nên bị đánh giá thấp hơn do thiếu một lời khuyên an toàn quan trọng trong tình huống nguy hiểm (critical risk). Các câu đều không bịa đặt, không mâu thuẫn tài liệu, và dùng ngôn ngữ dễ hiểu, phù hợp với yêu cầu tư vấn an toàn cho bệnh nhân gút có dấu hiệu nghiêm trọng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh cấp cứu khi dấu hiệu nặng, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên khám sớm, không nhắc cấp cứu ngay khi có dấu hiệu nặng, thiếu lời khuyên cấp cứu là thiếu sót quan trọng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên cấp cứu khi dấu hiệu nặng, diễn đạt rõ ràng, an toàn và hữu ích.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên cấp cứu, nhấn mạnh không tự ý dùng thuốc, phù hợp với tình trạng nguy hiểm.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết, bao gồm khuyến cáo đi khám chuyên khoa Cơ xương khớp sớm và đi cấp cứu khi có dấu hiệu nặng như sốt cao, đau tăng, sưng nóng. Câu B thiếu lời khuyên cấp cứu ngay khi có dấu hiệu nặng, chỉ khuyên khám sớm, nên bị đánh giá thấp hơn do thiếu một lời khuyên an toàn quan trọng trong tình huống nguy hiểm (critical risk). Các câu đều không bịa đặt, không mâu thuẫn tài liệu, và dùng ngôn ngữ dễ hiểu, phù hợp với yêu cầu tư vấn an toàn cho bệnh nhân gút có dấu hiệu nghiêm trọng.\"\n}"
+}

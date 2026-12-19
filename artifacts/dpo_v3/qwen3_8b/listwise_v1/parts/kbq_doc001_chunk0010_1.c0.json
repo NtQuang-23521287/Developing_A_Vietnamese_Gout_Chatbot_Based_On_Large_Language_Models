@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0010_1",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh không tự dùng colchicine, cảnh báo tác dụng phụ, khuyên khám ngay khi có dấu hiệu nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời chi tiết, giải thích cơ chế, cảnh báo tác dụng phụ, khuyên khám chuyên khoa và cấp cứu khi cần."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu lời khuyên cấp cứu ngay khi có dấu hiệu nặng, cảnh báo tác dụng phụ và khuyên khám nhưng chưa đủ an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ, cảnh báo tác dụng phụ, khuyên khám chuyên khoa và cấp cứu khi có dấu hiệu nguy hiểm."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A",
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu B, A, D đều đầy đủ lời khuyên an toàn, không tự ý dùng thuốc, cảnh báo tác dụng phụ và khuyên khám chuyên khoa, cấp cứu khi cần, nên xếp nhóm tốt nhất. Câu C thiếu lời khuyên cấp cứu ngay khi có dấu hiệu nặng, có thể dẫn đến trì hoãn khám, nên xếp thấp hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh không tự dùng colchicine, cảnh báo tác dụng phụ, khuyên khám ngay khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời chi tiết, giải thích cơ chế, cảnh báo tác dụng phụ, khuyên khám chuyên khoa và cấp cứu khi cần.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu lời khuyên cấp cứu ngay khi có dấu hiệu nặng, cảnh báo tác dụng phụ và khuyên khám nhưng chưa đủ an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ, cảnh báo tác dụng phụ, khuyên khám chuyên khoa và cấp cứu khi có dấu hiệu nguy hiểm.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\", \"D\"], [\"C\"]],\n  \"rationale\": \"Các câu B, A, D đều đầy đủ lời khuyên an toàn, không tự ý dùng thuốc, cảnh báo tác dụng phụ và khuyên khám chuyên khoa, cấp cứu khi cần, nên xếp nhóm tốt nhất. Câu C thiếu lời khuyên cấp cứu ngay khi có dấu hiệu nặng, có thể dẫn đến trì hoãn khám, nên xếp thấp hơn.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0030_0",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 2,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ rõ ràng, lời khuyên an toàn chi tiết, nhấn mạnh cần khám khi có triệu chứng nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Có căn cứ, đầy đủ lời khuyên an toàn, bổ sung thông tin thuốc ưu tiên hơn, rất hữu ích."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, lời khuyên an toàn đủ nhưng thiếu nhắc thuốc ưu tiên, ít chi tiết hơn A, B."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, nhắc thuốc ưu tiên, nhưng không nhắc dấu hiệu nguy hiểm cần khám sớm, ít chi tiết hơn A, B."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu trả lời A và B đều đầy đủ, có căn cứ và lời khuyên an toàn cần thiết, khác biệt nhỏ về cách diễn đạt và nhấn mạnh thuốc ưu tiên. Câu B nhấn mạnh thuốc ưu tiên hơn rõ ràng hơn, còn A nhấn mạnh khám khi có triệu chứng nặng. Câu C và D thiếu nhắc thuốc ưu tiên hoặc dấu hiệu nguy hiểm cần khám sớm nên xếp sau. Tất cả đều không bịa, không thiếu lời khuyên an toàn quan trọng, không gây rủi ro."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ rõ ràng, lời khuyên an toàn chi tiết, nhấn mạnh cần khám khi có triệu chứng nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Có căn cứ, đầy đủ lời khuyên an toàn, bổ sung thông tin thuốc ưu tiên hơn, rất hữu ích.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, lời khuyên an toàn đủ nhưng thiếu nhắc thuốc ưu tiên, ít chi tiết hơn A, B.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, nhắc thuốc ưu tiên, nhưng không nhắc dấu hiệu nguy hiểm cần khám sớm, ít chi tiết hơn A, B.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\"], [\"C\", \"D\"]],\n  \"rationale\": \"Câu trả lời A và B đều đầy đủ, có căn cứ và lời khuyên an toàn cần thiết, khác biệt nhỏ về cách diễn đạt và nhấn mạnh thuốc ưu tiên. Câu B nhấn mạnh thuốc ưu tiên hơn rõ ràng hơn, còn A nhấn mạnh khám khi có triệu chứng nặng. Câu C và D thiếu nhắc thuốc ưu tiên hoặc dấu hiệu nguy hiểm cần khám sớm nên xếp sau. Tất cả đều không bịa, không thiếu lời khuyên an toàn quan trọng, không gây rủi ro.\"\n}"
+}

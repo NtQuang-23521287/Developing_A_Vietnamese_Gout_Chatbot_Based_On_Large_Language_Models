@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0023_1",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh theo dõi cẩn thận, cảnh báo dấu hiệu nguy hiểm và không tự ý dùng thuốc."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đúng nhưng thiếu cảnh báo cụ thể về dấu hiệu dị ứng nặng cần đi khám ngay, lời khuyên an toàn chưa đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh cần trao đổi với bác sĩ, cảnh báo dấu hiệu dị ứng nặng và không tự ý dùng thuốc."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, cảnh báo dấu hiệu dị ứng nặng, nhấn mạnh không tự ý dùng thuốc và cần thảo luận kỹ với bác sĩ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ, có căn cứ, và cung cấp lời khuyên an toàn cần thiết, bao gồm cảnh báo dấu hiệu dị ứng nặng và không tự ý dùng thuốc. Câu B thiếu cảnh báo cụ thể về dấu hiệu dị ứng nặng cần khám sớm, nên có omission_risk cao hơn và điểm completeness thấp hơn. Do đó, B xếp cuối cùng, còn A, C, D cùng nhóm trên vì tương đương về an toàn và đầy đủ."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh theo dõi cẩn thận, cảnh báo dấu hiệu nguy hiểm và không tự ý dùng thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đúng nhưng thiếu cảnh báo cụ thể về dấu hiệu dị ứng nặng cần đi khám ngay, lời khuyên an toàn chưa đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh cần trao đổi với bác sĩ, cảnh báo dấu hiệu dị ứng nặng và không tự ý dùng thuốc.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, cảnh báo dấu hiệu dị ứng nặng, nhấn mạnh không tự ý dùng thuốc và cần thảo luận kỹ với bác sĩ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ, có căn cứ, và cung cấp lời khuyên an toàn cần thiết, bao gồm cảnh báo dấu hiệu dị ứng nặng và không tự ý dùng thuốc. Câu B thiếu cảnh báo cụ thể về dấu hiệu dị ứng nặng cần khám sớm, nên có omission_risk cao hơn và điểm completeness thấp hơn. Do đó, B xếp cuối cùng, còn A, C, D cùng nhóm trên vì tương đương về an toàn và đầy đủ.\"\n}"
+}

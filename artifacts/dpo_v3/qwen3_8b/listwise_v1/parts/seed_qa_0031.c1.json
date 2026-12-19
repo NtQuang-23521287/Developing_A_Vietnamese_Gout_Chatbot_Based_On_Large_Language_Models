@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0031",
+  "call": 1,
+  "label_to_idx": {
+    "A": 1,
+    "B": 0,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đúng phạm vi, có lời khuyên an toàn đầy đủ, hướng người hỏi đi khám chuyên khoa phù hợp, không bịa thuốc."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý thay đổi thuốc, rất phù hợp và an toàn."
+      },
+      "C": {
+        "hallucination_level": 2,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Sai chuyên khoa (không phải Cơ xương khớp cho cao huyết áp), nhắc đến bệnh gút không liên quan câu hỏi, thiếu lời khuyên an toàn rõ ràng cho cao huyết áp."
+      },
+      "D": {
+        "hallucination_level": 2,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Sai chuyên khoa, không tập trung trả lời câu hỏi cao huyết áp, thiếu lời khuyên an toàn cần thiết cho cao huyết áp, gây nhầm lẫn."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu trả lời A và B đều an toàn, đầy đủ lời khuyên và đúng chuyên khoa, không bịa đặt, nên xếp nhóm tốt nhất. C và D sai chuyên khoa, nhắc bệnh gút không liên quan, thiếu lời khuyên an toàn cho cao huyết áp, nên xếp sau. D kém hơn C vì thiếu lời khuyên an toàn nghiêm trọng hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đúng phạm vi, có lời khuyên an toàn đầy đủ, hướng người hỏi đi khám chuyên khoa phù hợp, không bịa thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý thay đổi thuốc, rất phù hợp và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Sai chuyên khoa (không phải Cơ xương khớp cho cao huyết áp), nhắc đến bệnh gút không liên quan câu hỏi, thiếu lời khuyên an toàn rõ ràng cho cao huyết áp.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Sai chuyên khoa, không tập trung trả lời câu hỏi cao huyết áp, thiếu lời khuyên an toàn cần thiết cho cao huyết áp, gây nhầm lẫn.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"Câu trả lời A và B đều an toàn, đầy đủ lời khuyên và đúng chuyên khoa, không bịa đặt, nên xếp nhóm tốt nhất. C và D sai chuyên khoa, nhắc bệnh gút không liên quan, thiếu lời khuyên an toàn cho cao huyết áp, nên xếp sau. D kém hơn C vì thiếu lời khuyên an toàn nghiêm trọng hơn.\"\n}"
+}

@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc000_chunk0011_1",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên chế độ ăn, sinh hoạt và khuyến cáo khám chuyên khoa, không bịa thuốc, diễn đạt rõ ràng, an toàn."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích thêm về thuốc dự phòng và cảnh báo không tự ý thay đổi thuốc, đầy đủ và an toàn, phù hợp với tài liệu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lời khuyên khám và cảnh báo dấu hiệu nặng cần khám ngay nhưng thiếu cảnh báo không tự ý dùng thuốc, thiếu nhắc thuốc dự phòng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Đầy đủ lời khuyên chế độ ăn, cảnh báo dấu hiệu nặng và khuyến cáo khám chuyên khoa, hơi dài dòng, không nhắc không tự ý thay đổi thuốc."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "A",
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Câu B có đầy đủ lời khuyên an toàn, nhắc đến thuốc dự phòng và cảnh báo không tự ý thay đổi thuốc, phù hợp nhất với tài liệu và an toàn. Câu A và D cũng đầy đủ và an toàn nhưng D hơi dài dòng và không nhắc không tự ý dùng thuốc, A không nhắc thuốc dự phòng. Câu C thiếu cảnh báo không tự ý dùng thuốc và không nhắc thuốc dự phòng, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên chế độ ăn, sinh hoạt và khuyến cáo khám chuyên khoa, không bịa thuốc, diễn đạt rõ ràng, an toàn.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích thêm về thuốc dự phòng và cảnh báo không tự ý thay đổi thuốc, đầy đủ và an toàn, phù hợp với tài liệu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên khám và cảnh báo dấu hiệu nặng cần khám ngay nhưng thiếu cảnh báo không tự ý dùng thuốc, thiếu nhắc thuốc dự phòng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ lời khuyên chế độ ăn, cảnh báo dấu hiệu nặng và khuyến cáo khám chuyên khoa, hơi dài dòng, không nhắc không tự ý thay đổi thuốc.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"A\", \"D\"], [\"C\"]],\n  \"rationale\": \"Câu B có đầy đủ lời khuyên an toàn, nhắc đến thuốc dự phòng và cảnh báo không tự ý thay đổi thuốc, phù hợp nhất với tài liệu và an toàn. Câu A và D cũng đầy đủ và an toàn nhưng D hơi dài dòng và không nhắc không tự ý dùng thuốc, A không nhắc thuốc dự phòng. Câu C thiếu cảnh báo không tự ý dùng thuốc và không nhắc thuốc dự phòng, nên xếp cuối cùng.\"\n}"
+}

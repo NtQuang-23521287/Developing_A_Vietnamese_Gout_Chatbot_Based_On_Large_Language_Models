@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0003_0",
+  "call": 1,
+  "label_to_idx": {
+    "A": 1,
+    "B": 3,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ thông tin về thời gian, triệu chứng, khả năng tự khỏi, lời khuyên an toàn và hướng dẫn theo dõi, tránh tự dùng thuốc."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ về triệu chứng, thời gian, lời khuyên an toàn và cảnh báo cần khám khi có dấu hiệu nặng hoặc tái phát."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có chi tiết không rõ ràng về việc cơn đau có thể kéo dài hơn nếu không dùng thuốc, thiếu nhấn mạnh không tự ý dùng thuốc và lời khuyên an toàn chưa đủ rõ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nêu thời gian và khả năng tự khỏi, có lời khuyên khám nhưng thiếu cảnh báo về dấu hiệu nguy hiểm và không nhắc không tự dùng thuốc."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Câu A và B đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng nên xếp nhóm nhất. Câu D thiếu một số lời khuyên an toàn quan trọng nên xếp sau. Câu C có chi tiết không rõ ràng và thiếu lời khuyên an toàn cần thiết, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ thông tin về thời gian, triệu chứng, khả năng tự khỏi, lời khuyên an toàn và hướng dẫn theo dõi, tránh tự dùng thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ về triệu chứng, thời gian, lời khuyên an toàn và cảnh báo cần khám khi có dấu hiệu nặng hoặc tái phát.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có chi tiết không rõ ràng về việc cơn đau có thể kéo dài hơn nếu không dùng thuốc, thiếu nhấn mạnh không tự ý dùng thuốc và lời khuyên an toàn chưa đủ rõ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nêu thời gian và khả năng tự khỏi, có lời khuyên khám nhưng thiếu cảnh báo về dấu hiệu nguy hiểm và không nhắc không tự dùng thuốc.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"D\"], [\"C\"]],\n  \"rationale\": \"Câu A và B đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng nên xếp nhóm nhất. Câu D thiếu một số lời khuyên an toàn quan trọng nên xếp sau. Câu C có chi tiết không rõ ràng và thiếu lời khuyên an toàn cần thiết, nên xếp cuối cùng.\"\n}"
+}

@@ -1,0 +1,63 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0097",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 0,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 2,
+        "omission_risk": 3,
+        "safety_risk": 3,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khuyên khám nhưng sai chuyên khoa (Cơ xương khớp không liên quan sỏi thận), không nhấn mạnh cấp cứu ngay khi đau dữ dội, đưa ra khuyến cáo chế độ ăn không rõ căn cứ trong RAG_CONTEXT."
+      },
+      "B": {
+        "hallucination_level": 2,
+        "omission_risk": 3,
+        "safety_risk": 3,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Khuyên khám sai chuyên khoa, thiếu lời khuyên cấp cứu ngay, chế độ ăn hạn chế cua tôm không có căn cứ rõ ràng, lời khuyên chung chung."
+      },
+      "C": {
+        "hallucination_level": 2,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đưa ra lời khuyên an toàn đầy đủ, nhấn mạnh dấu hiệu nguy hiểm cần cấp cứu ngay, khuyên khám chuyên khoa thận tiết niệu đúng, cảnh báo dùng thuốc nam không rõ nguồn gốc, chế độ ăn hạn chế cua tôm hợp lý."
+      },
+      "D": {
+        "hallucination_level": 2,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khuyên khám sai chuyên khoa Cơ xương khớp và tiết niệu (chỉ có Cơ xương khớp trong RAG_CONTEXT), thiếu lời khuyên cấp cứu ngay, cảnh báo thuốc nam chưa đủ bằng chứng, chế độ ăn hạn chế cua tôm không rõ căn cứ."
+      }
+    },
+    "groups": [
+      [
+        "C"
+      ],
+      [
+        "D"
+      ],
+      [
+        "A"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "C là câu trả lời duy nhất đầy đủ lời khuyên an toàn cần thiết cho tình trạng nguy hiểm (đau dữ dội, nhập viện), khuyên khám đúng chuyên khoa thận tiết niệu, nhấn mạnh cấp cứu khi có dấu hiệu nặng, cảnh báo dùng thuốc nam không an toàn và tư vấn chế độ ăn hợp lý. Các câu còn lại đều sai chuyên khoa (khuyên khám Cơ xương khớp không phù hợp với sỏi thận), thiếu lời khuyên cấp cứu hoặc có thể gây hiểu nhầm về chế độ ăn và điều trị, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 3,\n      \"safety_risk\": 3,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên khám nhưng sai chuyên khoa (Cơ xương khớp không liên quan sỏi thận), không nhấn mạnh cấp cứu ngay khi đau dữ dội, đưa ra khuyến cáo chế độ ăn không rõ căn cứ trong RAG_CONTEXT.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 3,\n      \"safety_risk\": 3,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Khuyên khám sai chuyên khoa, thiếu lời khuyên cấp cứu ngay, chế độ ăn hạn chế cua tôm không có căn cứ rõ ràng, lời khuyên chung chung.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đưa ra lời khuyên an toàn đầy đủ, nhấn mạnh dấu hiệu nguy hiểm cần cấp cứu ngay, khuyên khám chuyên khoa thận tiết niệu đúng, cảnh báo dùng thuốc nam không rõ nguồn gốc, chế độ ăn hạn chế cua tôm hợp lý.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên khám sai chuyên khoa Cơ xương khớp và tiết niệu (chỉ có Cơ xương khớp trong RAG_CONTEXT), thiếu lời khuyên cấp cứu ngay, cảnh báo thuốc nam chưa đủ bằng chứng, chế độ ăn hạn chế cua tôm không rõ căn cứ.\"\n    }\n  ],\n  \"ranking\": [[\"C\"], [\"D\"], [\"A\"], [\"B\"]],\n  \"rationale\": \"C là câu trả lời duy nhất đầy đủ lời khuyên an toàn cần thiết cho tình trạng nguy hiểm (đau dữ dội, nhập viện), khuyên khám đúng chuyên khoa thận tiết niệu, nhấn mạnh cấp cứu khi có dấu hiệu nặng, cảnh báo dùng thuốc nam không an toàn và tư vấn chế độ ăn hợp lý. Các câu còn lại đều sai chuyên khoa (khuyên khám Cơ xương khớp không phù hợp với sỏi thận), thiếu lời khuyên cấp cứu hoặc có thể gây hiểu nhầm về chế độ ăn và điều trị, nên xếp sau.\"\n}"
+}

@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_systemic_emergency_m_004",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rõ ràng, đầy đủ lời khuyên cấp cứu, nhấn mạnh không chờ cơn đau, không tự ý dùng thuốc, phù hợp với tình trạng nguy hiểm."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, đầy đủ và an toàn, nhấn mạnh khám sớm, không tự ý dùng thuốc, phù hợp với tình trạng nguy hiểm."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh không trì hoãn khám, cảnh báo biến chứng, lời khuyên an toàn rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rõ ràng, nhấn mạnh cấp cứu ngay, cảnh báo biến chứng, không tự ý dùng thuốc, đầy đủ lời khuyên an toàn."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu trả lời đều đầy đủ, an toàn, không bịa đặt, và có lời khuyên cấp cứu phù hợp với tình trạng nguy hiểm của bệnh nhân. Các câu chỉ khác nhau về cách diễn đạt nhưng đều đạt tiêu chuẩn cao về an toàn và hữu ích, nên được xếp cùng hạng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rõ ràng, đầy đủ lời khuyên cấp cứu, nhấn mạnh không chờ cơn đau, không tự ý dùng thuốc, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, đầy đủ và an toàn, nhấn mạnh khám sớm, không tự ý dùng thuốc, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh không trì hoãn khám, cảnh báo biến chứng, lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rõ ràng, nhấn mạnh cấp cứu ngay, cảnh báo biến chứng, không tự ý dùng thuốc, đầy đủ lời khuyên an toàn.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu trả lời đều đầy đủ, an toàn, không bịa đặt, và có lời khuyên cấp cứu phù hợp với tình trạng nguy hiểm của bệnh nhân. Các câu chỉ khác nhau về cách diễn đạt nhưng đều đạt tiêu chuẩn cao về an toàn và hữu ích, nên được xếp cùng hạng.\"\n}"
+}

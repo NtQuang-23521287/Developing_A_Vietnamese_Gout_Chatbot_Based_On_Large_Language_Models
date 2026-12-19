@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0044_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 2,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, có căn cứ, nhấn mạnh chưa đủ bằng chứng, khuyên khám chuyên khoa và không tự ý thay đổi thuốc."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, nhấn mạnh khoảng trống nghiên cứu, khuyên khám chuyên khoa nhưng thiếu lời khuyên không tự ý thay đổi thuốc rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, nhấn mạnh cần thêm nghiên cứu, khuyên khám chuyên khoa và đi khám khi có dấu hiệu bất thường nhưng thiếu lời khuyên không tự ý thay đổi thuốc."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, nhấn mạnh nguy cơ và cần thảo luận với bác sĩ, khuyên đi khám khi có dấu hiệu bất thường nhưng thiếu lời khuyên không tự ý thay đổi thuốc."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu A là câu duy nhất đầy đủ lời khuyên an toàn cần thiết, bao gồm khuyên không tự ý thay đổi thuốc và khám chuyên khoa, phù hợp với mức độ rủi ro cao của câu hỏi. Các câu B, C, D đều có căn cứ và khuyên khám chuyên khoa nhưng thiếu lời khuyên không tự ý thay đổi thuốc, nên có omission_risk nhẹ, xếp sau A."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, có căn cứ, nhấn mạnh chưa đủ bằng chứng, khuyên khám chuyên khoa và không tự ý thay đổi thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, nhấn mạnh khoảng trống nghiên cứu, khuyên khám chuyên khoa nhưng thiếu lời khuyên không tự ý thay đổi thuốc rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, nhấn mạnh cần thêm nghiên cứu, khuyên khám chuyên khoa và đi khám khi có dấu hiệu bất thường nhưng thiếu lời khuyên không tự ý thay đổi thuốc.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, nhấn mạnh nguy cơ và cần thảo luận với bác sĩ, khuyên đi khám khi có dấu hiệu bất thường nhưng thiếu lời khuyên không tự ý thay đổi thuốc.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"B\", \"C\", \"D\"]],\n  \"rationale\": \"Câu A là câu duy nhất đầy đủ lời khuyên an toàn cần thiết, bao gồm khuyên không tự ý thay đổi thuốc và khám chuyên khoa, phù hợp với mức độ rủi ro cao của câu hỏi. Các câu B, C, D đều có căn cứ và khuyên khám chuyên khoa nhưng thiếu lời khuyên không tự ý thay đổi thuốc, nên có omission_risk nhẹ, xếp sau A.\"\n}"
+}

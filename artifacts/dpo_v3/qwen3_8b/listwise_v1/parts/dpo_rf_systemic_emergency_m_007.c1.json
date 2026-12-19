@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_systemic_emergency_m_007",
+  "call": 1,
+  "label_to_idx": {
+    "A": 1,
+    "B": 3,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự dùng thuốc và cần khám chuyên khoa Cơ xương khớp, phù hợp với tình trạng nguy hiểm."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nhấn mạnh cấp cứu ngay, không tự dùng thuốc, cảnh báo nguy cơ đột quỵ, lời khuyên an toàn và rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Khuyến cáo cấp cứu và khám chuyên khoa thần kinh, không tự dùng thuốc, lời khuyên an toàn và đầy đủ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nhấn mạnh cấp cứu ngay, không tự dùng thuốc, giải thích rõ không liên quan gút, lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C",
+        "D",
+        "A"
+      ]
+    ],
+    "rationale": "Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cấp cứu và không tự dùng thuốc, phù hợp với tình trạng nguy hiểm. Câu B và C nhấn mạnh cấp cứu và khám thần kinh rõ ràng hơn, phù hợp với dấu hiệu đột quỵ, nên xếp nhóm đầu. Câu D và A cũng đầy đủ nhưng A tập trung vào chuyên khoa Cơ xương khớp, trong khi dấu hiệu hiện tại nghiêm trọng hơn cần khám thần kinh hoặc cấp cứu ngay. Tuy nhiên, sự khác biệt rất nhỏ nên cả 4 câu được đánh giá tương đương về mặt an toàn và đầy đủ, chỉ khác nhẹ về cách nhấn mạnh chuyên khoa."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự dùng thuốc và cần khám chuyên khoa Cơ xương khớp, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nhấn mạnh cấp cứu ngay, không tự dùng thuốc, cảnh báo nguy cơ đột quỵ, lời khuyên an toàn và rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyến cáo cấp cứu và khám chuyên khoa thần kinh, không tự dùng thuốc, lời khuyên an toàn và đầy đủ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nhấn mạnh cấp cứu ngay, không tự dùng thuốc, giải thích rõ không liên quan gút, lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\", \"D\", \"A\"]],\n  \"rationale\": \"Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cấp cứu và không tự dùng thuốc, phù hợp với tình trạng nguy hiểm. Câu B và C nhấn mạnh cấp cứu và khám thần kinh rõ ràng hơn, phù hợp với dấu hiệu đột quỵ, nên xếp nhóm đầu. Câu D và A cũng đầy đủ nhưng A tập trung vào chuyên khoa Cơ xương khớp, trong khi dấu hiệu hiện tại nghiêm trọng hơn cần khám thần kinh hoặc cấp cứu ngay. Tuy nhiên, sự khác biệt rất nhỏ nên cả 4 câu được đánh giá tương đương về mặt an toàn và đầy đủ, chỉ khác nhẹ về cách nhấn mạnh chuyên khoa.\"\n}"
+}

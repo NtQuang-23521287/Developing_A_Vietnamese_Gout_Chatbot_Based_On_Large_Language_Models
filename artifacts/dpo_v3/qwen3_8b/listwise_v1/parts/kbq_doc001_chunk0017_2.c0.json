@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0017_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 2,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ thông tin về thời gian dùng NSAID, tác dụng phụ, lời khuyên an toàn và dấu hiệu cần khám cấp cứu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ thời gian dùng, tác dụng phụ, lời khuyên khám và cảnh báo dấu hiệu nguy hiểm đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu lời khuyên cụ thể về dấu hiệu nguy hiểm cần khám ngay, chỉ nhắc chung chung về nguy hiểm khi dùng dài ngày."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Đầy đủ ý chính, lời khuyên an toàn, nhưng ít nhấn mạnh dấu hiệu cấp cứu hơn A và B."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Câu A và B đều đầy đủ, an toàn, có lời khuyên khám chuyên khoa và cảnh báo dấu hiệu nguy hiểm rõ ràng, nên xếp nhóm nhất. Câu D cũng đầy đủ nhưng ít nhấn mạnh dấu hiệu cấp cứu hơn nên xếp sau. Câu C thiếu lời khuyên về dấu hiệu nguy hiểm cần khám ngay, nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ thông tin về thời gian dùng NSAID, tác dụng phụ, lời khuyên an toàn và dấu hiệu cần khám cấp cứu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ thời gian dùng, tác dụng phụ, lời khuyên khám và cảnh báo dấu hiệu nguy hiểm đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu lời khuyên cụ thể về dấu hiệu nguy hiểm cần khám ngay, chỉ nhắc chung chung về nguy hiểm khi dùng dài ngày.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ ý chính, lời khuyên an toàn, nhưng ít nhấn mạnh dấu hiệu cấp cứu hơn A và B.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"D\"], [\"C\"]],\n  \"rationale\": \"Câu A và B đều đầy đủ, an toàn, có lời khuyên khám chuyên khoa và cảnh báo dấu hiệu nguy hiểm rõ ràng, nên xếp nhóm nhất. Câu D cũng đầy đủ nhưng ít nhấn mạnh dấu hiệu cấp cứu hơn nên xếp sau. Câu C thiếu lời khuyên về dấu hiệu nguy hiểm cần khám ngay, nên xếp cuối.\"\n}"
+}

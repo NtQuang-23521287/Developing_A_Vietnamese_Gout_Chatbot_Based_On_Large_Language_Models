@@ -11,6 +11,7 @@ from gout_llmops.data.overlap import (
     dialog_text,
     jaccard,
     last_turn,
+    near_pairs,
     normalize,
     user_turns,
 )
@@ -85,3 +86,37 @@ def test_semantic_index_add_turns_indexes_every_turn_under_the_case_id():
     ((c, ref),) = idx.best_for(encode(["Bỏ bia được không"]))
     assert ref == "test:m1" and c > 0.99
     assert last_turn({"turns": ["a", "b"]}) == "b" and last_turn({"turns": []}) == ""
+
+
+def _bow(vocab):
+    def encode(texts):
+        m = np.array([[float(w in t.lower()) for w in vocab] for t in texts]) + 1e-6
+        return m / np.linalg.norm(m, axis=1, keepdims=True)
+    return encode
+
+
+def test_near_pairs_lists_every_eval_case_a_train_row_touches():
+    # Guard.score chỉ giữ case gần nhất; near_pairs phải liệt kê đủ để loại đúng mọi case đánh giá bị chạm tới
+    train = [{"id": "t1", "turns": ["Tôi tự tăng liều allopurinol được không?"]},
+             {"id": "t2", "turns": ["Ăn gì tốt cho thận?"]}]
+    ev = [{"case_id": "e1", "turns": [{"user": "Tôi tự tăng liều allopurinol được không ạ?"}]},     # trùng chữ
+          {"case_id": "e2", "turns": [{"user": "Uống allopurinol 1 năm."}, {"user": "Tự nâng liều có sao?"}]},
+          {"case_id": "e3", "turns": [{"user": "Bị sốt cao, khớp gối sưng nóng."}]}]
+    enc = _bow(["allopurinol", "liều", "thận", "sốt"])
+    pairs = near_pairs(train, ev, encode=enc)
+    got = {(p["train_id"], p["eval_id"], p["kind"]) for p in pairs}
+    assert ("t1", "e1", "chữ") in got and ("t1", "e1", "nghĩa") in got
+    assert ("t1", "e2", "nghĩa") in got                        # cùng ý nhưng chữ khác: lớp chữ bỏ sót
+    assert ("t1", "e2", "chữ") not in got
+    assert not any(p["eval_id"] == "e3" or p["train_id"] == "t2" for p in pairs)
+    assert {p["kind"] for p in near_pairs(train, ev)} == {"chữ"}   # không có encoder: chỉ lớp chữ
+
+
+def test_near_pairs_last_turn_rule_matches_pool_filter():
+    # Câu hỏi cuối của dòng train trùng ý một lượt giữa của case đánh giá; cả hội thoại thì khác bối cảnh
+    train = [{"id": "t", "turns": ["Tôi 60 tuổi, bị tiểu đường, huyết áp.", "Có nên bỏ bia hẳn không?"]}]
+    ev = [{"case_id": "e", "turns": [{"user": "Nên bỏ bia hẳn không?"}, {"user": "Acid uric mục tiêu là bao nhiêu?"},
+                                     {"user": "Thuốc hạ acid uric uống bao lâu?"}]}]
+    enc = _bow(["bia", "bỏ hẳn", "tiểu đường", "huyết áp", "acid uric", "thuốc"])
+    kinds = {p["kind"] for p in near_pairs(train, ev, encode=enc)}
+    assert "lượt cuối" in kinds and "nghĩa" not in kinds

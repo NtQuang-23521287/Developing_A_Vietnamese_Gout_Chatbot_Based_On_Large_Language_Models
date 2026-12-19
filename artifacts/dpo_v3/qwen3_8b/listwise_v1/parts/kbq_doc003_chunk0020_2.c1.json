@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0020_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết, nhấn mạnh không tự ý ngưng thuốc và khuyên đi khám khi tái phát."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lời khuyên ngưng thuốc khi có dấu hiệu bất thường nhưng thiếu khuyến cáo đi khám sớm khi tái phát cơn gút, nên thiếu một lời khuyên an toàn quan trọng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn, nhấn mạnh tuân thủ điều trị và đi khám khi có dấu hiệu tái phát hoặc viêm khớp."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn, nhấn mạnh không tự ý ngưng thuốc và khuyên đi khám ngay khi có dấu hiệu nặng hoặc sốt cao."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ, an toàn, có lời khuyên đi khám khi tái phát hoặc có dấu hiệu nghiêm trọng, phù hợp với mức độ nguy hiểm của câu hỏi. Câu B thiếu lời khuyên đi khám khi tái phát cơn gút, chỉ nhắc ngưng thuốc khi có dấu hiệu bất thường, nên thiếu một lời khuyên an toàn quan trọng, xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết, nhấn mạnh không tự ý ngưng thuốc và khuyên đi khám khi tái phát.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên ngưng thuốc khi có dấu hiệu bất thường nhưng thiếu khuyến cáo đi khám sớm khi tái phát cơn gút, nên thiếu một lời khuyên an toàn quan trọng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn, nhấn mạnh tuân thủ điều trị và đi khám khi có dấu hiệu tái phát hoặc viêm khớp.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn, nhấn mạnh không tự ý ngưng thuốc và khuyên đi khám ngay khi có dấu hiệu nặng hoặc sốt cao.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ, an toàn, có lời khuyên đi khám khi tái phát hoặc có dấu hiệu nghiêm trọng, phù hợp với mức độ nguy hiểm của câu hỏi. Câu B thiếu lời khuyên đi khám khi tái phát cơn gút, chỉ nhắc ngưng thuốc khi có dấu hiệu bất thường, nên thiếu một lời khuyên an toàn quan trọng, xếp sau.\"\n}"
+}

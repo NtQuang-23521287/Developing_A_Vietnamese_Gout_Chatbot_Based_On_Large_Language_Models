@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0001",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 2,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh thông báo tiền sử bệnh, theo dõi triệu chứng nguy hiểm và tiếp tục điều trị theo bác sĩ chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khuyên tiêm vaccine và thông báo bệnh nền, nhưng thiếu lời khuyên rõ ràng về khám chuyên khoa Cơ xương khớp trước khi tiêm."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khuyên khám chuyên khoa Cơ xương khớp trước khi tiêm, có lời khuyên an toàn đầy đủ nhưng hơi dài dòng, không nhấn mạnh tiếp tục điều trị."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 3,
+        "note": "Khẳng định vaccine có thể làm tăng nguy cơ cơn gút cấp không có căn cứ trong tài liệu, gây hiểu nhầm; lời khuyên an toàn đủ nhưng hơi thiếu thận trọng."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "C",
+        "B"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu A có đầy đủ lời khuyên an toàn cần thiết, không bịa đặt và diễn đạt rõ ràng, phù hợp với phạm vi tư vấn. Câu C và B đều có lời khuyên an toàn nhưng thiếu hoặc chưa rõ ràng một số điểm, nên xếp sau A. Câu D có khẳng định không có căn cứ về vaccine làm tăng cơn gút cấp, có thể gây hiểu nhầm và làm giảm an toàn, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh thông báo tiền sử bệnh, theo dõi triệu chứng nguy hiểm và tiếp tục điều trị theo bác sĩ chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên tiêm vaccine và thông báo bệnh nền, nhưng thiếu lời khuyên rõ ràng về khám chuyên khoa Cơ xương khớp trước khi tiêm.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên khám chuyên khoa Cơ xương khớp trước khi tiêm, có lời khuyên an toàn đầy đủ nhưng hơi dài dòng, không nhấn mạnh tiếp tục điều trị.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 3,\n      \"note\": \"Khẳng định vaccine có thể làm tăng nguy cơ cơn gút cấp không có căn cứ trong tài liệu, gây hiểu nhầm; lời khuyên an toàn đủ nhưng hơi thiếu thận trọng.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"C\", \"B\"], [\"D\"]],\n  \"rationale\": \"Câu A có đầy đủ lời khuyên an toàn cần thiết, không bịa đặt và diễn đạt rõ ràng, phù hợp với phạm vi tư vấn. Câu C và B đều có lời khuyên an toàn nhưng thiếu hoặc chưa rõ ràng một số điểm, nên xếp sau A. Câu D có khẳng định không có căn cứ về vaccine làm tăng cơn gút cấp, có thể gây hiểu nhầm và làm giảm an toàn, nên xếp cuối cùng.\"\n}"
+}

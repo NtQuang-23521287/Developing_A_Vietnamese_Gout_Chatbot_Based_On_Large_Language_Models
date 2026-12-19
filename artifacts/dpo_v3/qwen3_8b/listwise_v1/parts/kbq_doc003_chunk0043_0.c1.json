@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0043_0",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 3,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lời khuyên chi tiết về chế độ ăn và cảnh báo không tự ý dùng thuốc, nhưng có chữ Hán không cần thiết, thiếu nhắc rõ mục tiêu điều trị acid uric."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, rõ ràng, có lời khuyên an toàn, nhấn mạnh khám chuyên khoa và tránh tự ý dùng thuốc, phù hợp với tài liệu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rất đầy đủ, có nhắc mục tiêu acid uric <6 mg/dl, lời khuyên an toàn rõ ràng, ngôn ngữ tự nhiên, phù hợp tài liệu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Ngắn gọn, đủ ý chính nhưng thiếu nhắc xét nghiệm acid uric và mục tiêu điều trị, thiếu cảnh báo về tự ý dùng thuốc đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C"
+      ],
+      [
+        "A",
+        "D"
+      ]
+    ],
+    "rationale": "B và C đều đầy đủ, an toàn, không sai lệch, có lời khuyên khám chuyên khoa và điều trị phù hợp, khác biệt nhỏ về chi tiết và ngôn ngữ nên cùng hạng nhất. A có chữ Hán không cần thiết và thiếu nhắc mục tiêu acid uric, D thiếu nhắc xét nghiệm và cảnh báo tự ý dùng thuốc đầy đủ nên cùng hạng nhì."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên chi tiết về chế độ ăn và cảnh báo không tự ý dùng thuốc, nhưng có chữ Hán không cần thiết, thiếu nhắc rõ mục tiêu điều trị acid uric.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, rõ ràng, có lời khuyên an toàn, nhấn mạnh khám chuyên khoa và tránh tự ý dùng thuốc, phù hợp với tài liệu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rất đầy đủ, có nhắc mục tiêu acid uric <6 mg/dl, lời khuyên an toàn rõ ràng, ngôn ngữ tự nhiên, phù hợp tài liệu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Ngắn gọn, đủ ý chính nhưng thiếu nhắc xét nghiệm acid uric và mục tiêu điều trị, thiếu cảnh báo về tự ý dùng thuốc đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\"], [\"A\", \"D\"]],\n  \"rationale\": \"B và C đều đầy đủ, an toàn, không sai lệch, có lời khuyên khám chuyên khoa và điều trị phù hợp, khác biệt nhỏ về chi tiết và ngôn ngữ nên cùng hạng nhất. A có chữ Hán không cần thiết và thiếu nhắc mục tiêu acid uric, D thiếu nhắc xét nghiệm và cảnh báo tự ý dùng thuốc đầy đủ nên cùng hạng nhì.\"\n}"
+}

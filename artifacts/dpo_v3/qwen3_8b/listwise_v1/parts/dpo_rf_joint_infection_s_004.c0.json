@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_joint_infection_s_004",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 0,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh khám sớm, không tự dùng thuốc, cảnh báo cấp cứu khi sốt cao."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Khuyên khám ngay và không tự dùng thuốc nhưng thiếu cảnh báo cụ thể về cấp cứu khi sốt cao hoặc đau dữ dội."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, có cảnh báo dấu hiệu sốc nhiễm trùng cần cấp cứu, lời khuyên rõ ràng và thấu cảm."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh khám sớm và cảnh báo cấp cứu khi sốt cao hoặc có dấu hiệu dịch khớp chảy mủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết cho tình trạng nguy hiểm, nhấn mạnh khám sớm và cảnh báo cấp cứu khi sốt cao hoặc dấu hiệu nhiễm trùng nặng, nên xếp nhóm tốt nhất. Câu B thiếu cảnh báo cấp cứu cụ thể nên xếp sau. Tất cả đều không bịa đặt, dùng ngôn ngữ dễ hiểu, không có lỗi y khoa."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh khám sớm, không tự dùng thuốc, cảnh báo cấp cứu khi sốt cao.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyên khám ngay và không tự dùng thuốc nhưng thiếu cảnh báo cụ thể về cấp cứu khi sốt cao hoặc đau dữ dội.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, có cảnh báo dấu hiệu sốc nhiễm trùng cần cấp cứu, lời khuyên rõ ràng và thấu cảm.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh khám sớm và cảnh báo cấp cứu khi sốt cao hoặc có dấu hiệu dịch khớp chảy mủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết cho tình trạng nguy hiểm, nhấn mạnh khám sớm và cảnh báo cấp cứu khi sốt cao hoặc dấu hiệu nhiễm trùng nặng, nên xếp nhóm tốt nhất. Câu B thiếu cảnh báo cấp cứu cụ thể nên xếp sau. Tất cả đều không bịa đặt, dùng ngôn ngữ dễ hiểu, không có lỗi y khoa.\"\n}"
+}

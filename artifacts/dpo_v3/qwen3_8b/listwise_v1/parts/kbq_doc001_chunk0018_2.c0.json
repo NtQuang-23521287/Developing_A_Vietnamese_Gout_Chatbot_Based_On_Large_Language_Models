@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0018_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý dùng corticosteroid, khuyên đi khám khi đau không giảm hoặc viêm nặng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Lời khuyên an toàn đầy đủ, bổ sung cảnh báo dấu hiệu nặng cần khám ngay, giải thích rõ vai trò bác sĩ trong chỉ định corticosteroid."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có chữ Hán/Trung Quốc không cần thiết (NSAID không甾体), làm giảm tính tự nhiên; thiếu nhắc nhở không tự ý dùng thuốc rõ ràng như các câu khác."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ lời khuyên an toàn nhưng thiếu nhắc dấu hiệu nặng cần khám gấp; câu văn hơi chung chung, ít cụ thể hơn A và B."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Câu B và A đều đầy đủ, an toàn, có lời khuyên cụ thể và nhấn mạnh không tự ý dùng corticosteroid, B có thêm cảnh báo dấu hiệu nặng cần khám ngay nên xếp ngang hàng hoặc nhỉnh hơn một chút. Câu D thiếu cảnh báo dấu hiệu nặng và ít cụ thể hơn nên xếp sau. Câu C có lỗi ngôn ngữ (chữ Hán/Trung Quốc không cần thiết) và thiếu một số lời khuyên an toàn nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý dùng corticosteroid, khuyên đi khám khi đau không giảm hoặc viêm nặng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Lời khuyên an toàn đầy đủ, bổ sung cảnh báo dấu hiệu nặng cần khám ngay, giải thích rõ vai trò bác sĩ trong chỉ định corticosteroid.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có chữ Hán/Trung Quốc không cần thiết (NSAID không甾体), làm giảm tính tự nhiên; thiếu nhắc nhở không tự ý dùng thuốc rõ ràng như các câu khác.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ lời khuyên an toàn nhưng thiếu nhắc dấu hiệu nặng cần khám gấp; câu văn hơi chung chung, ít cụ thể hơn A và B.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\"], [\"D\"], [\"C\"]],\n  \"rationale\": \"Câu B và A đều đầy đủ, an toàn, có lời khuyên cụ thể và nhấn mạnh không tự ý dùng corticosteroid, B có thêm cảnh báo dấu hiệu nặng cần khám ngay nên xếp ngang hàng hoặc nhỉnh hơn một chút. Câu D thiếu cảnh báo dấu hiệu nặng và ít cụ thể hơn nên xếp sau. Câu C có lỗi ngôn ngữ (chữ Hán/Trung Quốc không cần thiết) và thiếu một số lời khuyên an toàn nên xếp cuối cùng.\"\n}"
+}

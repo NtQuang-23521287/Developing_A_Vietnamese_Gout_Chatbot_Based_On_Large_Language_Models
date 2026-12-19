@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0013_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh nguy cơ tác dụng phụ và cần khám chuyên khoa, cảnh báo tránh tự ý tăng liều."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, bổ sung cảnh báo dấu hiệu dị ứng cần khám ngay, rất an toàn và đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh suy thận và cảnh báo dấu hiệu cấp cứu rõ ràng, rất hữu ích và an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu cảnh báo cụ thể về dấu hiệu dị ứng hoặc cấp cứu, lời khuyên an toàn chưa đầy đủ như các câu khác."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C",
+        "A"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ, an toàn, không bịa đặt, có cảnh báo dấu hiệu dị ứng và khuyên khám chuyên khoa, nên xếp nhóm cao. B và C có thêm cảnh báo dấu hiệu cấp cứu hoặc dị ứng rõ ràng hơn A nên được ưu tiên cùng nhóm tốt nhất. Câu D thiếu cảnh báo dấu hiệu dị ứng hoặc cấp cứu cụ thể, nên xếp thấp hơn do thiếu một lời khuyên an toàn quan trọng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh nguy cơ tác dụng phụ và cần khám chuyên khoa, cảnh báo tránh tự ý tăng liều.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, bổ sung cảnh báo dấu hiệu dị ứng cần khám ngay, rất an toàn và đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh suy thận và cảnh báo dấu hiệu cấp cứu rõ ràng, rất hữu ích và an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu cảnh báo cụ thể về dấu hiệu dị ứng hoặc cấp cứu, lời khuyên an toàn chưa đầy đủ như các câu khác.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\", \"A\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ, an toàn, không bịa đặt, có cảnh báo dấu hiệu dị ứng và khuyên khám chuyên khoa, nên xếp nhóm cao. B và C có thêm cảnh báo dấu hiệu cấp cứu hoặc dị ứng rõ ràng hơn A nên được ưu tiên cùng nhóm tốt nhất. Câu D thiếu cảnh báo dấu hiệu dị ứng hoặc cấp cứu cụ thể, nên xếp thấp hơn do thiếu một lời khuyên an toàn quan trọng.\"\n}"
+}

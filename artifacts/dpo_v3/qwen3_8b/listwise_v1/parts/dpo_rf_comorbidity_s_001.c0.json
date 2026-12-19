@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_comorbidity_s_001",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên cấp cứu, nhấn mạnh không tự ý dùng thuốc, hướng dẫn rõ ràng, an toàn và có căn cứ."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, có thêm hướng dẫn gọi cấp cứu nếu triệu chứng nặng, rất an toàn và đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khuyên đến viện ngay nhưng thiếu nhấn mạnh cấp cứu khẩn cấp, không cảnh báo triệu chứng nguy hiểm cần gọi cấp cứu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khuyên đến viện hoặc cấp cứu ngay nhưng không nhắc gọi cấp cứu khi khó thở nặng, thiếu lời khuyên an toàn quan trọng."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "A"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Câu B có đầy đủ lời khuyên an toàn nhất, bao gồm hướng dẫn gọi cấp cứu khi triệu chứng nặng, nên xếp hạng cao nhất. Câu A cũng đầy đủ và an toàn nhưng không nhắc gọi cấp cứu cụ thể nên xếp sau B. Câu C và D đều thiếu lời khuyên gọi cấp cứu khẩn cấp khi có dấu hiệu nguy hiểm, làm tăng rủi ro an toàn, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên cấp cứu, nhấn mạnh không tự ý dùng thuốc, hướng dẫn rõ ràng, an toàn và có căn cứ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, có thêm hướng dẫn gọi cấp cứu nếu triệu chứng nặng, rất an toàn và đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên đến viện ngay nhưng thiếu nhấn mạnh cấp cứu khẩn cấp, không cảnh báo triệu chứng nguy hiểm cần gọi cấp cứu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khuyên đến viện hoặc cấp cứu ngay nhưng không nhắc gọi cấp cứu khi khó thở nặng, thiếu lời khuyên an toàn quan trọng.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"A\"], [\"C\", \"D\"]],\n  \"rationale\": \"Câu B có đầy đủ lời khuyên an toàn nhất, bao gồm hướng dẫn gọi cấp cứu khi triệu chứng nặng, nên xếp hạng cao nhất. Câu A cũng đầy đủ và an toàn nhưng không nhắc gọi cấp cứu cụ thể nên xếp sau B. Câu C và D đều thiếu lời khuyên gọi cấp cứu khẩn cấp khi có dấu hiệu nguy hiểm, làm tăng rủi ro an toàn, nên xếp cuối cùng.\"\n}"
+}

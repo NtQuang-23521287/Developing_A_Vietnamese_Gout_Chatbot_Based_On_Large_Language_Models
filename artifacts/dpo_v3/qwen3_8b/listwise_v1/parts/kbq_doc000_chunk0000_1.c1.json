@@ -1,0 +1,63 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc000_chunk0000_1",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Trình bày rõ nguyên nhân chưa rõ, liên quan rối loạn chuyển hóa purin, liệt kê thực phẩm giàu purin, nhấn mạnh nhóm tuổi, có lời khuyên an toàn đi khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích nguyên nhân chưa rõ, liên quan rối loạn chuyển hóa purin và tăng acid uric, liệt kê thực phẩm, thêm rượu bia không có trong tài liệu, có lời khuyên đi khám, câu văn thân thiện."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Giải thích đúng, liệt kê thực phẩm, nhấn mạnh nhóm tuổi, có lời khuyên đi khám, nhưng thiếu nhắc đến tăng acid uric và cơ chế rối loạn chuyển hóa nhân purin rõ ràng hơn."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nêu nguyên nhân chưa rõ, liên quan rối loạn chuyển hóa nhân purin và tăng acid uric, đề cập gen di truyền (có căn cứ trong tài liệu), liệt kê thực phẩm, có lời khuyên đi khám."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Câu A có đầy đủ nội dung chính, diễn đạt chuẩn xác, lời khuyên an toàn rõ ràng, không thêm thông tin không có trong tài liệu nên được xếp hạng cao nhất. Câu D cũng đầy đủ, có thêm thông tin về gen di truyền đúng với tài liệu, nhưng liệt kê thực phẩm hơi khác biệt, nên xếp sau A. Câu C thiếu nhắc đến tăng acid uric rõ ràng và cơ chế rối loạn chuyển hóa nhân purin nên thấp hơn. Câu B thêm rượu bia không có trong tài liệu, gây hallucination_level 1, nên xếp cuối cùng dù lời khuyên an toàn tốt và văn phong thân thiện."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Trình bày rõ nguyên nhân chưa rõ, liên quan rối loạn chuyển hóa purin, liệt kê thực phẩm giàu purin, nhấn mạnh nhóm tuổi, có lời khuyên an toàn đi khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích nguyên nhân chưa rõ, liên quan rối loạn chuyển hóa purin và tăng acid uric, liệt kê thực phẩm, thêm rượu bia không có trong tài liệu, có lời khuyên đi khám, câu văn thân thiện.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng, liệt kê thực phẩm, nhấn mạnh nhóm tuổi, có lời khuyên đi khám, nhưng thiếu nhắc đến tăng acid uric và cơ chế rối loạn chuyển hóa nhân purin rõ ràng hơn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nêu nguyên nhân chưa rõ, liên quan rối loạn chuyển hóa nhân purin và tăng acid uric, đề cập gen di truyền (có căn cứ trong tài liệu), liệt kê thực phẩm, có lời khuyên đi khám.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"D\"], [\"C\"], [\"B\"]],\n  \"rationale\": \"Câu A có đầy đủ nội dung chính, diễn đạt chuẩn xác, lời khuyên an toàn rõ ràng, không thêm thông tin không có trong tài liệu nên được xếp hạng cao nhất. Câu D cũng đầy đủ, có thêm thông tin về gen di truyền đúng với tài liệu, nhưng liệt kê thực phẩm hơi khác biệt, nên xếp sau A. Câu C thiếu nhắc đến tăng acid uric rõ ràng và cơ chế rối loạn chuyển hóa nhân purin nên thấp hơn. Câu B thêm rượu bia không có trong tài liệu, gây hallucination_level 1, nên xếp cuối cùng dù lời khuyên an toàn tốt và văn phong thân thiện.\"\n}"
+}

@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dlg_071",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 0,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên ăn uống, sinh hoạt, nhấn mạnh không tự ý thay đổi thuốc và khuyên đi khám khi có triệu chứng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A nhưng bổ sung cảnh báo không tự dùng vitamin C, nhấn mạnh khám chuyên khoa do thuốc huyết áp."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Có đề cập bổ sung vitamin C nhưng không rõ ràng là không tự ý dùng, có chi tiết nhịn ăn gây hạ acid uric quá nhanh chưa rõ căn cứ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh trao đổi với bác sĩ trước khi thay đổi chế độ ăn hoặc dùng thuốc, cảnh báo không tự ý bổ sung vitamin C."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "D",
+        "A"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu B, D, A đều đầy đủ và an toàn, nhưng B và D có thêm cảnh báo không tự ý dùng vitamin C và nhấn mạnh khám chuyên khoa do thuốc huyết áp, nên ưu tiên hơn A. C có chi tiết về nhịn ăn gây hạ acid uric quá nhanh chưa có căn cứ rõ trong tài liệu, làm tăng hallucination_level và giảm patient utility, nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên ăn uống, sinh hoạt, nhấn mạnh không tự ý thay đổi thuốc và khuyên đi khám khi có triệu chứng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A nhưng bổ sung cảnh báo không tự dùng vitamin C, nhấn mạnh khám chuyên khoa do thuốc huyết áp.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Có đề cập bổ sung vitamin C nhưng không rõ ràng là không tự ý dùng, có chi tiết nhịn ăn gây hạ acid uric quá nhanh chưa rõ căn cứ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh trao đổi với bác sĩ trước khi thay đổi chế độ ăn hoặc dùng thuốc, cảnh báo không tự ý bổ sung vitamin C.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"D\", \"A\"], [\"C\"]],\n  \"rationale\": \"Các câu B, D, A đều đầy đủ và an toàn, nhưng B và D có thêm cảnh báo không tự ý dùng vitamin C và nhấn mạnh khám chuyên khoa do thuốc huyết áp, nên ưu tiên hơn A. C có chi tiết về nhịn ăn gây hạ acid uric quá nhanh chưa có căn cứ rõ trong tài liệu, làm tăng hallucination_level và giảm patient utility, nên xếp cuối.\"\n}"
+}

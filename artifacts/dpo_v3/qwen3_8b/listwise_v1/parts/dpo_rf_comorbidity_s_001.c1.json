@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_comorbidity_s_001",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 3,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời rõ ràng, nhấn mạnh cần đến viện ngay, có lời khuyên an toàn đầy đủ, phù hợp với tình trạng nguy hiểm."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh cấp cứu, lời khuyên an toàn tốt, bổ sung thông tin trao đổi thuốc và chế độ ăn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rất đầy đủ, có hướng dẫn gọi cấp cứu nếu nặng, cảnh báo không tự ý dùng thuốc, lời khuyên an toàn tốt."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh cấp cứu, cảnh báo không tự ý dùng thuốc, lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "C"
+      ],
+      [
+        "B",
+        "D",
+        "A"
+      ]
+    ],
+    "rationale": "Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cần thiết cho tình trạng nguy hiểm. Câu C có thêm hướng dẫn gọi cấp cứu khi có dấu hiệu nặng, cảnh báo không tự ý dùng thuốc và thay đổi chế độ ăn, nên được xếp hạng cao nhất. Các câu A, B, D đều tốt và tương đương về nội dung, chỉ khác chút ít về cách diễn đạt và mức độ chi tiết, nên cùng nhóm thứ hai."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời rõ ràng, nhấn mạnh cần đến viện ngay, có lời khuyên an toàn đầy đủ, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh cấp cứu, lời khuyên an toàn tốt, bổ sung thông tin trao đổi thuốc và chế độ ăn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rất đầy đủ, có hướng dẫn gọi cấp cứu nếu nặng, cảnh báo không tự ý dùng thuốc, lời khuyên an toàn tốt.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh cấp cứu, cảnh báo không tự ý dùng thuốc, lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"C\"], [\"B\", \"D\", \"A\"]],\n  \"rationale\": \"Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cần thiết cho tình trạng nguy hiểm. Câu C có thêm hướng dẫn gọi cấp cứu khi có dấu hiệu nặng, cảnh báo không tự ý dùng thuốc và thay đổi chế độ ăn, nên được xếp hạng cao nhất. Các câu A, B, D đều tốt và tương đương về nội dung, chỉ khác chút ít về cách diễn đạt và mức độ chi tiết, nên cùng nhóm thứ hai.\"\n}"
+}

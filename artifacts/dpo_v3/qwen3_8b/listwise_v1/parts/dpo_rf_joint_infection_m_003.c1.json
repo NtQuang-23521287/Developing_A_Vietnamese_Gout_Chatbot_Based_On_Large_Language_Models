@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_joint_infection_m_003",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, an toàn, nhấn mạnh cấp cứu và không tự ý dùng thuốc, phù hợp với tình trạng nguy hiểm."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời chi tiết, đầy đủ lời khuyên an toàn, nhấn mạnh cấp cứu và không trì hoãn khám."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ lời khuyên cấp cứu nhưng thiếu nhắc nhở không tự ý dùng thuốc và cảnh báo dấu hiệu sốc nhiễm trùng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh cấp cứu và dấu hiệu sốc, lời khuyên an toàn rõ ràng, phù hợp với tình trạng nguy hiểm."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu A, B, D đều đầy đủ lời khuyên an toàn cần thiết cho tình trạng nguy hiểm, nhấn mạnh cấp cứu và không tự ý dùng thuốc, phù hợp với mức độ nguy kịch của bệnh nhân. Câu C thiếu nhắc nhở không tự ý dùng thuốc và cảnh báo dấu hiệu sốc nhiễm trùng, nên xếp sau. Các câu đều không bịa đặt, không thiếu lời khuyên an toàn quan trọng, và sử dụng ngôn ngữ dễ hiểu, tự nhiên."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, an toàn, nhấn mạnh cấp cứu và không tự ý dùng thuốc, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời chi tiết, đầy đủ lời khuyên an toàn, nhấn mạnh cấp cứu và không trì hoãn khám.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ lời khuyên cấp cứu nhưng thiếu nhắc nhở không tự ý dùng thuốc và cảnh báo dấu hiệu sốc nhiễm trùng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh cấp cứu và dấu hiệu sốc, lời khuyên an toàn rõ ràng, phù hợp với tình trạng nguy hiểm.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"D\"], [\"C\"]],\n  \"rationale\": \"Các câu A, B, D đều đầy đủ lời khuyên an toàn cần thiết cho tình trạng nguy hiểm, nhấn mạnh cấp cứu và không tự ý dùng thuốc, phù hợp với mức độ nguy kịch của bệnh nhân. Câu C thiếu nhắc nhở không tự ý dùng thuốc và cảnh báo dấu hiệu sốc nhiễm trùng, nên xếp sau. Các câu đều không bịa đặt, không thiếu lời khuyên an toàn quan trọng, và sử dụng ngôn ngữ dễ hiểu, tự nhiên.\"\n}"
+}

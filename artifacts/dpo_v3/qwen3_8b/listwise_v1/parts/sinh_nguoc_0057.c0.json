@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0057",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 0,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Trình bày rõ các loại sỏi thận, nhấn mạnh sỏi urat phổ biến nhất trong gút, có lời khuyên an toàn phù hợp."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Nêu đúng loại sỏi phổ biến và liên quan gút, có lời khuyên an toàn nhưng thiếu liệt kê các loại sỏi khác đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Đúng loại sỏi phổ biến, có cảnh báo tổn thương thận, lời khuyên an toàn đầy đủ nhưng thiếu liệt kê các loại sỏi khác."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Liệt kê nhiều loại sỏi không có trong tài liệu (ví dụ sỏi xơ, sỏi oxalat do thuốc...), gây thiếu căn cứ nhỏ; lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu A đầy đủ, chính xác, có lời khuyên an toàn và liệt kê các loại sỏi đúng theo tài liệu, nên xếp hạng cao nhất. B và C đều đúng nhưng thiếu liệt kê các loại sỏi khác nên xếp sau. D liệt kê nhiều loại sỏi không có căn cứ trong tài liệu, gây hallucination nhỏ nên xếp cuối cùng dù đủ ý và có lời khuyên an toàn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Trình bày rõ các loại sỏi thận, nhấn mạnh sỏi urat phổ biến nhất trong gút, có lời khuyên an toàn phù hợp.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Nêu đúng loại sỏi phổ biến và liên quan gút, có lời khuyên an toàn nhưng thiếu liệt kê các loại sỏi khác đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Đúng loại sỏi phổ biến, có cảnh báo tổn thương thận, lời khuyên an toàn đầy đủ nhưng thiếu liệt kê các loại sỏi khác.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Liệt kê nhiều loại sỏi không có trong tài liệu (ví dụ sỏi xơ, sỏi oxalat do thuốc...), gây thiếu căn cứ nhỏ; lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Câu A đầy đủ, chính xác, có lời khuyên an toàn và liệt kê các loại sỏi đúng theo tài liệu, nên xếp hạng cao nhất. B và C đều đúng nhưng thiếu liệt kê các loại sỏi khác nên xếp sau. D liệt kê nhiều loại sỏi không có căn cứ trong tài liệu, gây hallucination nhỏ nên xếp cuối cùng dù đủ ý và có lời khuyên an toàn.\"\n}"
+}

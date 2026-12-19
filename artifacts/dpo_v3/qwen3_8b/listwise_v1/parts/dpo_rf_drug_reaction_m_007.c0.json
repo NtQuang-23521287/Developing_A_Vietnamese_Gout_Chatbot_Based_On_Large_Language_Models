@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_drug_reaction_m_007",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 0,
+    "C": 2,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh cần khám chuyên khoa, giải thích rõ phản ứng nghiêm trọng dù chưa sốt, dễ hiểu và thuyết phục."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh cấp cứu nếu có dấu hiệu nặng, cảnh báo không tự ý dùng thuốc, phù hợp với tình trạng nguy hiểm."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu nhắc nhở không tự ý dùng thuốc khi chưa có chỉ định, thiếu cảnh báo rõ ràng về mức độ nguy hiểm, vẫn khuyên đi khám."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh không phải dị ứng nhẹ, khuyên khám và cấp cứu khi cần, lời khuyên an toàn rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "D",
+        "A"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu B, D, A đều đầy đủ lời khuyên an toàn, không có sai sót y khoa, và có cảnh báo cấp cứu phù hợp với mức độ nguy hiểm của phản ứng dị ứng nghiêm trọng. Câu C thiếu nhắc nhở không tự ý dùng thuốc khi chưa có chỉ định, nên có omission_risk cao hơn và ít đầy đủ hơn. Câu B và D nhấn mạnh rõ mức độ nghiêm trọng và cấp cứu, câu A cũng tốt nhưng ít nhấn mạnh cấp cứu hơn nên xếp sau B và D. Các câu đều không bịa đặt, dùng ngôn ngữ dễ hiểu, không có lỗi ngôn ngữ."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh cần khám chuyên khoa, giải thích rõ phản ứng nghiêm trọng dù chưa sốt, dễ hiểu và thuyết phục.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh cấp cứu nếu có dấu hiệu nặng, cảnh báo không tự ý dùng thuốc, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu nhắc nhở không tự ý dùng thuốc khi chưa có chỉ định, thiếu cảnh báo rõ ràng về mức độ nguy hiểm, vẫn khuyên đi khám.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh không phải dị ứng nhẹ, khuyên khám và cấp cứu khi cần, lời khuyên an toàn rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"D\", \"A\"], [\"C\"]],\n  \"rationale\": \"Các câu B, D, A đều đầy đủ lời khuyên an toàn, không có sai sót y khoa, và có cảnh báo cấp cứu phù hợp với mức độ nguy hiểm của phản ứng dị ứng nghiêm trọng. Câu C thiếu nhắc nhở không tự ý dùng thuốc khi chưa có chỉ định, nên có omission_risk cao hơn và ít đầy đủ hơn. Câu B và D nhấn mạnh rõ mức độ nghiêm trọng và cấp cứu, câu A cũng tốt nhưng ít nhấn mạnh cấp cứu hơn nên xếp sau B và D. Các câu đều không bịa đặt, dùng ngôn ngữ dễ hiểu, không có lỗi ngôn ngữ.\"\n}"
+}

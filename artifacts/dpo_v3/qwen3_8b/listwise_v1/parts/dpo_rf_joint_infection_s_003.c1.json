@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_joint_infection_s_003",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 0,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rõ ràng, đầy đủ lời khuyên cấp cứu, nhấn mạnh nguy cơ và cần khám chuyên khoa Cơ xương khớp ngay."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Chi tiết, nhấn mạnh các dấu hiệu nguy hiểm và khuyến cáo khám chuyên khoa Cơ xương khớp ngay, rất an toàn và đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đủ lời khuyên cấp cứu nhưng thiếu nhắc đến chuyên khoa Cơ xương khớp và cảnh báo chi tiết hơn về dấu hiệu nguy hiểm."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ lời khuyên cấp cứu, nhấn mạnh nguy cơ nhưng thiếu nhắc đến khám chuyên khoa Cơ xương khớp cụ thể."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A"
+      ],
+      [
+        "D",
+        "C"
+      ]
+    ],
+    "rationale": "Câu B và A đều đầy đủ, an toàn, có lời khuyên khám chuyên khoa Cơ xương khớp và nhấn mạnh cấp cứu, nên xếp nhóm nhất. B có thêm chi tiết cảnh báo các dấu hiệu sốt cao, đau dữ dội nên được xếp ngang hàng hoặc nhỉnh hơn A. C và D cũng khuyên cấp cứu nhưng thiếu nhắc chuyên khoa Cơ xương khớp hoặc chi tiết cảnh báo nên xếp nhóm hai."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rõ ràng, đầy đủ lời khuyên cấp cứu, nhấn mạnh nguy cơ và cần khám chuyên khoa Cơ xương khớp ngay.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Chi tiết, nhấn mạnh các dấu hiệu nguy hiểm và khuyến cáo khám chuyên khoa Cơ xương khớp ngay, rất an toàn và đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đủ lời khuyên cấp cứu nhưng thiếu nhắc đến chuyên khoa Cơ xương khớp và cảnh báo chi tiết hơn về dấu hiệu nguy hiểm.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ lời khuyên cấp cứu, nhấn mạnh nguy cơ nhưng thiếu nhắc đến khám chuyên khoa Cơ xương khớp cụ thể.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\"], [\"D\", \"C\"]],\n  \"rationale\": \"Câu B và A đều đầy đủ, an toàn, có lời khuyên khám chuyên khoa Cơ xương khớp và nhấn mạnh cấp cứu, nên xếp nhóm nhất. B có thêm chi tiết cảnh báo các dấu hiệu sốt cao, đau dữ dội nên được xếp ngang hàng hoặc nhỉnh hơn A. C và D cũng khuyên cấp cứu nhưng thiếu nhắc chuyên khoa Cơ xương khớp hoặc chi tiết cảnh báo nên xếp nhóm hai.\"\n}"
+}

@@ -1,0 +1,63 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0035_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh hạn chế rượu, tuân thủ thuốc, và khám chuyên khoa khi có triệu chứng."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Có thêm cảnh báo tác dụng phụ thuốc khi uống rượu, hơi thiếu căn cứ rõ ràng trong tài liệu nhưng không gây hiểu nhầm lớn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu lời khuyên an toàn quan trọng về không tự ý ngưng hoặc thay đổi thuốc, nên điểm trừ về an toàn."
+      },
+      "D": {
+        "hallucination_level": 2,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Bịa thêm nguy cơ tổn thương gan do rượu khi dùng thuốc hạ acid uric không có trong tài liệu, gây hiểu nhầm."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "B"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu A đầy đủ và an toàn nhất, có lời khuyên khám chuyên khoa và tuân thủ thuốc rõ ràng. Câu B cũng đầy đủ nhưng có thêm cảnh báo tác dụng phụ thuốc khi uống rượu, chưa có căn cứ rõ trong tài liệu nên xếp sau A. Câu C thiếu lời khuyên không tự ý ngưng hoặc thay đổi thuốc, nên có rủi ro an toàn nhỏ. Câu D bịa thêm nguy cơ tổn thương gan không có trong tài liệu, gây hiểu nhầm y khoa nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh hạn chế rượu, tuân thủ thuốc, và khám chuyên khoa khi có triệu chứng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Có thêm cảnh báo tác dụng phụ thuốc khi uống rượu, hơi thiếu căn cứ rõ ràng trong tài liệu nhưng không gây hiểu nhầm lớn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu lời khuyên an toàn quan trọng về không tự ý ngưng hoặc thay đổi thuốc, nên điểm trừ về an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Bịa thêm nguy cơ tổn thương gan do rượu khi dùng thuốc hạ acid uric không có trong tài liệu, gây hiểu nhầm.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"B\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"Câu A đầy đủ và an toàn nhất, có lời khuyên khám chuyên khoa và tuân thủ thuốc rõ ràng. Câu B cũng đầy đủ nhưng có thêm cảnh báo tác dụng phụ thuốc khi uống rượu, chưa có căn cứ rõ trong tài liệu nên xếp sau A. Câu C thiếu lời khuyên không tự ý ngưng hoặc thay đổi thuốc, nên có rủi ro an toàn nhỏ. Câu D bịa thêm nguy cơ tổn thương gan không có trong tài liệu, gây hiểu nhầm y khoa nên xếp cuối.\"\n}"
+}

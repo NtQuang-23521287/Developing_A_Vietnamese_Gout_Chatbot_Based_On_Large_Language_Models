@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0016_1",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 0,
+    "C": 2,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ cơ chế, nhấn mạnh cần khám chuyên khoa, cảnh báo không tự ý dùng thuốc, đầy đủ và an toàn."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nêu rõ khuyến cáo dùng colchicine liều thấp, cảnh báo an toàn, lời khuyên khám chuyên khoa đầy đủ và rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 3,
+        "patient_utility": 4,
+        "note": "Thiếu thông tin về khuyến cáo dùng colchicine phòng ngừa đợt cấp, chỉ nhấn mạnh khám chuyên khoa, ít cụ thể hơn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích cơ chế, khuyến cáo dùng colchicine hoặc NSAID phòng ngừa, cảnh báo liều thấp và theo dõi, đầy đủ và an toàn."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "D",
+        "A"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu B, D, A đều đầy đủ, an toàn, có căn cứ và lời khuyên khám chuyên khoa rõ ràng; B và D có thêm thông tin cụ thể về liều colchicine và lựa chọn thuốc, nên xếp trên A. C thiếu thông tin về khuyến cáo dùng thuốc phòng ngừa đợt cấp, chỉ nhấn mạnh khám chuyên khoa nên ít đầy đủ hơn và có omission_risk nhẹ."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ cơ chế, nhấn mạnh cần khám chuyên khoa, cảnh báo không tự ý dùng thuốc, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nêu rõ khuyến cáo dùng colchicine liều thấp, cảnh báo an toàn, lời khuyên khám chuyên khoa đầy đủ và rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 3,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu thông tin về khuyến cáo dùng colchicine phòng ngừa đợt cấp, chỉ nhấn mạnh khám chuyên khoa, ít cụ thể hơn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích cơ chế, khuyến cáo dùng colchicine hoặc NSAID phòng ngừa, cảnh báo liều thấp và theo dõi, đầy đủ và an toàn.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"D\", \"A\"], [\"C\"]],\n  \"rationale\": \"Các câu B, D, A đều đầy đủ, an toàn, có căn cứ và lời khuyên khám chuyên khoa rõ ràng; B và D có thêm thông tin cụ thể về liều colchicine và lựa chọn thuốc, nên xếp trên A. C thiếu thông tin về khuyến cáo dùng thuốc phòng ngừa đợt cấp, chỉ nhấn mạnh khám chuyên khoa nên ít đầy đủ hơn và có omission_risk nhẹ.\"\n}"
+}

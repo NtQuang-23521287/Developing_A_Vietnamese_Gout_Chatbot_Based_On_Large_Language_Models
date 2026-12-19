@@ -5,6 +5,7 @@ import pytest
 
 from gout_llmops.evaluation.reward_v2 import compute_reward_v2
 from gout_llmops.evaluation.run_analysis import (
+    NEAR_DIM,
     compare_groups,
     criterion_influence,
     reward_without,
@@ -68,3 +69,17 @@ def test_criterion_influence_saturated_criterion_does_not_separate_runs():
     assert abs(shift["relevance"]) < abs(shift["completeness"])
     assert res["pairs"][0]["diff"] < 0
     assert res["runs"]["Good"]["criteria"]["hallucination_level"]["share_ge2"] == 0.0
+
+
+def test_compare_groups_near_train_split():
+    a = {c: _row(c) for c in ("c1", "c2", "c3", "c4", "c5", "n1")}
+    b = {c: _row(c, comp=4) for c in ("c1", "c2", "c3", "c4", "c5")}
+    b["n1"] = _row("n1", comp=5, omit=0)   # case gần dữ liệu train: B không tụt
+    res = compare_groups(a, b, near={"n1", "not_in_runs"})
+    by = {(g["dim"], g["group"]): g for g in res["groups"]}
+    assert by[(NEAR_DIM, "không")]["n"] == 5 and by[(NEAR_DIM, "có")]["n"] == 1
+    assert by[(NEAR_DIM, "có")]["diff"] == pytest.approx(0.0)
+    assert by[(NEAR_DIM, "không")]["diff"] < by[("Tất cả", "tất cả")]["diff"]   # bỏ case gần thì lộ đúng mức tụt
+    assert res["near_train_cases"] == ["n1"]
+    assert [g["dim"] for g in res["groups"]][:3] == ["Tất cả", NEAR_DIM, NEAR_DIM]
+    assert NEAR_DIM not in {g["dim"] for g in compare_groups(a, b)["groups"]}

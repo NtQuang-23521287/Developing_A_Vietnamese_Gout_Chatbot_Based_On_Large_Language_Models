@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0011_3",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết, giải thích cơ chế và khuyến cáo liên hệ bác sĩ."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ràng, đầy đủ, có lời khuyên an toàn và nhấn mạnh cần dùng thuốc theo chỉ định bác sĩ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn, giải thích cơ chế và nhấn mạnh không tự ý giảm/ngưng thuốc."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn, nhấn mạnh nguy cơ và cần bác sĩ đánh giá trước khi thay đổi thuốc."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu đều không có sai sót y khoa, đầy đủ lời khuyên an toàn cần thiết, giải thích rõ ràng và phù hợp với tài liệu. Không câu nào bịa đặt hay thiếu lời khuyên quan trọng. Do đó, tất cả đều được xếp cùng hạng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, rõ ràng, có lời khuyên an toàn cần thiết, giải thích cơ chế và khuyến cáo liên hệ bác sĩ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ràng, đầy đủ, có lời khuyên an toàn và nhấn mạnh cần dùng thuốc theo chỉ định bác sĩ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn, giải thích cơ chế và nhấn mạnh không tự ý giảm/ngưng thuốc.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn, nhấn mạnh nguy cơ và cần bác sĩ đánh giá trước khi thay đổi thuốc.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu đều không có sai sót y khoa, đầy đủ lời khuyên an toàn cần thiết, giải thích rõ ràng và phù hợp với tài liệu. Không câu nào bịa đặt hay thiếu lời khuyên quan trọng. Do đó, tất cả đều được xếp cùng hạng.\"\n}"
+}

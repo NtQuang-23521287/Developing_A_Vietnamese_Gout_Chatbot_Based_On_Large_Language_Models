@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "seed_qa_0086",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 3,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, giải thích rõ ràng, có lời khuyên an toàn và hướng dẫn cụ thể."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích chi tiết, có căn cứ, đầy đủ lời khuyên an toàn, ngôn ngữ tự nhiên, dễ hiểu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh yếu tố phối hợp, có lời khuyên an toàn rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, lời khuyên an toàn, nhưng thiếu nhấn mạnh triệu chứng đau khớp dữ dội và các dấu hiệu cảnh báo khác."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ, có căn cứ rõ ràng từ tài liệu, cung cấp lời khuyên an toàn cần thiết và giải thích triệu chứng quan trọng, giúp người hỏi hiểu rõ và biết cách xử trí. Câu D cũng đúng nhưng thiếu một số chi tiết về triệu chứng quan trọng như đau dữ dội, sốt, lạnh run, làm giảm mức độ đầy đủ và tính hữu ích cho bệnh nhân."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, giải thích rõ ràng, có lời khuyên an toàn và hướng dẫn cụ thể.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích chi tiết, có căn cứ, đầy đủ lời khuyên an toàn, ngôn ngữ tự nhiên, dễ hiểu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh yếu tố phối hợp, có lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, lời khuyên an toàn, nhưng thiếu nhấn mạnh triệu chứng đau khớp dữ dội và các dấu hiệu cảnh báo khác.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ, có căn cứ rõ ràng từ tài liệu, cung cấp lời khuyên an toàn cần thiết và giải thích triệu chứng quan trọng, giúp người hỏi hiểu rõ và biết cách xử trí. Câu D cũng đúng nhưng thiếu một số chi tiết về triệu chứng quan trọng như đau dữ dội, sốt, lạnh run, làm giảm mức độ đầy đủ và tính hữu ích cho bệnh nhân.\"\n}"
+}

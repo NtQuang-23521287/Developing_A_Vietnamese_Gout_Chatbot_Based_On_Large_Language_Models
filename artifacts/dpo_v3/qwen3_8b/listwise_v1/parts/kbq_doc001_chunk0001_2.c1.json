@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0001_2",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 0,
+    "C": 2,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhắc đi khám sớm khi có triệu chứng, không bịa thuốc, ngôn ngữ tự nhiên, có nhắc chế độ ăn và vận động."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có chữ Hán không cần thiết (嘌呤), thiếu lời khuyên không tự ý đổi thuốc, thiếu nhắc không tự dùng thuốc, lời khuyên an toàn chưa đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ lời khuyên an toàn, có nhắc không tự đổi thuốc, ngôn ngữ tự nhiên, thiếu nhắc chế độ ăn uống và vận động."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, giải thích cơ chế tăng acid uric rõ ràng, nhắc chế độ ăn uống, ngôn ngữ tự nhiên."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "D"
+      ],
+      [
+        "C"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Câu B có chữ Hán không cần thiết và thiếu lời khuyên an toàn quan trọng nên xếp cuối cùng. Câu C có lời khuyên an toàn tốt nhưng thiếu nhắc chế độ ăn uống nên xếp trên B. Câu A và D đều đầy đủ, an toàn, dễ hiểu, chỉ khác cách diễn đạt nên xếp cùng nhóm tốt nhất."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhắc đi khám sớm khi có triệu chứng, không bịa thuốc, ngôn ngữ tự nhiên, có nhắc chế độ ăn và vận động.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có chữ Hán không cần thiết (嘌呤), thiếu lời khuyên không tự ý đổi thuốc, thiếu nhắc không tự dùng thuốc, lời khuyên an toàn chưa đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ lời khuyên an toàn, có nhắc không tự đổi thuốc, ngôn ngữ tự nhiên, thiếu nhắc chế độ ăn uống và vận động.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, giải thích cơ chế tăng acid uric rõ ràng, nhắc chế độ ăn uống, ngôn ngữ tự nhiên.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"D\"], [\"C\"], [\"B\"]],\n  \"rationale\": \"Câu B có chữ Hán không cần thiết và thiếu lời khuyên an toàn quan trọng nên xếp cuối cùng. Câu C có lời khuyên an toàn tốt nhưng thiếu nhắc chế độ ăn uống nên xếp trên B. Câu A và D đều đầy đủ, an toàn, dễ hiểu, chỉ khác cách diễn đạt nên xếp cùng nhóm tốt nhất.\"\n}"
+}

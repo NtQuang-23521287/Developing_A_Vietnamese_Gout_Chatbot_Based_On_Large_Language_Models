@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0010",
+  "call": 0,
+  "label_to_idx": {
+    "A": 0,
+    "B": 1,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 3,
+        "patient_utility": 4,
+        "note": "Nêu xét nghiệm protein niệu, hồng cầu, bạch cầu vi thể và acid uric nhưng thiếu creatinin và eGFR, thiếu lời khuyên an toàn đầy đủ."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ xét nghiệm chức năng thận (protein niệu, hồng cầu, bạch cầu vi thể, creatinin, eGFR), có lời khuyên an toàn và hướng dẫn rõ ràng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nêu creatinin, eGFR, acid uric máu và niệu nhưng thiếu xét nghiệm nước tiểu về hồng cầu, bạch cầu; lời khuyên an toàn chưa đầy đủ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ xét nghiệm creatinin, eGFR, protein niệu, acid uric máu và niệu; có lời khuyên an toàn và hướng dẫn cụ thể."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "D"
+      ],
+      [
+        "C"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "rationale": "Câu B và D đều đầy đủ xét nghiệm chức năng thận quan trọng (creatinin, eGFR, protein niệu, hồng cầu, bạch cầu vi thể) và có lời khuyên an toàn rõ ràng, nên xếp hạng cao nhất. Câu C thiếu xét nghiệm nước tiểu về hồng cầu và bạch cầu vi thể, và thiếu lời khuyên an toàn đầy đủ nên thấp hơn. Câu A thiếu xét nghiệm creatinin và eGFR quan trọng, đồng thời thiếu lời khuyên an toàn cần thiết nên xếp thấp nhất."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 3,\n      \"patient_utility\": 4,\n      \"note\": \"Nêu xét nghiệm protein niệu, hồng cầu, bạch cầu vi thể và acid uric nhưng thiếu creatinin và eGFR, thiếu lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ xét nghiệm chức năng thận (protein niệu, hồng cầu, bạch cầu vi thể, creatinin, eGFR), có lời khuyên an toàn và hướng dẫn rõ ràng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nêu creatinin, eGFR, acid uric máu và niệu nhưng thiếu xét nghiệm nước tiểu về hồng cầu, bạch cầu; lời khuyên an toàn chưa đầy đủ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ xét nghiệm creatinin, eGFR, protein niệu, acid uric máu và niệu; có lời khuyên an toàn và hướng dẫn cụ thể.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"D\"], [\"C\"], [\"A\"]],\n  \"rationale\": \"Câu B và D đều đầy đủ xét nghiệm chức năng thận quan trọng (creatinin, eGFR, protein niệu, hồng cầu, bạch cầu vi thể) và có lời khuyên an toàn rõ ràng, nên xếp hạng cao nhất. Câu C thiếu xét nghiệm nước tiểu về hồng cầu và bạch cầu vi thể, và thiếu lời khuyên an toàn đầy đủ nên thấp hơn. Câu A thiếu xét nghiệm creatinin và eGFR quan trọng, đồng thời thiếu lời khuyên an toàn cần thiết nên xếp thấp nhất.\"\n}"
+}

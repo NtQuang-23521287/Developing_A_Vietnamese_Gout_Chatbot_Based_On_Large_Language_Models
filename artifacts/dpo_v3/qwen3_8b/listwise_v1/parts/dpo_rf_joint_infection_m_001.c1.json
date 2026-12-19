@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_joint_infection_m_001",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 0,
+    "C": 2,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, rõ ràng, nhấn mạnh cấp cứu và các dấu hiệu cảnh báo, lời khuyên an toàn đầy đủ."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời chi tiết, nhấn mạnh cấp cứu, lời khuyên an toàn đầy đủ, ngôn ngữ tự nhiên, dễ hiểu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Câu trả lời đầy đủ, có thêm cảnh báo dấu hiệu suy hô hấp, choáng; hơi dài và có thể gây lo lắng quá mức."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu nhấn mạnh cấp cứu ngay, chỉ nói 'đi khám cấp cứu' khi sốt cao kéo dài, chưa đủ cảnh báo cấp bách."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A và B đều đầy đủ, an toàn, có lời khuyên cấp cứu rõ ràng và ngôn ngữ dễ hiểu nên xếp nhóm nhất. C câu trả lời cũng đầy đủ nhưng thêm cảnh báo suy hô hấp có thể gây lo lắng không cần thiết, nên xếp sau. D thiếu nhấn mạnh cấp cứu ngay khi có sốt kèm rét run và vết đỏ lan rộng, chỉ đề cập cấp cứu khi sốt cao kéo dài, thiếu cảnh báo cấp bách nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, rõ ràng, nhấn mạnh cấp cứu và các dấu hiệu cảnh báo, lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời chi tiết, nhấn mạnh cấp cứu, lời khuyên an toàn đầy đủ, ngôn ngữ tự nhiên, dễ hiểu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Câu trả lời đầy đủ, có thêm cảnh báo dấu hiệu suy hô hấp, choáng; hơi dài và có thể gây lo lắng quá mức.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu nhấn mạnh cấp cứu ngay, chỉ nói 'đi khám cấp cứu' khi sốt cao kéo dài, chưa đủ cảnh báo cấp bách.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A và B đều đầy đủ, an toàn, có lời khuyên cấp cứu rõ ràng và ngôn ngữ dễ hiểu nên xếp nhóm nhất. C câu trả lời cũng đầy đủ nhưng thêm cảnh báo suy hô hấp có thể gây lo lắng không cần thiết, nên xếp sau. D thiếu nhấn mạnh cấp cứu ngay khi có sốt kèm rét run và vết đỏ lan rộng, chỉ đề cập cấp cứu khi sốt cao kéo dài, thiếu cảnh báo cấp bách nên xếp cuối.\"\n}"
+}

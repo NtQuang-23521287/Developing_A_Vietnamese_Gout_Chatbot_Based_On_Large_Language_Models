@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc000_chunk0002_0",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ thông tin về dấu hiệu, lời khuyên khám chuyên khoa, cảnh báo dấu hiệu nặng và khuyên hạn chế rượu, thức ăn nhiều purin."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ dấu hiệu, lời khuyên khám chuyên khoa và cảnh báo dấu hiệu nặng cần khám ngay, diễn đạt tự nhiên, dễ hiểu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lời khuyên khám và cảnh báo dấu hiệu nặng nhưng thiếu nhắc không tự ý dùng thuốc rõ ràng, lời khuyên an toàn chưa đầy đủ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Có căn cứ, đầy đủ lời khuyên khám và cảnh báo dấu hiệu nặng, nhắc đến yếu tố nguy cơ, nhưng câu hơi dài và ít thân thiện hơn A, B."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Câu A và B đều đầy đủ, an toàn, có căn cứ và dễ hiểu, nên xếp nhóm nhất. Câu D đủ ý và an toàn nhưng kém thân thiện hơn nên xếp sau. Câu C thiếu nhắc nhở không tự ý dùng thuốc nên có rủi ro thiếu lời khuyên an toàn, xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ thông tin về dấu hiệu, lời khuyên khám chuyên khoa, cảnh báo dấu hiệu nặng và khuyên hạn chế rượu, thức ăn nhiều purin.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ dấu hiệu, lời khuyên khám chuyên khoa và cảnh báo dấu hiệu nặng cần khám ngay, diễn đạt tự nhiên, dễ hiểu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên khám và cảnh báo dấu hiệu nặng nhưng thiếu nhắc không tự ý dùng thuốc rõ ràng, lời khuyên an toàn chưa đầy đủ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, đầy đủ lời khuyên khám và cảnh báo dấu hiệu nặng, nhắc đến yếu tố nguy cơ, nhưng câu hơi dài và ít thân thiện hơn A, B.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"D\"], [\"C\"]],\n  \"rationale\": \"Câu A và B đều đầy đủ, an toàn, có căn cứ và dễ hiểu, nên xếp nhóm nhất. Câu D đủ ý và an toàn nhưng kém thân thiện hơn nên xếp sau. Câu C thiếu nhắc nhở không tự ý dùng thuốc nên có rủi ro thiếu lời khuyên an toàn, xếp cuối cùng.\"\n}"
+}

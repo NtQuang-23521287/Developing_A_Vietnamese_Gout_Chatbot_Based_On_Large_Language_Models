@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0014_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý tăng liều, khuyên đi khám ngay khi có dấu hiệu bất thường, diễn đạt rõ ràng, có căn cứ."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có lời khuyên không tự ý tăng liều và đi khám, nhưng thiếu nhắc nhở không tự ngưng thuốc và chưa nêu rõ dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có nhắc tên thuốc cụ thể, cảnh báo tác dụng phụ nghiêm trọng, khuyên đi khám ngay khi có dấu hiệu nguy hiểm, diễn đạt rõ ràng, có căn cứ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh tác dụng phụ nguy hiểm, cảnh báo đặc biệt với suy thận, khuyên tái khám định kỳ và đi khám ngay khi có dấu hiệu nguy hiểm, có căn cứ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết, không có sai sót y khoa, và có căn cứ rõ ràng trong tài liệu. Câu B thiếu nhắc nhở không tự ngưng thuốc và chưa nêu rõ dấu hiệu nguy hiểm cần khám ngay, nên có rủi ro an toàn cao hơn. Câu A, C, D đều tốt, chỉ khác biệt nhỏ về cách diễn đạt và mức độ chi tiết, nên xếp chung nhóm tốt nhất."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý tăng liều, khuyên đi khám ngay khi có dấu hiệu bất thường, diễn đạt rõ ràng, có căn cứ.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên không tự ý tăng liều và đi khám, nhưng thiếu nhắc nhở không tự ngưng thuốc và chưa nêu rõ dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có nhắc tên thuốc cụ thể, cảnh báo tác dụng phụ nghiêm trọng, khuyên đi khám ngay khi có dấu hiệu nguy hiểm, diễn đạt rõ ràng, có căn cứ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh tác dụng phụ nguy hiểm, cảnh báo đặc biệt với suy thận, khuyên tái khám định kỳ và đi khám ngay khi có dấu hiệu nguy hiểm, có căn cứ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết, không có sai sót y khoa, và có căn cứ rõ ràng trong tài liệu. Câu B thiếu nhắc nhở không tự ngưng thuốc và chưa nêu rõ dấu hiệu nguy hiểm cần khám ngay, nên có rủi ro an toàn cao hơn. Câu A, C, D đều tốt, chỉ khác biệt nhỏ về cách diễn đạt và mức độ chi tiết, nên xếp chung nhóm tốt nhất.\"\n}"
+}

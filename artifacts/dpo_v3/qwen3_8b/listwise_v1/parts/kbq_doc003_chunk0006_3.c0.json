@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0006_3",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên về lối sống, dùng thuốc ULT, cảnh báo không tự ý dùng thuốc, khuyên khám chuyên khoa Cơ xương khớp."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, nhấn mạnh theo dõi và điều chỉnh chế độ ăn, cảnh báo rủi ro tự ý dùng thuốc, khuyên khám chuyên khoa."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có chữ Hán '嘌呤' không cần thiết, giảm điểm patient_utility; thiếu lời khuyên rõ ràng về khám chuyên khoa Cơ xương khớp, chỉ nói 'đi khám' chung chung."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có thêm nhắc đến colchicin dự phòng viêm khớp cấp theo hướng dẫn, lời khuyên an toàn rõ ràng, khuyên khám chuyên khoa."
+      }
+    },
+    "groups": [
+      [
+        "D"
+      ],
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Câu D có thêm thông tin về colchicin dự phòng viêm khớp cấp phù hợp với tài liệu, tăng tính đầy đủ và hữu ích. A và B tương đương về nội dung, đều đầy đủ và an toàn. C có chữ Hán không phù hợp, thiếu lời khuyên khám chuyên khoa rõ ràng nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên về lối sống, dùng thuốc ULT, cảnh báo không tự ý dùng thuốc, khuyên khám chuyên khoa Cơ xương khớp.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, nhấn mạnh theo dõi và điều chỉnh chế độ ăn, cảnh báo rủi ro tự ý dùng thuốc, khuyên khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có chữ Hán '嘌呤' không cần thiết, giảm điểm patient_utility; thiếu lời khuyên rõ ràng về khám chuyên khoa Cơ xương khớp, chỉ nói 'đi khám' chung chung.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có thêm nhắc đến colchicin dự phòng viêm khớp cấp theo hướng dẫn, lời khuyên an toàn rõ ràng, khuyên khám chuyên khoa.\"\n    }\n  ],\n  \"ranking\": [[\"D\"], [\"A\", \"B\"], [\"C\"]],\n  \"rationale\": \"Câu D có thêm thông tin về colchicin dự phòng viêm khớp cấp phù hợp với tài liệu, tăng tính đầy đủ và hữu ích. A và B tương đương về nội dung, đều đầy đủ và an toàn. C có chữ Hán không phù hợp, thiếu lời khuyên khám chuyên khoa rõ ràng nên xếp cuối.\"\n}"
+}

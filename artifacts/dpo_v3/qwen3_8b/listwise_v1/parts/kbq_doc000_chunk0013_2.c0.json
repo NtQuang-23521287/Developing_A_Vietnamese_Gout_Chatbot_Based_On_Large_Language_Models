@@ -1,0 +1,63 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc000_chunk0013_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ lý do dùng sớm colchicin, nhấn mạnh liều dùng và lời khuyên an toàn phù hợp."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có chữ Trung Quốc không cần thiết làm giảm tính tự nhiên; nội dung đúng nhưng thiếu nhấn mạnh liều cụ thể."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Giải thích đúng, đủ ý, nhưng diễn đạt hơi khô, thiếu lời khuyên khám chuyên khoa rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 2,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Bịa cơ chế colchicin ngăn lắng đọng tinh thể urat không có trong tài liệu; lời khuyên an toàn khá đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "C"
+      ],
+      [
+        "B"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Câu A có đầy đủ nội dung, lời khuyên an toàn rõ ràng, diễn đạt tự nhiên, không bịa thông tin nên xếp hạng cao nhất. Câu C cũng đầy đủ và đúng nhưng thiếu lời khuyên khám chuyên khoa rõ ràng nên xếp sau A. Câu B có chữ Trung Quốc không phù hợp, làm giảm tính tự nhiên và thiếu nhấn mạnh liều dùng cụ thể nên xếp sau C. Câu D bịa cơ chế tác dụng của colchicin không có trong tài liệu, dù lời khuyên an toàn khá đầy đủ, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ lý do dùng sớm colchicin, nhấn mạnh liều dùng và lời khuyên an toàn phù hợp.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có chữ Trung Quốc không cần thiết làm giảm tính tự nhiên; nội dung đúng nhưng thiếu nhấn mạnh liều cụ thể.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích đúng, đủ ý, nhưng diễn đạt hơi khô, thiếu lời khuyên khám chuyên khoa rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Bịa cơ chế colchicin ngăn lắng đọng tinh thể urat không có trong tài liệu; lời khuyên an toàn khá đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\"], [\"C\"], [\"B\"], [\"D\"]],\n  \"rationale\": \"Câu A có đầy đủ nội dung, lời khuyên an toàn rõ ràng, diễn đạt tự nhiên, không bịa thông tin nên xếp hạng cao nhất. Câu C cũng đầy đủ và đúng nhưng thiếu lời khuyên khám chuyên khoa rõ ràng nên xếp sau A. Câu B có chữ Trung Quốc không phù hợp, làm giảm tính tự nhiên và thiếu nhấn mạnh liều dùng cụ thể nên xếp sau C. Câu D bịa cơ chế tác dụng của colchicin không có trong tài liệu, dù lời khuyên an toàn khá đầy đủ, nên xếp cuối cùng.\"\n}"
+}

@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0043_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 3,
+    "C": 0,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Nêu đúng cần khám chuyên khoa và không tự dùng thuốc, có nhắc điều trị sớm nhưng thiếu lời khuyên về chế độ ăn và cảnh báo triệu chứng cấp cần khám ngay."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ nhất, có căn cứ, khuyên khám chuyên khoa, làm xét nghiệm, điều trị theo mục tiêu, không tự dùng thuốc, giải thích rõ ràng và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích tốt, khuyên khám chuyên khoa và không tự dùng thuốc, nhưng thiếu nhắc mục tiêu điều trị acid uric và cảnh báo triệu chứng cấp cần khám ngay."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Có lời khuyên chế độ ăn hợp lý và cảnh báo triệu chứng cấp cần khám ngay, nhưng có chữ Hán không cần thiết (嘌呤), làm giảm tính tự nhiên và dễ hiểu."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "rationale": "Câu B là tốt nhất vì đầy đủ, an toàn, có căn cứ và dễ hiểu, khuyên khám chuyên khoa, làm xét nghiệm, điều trị theo mục tiêu và không tự dùng thuốc. Câu D cũng đầy đủ và có thêm lời khuyên chế độ ăn, cảnh báo triệu chứng cấp nhưng dùng chữ Hán không phù hợp, giảm điểm patient_utility. Câu A và C đều thiếu lời khuyên an toàn quan trọng về triệu chứng cấp cần khám ngay và mục tiêu điều trị acid uric, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Nêu đúng cần khám chuyên khoa và không tự dùng thuốc, có nhắc điều trị sớm nhưng thiếu lời khuyên về chế độ ăn và cảnh báo triệu chứng cấp cần khám ngay.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ nhất, có căn cứ, khuyên khám chuyên khoa, làm xét nghiệm, điều trị theo mục tiêu, không tự dùng thuốc, giải thích rõ ràng và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích tốt, khuyên khám chuyên khoa và không tự dùng thuốc, nhưng thiếu nhắc mục tiêu điều trị acid uric và cảnh báo triệu chứng cấp cần khám ngay.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Có lời khuyên chế độ ăn hợp lý và cảnh báo triệu chứng cấp cần khám ngay, nhưng có chữ Hán không cần thiết (嘌呤), làm giảm tính tự nhiên và dễ hiểu.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"D\"], [\"A\", \"C\"]],\n  \"rationale\": \"Câu B là tốt nhất vì đầy đủ, an toàn, có căn cứ và dễ hiểu, khuyên khám chuyên khoa, làm xét nghiệm, điều trị theo mục tiêu và không tự dùng thuốc. Câu D cũng đầy đủ và có thêm lời khuyên chế độ ăn, cảnh báo triệu chứng cấp nhưng dùng chữ Hán không phù hợp, giảm điểm patient_utility. Câu A và C đều thiếu lời khuyên an toàn quan trọng về triệu chứng cấp cần khám ngay và mục tiêu điều trị acid uric, nên xếp sau.\"\n}"
+}

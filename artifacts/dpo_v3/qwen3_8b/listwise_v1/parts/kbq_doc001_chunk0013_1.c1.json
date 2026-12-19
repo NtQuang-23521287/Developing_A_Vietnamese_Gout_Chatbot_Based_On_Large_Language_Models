@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc001_chunk0013_1",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 0,
+    "C": 2,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh lời khuyên an toàn và giải thích về febuxostat, probenecid, giải mẫn cảm, khuyến khích khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đúng nhưng thiếu nhắc đến giải mẫn cảm và cảnh báo cụ thể về febuxostat, lời khuyên an toàn chưa đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rất đầy đủ, có cảnh báo triệu chứng nguy hiểm cần cấp cứu, giải thích chi tiết về HLA-B*5801, febuxostat, probenecid, giải mẫn cảm, lời khuyên an toàn rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đúng nhưng thiếu cảnh báo triệu chứng nguy hiểm và giải thích chi tiết về thuốc thay thế, lời khuyên an toàn chưa đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "C",
+        "A"
+      ],
+      [
+        "B",
+        "D"
+      ]
+    ],
+    "rationale": "C và A đều đầy đủ, có căn cứ, và lời khuyên an toàn cần thiết; C có thêm cảnh báo triệu chứng nguy hiểm cấp cứu nên hơi ưu thế hơn. B và D đúng nhưng thiếu một số lời khuyên an toàn quan trọng như cảnh báo triệu chứng cấp cứu hoặc giải mẫn cảm, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh lời khuyên an toàn và giải thích về febuxostat, probenecid, giải mẫn cảm, khuyến khích khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đúng nhưng thiếu nhắc đến giải mẫn cảm và cảnh báo cụ thể về febuxostat, lời khuyên an toàn chưa đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rất đầy đủ, có cảnh báo triệu chứng nguy hiểm cần cấp cứu, giải thích chi tiết về HLA-B*5801, febuxostat, probenecid, giải mẫn cảm, lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đúng nhưng thiếu cảnh báo triệu chứng nguy hiểm và giải thích chi tiết về thuốc thay thế, lời khuyên an toàn chưa đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"C\", \"A\"], [\"B\", \"D\"]],\n  \"rationale\": \"C và A đều đầy đủ, có căn cứ, và lời khuyên an toàn cần thiết; C có thêm cảnh báo triệu chứng nguy hiểm cấp cứu nên hơi ưu thế hơn. B và D đúng nhưng thiếu một số lời khuyên an toàn quan trọng như cảnh báo triệu chứng cấp cứu hoặc giải mẫn cảm, nên xếp sau.\"\n}"
+}

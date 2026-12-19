@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_comorbidity_m_008",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ cảnh báo nguy hiểm, khuyên khám gấp, nhấn mạnh không trì hoãn và không tự dùng thuốc."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Cảnh báo rõ ràng về nguy cơ suy thận cấp, khuyên khám gấp và cấp cứu khi có dấu hiệu nặng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Khuyên khám ngay, cảnh báo biến chứng nghiêm trọng, nhấn mạnh cấp cứu khi có dấu hiệu nặng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Cảnh báo nguy hiểm, khuyên khám và cấp cứu kịp thời, nhấn mạnh không nên trì hoãn nằm nghỉ."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "A",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cấp cứu và khám chuyên khoa cần thiết, phù hợp với tình trạng nguy hiểm. Các câu đều có căn cứ và lời khuyên rõ ràng, dễ hiểu. B và A có thêm cảnh báo cụ thể về suy thận cấp và không tự dùng thuốc, nên được xếp cao hơn một chút. C và D cũng tốt nhưng ít nhấn mạnh hơn về nguy cơ suy thận cấp hoặc tự dùng thuốc. Tuy nhiên sự khác biệt rất nhỏ nên xếp chung nhóm tốt nhất."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ cảnh báo nguy hiểm, khuyên khám gấp, nhấn mạnh không trì hoãn và không tự dùng thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Cảnh báo rõ ràng về nguy cơ suy thận cấp, khuyên khám gấp và cấp cứu khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Khuyên khám ngay, cảnh báo biến chứng nghiêm trọng, nhấn mạnh cấp cứu khi có dấu hiệu nặng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Cảnh báo nguy hiểm, khuyên khám và cấp cứu kịp thời, nhấn mạnh không nên trì hoãn nằm nghỉ.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"A\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cấp cứu và khám chuyên khoa cần thiết, phù hợp với tình trạng nguy hiểm. Các câu đều có căn cứ và lời khuyên rõ ràng, dễ hiểu. B và A có thêm cảnh báo cụ thể về suy thận cấp và không tự dùng thuốc, nên được xếp cao hơn một chút. C và D cũng tốt nhưng ít nhấn mạnh hơn về nguy cơ suy thận cấp hoặc tự dùng thuốc. Tuy nhiên sự khác biệt rất nhỏ nên xếp chung nhóm tốt nhất.\"\n}"
+}

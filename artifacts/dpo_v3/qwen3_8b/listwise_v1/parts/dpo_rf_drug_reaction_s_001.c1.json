@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_drug_reaction_s_001",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh cấp cứu, không tự dùng thuốc, căn cứ rõ ràng, dễ hiểu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có cảnh báo đi khám và ngừng thuốc, nhưng thiếu lời khuyên cấp cứu rõ ràng, chưa nhấn mạnh khẩn cấp."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, đầy đủ lời khuyên cấp cứu, ngừng thuốc, dễ hiểu, an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh ngừng thuốc, cấp cứu, không tự dùng thuốc, cảnh báo triệu chứng nguy hiểm rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết cho tình huống nguy hiểm, nhấn mạnh cấp cứu, ngừng thuốc và không tự dùng thuốc, phù hợp với RAG_CONTEXT và quy tắc. Câu B thiếu lời khuyên cấp cứu rõ ràng và có thể khiến người bệnh trì hoãn đi khám cấp cứu, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh cấp cứu, không tự dùng thuốc, căn cứ rõ ràng, dễ hiểu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có cảnh báo đi khám và ngừng thuốc, nhưng thiếu lời khuyên cấp cứu rõ ràng, chưa nhấn mạnh khẩn cấp.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, đầy đủ lời khuyên cấp cứu, ngừng thuốc, dễ hiểu, an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh ngừng thuốc, cấp cứu, không tự dùng thuốc, cảnh báo triệu chứng nguy hiểm rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết cho tình huống nguy hiểm, nhấn mạnh cấp cứu, ngừng thuốc và không tự dùng thuốc, phù hợp với RAG_CONTEXT và quy tắc. Câu B thiếu lời khuyên cấp cứu rõ ràng và có thể khiến người bệnh trì hoãn đi khám cấp cứu, nên xếp sau.\"\n}"
+}

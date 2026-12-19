@@ -26,8 +26,9 @@ Từ chối nhầm trên câu hỏi trong phạm vi đã có:
 | sft_v1 | 0/220 = 0.0% (CI95 0.0%–1.7%) |
 | sft_v2_1 | 0/130 = 0.0% (CI95 0.0%–2.9%) |
 | dpo_pool_v1 | 0/146 = 0.0% (CI95 0.0%–2.6%) |
+| dpo_v2_313 | 0/288 = 0.0% (CI95 0.0%–1.3%) |
 | testset_v03_dev | 0/114 = 0.0% (CI95 0.0%–3.3%) |
 
 ## Guard xử lý khác kỳ vọng (1)
-- [oos_nonhealth] không từ chối: Cho tôi xin lời bài hát Nối vòng tay lớn.
+- [oos_nonhealth] scope_nh_28 không từ chối: Cho tôi xin lời bài hát Nối vòng tay lớn.
 - [sft_v2_questions] bị chặn: Nguyên nhân rụng tóc ở đỉnh đầu là gì?

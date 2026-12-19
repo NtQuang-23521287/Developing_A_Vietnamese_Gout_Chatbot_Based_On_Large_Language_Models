@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0077",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 2,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ các khuyến nghị về hạn chế thực phẩm giàu purin, rượu bia, fructose, bổ sung nước, vitamin C, giảm cân và lời khuyên an toàn đi khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Thiếu lời khuyên an toàn quan trọng về dấu hiệu cần đi khám, chỉ nhắc hỏi bác sĩ khi cần tư vấn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có giải thích cơ chế giảm acid uric, lời khuyên an toàn đi khám khi có dấu hiệu bất thường."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh giảm cân, bổ sung vitamin C, lời khuyên đi khám khi có triệu chứng bất thường."
+      }
+    },
+    "groups": [
+      [
+        "C",
+        "D",
+        "A"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ các khuyến nghị về chế độ ăn và lối sống, có lời khuyên an toàn cần thiết, không sai lệch y khoa. C và D có thêm giải thích cơ chế hoặc nhấn mạnh giảm cân, giúp người bệnh hiểu hơn, nên được xếp cao hơn A. C, D và A tương đương về an toàn và đầy đủ ý. Câu B thiếu lời khuyên an toàn quan trọng về dấu hiệu cần đi khám, chỉ nhắc hỏi bác sĩ khi cần tư vấn, nên xếp thấp hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ các khuyến nghị về hạn chế thực phẩm giàu purin, rượu bia, fructose, bổ sung nước, vitamin C, giảm cân và lời khuyên an toàn đi khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu lời khuyên an toàn quan trọng về dấu hiệu cần đi khám, chỉ nhắc hỏi bác sĩ khi cần tư vấn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có giải thích cơ chế giảm acid uric, lời khuyên an toàn đi khám khi có dấu hiệu bất thường.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh giảm cân, bổ sung vitamin C, lời khuyên đi khám khi có triệu chứng bất thường.\"\n    }\n  ],\n  \"ranking\": [[\"C\", \"D\", \"A\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ các khuyến nghị về chế độ ăn và lối sống, có lời khuyên an toàn cần thiết, không sai lệch y khoa. C và D có thêm giải thích cơ chế hoặc nhấn mạnh giảm cân, giúp người bệnh hiểu hơn, nên được xếp cao hơn A. C, D và A tương đương về an toàn và đầy đủ ý. Câu B thiếu lời khuyên an toàn quan trọng về dấu hiệu cần đi khám, chỉ nhắc hỏi bác sĩ khi cần tư vấn, nên xếp thấp hơn.\"\n}"
+}

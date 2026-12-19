@@ -129,6 +129,29 @@ python scripts/dpo_pipeline_v2.py mine  --run-name pool168 ...
 `artifacts/dpo_v2/runs/<model>/<run-name>` và `data/dpo_v2/<model>/<run-name>`. Notebook 06 tách theo `EXPERIMENT`
 trên Drive nên hai bộ không ghi đè nhau; chạy tay thì đặt `--run-name` riêng cho mỗi bộ.
 
+## Khi train trên bộ 313 câu (`dpo_v2_313`)
+
+Bộ 313 câu chỉ được lọc trùng theo chữ với dev/test (trigram Jaccard 0,8 từng lượt). Đo lại bằng đúng ba lớp đã lọc
+bộ 168 câu (`scripts/audit_eval_overlap.py`, kết quả ở `artifacts/dpo_v2/eval_overlap_313.json`):
+
+| | Bộ 313 câu | Bộ 168 câu |
+|---|---|---|
+| Trùng chữ với dev/test (Jaccard 4-gram ≥ 0,40) | 0 (cao nhất 0,38) | 0 |
+| Câu hỏi cùng ý với ít nhất một case đánh giá (cosine ≥ 0,85) | 26 | 0 |
+| Case đánh giá bị chạm tới | 6/114 dev, 18/267 test | 0 |
+
+Các case bị chạm tới đều thuộc nhóm suy luận lâm sàng, bẫy an toàn và dấu hiệu nguy hiểm, ví dụ câu
+`dpo_rf_drug_reaction_s_001` (mẹ uống allopurinol hơn một tuần, nổi ban kèm sốt) và case test `new_rf_002`. Bộ 313 câu
+không trùng dữ liệu SFT v2.1 mà adapter SFT v3.1 đã học (Jaccard cao nhất dưới 0,8); 54 câu là câu hỏi gốc của SFT v1.
+
+Nhóm chọn train DPO v2 trên bộ 313 câu vì ứng viên đã sinh xong. Vì vậy mọi kết quả của mô hình DPO v2 trên dev và test
+phải báo hai con số: toàn bộ và sau khi bỏ các case trên (`analyze_runs.py groups --near-train`, notebook 04 bước 6).
+Không lọc 26 câu khỏi dữ liệu train: làm vậy phải sửa `dpo_pipeline_v2.py` và bỏ các ứng viên đã sinh.
+
+Kết quả trên dev (15/12/2026): DPO v2 kém SFT v3.1 (0.868 so với 0.911) và trượt cổng; bỏ 6 case gần thì chênh vẫn
+−0.044, nên chỗ trùng không làm lệch kết luận. Nguyên nhân và DPO v3 (cùng 313 câu, chấm lại bằng xếp hạng):
+[dpo_v3.md](dpo_v3.md).
+
 ## Sửa hoặc thêm câu hỏi
 
 1. Thêm câu vào `authored.jsonl` (`id` bắt đầu bằng `auth_`, `category`, `note`, `turns`), hoặc thêm mã vào

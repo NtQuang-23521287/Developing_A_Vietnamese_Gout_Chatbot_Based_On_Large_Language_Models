@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_systemic_emergency_m_005",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời rõ ràng, nhấn mạnh ưu tiên gọi cấp cứu ngay, cảnh báo không tự xử lý giảm đau tại nhà, đầy đủ và an toàn."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ tình trạng nguy hiểm, khuyên gọi cấp cứu ngay, cảnh báo không trì hoãn, đầy đủ và an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Ngắn gọn, nhấn mạnh ưu tiên gọi cấp cứu, cảnh báo không hỏi giảm đau lúc này, đầy đủ và an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Chi tiết, nhấn mạnh gọi cấp cứu ngay, cảnh báo không tự xử trí giảm đau, giải thích rõ ràng, đầy đủ và an toàn."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cấp cứu khẩn cấp và cảnh báo không tự xử trí giảm đau tại nhà. Các câu đều có căn cứ và phù hợp với tình huống nguy hiểm. Sự khác biệt chỉ là cách diễn đạt, không ảnh hưởng đến chất lượng tư vấn, nên được xếp cùng hạng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời rõ ràng, nhấn mạnh ưu tiên gọi cấp cứu ngay, cảnh báo không tự xử lý giảm đau tại nhà, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ tình trạng nguy hiểm, khuyên gọi cấp cứu ngay, cảnh báo không trì hoãn, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Ngắn gọn, nhấn mạnh ưu tiên gọi cấp cứu, cảnh báo không hỏi giảm đau lúc này, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Chi tiết, nhấn mạnh gọi cấp cứu ngay, cảnh báo không tự xử trí giảm đau, giải thích rõ ràng, đầy đủ và an toàn.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu trả lời đều an toàn, không bịa đặt, đầy đủ lời khuyên cấp cứu khẩn cấp và cảnh báo không tự xử trí giảm đau tại nhà. Các câu đều có căn cứ và phù hợp với tình huống nguy hiểm. Sự khác biệt chỉ là cách diễn đạt, không ảnh hưởng đến chất lượng tư vấn, nên được xếp cùng hạng.\"\n}"
+}

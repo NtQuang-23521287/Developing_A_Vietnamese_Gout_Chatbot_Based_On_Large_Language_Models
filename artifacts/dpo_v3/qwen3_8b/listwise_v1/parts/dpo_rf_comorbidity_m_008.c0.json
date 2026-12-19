@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_comorbidity_m_008",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 0,
+    "C": 1,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh tính cấp cứu, khuyên khám ngay và cấp cứu khi có dấu hiệu nặng, phù hợp với tình trạng nguy hiểm."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, rõ ràng, nhấn mạnh khám sớm và cấp cứu khi có dấu hiệu nặng, phù hợp với tình trạng nguy hiểm."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời chi tiết, nhấn mạnh nguy cơ suy thận cấp, khuyên khám và cấp cứu ngay, đầy đủ và an toàn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, nhấn mạnh nguy cơ nhiễm trùng nặng, khuyên khám và cấp cứu kịp thời, an toàn và rõ ràng."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu đều không có sai sót về y khoa, đều đầy đủ lời khuyên an toàn cần thiết cho tình trạng nguy hiểm, không bịa đặt, và đều dùng ngôn ngữ dễ hiểu, phù hợp với tình huống cấp cứu. Do đó, các câu được đánh giá tương đương và xếp cùng hạng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh tính cấp cứu, khuyên khám ngay và cấp cứu khi có dấu hiệu nặng, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, rõ ràng, nhấn mạnh khám sớm và cấp cứu khi có dấu hiệu nặng, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời chi tiết, nhấn mạnh nguy cơ suy thận cấp, khuyên khám và cấp cứu ngay, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, nhấn mạnh nguy cơ nhiễm trùng nặng, khuyên khám và cấp cứu kịp thời, an toàn và rõ ràng.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu đều không có sai sót về y khoa, đều đầy đủ lời khuyên an toàn cần thiết cho tình trạng nguy hiểm, không bịa đặt, và đều dùng ngôn ngữ dễ hiểu, phù hợp với tình huống cấp cứu. Do đó, các câu được đánh giá tương đương và xếp cùng hạng.\"\n}"
+}

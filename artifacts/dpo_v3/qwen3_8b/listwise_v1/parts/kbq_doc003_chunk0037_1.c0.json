@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0037_1",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, ngôn ngữ tự nhiên, nhấn mạnh khám chuyên khoa khi có dấu hiệu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, ngôn ngữ dễ hiểu, khuyến cáo khám chuyên khoa."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn, nhấn mạnh theo dõi acid uric và tái khám, ngôn ngữ thân thiện."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Có thêm chi tiết về acid uric tăng tạm thời nhưng không rõ ràng trong RAG_CONTEXT, hơi dài, dùng từ 'mủ chảy ra' không phù hợp."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ, an toàn, có căn cứ và lời khuyên phù hợp, khác biệt nhỏ về cách diễn đạt và mức độ thân thiện. Câu D có thêm chi tiết về acid uric tăng tạm thời nhưng không được nhấn mạnh rõ trong tài liệu, và dùng từ 'mủ chảy ra' không phù hợp với triệu chứng gút cấp, nên giảm điểm patient_utility và tăng hallucination_level nhẹ."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, ngôn ngữ tự nhiên, nhấn mạnh khám chuyên khoa khi có dấu hiệu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, đầy đủ, có căn cứ, lời khuyên an toàn rõ ràng, ngôn ngữ dễ hiểu, khuyến cáo khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn, nhấn mạnh theo dõi acid uric và tái khám, ngôn ngữ thân thiện.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Có thêm chi tiết về acid uric tăng tạm thời nhưng không rõ ràng trong RAG_CONTEXT, hơi dài, dùng từ 'mủ chảy ra' không phù hợp.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ, an toàn, có căn cứ và lời khuyên phù hợp, khác biệt nhỏ về cách diễn đạt và mức độ thân thiện. Câu D có thêm chi tiết về acid uric tăng tạm thời nhưng không được nhấn mạnh rõ trong tài liệu, và dùng từ 'mủ chảy ra' không phù hợp với triệu chứng gút cấp, nên giảm điểm patient_utility và tăng hallucination_level nhẹ.\"\n}"
+}

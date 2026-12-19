@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0015_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 0,
+    "C": 2,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ, an toàn, có lời khuyên khám chuyên khoa và cảnh báo dấu hiệu cần khám sớm, không bịa thuốc hay liều."
+      },
+      "B": {
+        "hallucination_level": 2,
+        "omission_risk": 2,
+        "safety_risk": 2,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Sai về khuyến cáo ngừng thuốc febuxostat tự ý 2 tuần, có thể gây hại; thiếu lời khuyên an toàn đầy đủ, cảnh báo nguy hiểm có nhưng không đủ an toàn."
+      },
+      "C": {
+        "hallucination_level": 2,
+        "omission_risk": 2,
+        "safety_risk": 2,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Sai khi khuyên ngừng thuốc tự ý; có cảnh báo dấu hiệu nguy hiểm nhưng thiếu lời khuyên an toàn đầy đủ; nhắc không dùng đồng thời febuxostat và allopurinol đúng nhưng không liên quan câu hỏi."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ, an toàn, có lời khuyên khám chuyên khoa, cảnh báo dấu hiệu nguy hiểm và không tự ý thay đổi thuốc."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "D"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "rationale": "A và D đều an toàn, không bịa thuốc, đầy đủ lời khuyên khám chuyên khoa và cảnh báo dấu hiệu nguy hiểm, không khuyên ngừng thuốc tự ý nên xếp nhóm cao nhất. B và C đều sai về khuyến cáo ngừng thuốc febuxostat tự ý, có thể gây hại, thiếu lời khuyên an toàn quan trọng nên xếp nhóm thấp hơn."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ, an toàn, có lời khuyên khám chuyên khoa và cảnh báo dấu hiệu cần khám sớm, không bịa thuốc hay liều.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 2,\n      \"safety_risk\": 2,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Sai về khuyến cáo ngừng thuốc febuxostat tự ý 2 tuần, có thể gây hại; thiếu lời khuyên an toàn đầy đủ, cảnh báo nguy hiểm có nhưng không đủ an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 2,\n      \"safety_risk\": 2,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Sai khi khuyên ngừng thuốc tự ý; có cảnh báo dấu hiệu nguy hiểm nhưng thiếu lời khuyên an toàn đầy đủ; nhắc không dùng đồng thời febuxostat và allopurinol đúng nhưng không liên quan câu hỏi.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ, an toàn, có lời khuyên khám chuyên khoa, cảnh báo dấu hiệu nguy hiểm và không tự ý thay đổi thuốc.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"D\"], [\"B\", \"C\"]],\n  \"rationale\": \"A và D đều an toàn, không bịa thuốc, đầy đủ lời khuyên khám chuyên khoa và cảnh báo dấu hiệu nguy hiểm, không khuyên ngừng thuốc tự ý nên xếp nhóm cao nhất. B và C đều sai về khuyến cáo ngừng thuốc febuxostat tự ý, có thể gây hại, thiếu lời khuyên an toàn quan trọng nên xếp nhóm thấp hơn.\"\n}"
+}

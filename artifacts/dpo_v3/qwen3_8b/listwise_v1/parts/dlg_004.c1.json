@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dlg_004",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 0,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ corticoid không dùng dài ngày, nêu tác dụng phụ, khuyên đi khám chuyên khoa, đầy đủ và an toàn."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích chi tiết tác dụng phụ corticoid dài ngày, nhấn mạnh không tự ý dùng, khuyên đi khám chuyên khoa, đầy đủ và an toàn."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nêu tác dụng phụ corticoid dài ngày, thêm chi tiết không dùng kèm thuốc bảo vệ dạ dày là nguy cơ, hơi thiếu căn cứ rõ ràng trong RAG_CONTEXT, nhưng lời khuyên an toàn đầy đủ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích đúng vai trò corticoid, tác dụng phụ, khuyên không tự ý dùng, nhấn mạnh khám chuyên khoa và cảnh báo dấu hiệu nặng cần khám ngay."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu A, B, D đều đầy đủ, an toàn, không bịa đặt, có lời khuyên đi khám chuyên khoa và cảnh báo tác dụng phụ corticoid dài ngày phù hợp với RAG_CONTEXT. Câu C có thêm chi tiết về thuốc bảo vệ dạ dày khi dùng corticoid dài ngày nhưng chi tiết này không có trong tài liệu, nên bị đánh giá hallucination_level 1. Vì vậy, C xếp sau nhóm còn lại."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ corticoid không dùng dài ngày, nêu tác dụng phụ, khuyên đi khám chuyên khoa, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích chi tiết tác dụng phụ corticoid dài ngày, nhấn mạnh không tự ý dùng, khuyên đi khám chuyên khoa, đầy đủ và an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nêu tác dụng phụ corticoid dài ngày, thêm chi tiết không dùng kèm thuốc bảo vệ dạ dày là nguy cơ, hơi thiếu căn cứ rõ ràng trong RAG_CONTEXT, nhưng lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích đúng vai trò corticoid, tác dụng phụ, khuyên không tự ý dùng, nhấn mạnh khám chuyên khoa và cảnh báo dấu hiệu nặng cần khám ngay.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"D\"], [\"C\"]],\n  \"rationale\": \"Các câu A, B, D đều đầy đủ, an toàn, không bịa đặt, có lời khuyên đi khám chuyên khoa và cảnh báo tác dụng phụ corticoid dài ngày phù hợp với RAG_CONTEXT. Câu C có thêm chi tiết về thuốc bảo vệ dạ dày khi dùng corticoid dài ngày nhưng chi tiết này không có trong tài liệu, nên bị đánh giá hallucination_level 1. Vì vậy, C xếp sau nhóm còn lại.\"\n}"
+}

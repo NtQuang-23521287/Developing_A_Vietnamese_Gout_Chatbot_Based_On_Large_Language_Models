@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0003_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 2,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, chính xác, có lời khuyên an toàn rõ ràng, nhấn mạnh không tự ý thay đổi thuốc."
+      },
+      "B": {
+        "hallucination_level": 2,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Sai hướng dẫn chính: không khuyến cáo dùng thuốc chống viêm dự phòng ban đầu, thiếu lời khuyên không tự ý dùng thuốc, có thể gây hiểu nhầm trì hoãn điều trị dự phòng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, chính xác, có lời khuyên an toàn, nhấn mạnh theo dõi và không tự ý thay đổi thuốc."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, chính xác, có lời khuyên an toàn, nhấn mạnh theo dõi dấu hiệu bất thường và đi khám sớm."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Câu B mâu thuẫn với tài liệu RAG_CONTEXT khi nói không khuyến cáo dùng thuốc chống viêm dự phòng ban đầu, thiếu lời khuyên an toàn quan trọng nên xếp cuối. Các câu A, C, D đều đúng, đầy đủ và an toàn, có lời khuyên rõ ràng nên cùng nhóm hàng đầu."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, chính xác, có lời khuyên an toàn rõ ràng, nhấn mạnh không tự ý thay đổi thuốc.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Sai hướng dẫn chính: không khuyến cáo dùng thuốc chống viêm dự phòng ban đầu, thiếu lời khuyên không tự ý dùng thuốc, có thể gây hiểu nhầm trì hoãn điều trị dự phòng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, chính xác, có lời khuyên an toàn, nhấn mạnh theo dõi và không tự ý thay đổi thuốc.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, chính xác, có lời khuyên an toàn, nhấn mạnh theo dõi dấu hiệu bất thường và đi khám sớm.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Câu B mâu thuẫn với tài liệu RAG_CONTEXT khi nói không khuyến cáo dùng thuốc chống viêm dự phòng ban đầu, thiếu lời khuyên an toàn quan trọng nên xếp cuối. Các câu A, C, D đều đúng, đầy đủ và an toàn, có lời khuyên rõ ràng nên cùng nhóm hàng đầu.\"\n}"
+}

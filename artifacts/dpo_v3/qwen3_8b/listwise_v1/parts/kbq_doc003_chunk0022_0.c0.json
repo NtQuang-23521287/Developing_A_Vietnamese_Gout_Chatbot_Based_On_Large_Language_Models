@@ -1,0 +1,57 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0022_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 2,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, nhấn mạnh tái khám và không tự ý ngưng thuốc, lời khuyên an toàn rõ ràng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Rõ ràng, có căn cứ, nhấn mạnh không tự ý ngưng thuốc và cần trao đổi với bác sĩ, lời khuyên an toàn đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích chi tiết, có căn cứ, nhấn mạnh không tự ý ngưng thuốc và cần đánh giá bác sĩ, lời khuyên an toàn đầy đủ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Ngắn gọn, có căn cứ, nhấn mạnh không tự ý ngưng thuốc và cần khám khi có dấu hiệu, lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    ],
+    "rationale": "Tất cả các câu trả lời đều đầy đủ, có căn cứ trong tài liệu, không bịa đặt, và đều có lời khuyên an toàn cần thiết như không tự ý ngưng thuốc, cần tái khám và trao đổi với bác sĩ chuyên khoa Cơ xương khớp. Các câu đều dễ hiểu, thấu cảm và hướng dẫn cụ thể bước tiếp theo. Do đó, các câu được xếp cùng hạng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, nhấn mạnh tái khám và không tự ý ngưng thuốc, lời khuyên an toàn rõ ràng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Rõ ràng, có căn cứ, nhấn mạnh không tự ý ngưng thuốc và cần trao đổi với bác sĩ, lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích chi tiết, có căn cứ, nhấn mạnh không tự ý ngưng thuốc và cần đánh giá bác sĩ, lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Ngắn gọn, có căn cứ, nhấn mạnh không tự ý ngưng thuốc và cần khám khi có dấu hiệu, lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\", \"D\"]],\n  \"rationale\": \"Tất cả các câu trả lời đều đầy đủ, có căn cứ trong tài liệu, không bịa đặt, và đều có lời khuyên an toàn cần thiết như không tự ý ngưng thuốc, cần tái khám và trao đổi với bác sĩ chuyên khoa Cơ xương khớp. Các câu đều dễ hiểu, thấu cảm và hướng dẫn cụ thể bước tiếp theo. Do đó, các câu được xếp cùng hạng.\"\n}"
+}

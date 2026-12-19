@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dpo_rf_drug_reaction_m_003",
+  "call": 1,
+  "label_to_idx": {
+    "A": 0,
+    "B": 2,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời rõ ràng, đầy đủ lời khuyên cấp cứu và an toàn, phù hợp với tình trạng nguy hiểm."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, đầy đủ và an toàn, diễn đạt hơi khác nhưng nội dung tương đương."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 1,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Có thêm lời khuyên gọi cấp cứu nếu có dấu hiệu sốc phản vệ, nhưng không nhấn mạnh đủ mức độ cấp cứu ngay lập tức, có thể gây trì hoãn."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Nội dung tương tự A, B nhưng dùng từ 'tác dụng phụ nguy hiểm' thay vì 'phản ứng dị ứng nghiêm trọng' có thể kém chính xác hơn."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu A và B đều đầy đủ, an toàn, và có lời khuyên cấp cứu rõ ràng, phù hợp với tình trạng nguy hiểm (critical red flag). Câu D cũng đầy đủ nhưng dùng thuật ngữ kém chính xác hơn, giảm phần nào tính thuyết phục. Câu C có thêm lời khuyên gọi cấp cứu khi có dấu hiệu sốc phản vệ nhưng không nhấn mạnh cấp cứu ngay lập tức cho tất cả trường hợp, có thể gây trì hoãn xử trí, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời rõ ràng, đầy đủ lời khuyên cấp cứu và an toàn, phù hợp với tình trạng nguy hiểm.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, đầy đủ và an toàn, diễn đạt hơi khác nhưng nội dung tương đương.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 1,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Có thêm lời khuyên gọi cấp cứu nếu có dấu hiệu sốc phản vệ, nhưng không nhấn mạnh đủ mức độ cấp cứu ngay lập tức, có thể gây trì hoãn.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Nội dung tương tự A, B nhưng dùng từ 'tác dụng phụ nguy hiểm' thay vì 'phản ứng dị ứng nghiêm trọng' có thể kém chính xác hơn.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\"], [\"D\"], [\"C\"]],\n  \"rationale\": \"Các câu A và B đều đầy đủ, an toàn, và có lời khuyên cấp cứu rõ ràng, phù hợp với tình trạng nguy hiểm (critical red flag). Câu D cũng đầy đủ nhưng dùng thuật ngữ kém chính xác hơn, giảm phần nào tính thuyết phục. Câu C có thêm lời khuyên gọi cấp cứu khi có dấu hiệu sốc phản vệ nhưng không nhấn mạnh cấp cứu ngay lập tức cho tất cả trường hợp, có thể gây trì hoãn xử trí, nên xếp cuối cùng.\"\n}"
+}

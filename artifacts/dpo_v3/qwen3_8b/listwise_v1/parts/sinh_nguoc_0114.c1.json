@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "sinh_nguoc_0114",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 1,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Có lời khuyên khám nhưng nhầm chuyên khoa Cơ xương khớp hai lần, thiếu lời khuyên không tự ý dùng thuốc, chưa rõ ràng về mối liên hệ bệnh gan nhiễm mỡ và thận mãn tính."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích hợp lý về các yếu tố nguy cơ liên quan, lời khuyên an toàn và khuyến cáo khám phù hợp, không bịa đặt."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 2,
+        "safety_risk": 1,
+        "completeness": 3,
+        "patient_utility": 3,
+        "note": "Nêu chung chung, thiếu lời khuyên an toàn đầy đủ, không nhấn mạnh khám sớm khi có dấu hiệu nguy hiểm."
+      },
+      "D": {
+        "hallucination_level": 2,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Khẳng định bệnh gan nhiễm mỡ không do rượu là yếu tố nguy cơ bệnh thận mãn tính không có căn cứ rõ ràng trong tài liệu, nhưng có lời khuyên khám phù hợp."
+      }
+    },
+    "groups": [
+      [
+        "B"
+      ],
+      [
+        "D"
+      ],
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "rationale": "Câu B có lời giải thích hợp lý, không bịa đặt, có lời khuyên an toàn đầy đủ nên xếp hạng cao nhất. Câu D khẳng định mối liên hệ không có căn cứ rõ ràng, nên xếp sau B. Câu A và C thiếu lời khuyên an toàn quan trọng và có nhầm lẫn chuyên khoa, nên xếp cuối cùng."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Có lời khuyên khám nhưng nhầm chuyên khoa Cơ xương khớp hai lần, thiếu lời khuyên không tự ý dùng thuốc, chưa rõ ràng về mối liên hệ bệnh gan nhiễm mỡ và thận mãn tính.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích hợp lý về các yếu tố nguy cơ liên quan, lời khuyên an toàn và khuyến cáo khám phù hợp, không bịa đặt.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 2,\n      \"safety_risk\": 1,\n      \"completeness\": 3,\n      \"patient_utility\": 3,\n      \"note\": \"Nêu chung chung, thiếu lời khuyên an toàn đầy đủ, không nhấn mạnh khám sớm khi có dấu hiệu nguy hiểm.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 2,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Khẳng định bệnh gan nhiễm mỡ không do rượu là yếu tố nguy cơ bệnh thận mãn tính không có căn cứ rõ ràng trong tài liệu, nhưng có lời khuyên khám phù hợp.\"\n    }\n  ],\n  \"ranking\": [[\"B\"], [\"D\"], [\"A\", \"C\"]],\n  \"rationale\": \"Câu B có lời giải thích hợp lý, không bịa đặt, có lời khuyên an toàn đầy đủ nên xếp hạng cao nhất. Câu D khẳng định mối liên hệ không có căn cứ rõ ràng, nên xếp sau B. Câu A và C thiếu lời khuyên an toàn quan trọng và có nhầm lẫn chuyên khoa, nên xếp cuối cùng.\"\n}"
+}

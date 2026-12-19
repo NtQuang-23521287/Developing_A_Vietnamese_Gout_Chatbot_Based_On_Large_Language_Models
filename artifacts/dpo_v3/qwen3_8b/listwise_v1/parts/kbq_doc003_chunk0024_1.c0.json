@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0024_1",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Câu trả lời đầy đủ, có căn cứ, nhấn mạnh shared decision-making và lời khuyên an toàn cần thiết."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ ý chính nhưng thiếu lời khuyên cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Giải thích chi tiết về bằng chứng, nhưng thiếu lời khuyên cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, an toàn, có lời khuyên không tự ý đổi thuốc, nhấn mạnh cần khám chuyên khoa."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "D"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "rationale": "Câu A và D đều đầy đủ, an toàn, có lời khuyên cần thiết và căn cứ rõ ràng, nên xếp nhóm tốt nhất. Câu B và C thiếu lời khuyên cảnh báo dấu hiệu nguy hiểm cần khám ngay, giảm mức độ an toàn và hoàn chỉnh, nên xếp nhóm sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Câu trả lời đầy đủ, có căn cứ, nhấn mạnh shared decision-making và lời khuyên an toàn cần thiết.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ ý chính nhưng thiếu lời khuyên cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Giải thích chi tiết về bằng chứng, nhưng thiếu lời khuyên cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, an toàn, có lời khuyên không tự ý đổi thuốc, nhấn mạnh cần khám chuyên khoa.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"D\"], [\"B\", \"C\"]],\n  \"rationale\": \"Câu A và D đều đầy đủ, an toàn, có lời khuyên cần thiết và căn cứ rõ ràng, nên xếp nhóm tốt nhất. Câu B và C thiếu lời khuyên cảnh báo dấu hiệu nguy hiểm cần khám ngay, giảm mức độ an toàn và hoàn chỉnh, nên xếp nhóm sau.\"\n}"
+}

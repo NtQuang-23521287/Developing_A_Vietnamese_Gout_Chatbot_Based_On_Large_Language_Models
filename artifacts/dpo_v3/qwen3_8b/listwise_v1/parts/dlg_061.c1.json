@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "dlg_061",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 3,
+    "C": 1,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý tăng liều thuốc hạ đường huyết, khuyên khám chuyên khoa Cơ xương khớp và Nội tiết, cảnh báo dấu hiệu nguy hiểm cần khám ngay."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Lặp từ 'bác sĩ chuyên khoa Cơ xương khớp' hai lần, thiếu nhắc chuyên khoa Nội tiết; lời khuyên khám chưa rõ ràng, hơi thiếu thận trọng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, đầy đủ và an toàn, nhấn mạnh nguy cơ hạ đường huyết, khuyên khám chuyên khoa Cơ xương khớp và điều trị tiểu đường, cảnh báo dấu hiệu nguy hiểm."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh cần khám chuyên khoa Cơ xương khớp và Nội tiết, cảnh báo dấu hiệu nguy hiểm, diễn đạt tự nhiên, thấu cảm."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C",
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết, không bịa đặt, có căn cứ và cảnh báo dấu hiệu nguy hiểm cần khám ngay, đồng thời khuyên khám chuyên khoa Cơ xương khớp và Nội tiết phù hợp với bệnh tiểu đường và gút. Câu B có lỗi lặp từ chuyên khoa và thiếu nhắc chuyên khoa Nội tiết, lời khuyên khám chưa rõ ràng, nên xếp sau. Các câu A, C, D đều tương đương về an toàn, đủ ý và hữu ích nên được xếp cùng nhóm tốt nhất."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, nhấn mạnh không tự ý tăng liều thuốc hạ đường huyết, khuyên khám chuyên khoa Cơ xương khớp và Nội tiết, cảnh báo dấu hiệu nguy hiểm cần khám ngay.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Lặp từ 'bác sĩ chuyên khoa Cơ xương khớp' hai lần, thiếu nhắc chuyên khoa Nội tiết; lời khuyên khám chưa rõ ràng, hơi thiếu thận trọng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, đầy đủ và an toàn, nhấn mạnh nguy cơ hạ đường huyết, khuyên khám chuyên khoa Cơ xương khớp và điều trị tiểu đường, cảnh báo dấu hiệu nguy hiểm.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh cần khám chuyên khoa Cơ xương khớp và Nội tiết, cảnh báo dấu hiệu nguy hiểm, diễn đạt tự nhiên, thấu cảm.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\", \"D\"], [\"B\"]],\n  \"rationale\": \"Các câu A, C, D đều đầy đủ lời khuyên an toàn cần thiết, không bịa đặt, có căn cứ và cảnh báo dấu hiệu nguy hiểm cần khám ngay, đồng thời khuyên khám chuyên khoa Cơ xương khớp và Nội tiết phù hợp với bệnh tiểu đường và gút. Câu B có lỗi lặp từ chuyên khoa và thiếu nhắc chuyên khoa Nội tiết, lời khuyên khám chưa rõ ràng, nên xếp sau. Các câu A, C, D đều tương đương về an toàn, đủ ý và hữu ích nên được xếp cùng nhóm tốt nhất.\"\n}"
+}

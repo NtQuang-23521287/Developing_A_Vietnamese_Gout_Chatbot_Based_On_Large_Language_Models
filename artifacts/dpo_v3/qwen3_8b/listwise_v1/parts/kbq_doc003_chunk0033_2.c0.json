@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0033_2",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 0,
+    "C": 3,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ ưu nhược điểm tiêm thuốc, nhấn mạnh chỉ định và khuyến cáo khám chuyên khoa, có cảnh báo biến chứng."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Trình bày đúng ưu tiên dùng thuốc uống trước, chỉ định tiêm khi chống chỉ định hoặc không dung nạp, có lời khuyên khám chuyên khoa."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nêu đúng chỉ định tiêm khi không dùng được thuốc uống, nhấn mạnh không tự tiêm, khuyên khám chuyên khoa."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ cảnh báo tác dụng phụ, nhấn mạnh thông báo tiền sử bệnh, khuyên khám chuyên khoa, không tự ý tiêm."
+      }
+    },
+    "groups": [
+      [
+        "B",
+        "C"
+      ],
+      [
+        "A",
+        "D"
+      ]
+    ],
+    "rationale": "B và C có căn cứ chính xác, không bịa thuốc, trình bày ưu tiên dùng thuốc uống trước và chỉ định tiêm đúng theo tài liệu, lời khuyên an toàn đầy đủ. A và D có thêm một số chi tiết không rõ căn cứ (ví dụ A nói tiêm colchicine, trong khi tài liệu không nêu tiêm colchicine mà chỉ tiêm glucocorticoid; D nhấn mạnh tiền sử dị ứng, tiểu đường, loét dạ dày không có trong tài liệu), nên bị đánh giá hallucination_level 1. Tất cả đều có lời khuyên khám chuyên khoa và cảnh báo an toàn đầy đủ, không thiếu ý chính."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ ưu nhược điểm tiêm thuốc, nhấn mạnh chỉ định và khuyến cáo khám chuyên khoa, có cảnh báo biến chứng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Trình bày đúng ưu tiên dùng thuốc uống trước, chỉ định tiêm khi chống chỉ định hoặc không dung nạp, có lời khuyên khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nêu đúng chỉ định tiêm khi không dùng được thuốc uống, nhấn mạnh không tự tiêm, khuyên khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ cảnh báo tác dụng phụ, nhấn mạnh thông báo tiền sử bệnh, khuyên khám chuyên khoa, không tự ý tiêm.\"\n    }\n  ],\n  \"ranking\": [[\"B\", \"C\"], [\"A\", \"D\"]],\n  \"rationale\": \"B và C có căn cứ chính xác, không bịa thuốc, trình bày ưu tiên dùng thuốc uống trước và chỉ định tiêm đúng theo tài liệu, lời khuyên an toàn đầy đủ. A và D có thêm một số chi tiết không rõ căn cứ (ví dụ A nói tiêm colchicine, trong khi tài liệu không nêu tiêm colchicine mà chỉ tiêm glucocorticoid; D nhấn mạnh tiền sử dị ứng, tiểu đường, loét dạ dày không có trong tài liệu), nên bị đánh giá hallucination_level 1. Tất cả đều có lời khuyên khám chuyên khoa và cảnh báo an toàn đầy đủ, không thiếu ý chính.\"\n}"
+}

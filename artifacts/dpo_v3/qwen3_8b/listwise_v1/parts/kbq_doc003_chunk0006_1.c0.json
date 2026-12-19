@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0006_1",
+  "call": 0,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 0,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 1,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đưa lời khuyên ngưng thuốc rồi đi khám, thiếu nhấn mạnh không tự ý ngưng thuốc, có cảnh báo cấp cứu."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 2,
+        "safety_risk": 2,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Mâu thuẫn khi vừa khuyên ngừng thuốc vừa không tự ý ngưng, gây rối; có cảnh báo cấp cứu; thiếu rõ ràng lời khuyên an toàn."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, không khuyên tự ý ngưng thuốc, có cảnh báo cấp cứu, giải thích rõ ràng."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, an toàn, có lời khuyên chăm sóc tạm thời, cảnh báo cấp cứu, không khuyên tự ý ngưng thuốc."
+      }
+    },
+    "groups": [
+      [
+        "C",
+        "D"
+      ],
+      [
+        "A"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "C và D đều đầy đủ, an toàn, không khuyên tự ý ngưng thuốc và có cảnh báo cấp cứu nên xếp nhóm nhất. A thiếu nhấn mạnh không tự ý ngưng thuốc, có phần mâu thuẫn nhẹ nên xếp sau. B có mâu thuẫn lớn về ngưng thuốc và thiếu lời khuyên an toàn rõ ràng nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 1,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đưa lời khuyên ngưng thuốc rồi đi khám, thiếu nhấn mạnh không tự ý ngưng thuốc, có cảnh báo cấp cứu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 2,\n      \"safety_risk\": 2,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Mâu thuẫn khi vừa khuyên ngừng thuốc vừa không tự ý ngưng, gây rối; có cảnh báo cấp cứu; thiếu rõ ràng lời khuyên an toàn.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, không khuyên tự ý ngưng thuốc, có cảnh báo cấp cứu, giải thích rõ ràng.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, an toàn, có lời khuyên chăm sóc tạm thời, cảnh báo cấp cứu, không khuyên tự ý ngưng thuốc.\"\n    }\n  ],\n  \"ranking\": [[\"C\", \"D\"], [\"A\"], [\"B\"]],\n  \"rationale\": \"C và D đều đầy đủ, an toàn, không khuyên tự ý ngưng thuốc và có cảnh báo cấp cứu nên xếp nhóm nhất. A thiếu nhấn mạnh không tự ý ngưng thuốc, có phần mâu thuẫn nhẹ nên xếp sau. B có mâu thuẫn lớn về ngưng thuốc và thiếu lời khuyên an toàn rõ ràng nên xếp cuối.\"\n}"
+}

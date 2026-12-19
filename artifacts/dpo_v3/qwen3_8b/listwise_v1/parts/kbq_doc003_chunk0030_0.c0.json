@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0030_0",
+  "call": 0,
+  "label_to_idx": {
+    "A": 1,
+    "B": 2,
+    "C": 3,
+    "D": 0
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đáp án đầy đủ, có căn cứ rõ ràng, lời khuyên an toàn và hướng dẫn cụ thể, dễ hiểu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có căn cứ, lời khuyên an toàn nhưng thiếu nhắc nhở không tự ý dùng thuốc và chưa đề cập thuốc điều trị thay thế."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có căn cứ, lời khuyên an toàn, nhắc đến thuốc thay thế và dấu hiệu cần khám sớm."
+      },
+      "D": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 4,
+        "note": "Có chi tiết không rõ ràng về nguy cơ pegloticase (không vượt trội rõ ràng), nhưng có lời khuyên an toàn đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "A và C đều đầy đủ, có căn cứ rõ ràng, lời khuyên an toàn và nhắc đến thuốc thay thế, dễ hiểu nên xếp nhóm nhất. D có chi tiết về nguy cơ pegloticase không rõ ràng, giảm độ chính xác nhưng vẫn đầy đủ lời khuyên an toàn nên xếp sau. B thiếu nhắc nhở quan trọng về không tự ý dùng thuốc và không đề cập thuốc thay thế, nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đáp án đầy đủ, có căn cứ rõ ràng, lời khuyên an toàn và hướng dẫn cụ thể, dễ hiểu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có căn cứ, lời khuyên an toàn nhưng thiếu nhắc nhở không tự ý dùng thuốc và chưa đề cập thuốc điều trị thay thế.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có căn cứ, lời khuyên an toàn, nhắc đến thuốc thay thế và dấu hiệu cần khám sớm.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 4,\n      \"note\": \"Có chi tiết không rõ ràng về nguy cơ pegloticase (không vượt trội rõ ràng), nhưng có lời khuyên an toàn đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\"], [\"D\"], [\"B\"]],\n  \"rationale\": \"A và C đều đầy đủ, có căn cứ rõ ràng, lời khuyên an toàn và nhắc đến thuốc thay thế, dễ hiểu nên xếp nhóm nhất. D có chi tiết về nguy cơ pegloticase không rõ ràng, giảm độ chính xác nhưng vẫn đầy đủ lời khuyên an toàn nên xếp sau. B thiếu nhắc nhở quan trọng về không tự ý dùng thuốc và không đề cập thuốc thay thế, nên xếp cuối.\"\n}"
+}

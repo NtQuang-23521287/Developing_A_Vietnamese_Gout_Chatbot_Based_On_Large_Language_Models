@@ -181,3 +181,14 @@ def test_notebook_06_pins_the_current_pipeline_and_pool():
     code = "\n".join("".join(c["source"]) for c in nb["cells"] if c["cell_type"] == "code")
     assert f'PIPELINE_SHA = "{sha256_file(ROOT / "scripts/dpo_pipeline_v2.py")}"' in code
     assert 'DATASET = "dpo_pool_v1"' in code and '"--dataset", DATASET' in code
+
+
+def test_committed_eval_overlap_of_313_set_is_current():
+    # Bộ DPO 313 câu chỉ lọc theo chữ; danh sách case đánh giá gần nó phải khớp đúng bản dữ liệu và bộ đánh giá hiện tại
+    rep = json.loads((ROOT / "artifacts/dpo_v2/eval_overlap_313.json").read_text(encoding="utf-8"))
+    assert rep["train"]["sha256"] == sha256_file(ROOT / rep["train"]["path"])
+    for e in rep["eval"]:
+        assert e["sha256"] == sha256_file(ROOT / e["path"]), f"{e['path']} đổi: chạy lại audit_eval_overlap.py"
+    assert rep["method"]["semantic"] != "disabled"
+    split_of = {r["case_id"]: e["split"] for e in rep["eval"] for r in read_jsonl(ROOT / e["path"])}
+    assert all(split_of[c] == v["split"] and v["matches"] for c, v in rep["eval_cases"].items())

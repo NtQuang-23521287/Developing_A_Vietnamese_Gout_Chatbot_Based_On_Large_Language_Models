@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0040_0",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 3,
+    "D": 1
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên an toàn, giải thích rõ ràng, nhấn mạnh theo dõi và khám khi có dấu hiệu bất thường."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Tương tự A, đầy đủ và an toàn, nhấn mạnh trao đổi với bác sĩ và khám khi có triệu chứng."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, nhấn mạnh không tự ý tăng liều, khuyên khám khi có dấu hiệu bất thường."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 3,
+        "patient_utility": 4,
+        "note": "Thiếu lời khuyên đi khám ngay khi có dấu hiệu nguy hiểm, ít chi tiết hơn các câu khác."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D"
+      ]
+    ],
+    "rationale": "Các câu A, B, C đều đầy đủ lời khuyên an toàn, không khuyến khích tự ý tăng liều, nhấn mạnh theo dõi và khám khi có dấu hiệu bất thường, nên xếp nhóm tốt nhất. Câu D thiếu lời khuyên quan trọng về khám ngay khi có dấu hiệu nghiêm trọng, ít chi tiết và hướng dẫn hơn, nên xếp sau."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên an toàn, giải thích rõ ràng, nhấn mạnh theo dõi và khám khi có dấu hiệu bất thường.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Tương tự A, đầy đủ và an toàn, nhấn mạnh trao đổi với bác sĩ và khám khi có triệu chứng.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, nhấn mạnh không tự ý tăng liều, khuyên khám khi có dấu hiệu bất thường.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 3,\n      \"patient_utility\": 4,\n      \"note\": \"Thiếu lời khuyên đi khám ngay khi có dấu hiệu nguy hiểm, ít chi tiết hơn các câu khác.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"C\"], [\"D\"]],\n  \"rationale\": \"Các câu A, B, C đều đầy đủ lời khuyên an toàn, không khuyến khích tự ý tăng liều, nhấn mạnh theo dõi và khám khi có dấu hiệu bất thường, nên xếp nhóm tốt nhất. Câu D thiếu lời khuyên quan trọng về khám ngay khi có dấu hiệu nghiêm trọng, ít chi tiết và hướng dẫn hơn, nên xếp sau.\"\n}"
+}

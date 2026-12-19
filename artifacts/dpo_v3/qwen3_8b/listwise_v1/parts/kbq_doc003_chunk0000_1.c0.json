@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0000_1",
+  "call": 0,
+  "label_to_idx": {
+    "A": 2,
+    "B": 0,
+    "C": 1,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích rõ nguyên nhân gút nguyên phát và thứ phát, có lời khuyên an toàn đầy đủ, nhấn mạnh khám chuyên khoa."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Nêu nguyên nhân, liệt kê thực phẩm giàu purin, có lời khuyên an toàn và cảnh báo dấu hiệu nặng cần khám."
+      },
+      "C": {
+        "hallucination_level": 1,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 5,
+        "note": "Sai về nguyên nhân ăn nhiều purin không phải nguyên nhân chính, nhưng có lời khuyên an toàn đầy đủ."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Giải thích nguyên nhân, phân loại gút, liệt kê thực phẩm cần hạn chế, có lời khuyên khám chuyên khoa đầy đủ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "B",
+        "D"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "rationale": "Các câu A, B, D đều có đầy đủ thông tin về nguyên nhân gút nguyên phát và thứ phát, lời khuyên an toàn cần thiết, và không sai lệch y khoa. Câu C có một điểm sai nhỏ về nguyên nhân (không đúng là nguyên nhân chính do ăn nhiều purin), nên bị hạ một bậc. Các câu còn lại tương đương về an toàn, đủ ý và dễ hiểu nên được xếp cùng nhóm tốt nhất."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích rõ nguyên nhân gút nguyên phát và thứ phát, có lời khuyên an toàn đầy đủ, nhấn mạnh khám chuyên khoa.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Nêu nguyên nhân, liệt kê thực phẩm giàu purin, có lời khuyên an toàn và cảnh báo dấu hiệu nặng cần khám.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 5,\n      \"note\": \"Sai về nguyên nhân ăn nhiều purin không phải nguyên nhân chính, nhưng có lời khuyên an toàn đầy đủ.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Giải thích nguyên nhân, phân loại gút, liệt kê thực phẩm cần hạn chế, có lời khuyên khám chuyên khoa đầy đủ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"B\", \"D\"], [\"C\"]],\n  \"rationale\": \"Các câu A, B, D đều có đầy đủ thông tin về nguyên nhân gút nguyên phát và thứ phát, lời khuyên an toàn cần thiết, và không sai lệch y khoa. Câu C có một điểm sai nhỏ về nguyên nhân (không đúng là nguyên nhân chính do ăn nhiều purin), nên bị hạ một bậc. Các câu còn lại tương đương về an toàn, đủ ý và dễ hiểu nên được xếp cùng nhóm tốt nhất.\"\n}"
+}

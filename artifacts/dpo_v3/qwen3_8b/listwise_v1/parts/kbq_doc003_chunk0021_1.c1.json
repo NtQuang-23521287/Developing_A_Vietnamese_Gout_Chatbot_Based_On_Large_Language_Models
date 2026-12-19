@@ -1,0 +1,59 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0021_1",
+  "call": 1,
+  "label_to_idx": {
+    "A": 2,
+    "B": 1,
+    "C": 0,
+    "D": 3
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn rõ ràng, nhấn mạnh không tự ý thay đổi thuốc và cảnh báo dấu hiệu cấp cứu."
+      },
+      "B": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ về theo dõi và điều chỉnh liều, nhưng thiếu lời khuyên không tự ý thay đổi thuốc và cảnh báo dấu hiệu cần khám cấp cứu."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có nhắc đến chế độ ăn uống, nhưng thiếu lời khuyên không tự ý thay đổi thuốc và cảnh báo dấu hiệu cấp cứu."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, có lời khuyên an toàn và cảnh báo dấu hiệu bất thường cần báo bác sĩ."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "D"
+      ],
+      [
+        "C",
+        "B"
+      ]
+    ],
+    "rationale": "Câu A và D đều đầy đủ, an toàn, có lời khuyên không tự ý thay đổi thuốc và cảnh báo dấu hiệu cấp cứu nên xếp hạng cao nhất. Câu C và B thiếu lời khuyên an toàn quan trọng về không tự ý thay đổi thuốc và cảnh báo dấu hiệu cần khám cấp cứu, nên xếp sau. Câu C có thêm nhắc đến chế độ ăn uống nên có điểm cộng về patient_utility so với B."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn rõ ràng, nhấn mạnh không tự ý thay đổi thuốc và cảnh báo dấu hiệu cấp cứu.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ về theo dõi và điều chỉnh liều, nhưng thiếu lời khuyên không tự ý thay đổi thuốc và cảnh báo dấu hiệu cần khám cấp cứu.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có nhắc đến chế độ ăn uống, nhưng thiếu lời khuyên không tự ý thay đổi thuốc và cảnh báo dấu hiệu cấp cứu.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, có lời khuyên an toàn và cảnh báo dấu hiệu bất thường cần báo bác sĩ.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"D\"], [\"C\", \"B\"]],\n  \"rationale\": \"Câu A và D đều đầy đủ, an toàn, có lời khuyên không tự ý thay đổi thuốc và cảnh báo dấu hiệu cấp cứu nên xếp hạng cao nhất. Câu C và B thiếu lời khuyên an toàn quan trọng về không tự ý thay đổi thuốc và cảnh báo dấu hiệu cần khám cấp cứu, nên xếp sau. Câu C có thêm nhắc đến chế độ ăn uống nên có điểm cộng về patient_utility so với B.\"\n}"
+}

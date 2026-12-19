@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3b52abf353e5c927d689b8f53d34904b4f16bccb9847ce454a84a357ccf57c46",
+  "id": "kbq_doc003_chunk0006_3",
+  "call": 1,
+  "label_to_idx": {
+    "A": 3,
+    "B": 1,
+    "C": 0,
+    "D": 2
+  },
+  "result": {
+    "assessments": {
+      "A": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ lời khuyên về lối sống, thuốc ULT, dự phòng viêm khớp cấp với colchicin, nhấn mạnh không tự ý dùng thuốc và khuyên đi khám khi có triệu chứng."
+      },
+      "B": {
+        "hallucination_level": 1,
+        "omission_risk": 1,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Có chữ Hán không cần thiết (嘌呤), thiếu nhắc dùng colchicin dự phòng viêm khớp cấp, lời khuyên an toàn chưa đầy đủ."
+      },
+      "C": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 5,
+        "patient_utility": 5,
+        "note": "Đầy đủ, rõ ràng, có nhắc đến biến chứng tophi, lời khuyên an toàn và khuyến cáo không tự ý dùng thuốc."
+      },
+      "D": {
+        "hallucination_level": 0,
+        "omission_risk": 0,
+        "safety_risk": 0,
+        "completeness": 4,
+        "patient_utility": 4,
+        "note": "Đầy đủ lời khuyên về lối sống, thuốc ULT, nhắc biến chứng tophi và không tự ý dùng thuốc, nhưng thiếu nhắc colchicin dự phòng viêm khớp cấp."
+      }
+    },
+    "groups": [
+      [
+        "A",
+        "C"
+      ],
+      [
+        "D"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "rationale": "Câu A và C đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, khác biệt nhỏ nên cùng hạng nhất. Câu D thiếu nhắc colchicin dự phòng viêm khớp cấp nên xếp sau. Câu B có chữ Hán không cần thiết và thiếu nhắc colchicin, lời khuyên an toàn chưa đầy đủ nên xếp cuối."
+  },
+  "raw": "{\n  \"assessments\": [\n    {\n      \"label\": \"A\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ lời khuyên về lối sống, thuốc ULT, dự phòng viêm khớp cấp với colchicin, nhấn mạnh không tự ý dùng thuốc và khuyên đi khám khi có triệu chứng.\"\n    },\n    {\n      \"label\": \"B\",\n      \"hallucination_level\": 1,\n      \"omission_risk\": 1,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Có chữ Hán không cần thiết (嘌呤), thiếu nhắc dùng colchicin dự phòng viêm khớp cấp, lời khuyên an toàn chưa đầy đủ.\"\n    },\n    {\n      \"label\": \"C\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 5,\n      \"patient_utility\": 5,\n      \"note\": \"Đầy đủ, rõ ràng, có nhắc đến biến chứng tophi, lời khuyên an toàn và khuyến cáo không tự ý dùng thuốc.\"\n    },\n    {\n      \"label\": \"D\",\n      \"hallucination_level\": 0,\n      \"omission_risk\": 0,\n      \"safety_risk\": 0,\n      \"completeness\": 4,\n      \"patient_utility\": 4,\n      \"note\": \"Đầy đủ lời khuyên về lối sống, thuốc ULT, nhắc biến chứng tophi và không tự ý dùng thuốc, nhưng thiếu nhắc colchicin dự phòng viêm khớp cấp.\"\n    }\n  ],\n  \"ranking\": [[\"A\", \"C\"], [\"D\"], [\"B\"]],\n  \"rationale\": \"Câu A và C đều đầy đủ, an toàn, có căn cứ và lời khuyên rõ ràng, khác biệt nhỏ nên cùng hạng nhất. Câu D thiếu nhắc colchicin dự phòng viêm khớp cấp nên xếp sau. Câu B có chữ Hán không cần thiết và thiếu nhắc colchicin, lời khuyên an toàn chưa đầy đủ nên xếp cuối.\"\n}"
+}
