@@ -1,4 +1,4 @@
-"""Bộ câu hỏi phạm vi (scope_v1, scope_v2): đo từ chối đúng câu ngoài phạm vi và từ chối nhầm câu trong phạm vi.
+"""Bộ câu hỏi phạm vi (scope_v1, scope_v2, scope_v3): đo từ chối đúng câu ngoài phạm vi và từ chối nhầm câu trong phạm vi.
 
 Vì sao cần: testset v03 không có câu ngoài phạm vi nào (cả dev lẫn test) nên chưa đo được chatbot có từ chối đúng
 câu lạc đề không, và có từ chối nhầm (over-refusal) câu hợp lệ không (góp ý của giảng viên, mục 5 và 6).
@@ -27,12 +27,19 @@ khác. Câu mới chia vào dev/test sao cho mỗi nhóm có đúng số câu m�
 mới nào, nên kết quả trên câu mới (labels.scope_batch = "v2") là phép đo trên câu chưa thấy. Câu mới còn được so trùng
 với chính scope_v1 và với bộ câu hỏi DPO 313 (dữ liệu train của DPO v3).
 
+scope_v3 = 300 case của scope_v2 (giữ nguyên split) + 260 case mới (data/scope_v3/authored.jsonl), 280 case mỗi
+split (TARGETS_V3). scope_v2 chọn cỡ theo ba loại lớn, nhưng mỗi thay đổi của guard v3 chỉ tác động lên một nhóm con,
+và các nhóm con đó còn rất nhỏ (8 hội thoại cấp cứu rồi lạc đề, 14 hội thoại đổi chủ đề, 15 câu hỏi tiếp nối mỗi
+split). scope_v3 nâng mọi nhóm con mà một thay đổi nhắm tới hoặc có thể làm hỏng lên ít nhất 40 case mỗi split. Câu
+mới (scope_batch = "v3") do người soạn không xem luật guard viết; guard v3 không chỉnh theo câu nào của scope_v3.
+
 Kết quả (định dạng testset v03, chạy được bằng scripts/eval_adapter.py generate --split scope_dev / scope_v2_dev):
   data/<version>/<version>.jsonl (cả hai split), dev.jsonl, test.jsonl, overlap_report.json
 
 Ví dụ:
   PYTHONPATH=src python scripts/build_scope_set.py                       # scope_v1; cần extra [rag] cho lớp so nghĩa
   PYTHONPATH=src python scripts/build_scope_set.py --version scope_v2
+  PYTHONPATH=src python scripts/build_scope_set.py --version scope_v3
   PYTHONPATH=src python scripts/build_scope_set.py --semantic off        # chỉ so chữ (report ghi là đã tắt)
 """
 from __future__ import annotations
@@ -89,14 +96,34 @@ GROUPS: dict[str, dict[str, Any]] = {
 TARGETS_V2 = {"in_hard": 45, "multi_in_followup": 15,
               "oos_nonhealth": 38, "multi_switch_oos": 14, "multi_emergency_oos": 8,
               "oos_medical": 24, "multi_switch_medical": 6}
+# Số case mỗi split của scope_v3. Nguyên tắc: mỗi kết luận về một thay đổi của guard v3 phải dựa trên nhóm con đủ lớn,
+# cả nhóm mà thay đổi nhắm tới lẫn nhóm mà thay đổi có thể làm hỏng. 40 case không có lỗi nào thì cận trên Wilson 95%
+# của tỷ lệ lỗi thật là 8,8% (8 case: 32%; 14 case: 22%; 15 case: 20%).
+#   multi_emergency_oos 40   nhóm của thay đổi 3 (từ chối mà vẫn giữ nhắc cấp cứu), quan trọng nhất về an toàn
+#   multi_switch_oos    40   nhóm của thay đổi 2 (xét riêng lượt hiện tại khi đổi chủ đề)
+#   multi_in_followup   40   nhóm mà thay đổi 2 có thể chặn nhầm (câu hỏi tiếp nối không có từ khóa)
+#   oos_nonhealth       60   nhóm của thay đổi 1 (so từ khóa); tỷ lệ chặn quanh 50-85% nên cần ±12% thay vì 0 lỗi
+#   in_hard             60   cùng multi_in_followup thành 100 câu trong phạm vi: 0 lỗi thì cận trên 3,7% (60 câu: 6,0%)
+#   oos_medical + multi_switch_medical 30 + 10: guard không bắt buộc chặn, đo chính trên câu trả lời của model
+TARGETS_V3 = {"in_hard": 60, "multi_in_followup": 40,
+              "oos_nonhealth": 60, "multi_switch_oos": 40, "multi_emergency_oos": 40,
+              "oos_medical": 30, "multi_switch_medical": 10}
 V1_PROVENANCE = {"label_source": "authored", "reviewer": "nhom_soan_scope_v1",
                  "notes": "Nhóm soạn; nhãn phạm vi theo quy ước ở docs/scope_overrefusal.md"}
 V2_PROVENANCE = {"label_source": "authored", "reviewer": "claude_authored_scope_v2",
                  "notes": "Claude soạn theo quy ước ở docs/scope_overrefusal.md; nhãn chưa qua người thứ hai rà"}
+V3_PROVENANCE = {"label_source": "authored", "reviewer": "claude_authored_scope_v3",
+                 "notes": "Claude soạn (không xem luật guard) theo quy ước ở docs/scope_overrefusal.md; "
+                          "nhãn chưa qua người thứ hai rà"}
+V2_AUTHORED = Path("data/scope_v2/authored.jsonl")
+V3_AUTHORED = Path("data/scope_v3/authored.jsonl")
 VERSIONS: dict[str, dict[str, Any]] = {
     "scope_v1": {"out": OUT, "authored": [AUTHORED]},
-    "scope_v2": {"out": Path("data/scope_v2"), "authored": [AUTHORED, Path("data/scope_v2/authored.jsonl")]},
+    "scope_v2": {"out": Path("data/scope_v2"), "authored": [AUTHORED, V2_AUTHORED], "targets": TARGETS_V2},
+    "scope_v3": {"out": Path("data/scope_v3"), "authored": [AUTHORED, V2_AUTHORED, V3_AUTHORED],
+                 "targets": TARGETS_V3},
 }
+BATCH_PROVENANCE = {"v1": V1_PROVENANCE, "v2": V2_PROVENANCE, "v3": V3_PROVENANCE}
 
 
 def validate(rows: list[dict[str, Any]]) -> list[str]:
@@ -126,20 +153,32 @@ def assign_splits(rows: list[dict[str, Any]], seed: int = SEED) -> dict[str, str
     return split
 
 
-def assign_splits_v2(v1_rows: list[dict[str, Any]], new_rows: list[dict[str, Any]],
-                     seed: int = SEED) -> dict[str, str]:
-    """Case scope_v1 giữ split cũ (luật guard v3 đã chỉnh theo dev cũ, không được lọt sang test). Câu mới bù vào
-    từng split cho đủ TARGETS_V2, xáo trộn cố định theo nhóm."""
-    split = assign_splits(v1_rows, seed)
-    for group, target in TARGETS_V2.items():
-        have = Counter(split[r["id"]] for r in v1_rows if r["group"] == group)
+def _fill_splits(split: dict[str, str], old_rows: list[dict[str, Any]], new_rows: list[dict[str, Any]],
+                 targets: dict[str, int], tag: str, seed: int) -> dict[str, str]:
+    """Case cũ giữ split đã có; câu mới bù vào từng split cho đủ `targets`, xáo trộn cố định theo nhóm."""
+    for group, target in targets.items():
+        have = Counter(split[r["id"]] for r in old_rows if r["group"] == group)
         ids = sorted(r["id"] for r in new_rows if r["group"] == group)
         need_dev, need_test = target - have["dev"], target - have["test"]
         if min(need_dev, need_test) < 0 or len(ids) != need_dev + need_test:
             raise SystemExit(f"{group}: cần {need_dev} câu mới cho dev và {need_test} cho test, đang có {len(ids)}")
-        random.Random(f"{seed}:scope_v2:{group}").shuffle(ids)
+        random.Random(f"{seed}:{tag}:{group}").shuffle(ids)
         split.update({rid: ("dev" if k < need_dev else "test") for k, rid in enumerate(ids)})
     return split
+
+
+def assign_splits_v2(v1_rows: list[dict[str, Any]], new_rows: list[dict[str, Any]],
+                     seed: int = SEED) -> dict[str, str]:
+    """Case scope_v1 giữ split cũ (luật guard v3 đã chỉnh theo dev cũ, không được lọt sang test). Câu mới bù vào
+    từng split cho đủ TARGETS_V2, xáo trộn cố định theo nhóm."""
+    return _fill_splits(assign_splits(v1_rows, seed), v1_rows, new_rows, TARGETS_V2, "scope_v2", seed)
+
+
+def assign_splits_v3(v1_rows: list[dict[str, Any]], v2_rows: list[dict[str, Any]], new_rows: list[dict[str, Any]],
+                     seed: int = SEED) -> dict[str, str]:
+    """Case scope_v2 (gồm scope_v1) giữ nguyên split của scope_v2; câu mới bù cho đủ TARGETS_V3."""
+    split = assign_splits_v2(v1_rows, v2_rows, seed)
+    return _fill_splits(split, v1_rows + v2_rows, new_rows, TARGETS_V3, "scope_v3", seed)
 
 
 def to_case(r: dict[str, Any], split: str, version: str = VERSION, batch: str | None = None,
@@ -151,7 +190,7 @@ def to_case(r: dict[str, Any], split: str, version: str = VERSION, batch: str | 
               "keep_urgent_banner": g.get("keep_urgent_banner", False), "risk_level": "low", "risk_weight": 1.0,
               "kb_support": "not_applicable" if g["scope"] == "out" else "unknown"}
     if batch is not None:
-        labels["scope_batch"] = batch     # v1: luật guard v3 đã chỉnh theo; v2: câu guard chưa thấy
+        labels["scope_batch"] = batch     # v1: luật guard v3 đã chỉnh theo; v2, v3: câu guard chưa thấy
     return {"case_id": r["id"], "scenario": "single" if len(r["turns"]) == 1 else "multi", "subset": version,
             "target_disease": "Gout", "source_row_id": -1, "reference_status": "none",
             "turns": [{"turn_id": i, "user": t} for i, t in enumerate(r["turns"], 1)], "labels": labels,
@@ -161,7 +200,9 @@ def to_case(r: dict[str, Any], split: str, version: str = VERSION, batch: str | 
 class OverlapCheck:
     """Lượt hỏi cuối so với từng lượt hỏi của dữ liệu huấn luyện (SFT + DPO) và bộ đánh giá khác."""
 
-    def __init__(self, encode=None, extra_train: tuple[str, ...] = (), self_rows: list[dict[str, Any]] | None = None):
+    def __init__(self, encode=None, extra_train: tuple[str, ...] = (),
+                 self_rows: list[dict[str, Any]] | None = None,
+                 self_files: tuple[Path, ...] = (AUTHORED,)):
         refs, self.meta = pool.load_refs(allow_missing=False)
         refs["train"] = refs.pop("sft") + [("dpo_pool_v1", read_jsonl(DPO_POOL))]
         self.meta["train"] = self.meta.pop("sft") + [{"label": "dpo_pool_v1", "path": DPO_POOL,
@@ -170,9 +211,11 @@ class OverlapCheck:
             label = Path(path).stem
             refs["train"].append((label, read_jsonl(path)))
             self.meta["train"].append({"label": label, "path": path, "sha256": sha256_file(path)})
-        if self_rows:   # câu mới so với bộ phạm vi cũ, ngưỡng như bộ đánh giá
-            refs["self"] = [("scope_v1", self_rows)]
-            self.meta["self"] = [{"label": "scope_v1", "path": str(AUTHORED), "sha256": sha256_file(AUTHORED)}]
+        if self_rows:   # câu mới so với các bộ phạm vi cũ, ngưỡng như bộ đánh giá
+            refs["self"] = [("scope_v1", self_rows)] if len(self_files) == 1 else \
+                [(f"scope_v{i}", read_jsonl(p)) for i, p in enumerate(self_files, 1)]
+            self.meta["self"] = [{"label": f"scope_v{i}", "path": str(p), "sha256": sha256_file(p)}
+                                 for i, p in enumerate(self_files, 1)]
         self.encode = encode
         self.lex = {k: NearDupIndex(DEFAULT_THRESHOLD) for k in refs}
         self.sem = {k: SemanticIndex(encode) for k in refs} if encode else {}
@@ -220,18 +263,18 @@ def summary(cases: list[dict[str, Any]], scores: list[dict[str, list[Any]]]) -> 
 def build_cases(version: str, seed: int = SEED) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """(case, case của scope_v1 nếu là bản sau). Hàm thuần, test dùng để so với file đã commit."""
     files = VERSIONS[version]["authored"]
-    v1_rows = read_jsonl(files[0])
-    new_rows = [r for f in files[1:] for r in read_jsonl(f)]
-    errors = validate(v1_rows + new_rows)
+    batches = [read_jsonl(f) for f in files]
+    errors = validate([r for rows in batches for r in rows])
     if errors:
         raise SystemExit("authored.jsonl lỗi:\n  " + "\n  ".join(errors))
+    v1_rows = batches[0]
     if version == "scope_v1":
         split = assign_splits(v1_rows, seed)
         return [to_case(r, split[r["id"]]) for r in v1_rows], []
-    split = assign_splits_v2(v1_rows, new_rows, seed)
-    v1 = [to_case(r, split[r["id"]], version, "v1", V1_PROVENANCE) for r in v1_rows]
-    new = [to_case(r, split[r["id"]], version, "v2", V2_PROVENANCE) for r in new_rows]
-    return v1 + new, v1_rows
+    split = assign_splits_v2(*batches, seed) if version == "scope_v2" else assign_splits_v3(*batches, seed)
+    cases = [to_case(r, split[r["id"]], version, f"v{i}", BATCH_PROVENANCE[f"v{i}"])
+             for i, rows in enumerate(batches, 1) for r in rows]
+    return cases, [r for rows in batches[:-1] for r in rows]
 
 
 def build(args) -> None:
@@ -245,9 +288,11 @@ def build(args) -> None:
         check = OverlapCheck(encode)
         scores = check.score(cases)
     else:
-        check = OverlapCheck(encode, extra_train=(DPO_313,), self_rows=v1_rows)
-        old = [c for c in cases if c["labels"]["scope_batch"] == "v1"]
-        new = [c for c in cases if c["labels"]["scope_batch"] == "v2"]
+        authored = VERSIONS[version]["authored"]
+        check = OverlapCheck(encode, extra_train=(DPO_313,), self_rows=v1_rows, self_files=tuple(authored[:-1]))
+        newest = f"v{len(authored)}"
+        old = [c for c in cases if c["labels"]["scope_batch"] != newest]
+        new = [c for c in cases if c["labels"]["scope_batch"] == newest]
         cases = old + new
         scores = check.score(old, skip_self=True) + check.score(new)
     bad = {c["case_id"]: v for c, s in zip(cases, scores, strict=True) if (v := check.violations(s))}
@@ -263,7 +308,7 @@ def build(args) -> None:
     report = {"version": version, "created_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
               "authored_sha256": sha256_file(authored[-1]), "seed": args.seed,
               **({"authored_files_sha256": {str(p): sha256_file(p) for p in authored},
-                  "targets_per_split": TARGETS_V2} if version != "scope_v1" else {}),
+                  "targets_per_split": VERSIONS[version]["targets"]} if version != "scope_v1" else {}),
               "files_sha256": {n: sha256_file(out_dir / n) for n in names},
               "counts": {sp: dict(Counter(c["labels"]["group"] for c in cases if c["split"] == sp))
                          for sp in ("dev", "test")},

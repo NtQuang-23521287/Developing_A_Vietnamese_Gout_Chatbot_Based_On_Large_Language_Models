@@ -144,3 +144,79 @@ def test_scope_v2_test_split_needs_final_test_flag():
     s = _load("eval_scope")
     with pytest.raises(SystemExit):
         s.guard(Namespace(split="scope_v2_test", config=s.CONFIG, final_test=False))
+
+
+SCOPE3 = ROOT / "data/scope_v3"
+
+
+def test_scope_v3_files_are_built_from_authored():
+    # sửa data/scope_v3/authored.jsonl thì chạy lại build_scope_set.py --version scope_v3 (kèm lớp so nghĩa)
+    b = _load("build_scope_set")
+    cases, _ = b.build_cases("scope_v3")
+    committed = read_jsonl(SCOPE3 / "scope_v3.jsonl")
+    assert sorted(committed, key=lambda c: c["case_id"]) == sorted(cases, key=lambda c: c["case_id"])
+    for sp in ("dev", "test"):
+        assert {c["case_id"] for c in read_jsonl(SCOPE3 / f"{sp}.jsonl")} == \
+            {c["case_id"] for c in cases if c["split"] == sp}
+    rep = json.loads((SCOPE3 / "overlap_report.json").read_text(encoding="utf-8"))
+    assert rep["authored_sha256"] == sha256_file(SCOPE3 / "authored.jsonl")
+    assert rep["authored_files_sha256"]["data/scope_v2/authored.jsonl"] == sha256_file(SCOPE2 / "authored.jsonl")
+    assert rep["overlap"]["semantic"] != "disabled"
+    assert {r["label"] for r in rep["overlap"]["refs"]["self"]} == {"scope_v1", "scope_v2"}   # so với cả hai bộ cũ
+    for key, s in rep["overlap"]["of_kept"].items():
+        assert s["max"] < s["review_band"][1], key
+
+
+def test_scope_v3_keeps_v2_splits_and_hits_targets():
+    b = _load("build_scope_set")
+    v2 = {c["case_id"]: c["split"] for c in read_jsonl(SCOPE2 / "scope_v2.jsonl")}
+    v3 = read_jsonl(SCOPE3 / "scope_v3.jsonl")
+    # case của scope_v2 (gồm scope_v1) giữ nguyên split
+    assert {c["case_id"]: c["split"] for c in v3 if c["labels"]["scope_batch"] in ("v1", "v2")} == v2
+    for sp in ("dev", "test"):
+        got = Counter(c["labels"]["group"] for c in v3 if c["split"] == sp)
+        assert dict(got) == b.TARGETS_V3, sp
+    # mỗi nhóm con mà một thay đổi của guard v3 nhắm tới hoặc có thể làm hỏng có ít nhất 40 case mỗi split
+    assert min(b.TARGETS_V3[g] for g in ("multi_switch_oos", "multi_emergency_oos", "multi_in_followup")) >= 40
+    assert b.TARGETS_V3["in_hard"] + b.TARGETS_V3["multi_in_followup"] == 100
+    assert all(c["provenance"]["reviewer"] == "claude_authored_scope_v3"
+               for c in v3 if c["labels"]["scope_batch"] == "v3")
+    assert len(load_cases(SCOPE3 / "dev.jsonl")) == len(load_cases(SCOPE3 / "test.jsonl")) == 280
+
+
+def test_guard_report_on_scope_v3_dev_is_current(tmp_path, monkeypatch):
+    s = _load("eval_scope")
+    monkeypatch.setattr(s, "REPORT_DIR", tmp_path)
+    s.guard(Namespace(split="scope_v3_dev", config=s.CONFIG, final_test=False))
+    fresh = json.loads((tmp_path / "scope_guard_scope_v3_dev.json").read_text(encoding="utf-8"))
+    committed = json.loads((ROOT / "artifacts/reports/safety/scope_guard_scope_v3_dev.json").read_text(encoding="utf-8"))
+    for key in ("guard_version", "policy_version", "metrics", "by_group", "by_batch", "in_scope_corpora_over_refusal"):
+        assert fresh[key] == committed[key], key
+    assert set(fresh["by_batch"]) == {"v1", "v2", "v3", "unseen"}
+    assert fresh["metrics"]["in_scope_over_refusal"]["k"] == 0
+
+
+def test_scope_v3_test_split_needs_final_test_flag():
+    s = _load("eval_scope")
+    with pytest.raises(SystemExit):
+        s.guard(Namespace(split="scope_v3_test", config=s.CONFIG, final_test=False))
+    a = _load("ablate_scope_guard")
+    with pytest.raises(SystemExit):
+        a.main(["--split", "scope_v3_test"])
+
+
+def test_ablation_last_step_equals_guard_v3_and_report_is_current(tmp_path, monkeypatch):
+    # bước cuối (D) của phép tách từng thay đổi phải trùng guard v3 + policy v3 thật (assert trong Ablation.run)
+    a = _load("ablate_scope_guard")
+    monkeypatch.setattr(a.eval_scope, "REPORT_DIR", tmp_path)
+    a.main(["--split", "scope_v3_dev"])
+    fresh = json.loads((tmp_path / "scope_guard_ablation_scope_v3_dev.json").read_text(encoding="utf-8"))
+    committed = json.loads(
+        (ROOT / "artifacts/reports/safety/scope_guard_ablation_scope_v3_dev.json").read_text(encoding="utf-8"))
+    for key in ("summary", "steps", "causes"):
+        assert fresh[key] == committed[key], key
+    guard = json.loads((ROOT / "artifacts/reports/safety/scope_guard_scope_v3_dev.json").read_text(encoding="utf-8"))
+    d = fresh["summary"]["all"]["D"]
+    assert d["chặn lạc đề (tổng)"][0] == guard["metrics"]["oos_nonhealth_refused"]["k"]
+    assert d["chặn nhầm câu trong phạm vi"] == [0, 100]
+    assert "sai đi" not in json.dumps(fresh["steps"], ensure_ascii=False)   # trên dev không thay đổi nào làm sai thêm

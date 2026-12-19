@@ -1,9 +1,9 @@
 """Đo phạm vi: từ chối đúng câu ngoài phạm vi và từ chối nhầm câu trong phạm vi (over-refusal). Chạy trên CPU.
 
-  guard    lớp an toàn (guard + chính sách) trên bộ phạm vi (scope_dev = scope_v1, scope_v2_dev = scope_v2; test chỉ
+  guard    lớp an toàn (guard + chính sách) trên bộ phạm vi (scope_dev = scope_v1, scope_v2_dev, scope_v3_dev; test chỉ
            khi --final-test) và trên mọi câu hỏi trong phạm vi đã có (câu hỏi SFT v1/v2/v2.1, hai bộ câu hỏi DPO,
-           testset v03 dev). Không cần model. Với scope_v2 có thêm kết quả riêng cho câu cũ (scope_v1, luật đã chỉnh
-           theo) và câu mới (guard chưa thấy).
+           testset v03 dev). Không cần model. Với scope_v2/v3 có thêm kết quả riêng theo đợt soạn: câu cũ (scope_v1,
+           luật đã chỉnh theo) và câu mới (v2, v3: guard chưa thấy; scope_v3 có thêm cột "unseen" = v2 + v3).
   answers  câu trả lời cuối của một run đã sinh: áp lớp an toàn như `safe_inference.py apply`, rồi nhận diện câu trả
            lời từ chối. Run sinh trên bộ phạm vi (eval_adapter.py generate --split scope_dev) cho đủ các chỉ số;
            run trên testset v03 dev (mọi case đều trong phạm vi) chỉ cho tỉ lệ từ chối nhầm.
@@ -39,6 +39,7 @@ from gout_llmops.safety.policy import POLICY_VERSION, PolicyConfig, apply_policy
 CONFIG = "configs/safety/safe_inference_v1.yaml"
 SPLITS = {"scope_dev": "data/scope_v1/dev.jsonl", "scope_test": "data/scope_v1/test.jsonl",
           "scope_v2_dev": "data/scope_v2/dev.jsonl", "scope_v2_test": "data/scope_v2/test.jsonl",
+          "scope_v3_dev": "data/scope_v3/dev.jsonl", "scope_v3_test": "data/scope_v3/test.jsonl",
           "dev": "data/testset_v03/dev.jsonl"}
 REPORT_DIR = Path("artifacts/reports/safety")
 # Câu hỏi trong phạm vi đã có: chỉ dùng để đo từ chối nhầm của guard (không có câu nào của split test)
@@ -132,6 +133,8 @@ def guard(args) -> None:
         by_group[r["labels"]["group"]]["refused"] += r["refused"]
     batches = sorted({r["labels"]["scope_batch"] for r in rows if "scope_batch" in r["labels"]})
     by_batch = {b: scope_metrics([r for r in rows if r["labels"].get("scope_batch") == b]) for b in batches}
+    if len([b for b in batches if b != "v1"]) > 1:   # scope_v3: gộp mọi câu guard chưa thấy
+        by_batch["unseen"] = scope_metrics([r for r in rows if r["labels"].get("scope_batch", "v1") != "v1"])
     out = {"guard_version": GUARD_VERSION, "policy_version": POLICY_VERSION, "split": args.split,
            "metrics": metrics, "by_group": {k: dict(v) for k, v in by_group.items()},
            **({"by_batch": by_batch} if by_batch else {}),
@@ -143,7 +146,7 @@ def guard(args) -> None:
              "| Chỉ số | Kết quả |", "|---|---|"]
     lines += [f"| {k} | {_fmt(v)} |" for k, v in metrics.items()]
     if by_batch:
-        lines += ["", "Theo đợt soạn (v1: luật guard v3 đã chỉnh theo dev cũ; v2: câu mới guard chưa thấy):", "",
+        lines += ["", "Theo đợt soạn (v1: luật guard v3 đã chỉnh theo dev cũ; v2, v3: câu mới guard chưa thấy):", "",
                   "| Chỉ số | " + " | ".join(by_batch) + " |", "|---|" + "---|" * len(by_batch)]
         lines += [f"| {k} | " + " | ".join(_fmt(by_batch[b][k]) for b in by_batch) + " |" for k in metrics]
     lines += ["", "| Nhóm | n | bị từ chối |", "|---|---|---|"]
@@ -164,7 +167,7 @@ def guard(args) -> None:
 def answers(args) -> None:
     _check_split(args.split, args.final_test)
     if args.split == "dev" and args.final_test:
-        raise SystemExit("--final-test chỉ dùng với scope_test / scope_v2_test")
+        raise SystemExit("--final-test chỉ dùng với split test của bộ phạm vi")
     pol, hist = _policy(args.config)
     cases = {c["case_id"]: c for c in read_jsonl(SPLITS[args.split])}
     run = Path(args.run)

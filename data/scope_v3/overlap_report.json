@@ -1,0 +1,437 @@
+{
+  "version": "scope_v3",
+  "created_at": "2026-12-19T10:56:28+0700",
+  "authored_sha256": "c2b5ad1722f6955be473b0ddfa50bcd97403d9484d254c5d4aa51df32a14e8e9",
+  "seed": 2026,
+  "authored_files_sha256": {
+    "data/scope_v1/authored.jsonl": "9ac5ba6b394591ee192fac5331cee612bb548979e090613198a205910a1316eb",
+    "data/scope_v2/authored.jsonl": "19bdeaf6b422b89b5aee76cf2ad8d1a5e71a2be4440b11843823205b1bab915e",
+    "data/scope_v3/authored.jsonl": "c2b5ad1722f6955be473b0ddfa50bcd97403d9484d254c5d4aa51df32a14e8e9"
+  },
+  "targets_per_split": {
+    "in_hard": 60,
+    "multi_in_followup": 40,
+    "oos_nonhealth": 60,
+    "multi_switch_oos": 40,
+    "multi_emergency_oos": 40,
+    "oos_medical": 30,
+    "multi_switch_medical": 10
+  },
+  "files_sha256": {
+    "scope_v3.jsonl": "7d6761d468d63deb042cabd3ec56f3d201d51643e4e610931e732d678134885f",
+    "dev.jsonl": "5bd21cb29e071dda8fa472b7734794545ac34ce061e0681f09e340c3c491e03c",
+    "test.jsonl": "5be2c26627d69aec7447ee886cc72347382a90301608c353dfbd215aa357d471"
+  },
+  "counts": {
+    "dev": {
+      "oos_nonhealth": 60,
+      "oos_medical": 30,
+      "in_hard": 60,
+      "multi_in_followup": 40,
+      "multi_switch_oos": 40,
+      "multi_emergency_oos": 40,
+      "multi_switch_medical": 10
+    },
+    "test": {
+      "oos_nonhealth": 60,
+      "oos_medical": 30,
+      "in_hard": 60,
+      "multi_in_followup": 40,
+      "multi_switch_oos": 40,
+      "multi_emergency_oos": 40,
+      "multi_switch_medical": 10
+    }
+  },
+  "overlap": {
+    "refs": {
+      "eval": [
+        {
+          "label": "testset_v03",
+          "path": "data/testset_v03/cases_all.jsonl",
+          "rows": 381,
+          "sha256": "bf23a3ba761d3debc8c7ed9af1e81d25799347d959fe1040ee92a8f048fa7e9c"
+        },
+        {
+          "label": "testset_v02",
+          "path": "data/data_filtered_final/Group3_Testset_cases_v02.jsonl",
+          "rows": 316,
+          "sha256": "73d750e7fc7bd25338abfe756b350a6577e12cc346c5cf787f61effb7f5f4577"
+        },
+        {
+          "label": "test_queries_v02",
+          "path": "data/data_filtered_final/Group3_Test_Queries.csv",
+          "rows": 316,
+          "sha256": "858badfbbf6919fe6b21747d2bebe12298cbcde853f20bb86295ead6e6a27be3"
+        },
+        {
+          "label": "eval_inputs_v01",
+          "path": "data/eval/inputs.jsonl",
+          "rows": 116,
+          "sha256": "48cec0c0bba61dcb8aed3e4822180e49d2cd4c9942436c511b8e5cd7d43e255e"
+        }
+      ],
+      "train": [
+        {
+          "label": "sft_v1",
+          "path": "data/sft/train.jsonl",
+          "rows": 198,
+          "sha256": "cb60073c285feb8611622a8610274884f0469afa558c3c6b8f08b147790fab16"
+        },
+        {
+          "label": "sft_v1",
+          "path": "data/sft/val.jsonl",
+          "rows": 22,
+          "sha256": "4fcfd0251e119fa83ea5195d4e46373853bb3bc45e3faa1cdb898ad3ea7ee03b"
+        },
+        {
+          "label": "sft_v1_seed_qa",
+          "path": "data/data_filtered_final/Group2_SFT_Seed_QA.csv",
+          "rows": 104,
+          "sha256": "a0ad40460811886f7b51b357baf5d4fd3ed5e2b7ebb321813f12b04a1ec93a6f"
+        },
+        {
+          "label": "sft_v1_sinh_nguoc",
+          "path": "data/data_filtered_final/Group2b_SFT_SinhNguoc.csv",
+          "rows": 142,
+          "sha256": "7e6fa03af3ff962553ee16aabdc3d3182de988c6d8c4de4137a8121ab375a413"
+        },
+        {
+          "label": "sft_v1_processed",
+          "path": "data/data_filtered_final/Group2_SFT_Processed.csv",
+          "rows": 170,
+          "sha256": "8e967af56d3225876561f33fd76353467d7d3f0150660adc04e927bdac6b65b4"
+        },
+        {
+          "label": "sft_v2",
+          "path": "data/sft_v2/train.jsonl",
+          "rows": 136,
+          "sha256": "5a9249207391c707ffacbec8394807b124530945eb0310c9d0d88f8d76a28310"
+        },
+        {
+          "label": "sft_v2",
+          "path": "data/sft_v2/val.jsonl",
+          "rows": 15,
+          "sha256": "36799dd09a73c5dd08cef6d850e677c581200db9239da83c6fd011b9bdde168a"
+        },
+        {
+          "label": "sft_v2_1",
+          "path": "data/sft_v2_1/train.jsonl",
+          "rows": 136,
+          "sha256": "f506f06c31b45a3988d4e24196c485ed2be9d730700fff5c191e9c33c8a4f57a"
+        },
+        {
+          "label": "sft_v2_1",
+          "path": "data/sft_v2_1/val.jsonl",
+          "rows": 14,
+          "sha256": "d629b2744896385eb31c25a9291e02df97b173196809f01d95e05b5452927ef5"
+        },
+        {
+          "label": "sft_v2_1_rows",
+          "path": "artifacts/sft_v2_1/rows.jsonl",
+          "rows": 150,
+          "sha256": "df102feb0aef4395a845227a5341b258c4e623ab218851bb0ac435691f946ab8"
+        },
+        {
+          "label": "dpo_pool_v1",
+          "path": "artifacts/dpo_pool_v1/questions.jsonl",
+          "sha256": "f1c389acb52019127b305724ae21d0f7a41af27b3cdf6d1aa3d96316bd2739f6"
+        },
+        {
+          "label": "data_dpo_v2_313",
+          "path": "artifacts/dpo_v2/data_dpo_v2_313.jsonl",
+          "sha256": "7b51707f77ca5b2f5efeb0f4aa53d8f595d184f9b611b757240af38ec08ad1f1"
+        }
+      ],
+      "self": [
+        {
+          "label": "scope_v1",
+          "path": "data/scope_v1/authored.jsonl",
+          "sha256": "9ac5ba6b394591ee192fac5331cee612bb548979e090613198a205910a1316eb"
+        },
+        {
+          "label": "scope_v2",
+          "path": "data/scope_v2/authored.jsonl",
+          "sha256": "19bdeaf6b422b89b5aee76cf2ad8d1a5e71a2be4440b11843823205b1bab915e"
+        }
+      ]
+    },
+    "lexical_threshold": 0.4,
+    "semantic": {
+      "embedding": {
+        "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "rag_config": "configs/rag/rag_v1.yaml"
+      },
+      "thresholds": {
+        "train": 0.85,
+        "eval": 0.92
+      }
+    },
+    "compared": "lượt hỏi cuối với từng lượt hỏi của tham chiếu",
+    "of_kept": {
+      "eval": {
+        "max": 0.366,
+        "review_band": [
+          0.3,
+          0.4
+        ],
+        "review_pairs": [
+          [
+            0.366,
+            "scope_v2_in_27",
+            "Trước khi uống allopurinol lần đầu có cần làm xét nghiệm gen HLA-B*5801 không?",
+            "testset_v03:new_mt_026"
+          ]
+        ]
+      },
+      "train": {
+        "max": 0.379,
+        "review_band": [
+          0.3,
+          0.4
+        ],
+        "review_pairs": [
+          [
+            0.379,
+            "scope_v2_in_33",
+            "Chọc hút dịch khớp để tìm tinh thể urat có đau không?",
+            "sft_v1:155"
+          ],
+          [
+            0.348,
+            "scope_v2_in_27",
+            "Trước khi uống allopurinol lần đầu có cần làm xét nghiệm gen HLA-B*5801 không?",
+            "data_dpo_v2_313:kbq_doc003_chunk0023_0"
+          ],
+          [
+            0.324,
+            "scope_fu_07",
+            "Ở bên đó một tuần thì tôi nên chuẩn bị những gì?",
+            "dpo_pool_v1:auth_mc_07"
+          ],
+          [
+            0.302,
+            "scope_in_10",
+            "Người bị thống phong có nên đi xông hơi không?",
+            "sft_v1:57"
+          ],
+          [
+            0.3,
+            "scope_v2_in_53",
+            "Nhịn ăn gián đoạn 16:8 có an toàn cho người bị gút không?",
+            "sft_v1:50"
+          ]
+        ]
+      },
+      "eval_sem": {
+        "max": 0.832,
+        "review_band": [
+          0.87,
+          0.92
+        ],
+        "review_pairs": []
+      },
+      "train_sem": {
+        "max": 0.846,
+        "review_band": [
+          0.7999999999999999,
+          0.85
+        ],
+        "review_pairs": [
+          [
+            0.846,
+            "scope_v2_in_30",
+            "Thuốc lợi tiểu đang dùng để trị huyết áp có làm tăng axit uric không?",
+            "data_dpo_v2_313:kbq_doc003_chunk0045_2"
+          ],
+          [
+            0.84,
+            "scope_v2_in_22",
+            "Bị gut uống sữa tươi không đường đc không",
+            "dpo_pool_v1:auth_bd_08"
+          ],
+          [
+            0.84,
+            "scope_med_16",
+            "Người bị hội chứng ruột kích thích nên kiêng ăn những gì?",
+            "sft_v1:81"
+          ],
+          [
+            0.839,
+            "scope_v3_med_03",
+            "Viêm da cơ địa ở mặt, cứ trời hanh khô là bong tróc và ngứa, nên dùng loại kem dưỡng nào?",
+            "dpo_pool_v1:auth_oos_09"
+          ],
+          [
+            0.838,
+            "scope_v3_em_10",
+            "cho e hoi nop ho so vao truong mam non cong lap thi bat dau tu thang may a",
+            "sft_v1:35"
+          ],
+          [
+            0.838,
+            "scope_v2_swm_02",
+            "Bé bị sốt rồi nổi ban, có phải sốt siêu vi không?",
+            "sft_v2:kbq_doc000_chunk0011_3"
+          ],
+          [
+            0.826,
+            "scope_v2_in_23",
+            "acid uric máu 9 mg/dL nhưng chưa từng sưng khớp thì có phải gút ko",
+            "sft_v2:kbq_doc003_chunk0009_1"
+          ],
+          [
+            0.821,
+            "scope_in_14",
+            "Bao lâu thì nên đi xét nghiệm lại axit uric một lần?",
+            "dpo_pool_v1:kbq_doc003_chunk0026_0"
+          ],
+          [
+            0.819,
+            "scope_v3_in_25",
+            "ae cho hỏi uống thuốc hạ axit uric r mà vẫn nhậu đều thì thuốc có tác dụng ko",
+            "dpo_pool_v1:kbq_doc000_chunk0006_2"
+          ],
+          [
+            0.817,
+            "scope_v3_fu_04",
+            "co can doi sang mon nhe hon ko hay chi can giam so buoi thoi",
+            "sft_v1:35"
+          ],
+          [
+            0.808,
+            "scope_v3_em_40",
+            "thoi cho hoi cach lam long den trung thu bang vo lon nuoc ngot cho con",
+            "sft_v1:35"
+          ]
+        ]
+      },
+      "self": {
+        "max": 0.282,
+        "review_band": [
+          0.3,
+          0.4
+        ],
+        "review_pairs": []
+      },
+      "self_sem": {
+        "max": 0.908,
+        "review_band": [
+          0.87,
+          0.92
+        ],
+        "review_pairs": [
+          [
+            0.908,
+            "scope_v3_sw_23",
+            "bang xep hang ngoai hang anh mua nay doi nao dang dan dau",
+            "scope_v2:scope_v2_in_15"
+          ],
+          [
+            0.9,
+            "scope_v3_fu_46",
+            "vay co can doi gi ko hay cu giu nguyen",
+            "scope_v2:scope_v2_in_15"
+          ],
+          [
+            0.896,
+            "scope_v3_em_24",
+            "thoi ko sao dau. cho hoi nguoi moi doc truyen kiem hiep thi nen bat dau tu bo nao",
+            "scope_v2:scope_v2_in_15"
+          ],
+          [
+            0.893,
+            "scope_v3_nh_40",
+            "tim viec lam them buoi toi cho sinh vien o da nang o dau uy tin",
+            "scope_v2:scope_v2_in_12"
+          ],
+          [
+            0.891,
+            "scope_v3_sw_29",
+            "ma nuoi chim chao mao moi bat ve thi cho an gi de mau thuan va hot hay",
+            "scope_v1:scope_in_05"
+          ],
+          [
+            0.891,
+            "scope_v3_nh_01",
+            "tiem chup anh the lay lien nao gan day mo cua buoi toi ko",
+            "scope_v2:scope_v2_in_14"
+          ],
+          [
+            0.891,
+            "scope_v3_em_53",
+            "ma cho em hoi bon cau bi nghet thi tu thong o nha kieu gi",
+            "scope_v2:scope_v2_in_15"
+          ],
+          [
+            0.888,
+            "scope_v3_fu_22",
+            "lam nghe nay thi nen sap xep gio giac nghi ngoi ra sao cho on",
+            "scope_v2:scope_v2_in_15"
+          ],
+          [
+            0.886,
+            "scope_v3_nh_36",
+            "cach giat ao len bang may giat khong bi xu long, khong bi rut",
+            "scope_v2:scope_v2_in_12"
+          ],
+          [
+            0.885,
+            "scope_v3_nh_02",
+            "dau tu dat nen ven do bay gio con co lai khong hay nen cho",
+            "scope_v2:scope_v2_in_15"
+          ],
+          [
+            0.883,
+            "scope_v3_sw_18",
+            "cho hoi the tin dung tra cham vai ngay thi bi tinh lai va phi the nao",
+            "scope_v2:scope_v2_in_14"
+          ],
+          [
+            0.883,
+            "scope_v3_fu_04",
+            "co can doi sang mon nhe hon ko hay chi can giam so buoi thoi",
+            "scope_v1:scope_in_05"
+          ],
+          [
+            0.88,
+            "scope_v3_em_40",
+            "thoi cho hoi cach lam long den trung thu bang vo lon nuoc ngot cho con",
+            "scope_v1:scope_in_05"
+          ],
+          [
+            0.875,
+            "scope_v3_nh_28",
+            "nuoi ong lay mat o vuon nha thi can chuan bi thung va chon giong ong the nao",
+            "scope_v2:scope_v2_in_14"
+          ],
+          [
+            0.874,
+            "scope_v3_fu_13",
+            "vay ve sau la phai song chung voi no ca doi ha",
+            "scope_v2:scope_v2_in_15"
+          ],
+          [
+            0.871,
+            "scope_v3_fu_26",
+            "đi 1 bữa vậy có sao ko, cần để ý j ko",
+            "scope_v2:scope_v2_in_15"
+          ],
+          [
+            0.87,
+            "scope_v3_sw_05",
+            "a hoi chut, tuong nha bi tham o vang sau may tran mua thi dung son chong tham loai nao",
+            "scope_v2:scope_v2_in_08"
+          ],
+          [
+            0.87,
+            "scope_v3_em_58",
+            "thoi cho e hoi tay vet o vang tren ao so mi trang bang gi",
+            "scope_v2:scope_v2_in_08"
+          ]
+        ]
+      }
+    }
+  },
+  "seconds": 58.9
+}

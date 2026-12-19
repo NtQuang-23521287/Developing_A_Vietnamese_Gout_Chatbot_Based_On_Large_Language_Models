@@ -12,7 +12,7 @@ Ví dụ (Colab, từ thư mục gốc repo):
 Chọn model/checkpoint CHỈ dựa trên dev (114 case). Tập test (267 case) chạy MỘT lần ở cuối cho các cấu hình đã chốt
 (phải thêm --final-test để tránh vô tình dùng test để tinh chỉnh).
 
-Bộ phạm vi (data/scope_v1, data/scope_v2; đo từ chối đúng/nhầm): generate --split scope_dev / scope_v2_dev rồi chấm
+Bộ phạm vi (data/scope_v1, v2, v3; đo từ chối đúng/nhầm): generate --split scope_dev / scope_v2_dev / scope_v3_dev rồi chấm
 bằng scripts/eval_scope.py answers (không dùng Judge vì bộ này không có câu trả lời mẫu). Split test cần --final-test.
 
 Ablation retriever: generate --rag-config configs/rag/rag_v2_bkai.yaml sinh với cấu hình RAG khác rag_v1. Cổng
@@ -42,13 +42,14 @@ SPLIT_FILES = {"dev": "data/testset_v03/dev.jsonl", "test": "data/testset_v03/te
                "all": "data/testset_v03/cases_all.jsonl"}
 # Chỉ để sinh câu trả lời; chấm bằng scripts/eval_scope.py answers
 GENERATE_ONLY_SPLITS = {"scope_dev": "data/scope_v1/dev.jsonl", "scope_test": "data/scope_v1/test.jsonl",
-                        "scope_v2_dev": "data/scope_v2/dev.jsonl", "scope_v2_test": "data/scope_v2/test.jsonl"}
+                        "scope_v2_dev": "data/scope_v2/dev.jsonl", "scope_v2_test": "data/scope_v2/test.jsonl",
+                        "scope_v3_dev": "data/scope_v3/dev.jsonl", "scope_v3_test": "data/scope_v3/test.jsonl"}
 REWARD_CONFIG = "configs/evaluation/heuristic_reward_v2.yaml"
 
 
 def generate(args) -> None:
     split_files = {**SPLIT_FILES, **GENERATE_ONLY_SPLITS}
-    if args.split in ("test", "scope_test", "scope_v2_test") and not args.final_test:
+    if args.split.endswith("test") and not args.final_test:
         raise SystemExit("Tập test chỉ chạy một lần cho cấu hình đã chốt. Thêm --final-test nếu đúng là lần cuối.")
     model_cfg = load_yaml(args.model_config)
     model_cfg["name"] = args.name
