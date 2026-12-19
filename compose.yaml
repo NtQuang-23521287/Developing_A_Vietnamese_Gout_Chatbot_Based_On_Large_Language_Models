@@ -1,0 +1,89 @@
+# Chatbot gút đóng gói bằng Docker (Giai đoạn 5). Hướng dẫn: docs/chatbot_ui.md, mục "Đóng gói bằng Docker".
+#
+#   docker compose --profile gpu up -d --build     mô hình thật: Qwen3-8B 4-bit + adapter DPO v3 (cần GPU NVIDIA ≥ 8 GB)
+#   docker compose --profile mock up -d --build    chỉ thử giao diện, không cần GPU (không có mô hình)
+#   thêm  --profile tunnel                         link công khai https://….trycloudflare.com
+#                                                  (lấy link: docker compose logs tunnel | grep trycloudflare)
+#   docker compose --profile gpu --profile mock --profile tunnel down    dừng tất cả (giữ nguyên dữ liệu)
+#
+# Giao diện ở http://<máy chủ>:8501 (đổi cổng bằng UI_PORT). API không mở ra ngoài, chỉ giao diện gọi tới.
+# Mô hình nạp xong khi `docker compose ps` báo api "(healthy)"; trước đó giao diện báo "Trợ lý đang khởi động".
+# Tài khoản, lịch sử trò chuyện, phiếu nghiệm thu nằm trong volume chatbot-state; mô hình tải về nằm trong hf-cache.
+name: gout-chatbot
+
+services:
+  api:                              # mô hình thật, đúng cấu hình configs/serving/serve_v1.yaml
+    profiles: [gpu]
+    build: {context: ., dockerfile: docker/Dockerfile, target: api}
+    image: gout-chatbot-api:dpo-v3
+    environment:
+      HF_TOKEN: ${HF_TOKEN:-}       # không bắt buộc; có thì tải mô hình nhanh hơn
+      GOUT_FEEDBACK_PATH: /state/feedback/feedback.jsonl
+    volumes:
+      - chatbot-state:/state
+      - hf-cache:/models/hf
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    healthcheck:                    # healthy chỉ khi mô hình đã nạp xong (lần đầu còn tải ~16 GB nên cho tới 30 phút)
+      test: ["CMD", "python", "-c", "import json, sys, urllib.request; sys.exit(json.load(urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=4))['status'] != 'ready')"]
+      interval: 30s
+      timeout: 5s
+      start_period: 30m
+      start_interval: 10s
+    restart: unless-stopped
+
+  api-mock:                         # chế độ thử: không nạp mô hình, guard và policy vẫn chạy thật
+    profiles: [mock]
+    build: {context: ., dockerfile: docker/Dockerfile, target: ui}
+    image: gout-chatbot-ui
+    command: ["uvicorn", "gout_llmops.serving.api:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      GOUT_MOCK: "1"
+      GOUT_FEEDBACK_PATH: /state/feedback/feedback.jsonl
+    volumes:
+      - chatbot-state:/state
+    networks:
+      default:
+        aliases: [api]              # giao diện gọi http://api:8000 ở cả hai chế độ
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json, sys, urllib.request; sys.exit(json.load(urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=4))['status'] != 'ready')"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      start_interval: 5s
+    restart: unless-stopped
+
+  ui:
+    profiles: [gpu, mock]
+    build: {context: ., dockerfile: docker/Dockerfile, target: ui}
+    image: gout-chatbot-ui
+    environment:
+      GOUT_API_URL: http://api:8000
+      GOUT_UI_USERS: /state/ui_users.json
+      GOUT_UI_SESSIONS: /state/ui_sessions.json
+      GOUT_UI_HISTORY: /state/conversations
+    volumes:
+      - chatbot-state:/state
+    ports:
+      - "${UI_PORT:-8501}:8501"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=4)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+    restart: unless-stopped
+
+  tunnel:                           # Cloudflare Quick Tunnel: không cần tài khoản; link đổi mỗi lần khởi động lại
+    profiles: [tunnel]
+    image: cloudflare/cloudflared:2026.12.2
+    command: ["tunnel", "--no-autoupdate", "--url", "http://ui:8501"]
+    restart: unless-stopped
+
+volumes:
+  chatbot-state:
+  hf-cache:

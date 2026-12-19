@@ -1,4 +1,4 @@
-.PHONY: install test lint manifests validate kb smoke mlflow chatbot chatbot-mock
+.PHONY: install test lint manifests validate kb smoke mlflow chatbot chatbot-mock docker-gpu docker-mock docker-down
 
 install:
 	pip install -e ".[eval,dev]"
@@ -29,3 +29,13 @@ chatbot:
 
 chatbot-mock:
 	python scripts/run_chatbot.py --mock
+
+# Bản đóng gói (docs/chatbot_ui.md, mục "Đóng gói bằng Docker"). docker-gpu cần adapter thật: git lfs pull trước.
+docker-gpu:
+	docker compose --profile gpu up -d --build
+
+docker-mock:
+	docker compose --profile mock up -d --build
+
+docker-down:
+	docker compose --profile gpu --profile mock --profile tunnel down

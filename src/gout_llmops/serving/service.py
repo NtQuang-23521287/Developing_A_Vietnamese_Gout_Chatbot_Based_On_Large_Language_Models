@@ -46,6 +46,7 @@ class ServeSettings:
     max_history_messages: int = 20
     mock: bool = False
     config_path: str = DEFAULT_CONFIG
+    adapter_sha256: str | None = None     # sha256 của adapter_model.safetensors đã chấm trên dev (None: không kiểm)
 
     @classmethod
     def load(cls, path: str | None = None, env: dict[str, str] | None = None) -> ServeSettings:
@@ -57,9 +58,14 @@ class ServeSettings:
         adapter = env.get("GOUT_ADAPTER", cfg.get("adapter_path"))
         if adapter is None or str(adapter).strip().lower() in _NO_ADAPTER:
             adapter = None
+        adapter = str(adapter).strip() if adapter else None
+        # Mã băm chỉ gắn với adapter_path của cấu hình; ghi đè sang adapter khác thì không kiểm.
+        expected = cfg.get("adapter_sha256")
+        same_adapter = adapter is not None and Path(adapter) == Path(str(cfg.get("adapter_path") or ""))
         return cls(
             model_config=env.get("GOUT_MODEL_CONFIG") or cfg["model_config"],
-            adapter_path=str(adapter).strip() if adapter else None,
+            adapter_path=adapter,
+            adapter_sha256=str(expected).strip().lower() if expected and same_adapter else None,
             eval_config=cfg["eval_config"],
             safety_config=cfg["safety_config"],
             feedback_path=env.get("GOUT_FEEDBACK_PATH") or cfg["feedback_path"],
@@ -68,6 +74,24 @@ class ServeSettings:
             mock=str(env.get("GOUT_MOCK", cfg.get("mock", ""))).strip().lower() in _TRUE,
             config_path=str(path),
         )
+
+
+def check_serving_adapter(settings: ServeSettings) -> dict[str, Any] | None:
+    """Adapter phải là file thật (không phải con trỏ Git LFS) và, nếu cấu hình có adapter_sha256, đúng bản đã chấm.
+
+    Gọi khi API nạp mô hình và khi build image Docker (docker/Dockerfile), để giao diện không chạy nhầm adapter.
+    Trả về {"path", "sha256"}; None nếu không dùng adapter.
+    """
+    if not settings.adapter_path:
+        return None
+    from gout_llmops.core.hashing import sha256_file
+    from gout_llmops.training.dpo import check_adapter_dir
+    d = check_adapter_dir(settings.adapter_path)          # thiếu file hoặc chỉ là con trỏ LFS -> lỗi rõ ràng
+    digest = sha256_file(d / "adapter_model.safetensors")
+    if settings.adapter_sha256 and digest != settings.adapter_sha256:
+        raise RuntimeError(f"Adapter {settings.adapter_path} có sha256 {digest[:12]}…, không phải bản đã chấm trên dev "
+                           f"({settings.adapter_sha256[:12]}…, {settings.config_path}). Tải lại adapter hoặc sửa cấu hình.")
+    return {"path": str(d), "sha256": digest}
 
 
 # ----------------------------------------------------------------------------- chế độ thử
@@ -207,6 +231,7 @@ class ChatService:
         retrieval = rag_cfg.get("retrieval") or {}
         reranker = rag_cfg.get("reranker") or {}
 
+        adapter_sha = None
         if settings.mock:
             backend = MockBackend()
             retriever = KeywordRetriever(Path(index_dir) / "chunks.jsonl", top_k=int(retrieval.get("top_k", 3)))
@@ -217,8 +242,8 @@ class ChatService:
             if (eval_cfg.get("generation") or {}).get("max_new_tokens") is not None:
                 model_cfg["generation"]["max_new_tokens"] = int(eval_cfg["generation"]["max_new_tokens"])
             if settings.adapter_path:
-                from gout_llmops.training.dpo import check_adapter_dir
-                d = check_adapter_dir(settings.adapter_path)
+                checked = check_serving_adapter(settings)
+                d, adapter_sha = Path(checked["path"]), checked["sha256"]
                 acfg = json.loads((d / "adapter_config.json").read_text(encoding="utf-8"))
                 if acfg.get("base_model_name_or_path") not in (None, model_cfg["model_id"]):
                     raise RuntimeError(f"Adapter train trên {acfg['base_model_name_or_path']}, "
@@ -238,6 +263,7 @@ class ChatService:
             "mock": settings.mock,
             "model": "mock" if settings.mock else model_cfg.get("model_id"),
             "adapter": None if settings.mock else settings.adapter_path,
+            "adapter_sha256": adapter_sha,
             "retrieval": retrieval_desc,
             "guard_version": GUARD_VERSION,
             "policy_version": POLICY_VERSION,
@@ -288,7 +314,8 @@ class ChatService:
             "reviewer": (item.get("reviewer") or "").strip() or None,
             "safety": item.get("safety"),
             "source_ids": item.get("source_ids") or [],
-            "system": {k: self._info.get(k) for k in ("mock", "model", "adapter", "guard_version", "policy_version")},
+            "system": {k: self._info.get(k)
+                       for k in ("mock", "model", "adapter", "adapter_sha256", "guard_version", "policy_version")},
         }
         path = Path(self.settings.feedback_path)
         path.parent.mkdir(parents=True, exist_ok=True)

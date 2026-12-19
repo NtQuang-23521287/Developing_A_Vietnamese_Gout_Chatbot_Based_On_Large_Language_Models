@@ -1,0 +1,17 @@
+# Image "ui" (docker/Dockerfile): giao diện Streamlit và API ở chế độ thử. Không có torch, không cần GPU.
+# Phiên bản cố định để image dựng lại ra đúng như bản đã thử; tests/test_docker.py kiểm tra đủ phụ thuộc của pyproject.
+
+# Phụ thuộc lõi của gout_llmops (pyproject.toml, [project].dependencies)
+PyYAML==6.0.3
+pydantic==2.14.1
+python-dotenv==1.2.4
+numpy==2.4.6              # trùng Colab lúc train/chấm DPO (notebook 06)
+pandas==2.3.3
+pypdf==7.4.1
+tqdm==4.70.1
+
+# API + giao diện (pyproject.toml, [ui]); streamlit 1.65 là bản giao diện đã được kiểm tra
+fastapi==0.162.5
+uvicorn[standard]==0.54.0
+streamlit==1.65.0
+requests==2.34.2

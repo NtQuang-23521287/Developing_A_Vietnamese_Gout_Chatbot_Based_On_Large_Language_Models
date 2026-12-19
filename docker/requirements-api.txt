@@ -1,0 +1,16 @@
+# Image "api" (docker/Dockerfile): API với mô hình thật trên GPU. torch được cài trước, riêng, từ chỉ mục CUDA 12.6
+# của PyTorch (xem Dockerfile); dòng torch dưới đây chỉ để pip không thay bản đó.
+# Các thư viện ảnh hưởng tới câu trả lời (transformers, peft, bitsandbytes, sentence-transformers, FlagEmbedding) trùng
+# môi trường Colab lúc train và chấm DPO (12/2026, ghi trong notebooks/06_dpo_v2_colab.ipynb). Colab dùng torch
+# 2.14.1+cu130; ở đây cùng 2.14.1 nhưng bản CUDA 12.6 để chạy được trên nhiều driver hơn.
+-r requirements-ui.txt
+
+torch==2.14.1
+transformers==5.17.0
+accelerate==1.16.0
+bitsandbytes==0.50.2
+huggingface-hub==1.33.0
+peft==0.22.0
+sentence-transformers==5.7.0
+FlagEmbedding==1.4.2
+faiss-cpu==1.16.0

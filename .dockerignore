@@ -1,0 +1,18 @@
+# Đóng gói chatbot (docker/Dockerfile, compose.yaml). DANH SÁCH TRẮNG: chỉ những gì API và giao diện cần mới vào
+# build context. Dữ liệu, .env, tài khoản (.streamlit/ui_users.json, ui_sessions.json), lịch sử trò chuyện
+# (artifacts/conversations), phiếu nghiệm thu (artifacts/feedback), .git, luận văn… không bao giờ vào image.
+# Đổi adapter trong configs/serving/serve_v1.yaml thì sửa cả hai dòng adapter dưới đây và ARG ADAPTER_DIR trong
+# docker/Dockerfile (tests/test_docker.py kiểm tra ba chỗ này khớp nhau).
+*
+!docker/requirements-ui.txt
+!docker/requirements-api.txt
+!src/
+!configs/
+!prompts/
+!artifacts/kb/gout_kb_v1/
+!artifacts/dpo_v3_training/qwen3_8b_dpo_v3_listwise_v1/adapter_config.json
+!artifacts/dpo_v3_training/qwen3_8b_dpo_v3_listwise_v1/adapter_model.safetensors
+!.streamlit/config.toml
+!scripts/ui_users.py
+**/__pycache__
+**/*.pyc

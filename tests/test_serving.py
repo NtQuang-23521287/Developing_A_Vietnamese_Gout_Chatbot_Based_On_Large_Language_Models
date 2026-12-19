@@ -50,11 +50,50 @@ def svc(mock_settings):
     return ChatService.from_settings(mock_settings)
 
 
+DPO_V3 = "artifacts/dpo_v3_training/qwen3_8b_dpo_v3_listwise_v1"
+DPO_V3_SHA = "372b8d64448c7483d36ff2db915ff1de7d0ede32c2f3463044ee8206236e36eb"
+
+
 def test_settings_defaults_and_env_overrides():
     s = ServeSettings.load(env={})
-    assert s.adapter_path == "artifacts/runs/sft_qwen3_8b_v3_1" and not s.mock
+    # mô hình cuối: DPO v3, đúng bản đã chấm trên dev (sha trong adapter_eval_metadata.json của run 20261216T022350Z)
+    assert s.adapter_path == DPO_V3 and s.adapter_sha256 == DPO_V3_SHA and not s.mock
     assert ServeSettings.load(env={"GOUT_ADAPTER": "none"}).adapter_path is None
     assert ServeSettings.load(env={"GOUT_MOCK": "true"}).mock
+    # cùng adapter (notebook 05 truyền lại qua GOUT_ADAPTER) thì vẫn kiểm sha; adapter khác thì không
+    assert ServeSettings.load(env={"GOUT_ADAPTER": DPO_V3 + "/"}).adapter_sha256 == DPO_V3_SHA
+    other = ServeSettings.load(env={"GOUT_ADAPTER": "artifacts/runs/sft_qwen3_8b_v3_1"})
+    assert other.adapter_path == "artifacts/runs/sft_qwen3_8b_v3_1" and other.adapter_sha256 is None
+
+
+def _fake_adapter(d: Path, weights: bytes) -> Path:
+    d.mkdir(parents=True)
+    (d / "adapter_config.json").write_text(json.dumps({"base_model_name_or_path": "Qwen/Qwen3-8B"}), encoding="utf-8")
+    (d / "adapter_model.safetensors").write_bytes(weights)
+    return d
+
+
+def test_adapter_check_rejects_lfs_pointer_and_wrong_sha(tmp_path):
+    import hashlib
+
+    from gout_llmops.serving.service import check_serving_adapter
+
+    pointer = b"version https://git-lfs.github.com/spec/v1\noid sha256:" + DPO_V3_SHA.encode() + b"\nsize 174655536\n"
+    p = _fake_adapter(tmp_path / "pointer", pointer)
+    with pytest.raises(RuntimeError, match="Git LFS"):
+        check_serving_adapter(ServeSettings.load(env={"GOUT_ADAPTER": str(p)}))
+
+    weights = b"\0" * 20_000
+    good = hashlib.sha256(weights).hexdigest()
+    d = _fake_adapter(tmp_path / "real", weights)
+    s = ServeSettings.load(env={"GOUT_ADAPTER": str(d)})
+    assert check_serving_adapter(s) == {"path": str(d.resolve()), "sha256": good}     # adapter khác: không so sha
+    s.adapter_sha256 = DPO_V3_SHA
+    with pytest.raises(RuntimeError, match="không phải bản đã chấm"):
+        check_serving_adapter(s)
+    s.adapter_sha256 = good
+    assert check_serving_adapter(s)["sha256"] == good
+    assert check_serving_adapter(ServeSettings.load(env={"GOUT_ADAPTER": "none"})) is None
 
 
 def test_serving_uses_the_evaluation_protocol():

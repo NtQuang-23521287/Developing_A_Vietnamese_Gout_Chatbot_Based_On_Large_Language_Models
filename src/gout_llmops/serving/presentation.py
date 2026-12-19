@@ -60,7 +60,8 @@ WAITING = "Đang tra cứu tài liệu và soạn câu trả lời…"
 
 # ----------------------------------------------------------------------------- chế độ người dùng
 MODE_LABELS = {"review": "Chế độ nghiệm thu (bác sĩ)", "dev": "Chế độ nhóm phát triển"}
-USER_WAITING = "Mình đang tìm trong tài liệu và soạn câu trả lời, thường mất khoảng nửa phút…"
+# DPO v3 trên T4: trung bình khoảng 42 giây một câu (Chương 4, bảng chi phí sinh); GPU mạnh hơn thì nhanh hơn.
+USER_WAITING = "Mình đang tìm trong tài liệu và soạn câu trả lời, thường mất từ nửa phút đến một phút…"
 USER_PLACEHOLDER = "Nhập câu hỏi của bạn về bệnh gút…"
 USER_ERROR = "Xin lỗi, mình chưa trả lời được lúc này. Bạn thử gửi lại câu hỏi sau ít phút nhé."
 USER_OFFLINE = "Trợ lý tạm thời chưa hoạt động. Bạn vui lòng quay lại sau ít phút."

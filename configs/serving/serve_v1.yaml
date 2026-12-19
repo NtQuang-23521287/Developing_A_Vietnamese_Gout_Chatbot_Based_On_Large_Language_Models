@@ -4,9 +4,14 @@
 name: serve_v1
 
 model_config: configs/models/qwen3_8b.yaml
-# Mô hình tốt nhất hiện có: Qwen3-8B SFT v3.1 (qua cổng quyết định, mục 4.6 báo cáo). Đổi sang adapter DPO khi có.
-# Ghi đè bằng biến môi trường GOUT_ADAPTER (đặt "none" để chạy mô hình gốc).
-adapter_path: artifacts/runs/sft_qwen3_8b_v3_1
+# Mô hình cuối: Qwen3-8B + adapter DPO v3 (listwise), qua cổng quyết định trên dev 2026-12-16 (0,942 so với SFT v3.1
+# 0,911). Adapter nằm trong git qua Git LFS (175 MB): clone xong cần `git lfs pull` để có file thật.
+# Ghi đè bằng biến môi trường GOUT_ADAPTER (đặt "none" để chạy mô hình gốc; SFT v3.1: artifacts/runs/sft_qwen3_8b_v3_1).
+adapter_path: artifacts/dpo_v3_training/qwen3_8b_dpo_v3_listwise_v1
+# sha256 của adapter_model.safetensors đúng bản đã chấm trên dev (adapter_eval_metadata.json của run
+# 20261216T022350Z_baseline_qwen3_8b_dpo_v3_listwise_v1_10053). API kiểm tra khi nạp, image Docker kiểm tra khi build;
+# chỉ áp dụng cho adapter_path ở trên, không áp dụng khi ghi đè bằng GOUT_ADAPTER.
+adapter_sha256: 372b8d64448c7483d36ff2db915ff1de7d0ede32c2f3463044ee8206236e36eb
 
 # Lấy prompt hệ thống, cấu hình RAG, max_history_pairs, max_input_tokens từ cấu hình đánh giá dev/test.
 eval_config: configs/evaluation/baseline_v03_381.yaml
