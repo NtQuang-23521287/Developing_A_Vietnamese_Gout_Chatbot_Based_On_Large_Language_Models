@@ -1,7 +1,10 @@
 from __future__ import annotations
 
+import json
+import os
 import random
 import traceback
+from datetime import datetime, timezone
 from pathlib import Path
 from statistics import mean
 from typing import Any
@@ -316,13 +319,112 @@ def _aggregate_score_records(
     }
 
 
+# Các trường của run_manifest.json phải giống hệt nhau thì mới được chạy tiếp một run dở:
+# cùng model, adapter, bộ kiểm thử, kho tri thức, lời nhắc, cấu hình truy xuất và sinh.
+RESUME_MANIFEST_KEYS = (
+    "model_name",
+    "model_id",
+    "model_revision",
+    "model_config_sha256",
+    "eval_config_sha256",
+    "rag_config_sha256",
+    "reward_config_sha256",
+    "testset_path",
+    "testset_sha256",
+    "kb_manifest_sha256",
+    "prompt_sha256",
+    "judge_enabled",
+    "seed",
+    "rag_mode",
+    "extra",
+)
+
+
+def _write_jsonl_atomic(path: Path, rows: list[dict[str, Any]]) -> None:
+    """Ghi ra file tạm rồi đổi tên: mất phiên giữa lúc ghi (vd thư mục trên Google Drive) không để lại file hỏng."""
+    tmp = path.with_name(path.name + ".tmp")
+    write_jsonl(tmp, rows)
+    os.replace(tmp, path)
+
+
+def _read_jsonl_tolerant(path: Path) -> list[dict[str, Any]]:
+    """Đọc file checkpoint; bỏ dòng hỏng (nếu có) thay vì dừng, vì tình huống của dòng đó sẽ được sinh lại."""
+    if not path.is_file():
+        return []
+    rows = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            try:
+                rows.append(json.loads(line))
+            except json.JSONDecodeError:
+                continue
+    return rows
+
+
+def _as_json(value: Any) -> Any:
+    return json.loads(json.dumps(value, ensure_ascii=False))
+
+
+def _load_resume_state(
+    run_dir: Path,
+    manifest: dict[str, Any],
+    configs: dict[str, Any],
+    cases: list[Any],
+) -> tuple[dict[str, Any], dict[str, list], dict[str, list], set[str]]:
+    """Kiểm tra run dở cùng giao thức, trả (manifest cập nhật, lượt đã sinh theo case, trace theo case, case đã xong).
+
+    Một tình huống được coi là xong khi mọi lượt của nó có status ok. Tình huống lỗi hoặc dở được sinh lại từ lượt
+    đầu, vì lượt sau dùng câu trả lời của chính model ở lượt trước làm lịch sử.
+    """
+    old_path = run_dir / "run_manifest.json"
+    if not old_path.is_file():
+        raise FileNotFoundError(f"{run_dir}: không có run_manifest.json, không phải thư mục run")
+    old = json.loads(old_path.read_text(encoding="utf-8"))
+    new = _as_json(manifest)
+    diff = [k for k in RESUME_MANIFEST_KEYS if old.get(k) != new.get(k)]
+    for name, cfg in configs.items():
+        saved = run_dir / name
+        if saved.is_file() and json.loads(saved.read_text(encoding="utf-8")) != _as_json(cfg):
+            diff.append(name)
+    if diff:
+        raise ValueError(f"Không chạy tiếp được {run_dir}: khác giao thức ở {diff}. "
+                         "Bỏ --resume để bắt đầu một run mới.")
+
+    saved_records: dict[str, list] = {}
+    for r in _read_jsonl_tolerant(run_dir / "predictions.jsonl"):
+        saved_records.setdefault(r["case_id"], []).append(r)
+    saved_trace: dict[str, list] = {}
+    for r in _read_jsonl_tolerant(run_dir / "retrieval_trace.jsonl"):
+        saved_trace.setdefault(r["case_id"], []).append(r)
+    done = set()
+    for case in cases:
+        ok_turns = {r["turn_id"] for r in saved_records.get(case.case_id, []) if r.get("status") == "ok"}
+        if ok_turns >= {t.turn_id for t in case.turns}:
+            done.add(case.case_id)
+
+    session = {"resumed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+               "git_commit": new.get("git_commit"), "gpu": new.get("gpu"), "cases_done_before": len(done)}
+    if new.get("gpu") != old.get("gpu"):
+        print(f"[RESUME][!] GPU khác phiên đầu ({old.get('gpu')} -> {new.get('gpu')}); được ghi vào run_manifest.json")
+    updated = {**old, "resumes": [*old.get("resumes", []), session]}
+    return updated, saved_records, saved_trace, done
+
+
 def run_baseline(
     model_config_path: str,
     eval_config_path: str,
     limit: int | None = None,
     enable_judge: bool | None = None,
     enable_ragas: bool | None = None,
+    resume_dir: str | Path | None = None,
+    extra_manifest: dict[str, Any] | None = None,
 ) -> Path:
+    """Sinh câu trả lời cho bộ kiểm thử theo đúng giao thức.
+
+    resume_dir: thư mục của một run dở cùng giao thức. Các tình huống đã sinh xong được giữ nguyên, chỉ sinh tiếp
+    phần còn lại (giải mã tham lam nên kết quả giống chạy một mạch). Chỉ dùng khi tắt judge v1.
+    extra_manifest: thông tin thêm ghi vào run_manifest.json (vd split, mã băm adapter); cũng phải khớp khi resume.
+    """
     model_cfg = load_yaml(model_config_path)
     eval_cfg = load_yaml(eval_config_path)
     rag_mode = eval_cfg["rag"].get("mode", "full")
@@ -375,27 +477,21 @@ def run_baseline(
             "uses the thesis formulas; RAGAS can be logged separately."
         )
 
-    run = RunContext.create(
-        eval_cfg["output"]["root"],
-        model_cfg["name"],
-    )
+    if resume_dir is not None and judge_enabled:
+        raise ValueError("--resume chỉ dùng khi tắt judge v1 (chấm bằng score_run_v2 sau khi sinh)")
 
-    write_json(
-        run.output_dir / "model_config.json",
-        model_cfg,
-    )
-    write_json(
-        run.output_dir / "eval_config.json",
-        eval_cfg,
-    )
-    write_json(
-        run.output_dir / "rag_config.json",
-        rag_cfg,
-    )
-    write_json(
-        run.output_dir / "reward_config.json",
-        reward_cfg,
-    )
+    configs = {"model_config.json": model_cfg, "eval_config.json": eval_cfg,
+               "rag_config.json": rag_cfg, "reward_config.json": reward_cfg}
+    if resume_dir is None:
+        run = RunContext.create(
+            eval_cfg["output"]["root"],
+            model_cfg["name"],
+        )
+        for file_name, cfg in configs.items():
+            write_json(run.output_dir / file_name, cfg)
+    else:
+        resume_path = Path(resume_dir)
+        run = RunContext(run_id=resume_path.name, output_dir=resume_path)
 
     kb_manifest_path = (
         Path(eval_cfg["rag"]["index_dir"]) / "manifest.json"
@@ -443,6 +539,18 @@ def run_baseline(
         manifest["judge_rubric_sha256"] = sha256_file(
             eval_cfg["judge"]["rubric"]
         )
+    if extra_manifest:
+        manifest["extra"] = extra_manifest
+
+    saved_records: dict[str, list] = {}
+    saved_trace: dict[str, list] = {}
+    done_case_ids: set[str] = set()
+    if resume_dir is not None:
+        manifest, saved_records, saved_trace, done_case_ids = _load_resume_state(
+            run.output_dir, manifest, configs, cases
+        )
+        print(f"[RESUME] {run.output_dir}: {len(done_case_ids)}/{len(cases)} tình huống đã sinh xong, "
+              f"sinh tiếp {len(cases) - len(done_case_ids)} tình huống")
 
     write_json(
         run.output_dir / "run_manifest.json",
@@ -514,6 +622,12 @@ def run_baseline(
         params,
     ) as mlflow:
         for case_index, case in enumerate(cases, start=1):
+            if case.case_id in done_case_ids:
+                # Đã sinh xong ở phiên trước: giữ nguyên, đúng thứ tự tình huống
+                records.extend(saved_records[case.case_id])
+                retrieval_trace.extend(saved_trace.get(case.case_id, []))
+                continue
+
             history: list[dict[str, str]] = []
 
             for turn in case.turns:
@@ -767,12 +881,12 @@ def run_baseline(
                         )
 
             # Checkpoint sau mỗi case để crash giữa chừng
-            # vẫn giữ được dữ liệu đã chạy.
-            write_jsonl(
+            # vẫn giữ được dữ liệu đã chạy (chạy tiếp bằng resume_dir).
+            _write_jsonl_atomic(
                 run.output_dir / "predictions.jsonl",
                 records,
             )
-            write_jsonl(
+            _write_jsonl_atomic(
                 run.output_dir
                 / "retrieval_trace.jsonl",
                 retrieval_trace,

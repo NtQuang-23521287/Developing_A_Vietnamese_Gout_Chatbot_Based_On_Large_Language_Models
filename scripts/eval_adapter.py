@@ -17,6 +17,12 @@ bằng scripts/eval_scope.py answers (không dùng Judge vì bộ này không c�
 
 Ablation retriever: generate --rag-config configs/rag/rag_v2_bkai.yaml sinh với cấu hình RAG khác rag_v1. Cổng
 từ chối so run đó với run rag_v1 (khác protocol truy xuất); dùng compare_runs_v2.py để đo chênh lệch.
+
+Chạy tiếp khi Colab ngắt: generate --resume --output-root <thư mục trên Google Drive>. Run được ghi thẳng lên Drive sau
+mỗi tình huống; chạy lại đúng lệnh đó thì nó tìm run dở mới nhất cùng --name và --split, kiểm tra cùng giao thức
+(model, adapter, bộ kiểm thử, kho tri thức, lời nhắc, truy xuất) rồi sinh tiếp phần còn lại. Run đã xong thì không sinh
+lại. Không dùng --output-root trong thư mục mà notebook đồng bộ bằng save()/restore() (artifacts/runs trên Drive), vì
+save() chép bản cũ trên máy đè lên bản mới trên Drive.
 """
 from __future__ import annotations
 
@@ -45,6 +51,37 @@ GENERATE_ONLY_SPLITS = {"scope_dev": "data/scope_v1/dev.jsonl", "scope_test": "d
                         "scope_v2_dev": "data/scope_v2/dev.jsonl", "scope_v2_test": "data/scope_v2/test.jsonl",
                         "scope_v3_dev": "data/scope_v3/dev.jsonl", "scope_v3_test": "data/scope_v3/test.jsonl"}
 REWARD_CONFIG = "configs/evaluation/heuristic_reward_v2.yaml"
+
+
+def _ok_turns(run: Path) -> set[tuple[str, int]]:
+    path = run / "predictions.jsonl"
+    if not path.is_file():
+        return set()
+    return {(p["case_id"], int(p["turn_id"])) for p in read_jsonl(path) if p.get("status") == "ok"}
+
+
+def find_run(root: Path, name: str, split: str) -> Path | None:
+    """Run mới nhất trong root sinh bằng `generate --name name --split split` (chỉ run có ghi split trong manifest,
+    tức run tạo từ khi có --resume). Thư mục run bắt đầu bằng thời điểm tạo nên sắp xếp theo tên là theo thời gian."""
+    if not root.is_dir():
+        return None
+    safe = "".join(c if c.isalnum() or c in "-_" else "_" for c in name)
+    for d in sorted(root.glob(f"*_baseline_{safe}_*"), reverse=True):
+        manifest = d / "run_manifest.json"
+        if not manifest.is_file():
+            continue
+        m = json.loads(manifest.read_text(encoding="utf-8"))
+        if m.get("model_name") == name and (m.get("extra") or {}).get("split") == split:
+            return d
+    return None
+
+
+def _check_same_protocol(run: Path, expected: dict) -> None:
+    m = json.loads((run / "run_manifest.json").read_text(encoding="utf-8"))
+    diff = [k for k, v in expected.items() if m.get(k) != v]
+    if diff:
+        raise SystemExit(f"{run} cùng tên và split nhưng khác giao thức ở {diff}. "
+                         "Đổi --name hoặc bỏ --resume để sinh run mới.")
 
 
 def generate(args) -> None:
@@ -79,6 +116,8 @@ def generate(args) -> None:
             raise SystemExit(f"Chưa có index {rag_dir}: python scripts/build_kb.py --config {args.rag_config}")
         eval_cfg["rag"]["config"], eval_cfg["rag"]["index_dir"] = args.rag_config, rag_dir
     eval_cfg["rag"]["mode"] = args.rag_mode
+    if args.output_root:
+        eval_cfg["output"]["root"] = args.output_root
     cfg_dir = Path("artifacts/reports/eval_configs")
     cfg_dir.mkdir(parents=True, exist_ok=True)
     model_yaml, eval_yaml = cfg_dir / f"{args.name}_model.yaml", cfg_dir / f"{args.name}_{args.split}_eval.yaml"
@@ -87,16 +126,37 @@ def generate(args) -> None:
     print(f"[PROTOCOL] testset={split_files[args.split]} rag={eval_cfg['rag']} gen={eval_cfg['generation']}")
     adapter_desc = adapter_info["adapter_path"] if adapter_info else "KHÔNG adapter (gốc)"
     print(f"[MODEL] {model_cfg['model_id']} + {adapter_desc}")
+    cases = read_jsonl(split_files[args.split])[: args.limit] if args.limit else read_jsonl(split_files[args.split])
+    expected = {(c["case_id"], int(t["turn_id"])) for c in cases for t in c["turns"]}
+    # Ghi vào run_manifest.json; khi --resume phải khớp với run dở thì mới sinh tiếp
+    extra = {"split": args.split, "limit": args.limit, "rag_config": args.rag_config,
+             "adapter_sha256": adapter_info["adapter_sha256"] if adapter_info else None}
+    previous = find_run(Path(eval_cfg["output"]["root"]), args.name, args.split) if args.resume else None
+    previous_done = previous is not None and (previous / "summary.json").is_file() and expected <= _ok_turns(previous)
+    if previous_done:
+        _check_same_protocol(previous, {
+            "extra": extra, "testset_sha256": sha256_file(split_files[args.split]),
+            "model_config_sha256": sha256_file(model_yaml), "eval_config_sha256": sha256_file(eval_yaml),
+            "rag_config_sha256": sha256_file(eval_cfg["rag"]["config"]),
+            "prompt_sha256": sha256_file(eval_cfg["prompt"]["system"]),
+            "kb_manifest_sha256": sha256_file(Path(eval_cfg["rag"]["index_dir"]) / "manifest.json")})
+        print(f"[RESUME] {previous} đã sinh xong {len(expected)} lượt: không sinh lại")
+    elif previous is not None:
+        print(f"[RESUME] chạy tiếp run dở {previous}")
+    elif args.resume:
+        print(f"[RESUME] chưa có run dở của {args.name} / {args.split} trong {eval_cfg['output']['root']}: bắt đầu mới")
     if args.dry_run:
         return
 
-    from gout_llmops.evaluation.runner import run_baseline
-    run = Path(run_baseline(str(model_yaml), str(eval_yaml), limit=args.limit,
-                            enable_judge=False, enable_ragas=False))
-    cases = read_jsonl(split_files[args.split])[: args.limit] if args.limit else read_jsonl(split_files[args.split])
-    expected = {(c["case_id"], int(t["turn_id"])) for c in cases for t in c["turns"]}
+    if previous_done:
+        run = previous
+    else:
+        from gout_llmops.evaluation.runner import run_baseline
+        run = Path(run_baseline(str(model_yaml), str(eval_yaml), limit=args.limit,
+                                enable_judge=False, enable_ragas=False, resume_dir=previous,
+                                extra_manifest=extra))
     preds = read_jsonl(run / "predictions.jsonl")
-    got = {(p["case_id"], int(p["turn_id"])) for p in preds if p.get("status") == "ok"}
+    got = _ok_turns(run)
     errors = [p for p in preds if p.get("status") != "ok"]
     write_json(run / "adapter_eval_metadata.json", {
         "name": args.name, "split": args.split, "adapter": adapter_info,
@@ -207,6 +267,10 @@ def main() -> None:
     g.add_argument("--limit", type=int, default=None, help="chỉ N case đầu (smoke test)")
     g.add_argument("--final-test", action="store_true")
     g.add_argument("--dry-run", action="store_true")
+    g.add_argument("--resume", action="store_true",
+                   help="chạy tiếp run dở mới nhất cùng --name và --split (run đã xong thì không sinh lại)")
+    g.add_argument("--output-root", default=None,
+                   help="thư mục chứa run (mặc định artifacts/runs); trên Colab đặt trên Drive để --resume dùng được")
     s = sub.add_parser("score")
     s.add_argument("--run", required=True)
     s.add_argument("--split", choices=list(SPLIT_FILES), default="dev")
