@@ -4,8 +4,7 @@ Giao diện hiện theo vai trò đăng nhập (serving/auth.py):
   - người dùng (khách, hoặc tài khoản cá nhân để lưu lịch sử trò chuyện): người bệnh và người nhà. Lời lẽ dễ hiểu,
     không có thuật ngữ kỹ thuật (guard, policy, adapter, điểm reranker, thời gian sinh), cỡ chữ lớn hơn, luôn có khung
     "khi nào cần đi cấp cứu";
-  - bác sĩ: nghiệm thu (Đạt / Chưa đạt, sửa câu trả lời), xem được lớp an toàn đã làm gì;
-  - nhóm phát triển: trạng thái API, cấu hình đang chạy, nhãn kỹ thuật dưới câu trả lời.
+  - nhóm phát triển: trạng thái API, cấu hình đang chạy, nhãn kỹ thuật dưới câu trả lời, chi tiết lớp an toàn.
 
 Khối HTML ở đây được chèn bằng st.markdown(..., unsafe_allow_html=True): mọi chữ lấy từ dữ liệu đều qua html.escape.
 Màu chữ của khối HTML hoặc là trắng trên nền đậm, hoặc là `inherit` trên nền trong suốt, nên đọc được ở cả giao diện
@@ -59,7 +58,7 @@ GREETING = ("Xin chào 👋 Mình là trợ lý thông tin bệnh gút. Mình tr
 WAITING = "Đang tra cứu tài liệu và soạn câu trả lời…"
 
 # ----------------------------------------------------------------------------- chế độ người dùng
-MODE_LABELS = {"review": "Chế độ nghiệm thu (bác sĩ)", "dev": "Chế độ nhóm phát triển"}
+MODE_LABELS = {"dev": "Chế độ nhóm phát triển"}
 # DPO v3 trên T4: trung bình khoảng 42 giây một câu (Chương 4, bảng chi phí sinh); GPU mạnh hơn thì nhanh hơn.
 USER_WAITING = "Mình đang tìm trong tài liệu và soạn câu trả lời, thường mất từ nửa phút đến một phút…"
 USER_PLACEHOLDER = "Nhập câu hỏi của bạn về bệnh gút…"
@@ -89,7 +88,7 @@ SAVE_BODY = "Đăng nhập hoặc tạo tài khoản để xem lại và hỏi t
 GUEST_NOTE = "Không có tài khoản vẫn hỏi được, nhưng cuộc trò chuyện sẽ mất khi tải lại trang."
 CONSENT = ("Tôi đồng ý cho lưu các cuộc trò chuyện của tôi trên máy chủ của nhóm thực hiện đề tài, để xem lại sau. "
            "Tôi xoá được từng cuộc trò chuyện bất cứ lúc nào.")
-STAFF_NOTE = "Tài khoản bác sĩ và nhóm phát triển do nhóm cấp, không tự tạo được."
+STAFF_NOTE = "Tài khoản nhóm phát triển do nhóm cấp, không tự tạo được."
 NO_HISTORY = "Chưa có cuộc trò chuyện nào. Câu hỏi đầu tiên của bạn sẽ được lưu ở đây."
 
 

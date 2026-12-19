@@ -1,14 +1,14 @@
-"""Quản lý tài khoản bác sĩ / nhóm của giao diện chatbot (src/gout_llmops/serving/auth.py).
+"""Quản lý tài khoản nhóm phát triển của giao diện chatbot (src/gout_llmops/serving/auth.py).
 
 Người bệnh không cần tài khoản; muốn lưu lịch sử trò chuyện thì tự tạo tài khoản cá nhân trên giao diện. Script này
 xem được cả tài khoản cá nhân (list) và xoá được (remove). Mật khẩu chỉ lưu dạng băm, trong .streamlit/ui_users.json
 (không đưa lên git; đổi bằng --file hoặc GOUT_UI_USERS). Không truyền mật khẩu trên dòng lệnh: script hỏi bằng
 getpass, hoặc đọc từ một biến môi trường (--password-env, dùng trên Colab với mật khẩu lấy từ Secrets).
 
-  python scripts/ui_users.py add bacsi_lan --role bac_si --name "BS. Lan"
   python scripts/ui_users.py add nhom --role nhom
+  python scripts/ui_users.py add quang --role nhom --name "Quang"
   python scripts/ui_users.py list
-  python scripts/ui_users.py remove bacsi_lan
+  python scripts/ui_users.py remove quang
 """
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ def main(argv: list[str] | None = None) -> None:
     a = sub.add_parser("add", help="thêm hoặc đổi mật khẩu một tài khoản")
     a.add_argument("username")
     a.add_argument("--role", choices=auth.STAFF_ROLES, required=True)
-    a.add_argument("--name", help="tên hiển thị, cũng là tên người nghiệm thu ghi vào phiếu")
+    a.add_argument("--name", help="tên hiển thị, cũng là tên người đánh giá ghi vào phiếu")
     a.add_argument("--password-env", help="đọc mật khẩu từ biến môi trường này thay vì hỏi")
     r = sub.add_parser("remove")
     r.add_argument("username")

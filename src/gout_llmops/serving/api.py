@@ -7,7 +7,7 @@ Mô hình được nạp ở luồng nền khi khởi động: /health trả "lo
 Endpoint:
   GET  /health        trạng thái + cấu hình đang chạy (mô hình, adapter, truy xuất, phiên bản lớp an toàn)
   POST /api/chat      {question, history} -> câu trả lời cuối, hành động của lớp an toàn, nguồn tài liệu
-  POST /api/feedback  nghiệm thu Đạt / Chưa đạt kèm câu trả lời sửa lại -> ghi JSONL
+  POST /api/feedback  phiếu đánh giá Đạt / Chưa đạt kèm câu trả lời sửa lại -> ghi JSONL
 """
 from __future__ import annotations
 
