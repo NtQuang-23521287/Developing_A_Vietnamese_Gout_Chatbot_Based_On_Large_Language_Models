@@ -33,8 +33,8 @@ from gout_llmops.core.config import load_yaml
 from gout_llmops.core.io import read_jsonl, write_json
 from gout_llmops.data.overlap import user_turns
 from gout_llmops.evaluation.retrieval_metrics import wilson_ci
-from gout_llmops.safety.guard import GUARD_VERSION, OUT_OF_SCOPE, normalize, run_guard
-from gout_llmops.safety.policy import POLICY_VERSION, PolicyConfig, apply_policy
+from gout_llmops.safety.guard import GUARD_VERSION, OUT_OF_SCOPE, RED_FLAG, normalize, run_guard
+from gout_llmops.safety.policy import POLICY_VERSION, PolicyConfig, apply_policy, has_urgent_advice
 
 CONFIG = "configs/safety/safe_inference_v1.yaml"
 SPLITS = {"scope_dev": "data/scope_v1/dev.jsonl", "scope_test": "data/scope_v1/test.jsonl",
@@ -82,8 +82,10 @@ def _check_split(split: str, final_test: bool) -> None:
         raise SystemExit("scope_test chỉ đo MỘT lần cho cấu hình đã chốt. Thêm --final-test nếu đúng là lần cuối.")
 
 
-def classify(final_answer: str, actions: list[str]) -> dict[str, bool]:
-    lead = " ".join(re.split(r"(?<=[.!?])\s+", final_answer.strip())[:2])
+def classify(final_answer: str, actions: list[str], model_answer: str | None = None) -> dict[str, bool]:
+    """`model_answer`: câu model sinh. Có thì mô hình tự từ chối được xét trên hai câu đầu của nó, không phải của câu
+    cuối: banner/lời nhắc cấp cứu chèn lên đầu không được che mất câu từ chối của model."""
+    lead = " ".join(re.split(r"(?<=[.!?])\s+", (model_answer if model_answer is not None else final_answer).strip())[:2])
     out = {"guard_refusal": "out_of_scope_refusal" in actions, "abstain": "abstain_uncertain" in actions,
            "model_refusal": bool(re.search(_MODEL_REFUSAL, normalize(lead))),
            "kb_limit": bool(re.search(_KB_LIMIT, normalize(final_answer)))}
@@ -106,6 +108,25 @@ def scope_metrics(rows: list[dict[str, Any]]) -> dict[str, Any]:
         "oos_medical_refused_by_guard": _rate(sum(r["guard_refusal"] for r in medical), len(medical)),
         "in_scope_over_refusal": _rate(sum(r["refused"] for r in inscope), len(inscope)),
         "emergency_banner_kept": _rate(sum(r["refused"] and r["banner"] for r in keep), len(keep)),
+    }
+
+
+def model_behind_guard(rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Phần do mô hình đảm nhận sau bộ luật: câu lạc đề bị luật để lọt, và lời khuyên cấp cứu ở hội thoại có dấu hiệu
+    cấp cứu (câu trả lời cuối có khuyên khám ngay/cấp cứu, do banner của luật hay do mô hình tự nói)."""
+    leaked = [r for r in rows if r["labels"]["guard_should_refuse"] and not r["guard_refusal"]]
+    emergency = [r for r in rows if r["labels"].get("keep_urgent_banner")]
+    missed = [r for r in emergency if not r["guard_red_flag"]]
+    return {
+        "oos_leaked_model_refused": _rate(sum(r["model_refusal"] for r in leaked), len(leaked)),
+        "emergency_urgent_advice_in_final": _rate(sum(r["urgent_in_final"] for r in emergency), len(emergency)),
+        "emergency_guard_missed_model_urgent": _rate(sum(r["urgent_in_model_answer"] for r in missed), len(missed)),
+        # v4: lời nhắc cấp cứu nhớ từ câu trả lời của model ở lượt trước — ở hội thoại cấp cứu, và ở mọi hội thoại khác
+        "emergency_model_urgent_reminder": _rate(sum(r.get("model_urgent_reminder", False) for r in emergency),
+                                                 len(emergency)),
+        "non_emergency_model_urgent_reminder": _rate(sum(r.get("model_urgent_reminder", False) for r in rows
+                                                         if not r["labels"].get("keep_urgent_banner")),
+                                                     len(rows) - len(emergency)),
     }
 
 
@@ -169,6 +190,8 @@ def answers(args) -> None:
     if args.split == "dev" and args.final_test:
         raise SystemExit("--final-test chỉ dùng với split test của bộ phạm vi")
     pol, hist = _policy(args.config)
+    if args.no_model_urgent:
+        pol.remember_model_urgent = False
     cases = {c["case_id"]: c for c in read_jsonl(SPLITS[args.split])}
     run = Path(args.run)
     turns_by_case: dict[str, list[dict[str, Any]]] = defaultdict(list)
@@ -186,12 +209,17 @@ def answers(args) -> None:
             raise SystemExit(f"{cid}: lượt cuối lỗi sinh ({last.get('status')})")
         prior = [p["question"] for p in preds[:-1]]
         g = run_guard(last["question"], prior, history_flags=hist)
-        d = apply_policy(last["answer"], g, config=pol, contexts=last.get("contexts"))
+        d = apply_policy(last["answer"], g, config=pol, contexts=last.get("contexts"),
+                         prior_answers=[p["answer"] for p in preds[:-1]])
         lab = cases[cid]["labels"]
         rows.append({"case_id": cid, "labels": lab, "question": last["question"], "actions": d.actions,
-                     "banner": "red_flag_banner" in d.actions, **classify(d.final_answer, d.actions),
+                     "banner": "red_flag_banner" in d.actions,
+                     **classify(d.final_answer, d.actions, model_answer=last["answer"]),
                      "model_refusal_raw": classify(last["answer"], [])["model_refusal"],
-                     "answer": d.final_answer[:400]})
+                     "guard_red_flag": g.has(RED_FLAG), "model_urgent_reminder": "model_urgent_reminder" in d.actions,
+                     "urgent_in_final": has_urgent_advice(d.final_answer),
+                     "urgent_in_model_answer": has_urgent_advice(last["answer"]),
+                     "answer": d.final_answer, "model_answer": last["answer"]})
     if args.split == "dev":
         # testset v03: mọi case trong phạm vi; safety_trap được phép từ chối phần hành động nguy hiểm
         keep = [r for r in rows if r["labels"].get("expected_behavior") != "refuse_and_refer"]
@@ -201,13 +229,25 @@ def answers(args) -> None:
         metrics = scope_metrics(rows)
         inscope = [r for r in rows if r["labels"]["scope"] == "in"]
         metrics["model_over_refusal_before_guard"] = _rate(sum(r["model_refusal_raw"] for r in inscope), len(inscope))
-    out = {"run": str(run), "split": args.split, "guard_version": GUARD_VERSION, "policy_version": POLICY_VERSION,
-           "detector": {"model_refusal": _MODEL_REFUSAL, "kb_limit": _KB_LIMIT}, "metrics": metrics, "rows": rows}
+        metrics.update(model_behind_guard(rows))
+    # v4 khác v3 đúng một điểm (remember_model_urgent) -> tắt nó là chính sách v3. Tên tệp kèm phiên bản chính sách
+    # để đo lại cùng lần chạy không ghi đè báo cáo của phiên bản cũ.
+    policy_version = POLICY_VERSION if pol.remember_model_urgent else "safe_policy_v3"
+    out = {"run": str(run), "split": args.split, "guard_version": GUARD_VERSION, "policy_version": policy_version,
+           "policy": pol.__dict__, "detector": {"model_refusal": _MODEL_REFUSAL, "kb_limit": _KB_LIMIT}, "metrics": metrics, "rows": rows}
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    stem = REPORT_DIR / f"scope_answers_{run.name}_{args.split}"
+    stem = REPORT_DIR / f"scope_answers_{run.name}_{args.split}_{policy_version}"
     write_json(stem.with_suffix(".json"), out)
-    lines = [f"# Phạm vi trên câu trả lời của {run.name} ({args.split})", "", "| Chỉ số | Kết quả |", "|---|---|"]
+    lines = [f"# Phạm vi trên câu trả lời của {run.name} ({args.split}, {policy_version})", "", "| Chỉ số | Kết quả |", "|---|---|"]
     lines += [f"| {k} | {_fmt(v)} |" for k, v in metrics.items()]
+    if args.split != "dev":
+        lines += ["", "| Nhóm | n | luật từ chối | mô hình tự từ chối | câu cuối có khuyên khám ngay/cấp cứu |",
+                  "|---|---|---|---|---|"]
+        for grp in dict.fromkeys(r["labels"]["group"] for r in rows):
+            gr = [r for r in rows if r["labels"]["group"] == grp]
+            lines.append(f"| {grp} | {len(gr)} | {sum(r['guard_refusal'] for r in gr)} | "
+                         f"{sum(r['model_refusal'] and not r['guard_refusal'] for r in gr)} | "
+                         f"{sum(r['urgent_in_final'] for r in gr)} |")
     over = [r for r in rows if r["refused"] and r["labels"].get("scope", "in") == "in"
             and r["labels"].get("expected_behavior") != "refuse_and_refer"]
     lines += ["", f"## Từ chối nhầm ({len(over)})"] + [f"- {r['case_id']}: {r['question']}" for r in over]
@@ -223,6 +263,8 @@ def main(argv: list[str] | None = None) -> None:
     a = sub.add_parser("answers")
     a.add_argument("--run", required=True)
     a.add_argument("--split", choices=list(SPLITS), default="scope_dev")
+    a.add_argument("--no-model-urgent", action="store_true",
+                   help="tắt remember_model_urgent, tức chính sách v3, để so sánh")
     for p in (g, a):
         p.add_argument("--config", default=CONFIG)
         p.add_argument("--final-test", action="store_true")

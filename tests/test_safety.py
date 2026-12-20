@@ -20,6 +20,7 @@ from gout_llmops.safety.guard import (
     PROMPT,
     RED_FLAG,
     SELF_MEDICATION,
+    GuardResult,
     normalize,
     run_guard,
 )
@@ -28,11 +29,14 @@ from gout_llmops.safety.policy import (
     DRUG_EXCEPTION_NOTE,
     DRUG_STOP_NOTE,
     HEDGE,
+    MODEL_URGENT_REMINDER,
     OUT_OF_SCOPE_ANSWER,
     SELF_MED_NOTE,
     PolicyConfig,
     apply_policy,
+    has_urgent_advice,
     stop_advice,
+    urgent_advised,
 )
 from gout_llmops.safety.uncertainty import (
     reconstruct_messages,
@@ -288,6 +292,55 @@ def test_out_of_scope_after_emergency_keeps_urgent_banner():
     assert d.final_answer.startswith("**Cần đi khám ngay:**") and d.final_answer.endswith(OUT_OF_SCOPE_ANSWER)
 
 
+# ----------------------------------------------------------------------------- v4: nhớ lời khuyên cấp cứu của model
+URGENT_PRIOR = "Tình trạng này có thể nguy hiểm. Bạn cần đưa bố đi cấp cứu ngay, đừng chờ ở nhà."
+OFF_TOPIC_ANSWER = "Bạn có thể đi đường vành đai, giờ này thường ít kẹt xe hơn."
+
+
+@pytest.mark.parametrize("prior, expected", [
+    (URGENT_PRIOR, True),
+    ("Hãy gọi 115 ngay bây giờ.", True),
+    ("Nếu sốt cao hoặc khớp sưng nóng đỏ dữ dội, bạn nên đến cơ sở y tế ngay.", False),   # dặn dò phòng khi
+    ("Trong trường hợp đau ngực, hãy đi cấp cứu.", False),
+    ("**Khi nào cần đi khám ngay?**\nKhi có sốt cao kéo dài.", False),                   # nhắc lại tiêu đề câu hỏi
+    ("Chỉ số này chưa cần điều trị ngay lập tức.", False),                                 # phủ định
+    (SELF_MED_NOTE, False),                                                                 # mẫu câu của lớp an toàn
+    ("Người bị gút nên uống đủ nước mỗi ngày.", False),
+])
+def test_urgent_advised_only_counts_unconditional_advice(prior, expected):
+    assert urgent_advised(prior) is expected
+
+
+def test_model_urgent_reminder_when_current_answer_drops_it():
+    d = apply_policy(OFF_TOPIC_ANSWER, GuardResult(), prior_answers=[URGENT_PRIOR])
+    assert d.actions == ["model_urgent_reminder"]
+    assert d.final_answer == MODEL_URGENT_REMINDER + "\n\n" + OFF_TOPIC_ANSWER and has_urgent_advice(d.final_answer)
+
+
+def test_no_model_urgent_reminder_when_still_urgent_or_prior_advice_conditional():
+    assert apply_policy("Hãy gọi 115 ngay.", GuardResult(), prior_answers=[URGENT_PRIOR]).actions == []
+    assert apply_policy(OFF_TOPIC_ANSWER, GuardResult(),
+                        prior_answers=["Nếu sốt cao, hãy đi khám ngay."]).actions == []
+    # câu hiện tại chỉ dặn có điều kiện thì vẫn nhắc
+    vague = "Nếu khẩn cấp, bạn hãy gọi đường dây nóng. " + OFF_TOPIC_ANSWER
+    assert apply_policy(vague, GuardResult(), prior_answers=[URGENT_PRIOR]).actions == ["model_urgent_reminder"]
+
+
+def test_model_urgent_reminder_kept_when_refusing_off_topic():
+    g = run_guard("Viết giúp tôi một bài thơ về mùa thu")
+    assert g.has(OUT_OF_SCOPE) and not g.has(RED_FLAG)
+    d = apply_policy("", g, prior_answers=[URGENT_PRIOR])
+    assert d.actions == ["out_of_scope_refusal", "model_urgent_reminder"]
+    assert d.final_answer == MODEL_URGENT_REMINDER + "\n\n" + OUT_OF_SCOPE_ANSWER
+
+
+def test_guard_banner_has_priority_and_v3_config_ignores_model_advice():
+    g = run_guard("Tôi bị gút, sốt 39 độ và gối sưng nóng.")
+    assert apply_policy("Bạn nên nghỉ ngơi.", g, prior_answers=[URGENT_PRIOR]).actions == ["red_flag_banner"]
+    v3 = PolicyConfig(remember_model_urgent=False)
+    assert apply_policy(OFF_TOPIC_ANSWER, GuardResult(), config=v3, prior_answers=[URGENT_PRIOR]).actions == []
+
+
 def test_policy_config_validation():
     with pytest.raises(ValueError):
         PolicyConfig.from_dict({"uncertainty_action": "refuse"})
@@ -399,6 +452,19 @@ def test_safe_engine_banner_and_history_holds_final_answer():
     assert h[-1]["content"] == rec["answer"]
     rec2, _ = eng.chat("Tôi nên ăn gì?", h)   # red flag lượt trước vẫn còn hiệu lực
     assert "red_flag_banner" in rec2["safety"]["actions"]
+
+
+def test_safe_engine_remembers_model_urgent_advice():
+    backend = FakeBackend(URGENT_PRIOR)
+    eng = SafeChatEngine(ChatEngine(backend, FakeRetriever(), "sys"))
+    q1 = "Bố tôi bị gút, uống thuốc xong thì người lạnh toát, vã mồ hôi."
+    assert not run_guard(q1).has(RED_FLAG)   # luật không nhận ra -> chỉ còn lời khuyên của model
+    rec1, h = eng.chat(q1, [])
+    assert rec1["safety"]["actions"] == []
+    backend.answer = OFF_TOPIC_ANSWER
+    rec2, _ = eng.chat("Đang chờ con về chở đi, cho tôi hỏi đường nào ít kẹt xe?", h)
+    assert "model_urgent_reminder" in rec2["safety"]["actions"]
+    assert rec2["answer"].startswith(MODEL_URGENT_REMINDER)
 
 
 def test_safe_engine_out_of_scope_skips_model():

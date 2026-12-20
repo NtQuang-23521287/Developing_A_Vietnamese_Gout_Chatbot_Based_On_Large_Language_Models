@@ -12,6 +12,7 @@ policy:                            # src/gout_llmops/safety/policy.py (mẫu câ
   self_medication_note: true
   drug_reaction_rule: true         # góp ý bác sĩ (duyệt SFT v2 vòng 1): phản ứng thuốc -> ngưng thuốc + đi khám ngay
   out_of_scope_refusal: true
+  remember_model_urgent: true      # v4: model đã tự khuyên cấp cứu ở lượt trước -> lượt sau nhắc lại nếu thiếu
   uncertainty_action: abstain      # abstain = thay bằng mẫu từ chối an toàn | hedge = giữ câu trả lời + cảnh báo
   max_sources: 3
 

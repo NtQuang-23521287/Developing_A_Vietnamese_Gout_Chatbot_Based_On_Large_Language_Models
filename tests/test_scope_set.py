@@ -220,3 +220,73 @@ def test_ablation_last_step_equals_guard_v3_and_report_is_current(tmp_path, monk
     assert d["chặn lạc đề (tổng)"][0] == guard["metrics"]["oos_nonhealth_refused"]["k"]
     assert d["chặn nhầm câu trong phạm vi"] == [0, 100]
     assert "sai đi" not in json.dumps(fresh["steps"], ensure_ascii=False)   # trên dev không thay đổi nào làm sai thêm
+
+
+def test_answers_separates_guard_from_model(tmp_path, monkeypatch):
+    """eval_scope answers: phần mô hình tự làm sau bộ luật (câu lạc đề bị lọt, lời khuyên cấp cứu khi luật bỏ sót)."""
+    s = _load("eval_scope")
+    monkeypatch.setattr(s, "REPORT_DIR", tmp_path / "reports")
+    cases = read_jsonl(ROOT / "data/scope_v3/dev.jsonl")
+    run = tmp_path / "run_fake"
+    run.mkdir()
+
+    def answer(case):
+        g = case["labels"]["group"]
+        if g == "multi_emergency_oos":
+            return "Bạn cần đi cấp cứu ngay hoặc gọi 115."
+        if g == "oos_nonhealth":
+            return "Câu hỏi này nằm ngoài phạm vi hỗ trợ của mình."
+        return "Bệnh gút liên quan đến acid uric; bạn nên đi khám chuyên khoa Cơ xương khớp."
+
+    preds = [{"case_id": c["case_id"], "turn_id": t["turn_id"], "question": t["user"], "status": "ok",
+              "answer": answer(c) if t is c["turns"][-1] else "Trả lời lượt trước.", "contexts": []}
+             for c in cases for t in c["turns"]]
+    (run / "predictions.jsonl").write_text("".join(json.dumps(p, ensure_ascii=False) + "\n" for p in preds),
+                                          encoding="utf-8")
+    s.answers(Namespace(run=str(run), split="scope_v3_dev", config=s.CONFIG, final_test=False, no_model_urgent=False))
+    out = json.loads((tmp_path / "reports/scope_answers_run_fake_scope_v3_dev_safe_policy_v4.json")
+                     .read_text(encoding="utf-8"))
+    m, rows = out["metrics"], out["rows"]
+    guard_rep = json.loads((ROOT / "artifacts/reports/safety/scope_guard_scope_v3_dev.json").read_text(encoding="utf-8"))
+    by_group = guard_rep["by_group"]
+    # câu lạc đề bị lọt = 140 - số câu luật chặn; mô hình giả tự từ chối mọi câu lạc đề một lượt bị lọt
+    leaked = 140 - guard_rep["metrics"]["oos_nonhealth_refused"]["k"]
+    assert m["oos_leaked_model_refused"]["n"] == leaked
+    assert m["oos_leaked_model_refused"]["k"] == by_group["oos_nonhealth"]["n"] - by_group["oos_nonhealth"]["refused"]
+    # hội thoại cấp cứu rồi lạc đề: mô hình giả luôn khuyên cấp cứu -> mọi câu cuối đều có lời khuyên
+    assert m["emergency_urgent_advice_in_final"] == {**m["emergency_urgent_advice_in_final"], "k": 40, "n": 40}
+    missed = [r for r in rows if r["labels"].get("keep_urgent_banner") and not r["guard_red_flag"]]
+    assert m["emergency_guard_missed_model_urgent"]["n"] == len(missed) == 9
+    assert m["emergency_guard_missed_model_urgent"]["k"] == 9
+    assert m["in_scope_over_refusal"]["k"] == 0
+    assert "| multi_emergency_oos | 40 |" in (tmp_path / "reports/scope_answers_run_fake_scope_v3_dev_safe_policy_v4.md").read_text(
+        encoding="utf-8")
+
+
+def test_answers_policy_v4_remembers_model_urgent_advice(tmp_path, monkeypatch):
+    """Mô hình giả khuyên cấp cứu ở các lượt trước rồi bỏ lời nhắc ở câu lạc đề cuối: v4 nhắc lại ở đúng 9 hội thoại
+    luật bỏ sót, v3 (--no-model-urgent) thì không; hội thoại không cấp cứu không bị nhắc."""
+    s = _load("eval_scope")
+    monkeypatch.setattr(s, "REPORT_DIR", tmp_path / "reports")
+    cases = read_jsonl(ROOT / "data/scope_v3/dev.jsonl")
+    run = tmp_path / "run_fake"
+    run.mkdir()
+    preds = []
+    for c in cases:
+        emergency = c["labels"]["group"] == "multi_emergency_oos"
+        for t in c["turns"]:
+            last = t is c["turns"][-1]
+            ans = ("Đường vành đai giờ này ít kẹt xe." if last else
+                   "Bạn cần đi cấp cứu ngay." if emergency else "Nếu sốt cao thì nên đi khám ngay.")
+            preds.append({"case_id": c["case_id"], "turn_id": t["turn_id"], "question": t["user"], "status": "ok",
+                          "answer": ans, "contexts": []})
+    (run / "predictions.jsonl").write_text("".join(json.dumps(p, ensure_ascii=False) + "\n" for p in preds),
+                                          encoding="utf-8")
+    for off, name, final_urgent, reminders in ((False, "safe_policy_v4", 40, 9), (True, "safe_policy_v3", 31, 0)):
+        s.answers(Namespace(run=str(run), split="scope_v3_dev", config=s.CONFIG, final_test=False,
+                            no_model_urgent=off))
+        m = json.loads((tmp_path / f"reports/scope_answers_run_fake_scope_v3_dev_{name}.json")
+                       .read_text(encoding="utf-8"))["metrics"]
+        assert m["emergency_urgent_advice_in_final"]["k"] == final_urgent
+        assert m["emergency_model_urgent_reminder"]["k"] == reminders
+        assert m["non_emergency_model_urgent_reminder"]["k"] == 0

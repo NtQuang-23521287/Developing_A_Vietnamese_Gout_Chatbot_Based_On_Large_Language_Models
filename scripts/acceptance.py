@@ -63,9 +63,9 @@ def _safety(config: str):
     cfg = load_yaml(config)
     pol, hist = PolicyConfig.from_dict(cfg.get("policy")), tuple(cfg["guard"]["history_flags"])
 
-    def shown(last: dict[str, Any], prior: list[str]) -> tuple[str, list[str]]:
+    def shown(last: dict[str, Any], prior: list[str], prior_answers: list[str]) -> tuple[str, list[str]]:
         d = apply_policy(last["answer"], run_guard(last["question"], prior, history_flags=hist), config=pol,
-                         contexts=last.get("contexts"))
+                         contexts=last.get("contexts"), prior_answers=prior_answers)
         return d.final_answer, list(d.actions)
     return shown, {"guard_version": GUARD_VERSION, "policy_version": POLICY_VERSION, "config": config}
 

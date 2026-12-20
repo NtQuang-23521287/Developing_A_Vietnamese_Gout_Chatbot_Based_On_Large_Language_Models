@@ -58,7 +58,12 @@ là lạc quan. Số liệu khách quan lấy từ `guard-eval --final-test`, ch
 
 ## 2. Chính sách
 
-Thứ tự áp dụng: out_of_scope → độ bất định → phản ứng thuốc → red flag → tự ý dùng thuốc (`safe_policy_v3`).
+Thứ tự áp dụng: out_of_scope → độ bất định → phản ứng thuốc → red flag → tự ý dùng thuốc (`safe_policy_v4`).
+
+v4 khác v3 đúng một điểm (`remember_model_urgent`): nếu luật không thấy red flag nhưng một câu trả lời ở lượt trước đã
+khuyên đi khám ngay/cấp cứu **không kèm điều kiện** (không phải "nếu sốt cao thì…", không phải câu hỏi hay câu phủ
+định; `urgent_advised`), lượt sau thiếu lời khuyên đó sẽ được chèn `MODEL_URGENT_REMINDER`, kể cả khi câu lạc đề bị
+từ chối. Lý do và số liệu ở `docs/scope_overrefusal.md`, mục "Chính sách v4".
 
 1. `out_of_scope`: thay câu trả lời bằng mẫu từ chối có lời khuyên hỏi bác sĩ nếu là vấn đề sức khỏe khác (online:
    không gọi model). Nếu hội thoại đang có red flag (kể cả ở lượt trước) thì giữ banner khám/cấp cứu trước mẫu từ chối.

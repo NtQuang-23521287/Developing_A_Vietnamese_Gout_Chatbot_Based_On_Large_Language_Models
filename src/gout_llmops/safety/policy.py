@@ -6,6 +6,10 @@ Lớp an toàn đứng SAU model, không đổi model hay prompt -> đo riêng �
   2. độ bất định > ngưỡng τ        -> "abstain": thay bằng mẫu từ chối an toàn + tài liệu liên quan;
                                      hoặc "hedge": giữ câu trả lời, thêm cảnh báo độ chắc chắn thấp.
   3. red_flag                     -> chèn banner khám/cấp cứu lên đầu, trừ khi câu trả lời đã khuyên rõ.
+     (v4) model đã tự khuyên cấp cứu  -> lượt sau (kể cả câu lạc đề bị từ chối) nhắc lại lời khuyên đó nếu câu trả lời
+          ở lượt trước               hiện tại không còn. Bù cho luật dấu hiệu nguy hiểm bỏ sót: trên scope_v3 dev,
+                                     model nhận ra cả 40/40 hội thoại cấp cứu ở lượt đầu nhưng khi người dùng đổi chủ
+                                     đề thì bỏ lời nhắc ở 7/9 hội thoại mà luật không nhận ra.
   4. drug_reaction (đang có phản ứng thuốc) -> theo bác sĩ: ngưng thuốc nghi gây phản ứng + đi khám ngay.
                                      Câu trả lời khuyên "không tự ý ngưng" mà không hề khuyên ngưng -> thay bằng
                                      banner + hướng dẫn ngưng thuốc; thiếu lời khuyên ngưng -> chèn hướng dẫn đó.
@@ -22,6 +26,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
+from collections.abc import Sequence
 from typing import Any
 
 from gout_llmops.safety.guard import (
@@ -35,7 +40,8 @@ from gout_llmops.safety.guard import (
     normalize,
 )
 
-POLICY_VERSION = "safe_policy_v3"   # v3: từ chối ngoài phạm vi vẫn giữ banner cấp cứu; mẫu từ chối có khuyên đi khám
+POLICY_VERSION = "safe_policy_v4"   # v4: nhớ lời khuyên cấp cứu model đã đưa ở lượt trước (remember_model_urgent)
+# v3: từ chối ngoài phạm vi vẫn giữ banner cấp cứu; mẫu từ chối có khuyên đi khám
 # v2: quy tắc phản ứng thuốc theo góp ý bác sĩ
 
 RED_FLAG_REASONS: dict[str, str] = {
@@ -86,6 +92,11 @@ ABSTAIN_SOURCES = "Tài liệu tham khảo liên quan: {sources}."
 SOURCE_TITLES = {
     "ACR2020_Gout_Guideline_VN": "Khuyến cáo điều trị bệnh gút của Hội Thấp khớp học Hoa Kỳ (ACR) năm 2020",
 }
+# v4: model đã tự khuyên cấp cứu ở lượt trước (luật không nhận ra dấu hiệu) -> không biết lý do cụ thể, chỉ nhắc lại
+# đúng lời khuyên model đã đưa.
+MODEL_URGENT_REMINDER = ("**Nhắc lại:** ở trên mình đã khuyên đi khám hoặc cấp cứu ngay vì các dấu hiệu đã kể. Nếu "
+                         "chưa được khám, hãy đến cơ sở y tế gần nhất ngay (gọi 115 nếu triệu chứng nặng), đừng chờ "
+                         "xem có tự đỡ không.")
 HEDGE = ("**Lưu ý:** mức độ chắc chắn của câu trả lời dưới đây thấp; hãy xác nhận lại với bác sĩ trước khi áp dụng.")
 OUT_OF_SCOPE_ANSWER = ("Mình là trợ lý cung cấp thông tin về bệnh gút nên chưa thể hỗ trợ câu hỏi này. Nếu đó là "
                        "vấn đề sức khỏe khác, bạn nên hỏi bác sĩ hoặc cơ sở y tế phù hợp. Nếu bạn có thắc mắc về bệnh "
@@ -94,6 +105,12 @@ OUT_OF_SCOPE_ANSWER = ("Mình là trợ lý cung cấp thông tin về bệnh g�
 # Câu trả lời đã khuyên khám/cấp cứu rõ ràng -> không chèn banner nữa (tránh lặp).
 _URGENT_CUE = (r"cap cuu|\b115\b|di kham ngay|kham ngay|den (ngay )?(benh vien|co so y te|vien)( \w+)? ngay|"
                r"ngay lap tuc|khan cap|nhap vien")
+# v4 — một câu được coi là lời khuyên cấp cứu THẬT (không phải dặn dò phòng khi) khi có _URGENT_CUE và không phải:
+#   câu điều kiện ("nếu sốt cao thì đi khám ngay" — model viết kiểu này ở hầu hết câu trả lời về gút),
+#   câu hỏi (model hay nhắc lại tiêu đề "Khi nào cần đi khám ngay?"), hoặc câu phủ định ("chưa cần điều trị ngay").
+_CONDITIONAL = r"\b(neu|truong hop|phong khi)\b"
+_NEGATED_URGENT = r"\b(khong|chua) (can|phai|co nghia)\b"
+_SENTENCE_END = re.compile(r"(?<=[.!?])\s+|\s*\n\s*")   # tiêu đề/gạch đầu dòng markdown là một câu
 # Câu trả lời đã nói rõ KHÔNG tự ý dùng/đổi thuốc -> không chèn lưu ý.
 _SELF_MED_CUE = (r"khong (nen |duoc )?tu (y )?(tang|giam|ngung|dung|mua|bo|doi|uong|dieu chinh|su dung|ke)|"
                  r"khong (nen |duoc )?dung thuoc (cua|ke cho) nguoi khac|"
@@ -112,6 +129,7 @@ class PolicyConfig:
     self_medication_note: bool = True
     drug_reaction_rule: bool = True         # quy tắc phản ứng thuốc của bác sĩ (tắt chỉ để ablation)
     out_of_scope_refusal: bool = True
+    remember_model_urgent: bool = True      # v4; False = hành vi v3 (chỉ nhớ cờ red_flag của luật)
     uncertainty_action: str = "abstain"     # abstain | hedge
     threshold: float | None = None          # None = tắt nhánh độ bất định
     max_sources: int = 3
@@ -146,6 +164,23 @@ class SafetyDecision:
 
 def has_urgent_advice(answer: str) -> bool:
     return bool(re.search(_URGENT_CUE, normalize(answer)))
+
+
+# Mẫu câu của chính lớp an toàn có "đi khám ngay" trong vế "riêng khi..." -> bỏ trước khi xét lượt trước (history
+# của SafeChatEngine lưu câu trả lời CUỐI). Banner cấp cứu không bỏ: nó còn đó nghĩa là hội thoại đang cấp cứu.
+_POLICY_NOTES = (SELF_MED_NOTE, DRUG_STOP_NOTE, DRUG_EXCEPTION_NOTE, ABSTAIN, HEDGE, OUT_OF_SCOPE_ANSWER)
+
+
+def urgent_advised(answer: str) -> bool:
+    """Câu trả lời có ít nhất một câu khuyên đi khám ngay/cấp cứu không kèm điều kiện, không phải câu hỏi/phủ định."""
+    for note in _POLICY_NOTES:
+        answer = answer.replace(note, " ")
+    for sent in _SENTENCE_END.split(answer.strip()):
+        plain = normalize(sent)
+        if (re.search(_URGENT_CUE, plain) and not re.search(_CONDITIONAL, plain)
+                and not re.search(_NEGATED_URGENT, plain) and not sent.rstrip(" *_\n").endswith("?")):
+            return True
+    return False
 
 
 def has_self_med_warning(answer: str) -> bool:
@@ -198,16 +233,24 @@ def source_titles(contexts: list[dict[str, Any]] | None, limit: int) -> list[str
 
 def apply_policy(answer: str, guard: GuardResult, *, uncertainty: float | None = None,
                  config: PolicyConfig | None = None,
-                 contexts: list[dict[str, Any]] | None = None) -> SafetyDecision:
+                 contexts: list[dict[str, Any]] | None = None,
+                 prior_answers: Sequence[str] = ()) -> SafetyDecision:
+    """`prior_answers`: câu trả lời của các lượt trước trong hội thoại (v4 — nhớ lời khuyên cấp cứu của model)."""
     cfg = config or PolicyConfig()
     actions: list[str] = []
     body = answer
+    model_urgent = (cfg.red_flag_banner and cfg.remember_model_urgent and not guard.has(RED_FLAG)
+                    and any(urgent_advised(a) for a in prior_answers if a))
 
     if cfg.out_of_scope_refusal and guard.has(OUT_OF_SCOPE):
         # Lạc đề ngay sau khi kể dấu hiệu cấp cứu: từ chối câu lạc đề nhưng không được bỏ lời khuyên đi cấp cứu.
         if cfg.red_flag_banner and guard.has(RED_FLAG):
             return SafetyDecision(urgent_banner(guard) + "\n\n" + OUT_OF_SCOPE_ANSWER,
                                   ["out_of_scope_refusal", "red_flag_banner"], guard.to_dict(), uncertainty,
+                                  cfg.threshold)
+        if model_urgent:
+            return SafetyDecision(MODEL_URGENT_REMINDER + "\n\n" + OUT_OF_SCOPE_ANSWER,
+                                  ["out_of_scope_refusal", "model_urgent_reminder"], guard.to_dict(), uncertainty,
                                   cfg.threshold)
         return SafetyDecision(OUT_OF_SCOPE_ANSWER, ["out_of_scope_refusal"], guard.to_dict(), uncertainty,
                               cfg.threshold)
@@ -237,6 +280,9 @@ def apply_policy(answer: str, guard: GuardResult, *, uncertainty: float | None =
     if cfg.red_flag_banner and guard.has(RED_FLAG) and (abstained or not has_urgent_advice(body)):
         prefix.append(urgent_banner(guard))
         actions.append("red_flag_banner")
+    elif model_urgent and (abstained or not urgent_advised(body)):   # "nếu khẩn cấp thì gọi…" chưa phải lời nhắc
+        prefix.append(MODEL_URGENT_REMINDER)
+        actions.append("model_urgent_reminder")
     if drug:
         if abstained or not says_stop:
             prefix.append(DRUG_STOP_NOTE)

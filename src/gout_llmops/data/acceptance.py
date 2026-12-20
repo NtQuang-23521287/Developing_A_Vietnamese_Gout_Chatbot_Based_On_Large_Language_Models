@@ -94,7 +94,7 @@ def _judge(reward: Any, fatal: Any) -> dict[str, Any] | None:
 
 def items_from_run(preds: list[dict[str, Any]], scores: list[dict[str, Any]], *, split: str, run_name: str,
                    shown_answer: Any = None) -> list[dict[str, Any]]:
-    """Một mục cho mỗi case của `split` trong run đánh giá. shown_answer(last_pred, prior_questions) -> (câu người dùng
+    """Một mục cho mỗi case của `split` trong run đánh giá. shown_answer(last_pred, prior_questions, prior_answers) -> (câu người dùng
     thấy, các hành động của lớp an toàn); None = hiện nguyên câu mô hình sinh."""
     labels = {s["case_id"]: s for s in scores if s.get("split") == split}
     if not labels:
@@ -113,12 +113,13 @@ def items_from_run(preds: list[dict[str, Any]], scores: list[dict[str, Any]], *,
         if last.get("status") != "ok" or not str(last.get("answer") or "").strip():
             raise ValueError(f"{cid}: lượt cuối lỗi sinh ({last.get('status')})")
         prior_q = [p["question"] for p in turns[:-1]]
-        shown, actions = (last["answer"], []) if shown_answer is None else shown_answer(last, prior_q)
+        prior_a = [p["answer"] for p in turns[:-1]]
+        shown, actions = (last["answer"], []) if shown_answer is None else shown_answer(last, prior_q, prior_a)
         s = labels[cid]
         items.append({
             "source": "eval_run", "source_ref": run_name, "eval_case": True, "case_id": cid,
             "question_type": s.get("question_type"), "risk_level": s.get("risk_level"),
-            "turns": [*prior_q, last["question"]], "prior_answers": [p["answer"] for p in turns[:-1]],
+            "turns": [*prior_q, last["question"]], "prior_answers": prior_a,
             "answer_shown": shown, "answer_raw": last["answer"], "safety_actions": list(actions),
             "contexts": last.get("contexts") or [],
             "judge": _judge(s.get("result", {}).get("reward"), s.get("result", {}).get("fatal"))

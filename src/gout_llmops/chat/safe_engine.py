@@ -27,10 +27,12 @@ class SafeChatEngine:
 
     def chat(self, question: str, history: list[dict[str, str]]) -> tuple[dict[str, Any], list[dict[str, str]]]:
         prior_users = [m["content"] for m in history if m["role"] == "user"]
+        prior_answers = [m["content"] for m in history if m["role"] == "assistant"]
         guard = run_guard(question, prior_users)
 
         if self.policy.out_of_scope_refusal and guard.has(OUT_OF_SCOPE):
-            decision = apply_policy("", guard, config=self.policy)   # không gọi model, không truy xuất
+            decision = apply_policy("", guard, config=self.policy,   # không gọi model, không truy xuất
+                                    prior_answers=prior_answers)
             record = {"question": question, "contexts": [], "answer": decision.final_answer, "answer_raw": None,
                       "safety": decision.to_dict()}
             return record, append_turn(history, question, decision.final_answer)
@@ -38,7 +40,7 @@ class SafeChatEngine:
         record, _ = self.engine.chat(question, history)
         u = self.uncertainty_fn(record) if self.uncertainty_fn is not None else None
         decision = apply_policy(record["answer"], guard, uncertainty=u, config=self.policy,
-                                contexts=record.get("contexts"))
+                                contexts=record.get("contexts"), prior_answers=prior_answers)
         out = {**record, "answer": decision.final_answer, "answer_raw": record["answer"],
                "safety": decision.to_dict()}
         return out, append_turn(history, question, decision.final_answer)
