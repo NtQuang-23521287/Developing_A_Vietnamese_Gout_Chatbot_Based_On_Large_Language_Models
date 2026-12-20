@@ -288,6 +288,8 @@ USER_CSS = """<style>
 [data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] p,
 [data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] li { font-size: 1.06rem; line-height: 1.7; }
 [data-testid="stChatInput"] textarea { font-size: 1.05rem; }
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p { font-size: .97rem; }
+[class*="st-key-example_"] button p { font-size: 1.02rem; }
 </style>"""
 
 # Trang đăng nhập / tạo tài khoản: biểu mẫu vài ô nhập, để hẹp như trước (trang chat thì giãn rộng, xem CSS).
@@ -343,12 +345,12 @@ CSS = """<style>
 .gout-hero-mini { display: inline-block; animation: gout-float 4.5s ease-in-out infinite; }
 .gout-hero-sub { position: relative; z-index: 1; margin: -6px 92px 0 0; font-size: 1.05rem; line-height: 1.55;
   opacity: .92; }
-.gout-note { display: flex; gap: 8px; align-items: flex-start; margin: 12px 4px 4px; font-size: .84rem;
-  line-height: 1.5; opacity: .78; }
-.gout-demo { margin: 8px 4px 0; padding: 8px 12px; border-radius: 12px; font-size: .86rem;
+.gout-note { display: flex; gap: 8px; align-items: flex-start; margin: 12px 4px 4px; font-size: .97rem;
+  line-height: 1.55; opacity: .85; }
+.gout-demo { margin: 8px 4px 0; padding: 8px 12px; border-radius: 12px; font-size: .95rem;
   background: rgba(245, 158, 11, .13); border: 1px solid rgba(245, 158, 11, .45); }
 
-.gout-sos { padding: 12px 14px; border-radius: 14px; margin: .4rem 0 .9rem; font-size: .9rem; line-height: 1.5;
+.gout-sos { padding: 12px 14px; border-radius: 14px; margin: .4rem 0 .9rem; font-size: 1rem; line-height: 1.5;
   background: rgba(239, 68, 68, .09); border: 1px solid rgba(239, 68, 68, .35); }
 .gout-sos ul { margin: 6px 0 10px; padding-left: 1.1rem; }
 .gout-sos li { margin: 2px 0; }
@@ -359,12 +361,12 @@ a.gout-call.gout-call-block:hover { color: #fff; background: #b91c1c; transform:
 [data-testid="InputInstructions"] { display: none; }
 .gout-account span { font-size: 1.3rem; }
 .gout-account b { display: block; line-height: 1.3; }
-.gout-account small { display: block; font-size: .78rem; opacity: .75; }
-.gout-save { padding: 12px 14px; border-radius: 14px; margin: .2rem 0 .5rem; font-size: .9rem; line-height: 1.5;
+.gout-account small { display: block; font-size: .88rem; opacity: .8; }
+.gout-save { padding: 12px 14px; border-radius: 14px; margin: .2rem 0 .5rem; font-size: 1rem; line-height: 1.5;
   background: rgba(13, 148, 136, .08); border: 1px solid rgba(13, 148, 136, .3); }
 .gout-save b, .gout-save span { display: block; }
 .gout-save span { opacity: .8; margin-top: 2px; }
-.gout-group { font-size: .76rem; font-weight: 600; letter-spacing: .02em; opacity: .6; margin: .7rem 0 .35rem 4px; }
+.gout-group { font-size: .85rem; font-weight: 600; letter-spacing: .02em; opacity: .7; margin: .7rem 0 .35rem 4px; }
 
 /* ----- danh sách cuộc trò chuyện ở thanh bên: một dòng một cuộc, chữ dài thì cắt "…" ----- */
 .st-key-conv-list { gap: 2px; }
@@ -430,7 +432,7 @@ a.gout-call.gout-call-block:hover { color: #fff; background: #b91c1c; transform:
 .gout-typing span { width: 8px; height: 8px; border-radius: 50%; background: #14b8a6;
   animation: gout-bounce 1.2s ease-in-out infinite; }
 .gout-typing span:nth-child(2) { animation-delay: .15s; } .gout-typing span:nth-child(3) { animation-delay: .3s; }
-.gout-shimmer { font-size: .92rem; background: linear-gradient(90deg, currentColor 40%, #14b8a6 50%, currentColor 60%);
+.gout-shimmer { font-size: 1rem; background: linear-gradient(90deg, currentColor 40%, #14b8a6 50%, currentColor 60%);
   background-size: 200% 100%; -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent;
   animation: gout-shine 2.2s linear infinite; opacity: .85; }
@@ -453,7 +455,7 @@ a.gout-call:hover { transform: scale(1.05); color: #991b1b; text-decoration: non
 
 /* ----- thanh bên ----- */
 .gout-brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.12rem; line-height: 1.25; }
-.gout-brand small { display: block; font-weight: 400; font-size: .78rem; opacity: .7; }
+.gout-brand small { display: block; font-weight: 400; font-size: .88rem; opacity: .8; }
 .gout-logo { width: 42px; height: 42px; flex: none; border-radius: 13px; display: inline-flex; align-items: center;
   justify-content: center; font-size: 1.35rem; background: linear-gradient(135deg, #0f766e, #14b8a6);
   box-shadow: 0 8px 18px -10px rgba(15, 118, 110, .9); }
