@@ -539,11 +539,14 @@ if question:
             data = None
             slot.error(USER_ERROR if USER else f"Chưa trả lời được: {e}", icon=":material/error:")
         if data:
-            slot.empty()
             msg = {"role": "assistant", "content": data["answer"],
                    "meta": {**data, "question": question, "history": turns}}
             st.session_state.messages.append(msg)
-            render_assistant(msg, show_details, review_mode, reviewer, stream=True)
+            # Vẽ câu trả lời vào chính ô "đang chờ" (phần tử đầu tiên của khung). Vẽ thành phần tử thứ hai thì ở câu hỏi
+            # tiếp theo, khi khung này được vẽ lại từ lịch sử, Streamlit giữ bản cũ mờ bên dưới suốt lúc chờ mô hình
+            # (người dùng thấy câu trả lời bị lặp hai lần).
+            with slot.container():
+                render_assistant(msg, show_details, review_mode, reviewer, stream=True)
             save_conversation()
     if not data:
         st.session_state.messages.pop()   # bỏ câu hỏi lỗi để hỏi lại không bị lặp trong lịch sử
