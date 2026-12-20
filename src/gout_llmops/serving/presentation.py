@@ -295,11 +295,15 @@ CSS = """<style>
 
 [data-testid="stMainBlockContainer"] { padding-top: 4.4rem; }
 
-/* ----- thanh bên: rộng 360px thay vì 300px mặc định để chữ ít xuống dòng. Chỉ trên màn máy tính và khi đang mở
-   (thu gọn vẫn như thường); kéo mép vẫn nới rộng thêm được. Điện thoại giữ cách Streamlit hiện thanh bên. ----- */
-@media (min-width: 1024px) {
-  [data-testid="stSidebar"][aria-expanded="true"] { min-width: 360px; }
-}
+/* ----- thanh bên: các nhóm (st-key-sb-*: đầu trang, lưu trò chuyện, cấp cứu, tài khoản) cách xa nhau, trong nhóm
+   gần nhau; khung thanh bên cao hơn nội dung thì các nhóm dàn đều theo chiều dọc thay vì dồn lên đầu ----- */
+[data-testid="stSidebarUserContent"] { padding-bottom: 1.5rem; }
+[data-testid="stSidebarUserContent"] > div > [data-testid="stVerticalBlock"] { gap: 2rem;
+  min-height: calc(100vh - 6.5rem); justify-content: space-between; }
+[data-testid="stSidebarUserContent"] [class*="st-key-sb-"] { gap: .85rem; }
+/* Streamlit đặt lề dưới -1rem cho mỗi khối markdown: khối HTML tự vẽ sẽ đè lên khối kế tiếp -> bỏ ở thanh bên */
+[data-testid="stSidebarUserContent"] [data-testid="stMarkdownContainer"]:has(> .gout-brand, > .gout-save, > .gout-sos,
+  > .gout-account, > .gout-status, > .gout-stats, > .gout-mode) { margin-bottom: 0; }
 
 /* ----- bố cục: trang chạy layout="wide"; nội dung và ô nhập ghim ở đáy rộng tối đa 1200px, canh giữa (màn rất rộng
    thì dòng chữ không dài quá, màn laptop thì dùng hết bề ngang). Điện thoại giữ lề mặc định của Streamlit. ----- */
@@ -337,22 +341,22 @@ CSS = """<style>
 .gout-demo { margin: 8px 4px 0; padding: 8px 12px; border-radius: 12px; font-size: .95rem;
   background: rgba(245, 158, 11, .13); border: 1px solid rgba(245, 158, 11, .45); }
 
-.gout-sos { padding: 12px 14px; border-radius: 14px; margin: .4rem 0 .9rem; font-size: 1rem; line-height: 1.5;
+.gout-sos { padding: 14px 16px; border-radius: 14px; margin: 0; font-size: 1rem; line-height: 1.5;
   background: rgba(239, 68, 68, .09); border: 1px solid rgba(239, 68, 68, .35); }
 .gout-sos ul { margin: 6px 0 10px; padding-left: 1.1rem; }
-.gout-sos li { margin: 2px 0; }
+.gout-sos li { margin: 5px 0; }
 a.gout-call.gout-call-block { display: block; text-align: center; background: #dc2626; color: #fff; }
 a.gout-call.gout-call-block:hover { color: #fff; background: #b91c1c; transform: none; }
-.gout-account { display: flex; align-items: center; gap: 10px; margin-bottom: .6rem; }
+.gout-account { display: flex; align-items: center; gap: 10px; }
 /* gợi ý phím tắt tiếng Anh của Streamlit ("Press Enter to submit form") */
 [data-testid="InputInstructions"] { display: none; }
 .gout-account span { font-size: 1.3rem; }
 .gout-account b { display: block; line-height: 1.3; }
 .gout-account small { display: block; font-size: .88rem; opacity: .8; }
-.gout-save { padding: 12px 14px; border-radius: 14px; margin: .2rem 0 .5rem; font-size: 1rem; line-height: 1.5;
+.gout-save { padding: 14px 16px; border-radius: 14px; margin: 0; font-size: 1rem; line-height: 1.5;
   background: rgba(13, 148, 136, .08); border: 1px solid rgba(13, 148, 136, .3); }
 .gout-save b, .gout-save span { display: block; }
-.gout-save span { opacity: .8; margin-top: 2px; }
+.gout-save span { opacity: .8; margin-top: 4px; }
 .gout-group { font-size: .85rem; font-weight: 600; letter-spacing: .02em; opacity: .7; margin: .7rem 0 .35rem 4px; }
 
 /* ----- danh sách cuộc trò chuyện ở thanh bên: một dòng một cuộc, chữ dài thì cắt "…" ----- */
@@ -372,7 +376,7 @@ a.gout-call.gout-call-block:hover { color: #fff; background: #b91c1c; transform:
 .st-key-conv-list [data-testid="stPopoverButton"] div[aria-hidden="true"] { display: none; }   /* mũi tên ⌄ */
 
 .gout-mode { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: .8rem; font-weight: 600;
-  margin-bottom: .8rem; background: rgba(124, 58, 237, .14); border: 1px solid rgba(124, 58, 237, .4); }
+  background: rgba(124, 58, 237, .14); border: 1px solid rgba(124, 58, 237, .4); }
 
 /* ----- lưới thẻ gợi ý: theo bề ngang khung chứa (container query), không theo cửa sổ, vì thanh bên có thể đóng mở:
    rộng thì 4 thẻ một hàng, vừa thì 2 x 2, hẹp thì 1 cột ----- */
@@ -447,7 +451,7 @@ a.gout-call:hover { transform: scale(1.05); color: #991b1b; text-decoration: non
   justify-content: center; font-size: 1.35rem; background: linear-gradient(135deg, #0f766e, #14b8a6);
   box-shadow: 0 8px 18px -10px rgba(15, 118, 110, .9); }
 .gout-status { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 14px;
-  border: 1px solid; margin-bottom: .9rem; }
+  border: 1px solid; }
 .gout-status b { display: block; line-height: 1.3; }
 .gout-status small { display: block; font-size: .78rem; opacity: .75; }
 .gout-dot { width: 11px; height: 11px; flex: none; border-radius: 50%; animation: gout-pulse 2s ease-out infinite; }
@@ -457,7 +461,7 @@ a.gout-call:hover { transform: scale(1.05); color: #991b1b; text-decoration: non
 .gout-status-wait .gout-dot { background: #f59e0b; --gout-pulse: rgba(245, 158, 11, .6); }
 .gout-status-err { background: rgba(239, 68, 68, .12); border-color: rgba(239, 68, 68, .45); }
 .gout-status-err .gout-dot { background: #ef4444; --gout-pulse: rgba(239, 68, 68, .6); }
-.gout-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: .9rem; }
+.gout-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .gout-stats div { padding: 8px 12px; border-radius: 12px; background: rgba(20, 184, 166, .10);
   border: 1px solid rgba(20, 184, 166, .28); animation: gout-in .35s ease-out both; }
 .gout-stats b { display: block; font-size: 1.35rem; line-height: 1.2; }
