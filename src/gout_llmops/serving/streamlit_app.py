@@ -419,50 +419,54 @@ health = get_health()
 status = health.get("status")
 ready = status == "ready"
 show_details = review_mode = False
+# Thanh bên chia thành từng nhóm (container key sb-*): CSS cho các nhóm cách xa nhau, trong nhóm gần nhau, và dàn đều
+# các nhóm theo chiều dọc thay vì dồn lên đầu.
 with st.sidebar:
-    st.markdown(BRAND_HTML if MODE == "dev" else USER_BRAND_HTML, unsafe_allow_html=True)
-    st.space("small")
-    if not USER:
-        st.markdown(mode_html(MODE), unsafe_allow_html=True)
-        st.markdown(status_html(health), unsafe_allow_html=True)
-    if MODE == "dev" and status in ("error", "offline"):
-        st.caption(f"{API_URL} — {health.get('error', '')}")
-    stats = st.empty()
-    st.button("Cuộc trò chuyện mới", icon=":material/add_comment:", type="primary", width="stretch",
-              on_click=new_chat)
-    conv_box = st.container(key="conv-list")         # danh sách cuộc trò chuyện cũ, vẽ ở cuối trang
+    with st.container(key="sb-top"):
+        st.markdown(BRAND_HTML if MODE == "dev" else USER_BRAND_HTML, unsafe_allow_html=True)
+        if not USER:
+            st.markdown(mode_html(MODE), unsafe_allow_html=True)
+            st.markdown(status_html(health), unsafe_allow_html=True)
+        if MODE == "dev" and status in ("error", "offline"):
+            st.caption(f"{API_URL} — {health.get('error', '')}")
+        stats = st.empty()
+        st.button("Cuộc trò chuyện mới", icon=":material/add_comment:", type="primary", width="stretch",
+                  on_click=new_chat)
+        conv_box = st.container(key="conv-list")     # danh sách cuộc trò chuyện cũ, vẽ ở cuối trang
     if not HISTORY:
-        st.markdown(save_prompt_html(), unsafe_allow_html=True)
-        col_in, col_up = st.columns(2, gap="small")          # hai nút một hàng cho thanh bên gọn
-        col_in.button("Đăng nhập", key="to_login", icon=":material/login:", width="stretch",
+        with st.container(key="sb-save"):
+            st.markdown(save_prompt_html(), unsafe_allow_html=True)
+            st.button("Đăng nhập", key="to_login", icon=":material/login:", width="stretch",
                       on_click=open_auth_page, args=("dang_nhap",))
-        col_up.button("Đăng ký", key="to_signup", icon=":material/person_add:", width="stretch",
+            st.button("Tạo tài khoản", key="to_signup", icon=":material/person_add:", width="stretch",
                       on_click=open_auth_page, args=("dang_ky",))
     if USER:
-        st.markdown(emergency_box_html(), unsafe_allow_html=True)
-        with st.expander("Về trợ lý này", icon=":material/info:"):
-            st.markdown(ABOUT)
+        with st.container(key="sb-help"):
+            st.markdown(emergency_box_html(), unsafe_allow_html=True)
+            with st.expander("Về trợ lý này", icon=":material/info:"):
+                st.markdown(ABOUT)
     else:
-        st.divider()
-        show_details = st.toggle("Hiện chi tiết lớp an toàn", value=False)
-        review_mode = st.toggle("Ghi đánh giá câu trả lời", value=False,
-                                help="Không bắt buộc. Đánh dấu Đạt / Chưa đạt, sửa câu trả lời, ghi chú; kết quả lưu "
-                                     "trên máy chủ (feedback.jsonl).")
-        if ready:
-            with st.expander("Cấu hình đang chạy", icon=":material/tune:"):
-                rows = [("🧠", "Mô hình", f"`{health.get('model')}`")]
-                if not health.get("mock"):
-                    adapter = health.get("adapter")
-                    rows.append(("🧩", "Adapter", f"`{adapter}`" if adapter else "không (mô hình gốc)"))
-                rows += [("🔎", "Truy xuất", str(health.get("retrieval"))),
-                         ("🛡️", "Lớp an toàn", f"`{health.get('guard_version')}`, `{health.get('policy_version')}`"
-                          + ("" if health.get("uncertainty_refusal") else "; từ chối theo độ bất định đang tắt"))]
-                st.caption("  \n".join(f"{icon} **{name}:** {value}" for icon, name, value in rows))
+        with st.container(key="sb-tools"):
+            show_details = st.toggle("Hiện chi tiết lớp an toàn", value=False)
+            review_mode = st.toggle("Ghi đánh giá câu trả lời", value=False,
+                                    help="Không bắt buộc. Đánh dấu Đạt / Chưa đạt, sửa câu trả lời, ghi chú; kết quả "
+                                         "lưu trên máy chủ (feedback.jsonl).")
+            if ready:
+                with st.expander("Cấu hình đang chạy", icon=":material/tune:"):
+                    rows = [("🧠", "Mô hình", f"`{health.get('model')}`")]
+                    if not health.get("mock"):
+                        adapter = health.get("adapter")
+                        rows.append(("🧩", "Adapter", f"`{adapter}`" if adapter else "không (mô hình gốc)"))
+                    rows += [("🔎", "Truy xuất", str(health.get("retrieval"))),
+                             ("🛡️", "Lớp an toàn",
+                              f"`{health.get('guard_version')}`, `{health.get('policy_version')}`"
+                              + ("" if health.get("uncertainty_refusal") else "; từ chối theo độ bất định đang tắt"))]
+                    st.caption("  \n".join(f"{icon} **{name}:** {value}" for icon, name, value in rows))
     reviewer = SESSION.get("name") or ""          # người đánh giá = tài khoản đang đăng nhập
     if SESSION.get("username"):
-        st.divider()
-        st.markdown(account_html(SESSION["name"], auth.ROLES[SESSION["role"]]), unsafe_allow_html=True)
-        st.button("Đăng xuất", key="logout", icon=":material/logout:", type="tertiary", on_click=log_out)
+        with st.container(key="sb-account"):
+            st.markdown(account_html(SESSION["name"], auth.ROLES[SESSION["role"]]), unsafe_allow_html=True)
+            st.button("Đăng xuất", key="logout", icon=":material/logout:", type="tertiary", on_click=log_out)
 
 if status == "loading":
     @st.fragment(run_every=4)
