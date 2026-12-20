@@ -292,6 +292,11 @@ USER_CSS = """<style>
 [data-testid="stChatInput"] textarea { font-size: 1.05rem; }
 </style>"""
 
+# Trang đăng nhập / tạo tài khoản: biểu mẫu vài ô nhập, để hẹp như trước (trang chat thì giãn rộng, xem CSS).
+AUTH_CSS = """<style>
+[data-testid="stMainBlockContainer"] { max-width: calc(640px + 6rem); }
+</style>"""
+
 # Bộ chọn dựa trên data-testid / aria-label của Streamlit 1.65 và lớp st-key-<key> của container có key.
 CSS = """<style>
 @keyframes gout-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
@@ -308,6 +313,15 @@ CSS = """<style>
   20%, 40% { transform: rotate(14deg); } }
 
 [data-testid="stMainBlockContainer"] { padding-top: 4.4rem; }
+
+/* ----- bố cục: trang chạy layout="wide"; nội dung và ô nhập ghim ở đáy rộng tối đa 1200px, canh giữa (màn rất rộng
+   thì dòng chữ không dài quá, màn laptop thì dùng hết bề ngang). Điện thoại giữ lề mặc định của Streamlit. ----- */
+[data-testid="stMainBlockContainer"], [data-testid="stBottomBlockContainer"] { max-width: calc(1200px + 6rem);
+  margin-left: auto; margin-right: auto; }
+@media (min-width: 641px) {
+  [data-testid="stMainBlockContainer"], [data-testid="stBottomBlockContainer"] { padding-left: 3rem;
+    padding-right: 3rem; }
+}
 
 /* ----- banner đầu trang ----- */
 .gout-hero { position: relative; overflow: hidden; border-radius: 22px; padding: 24px 28px 22px; color: #fff;
@@ -373,6 +387,14 @@ a.gout-call.gout-call-block:hover { color: #fff; background: #b91c1c; transform:
 .gout-mode { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: .8rem; font-weight: 600;
   margin-bottom: .8rem; background: rgba(124, 58, 237, .14); border: 1px solid rgba(124, 58, 237, .4); }
 
+/* ----- lưới thẻ gợi ý: theo bề ngang khung chứa (container query), không theo cửa sổ, vì thanh bên có thể đóng mở:
+   rộng thì 4 thẻ một hàng, vừa thì 2 x 2, hẹp thì 1 cột ----- */
+.st-key-examples { width: 100%; container-type: inline-size; }
+.st-key-example-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+@container (min-width: 1080px) { .st-key-example-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@container (max-width: 520px) { .st-key-example-grid { grid-template-columns: minmax(0, 1fr); } }
+.st-key-example-grid > div, .st-key-example-grid .stButton, .st-key-example-grid button { height: 100%; }
+
 /* ----- nút gợi ý ở màn hình đầu: cả nút là một thẻ ----- */
 [class*="st-key-example_"] button { justify-content: flex-start; align-items: center; gap: 12px; text-align: left;
   min-height: 84px; padding: 12px 16px; border-radius: 16px; transition: transform .18s ease, box-shadow .18s ease;
@@ -397,8 +419,8 @@ a.gout-call.gout-call-block:hover { color: #fff; background: #b91c1c; transform:
 /* ----- bong bóng chat ----- */
 [data-testid="stChatMessage"] { background: transparent; }
 [data-testid="stChatMessage"]:has([aria-label="Chat message from user"]) { flex-direction: row-reverse; }
-[aria-label="Chat message from user"] [data-testid="stMarkdownContainer"] { width: fit-content; max-width: 88%;
-  margin-left: auto; padding: 10px 16px; border-radius: 18px 18px 4px 18px; color: #fff;
+[aria-label="Chat message from user"] [data-testid="stMarkdownContainer"] { width: fit-content;
+  max-width: min(88%, 760px); margin-left: auto; padding: 10px 16px; border-radius: 18px 18px 4px 18px; color: #fff;
   background: linear-gradient(135deg, #115e59, #0f766e); box-shadow: 0 8px 18px -12px rgba(15, 118, 110, .9); }
 [aria-label="Chat message from user"] [data-testid="stMarkdownContainer"] * { color: #fff; }
 [aria-label="Chat message from user"] [data-testid="stMarkdownContainer"] p:last-child { margin-bottom: 0; }
