@@ -37,6 +37,7 @@ if str(_SRC) not in sys.path:          # chạy được bằng `streamlit run` 
 from gout_llmops.serving import auth, history  # noqa: E402
 from gout_llmops.serving.presentation import (  # noqa: E402
     ABOUT,
+    AUTH_CSS,
     BRAND_HTML,
     CONSENT,
     CSS,
@@ -81,7 +82,8 @@ TIMEOUT = float(os.environ.get("GOUT_API_TIMEOUT", "300"))
 TYPING = os.environ.get("GOUT_UI_TYPING", "1") != "0"
 AVATAR = {"user": ":material/person:", "assistant": "🩺"}
 
-st.set_page_config(page_title="Trợ lý bệnh gút", page_icon="🩺", layout="centered")
+# "wide" để khung chat dùng hết bề ngang màn hình; CSS giới hạn độ rộng tối đa để dòng chữ không quá dài.
+st.set_page_config(page_title="Trợ lý bệnh gút", page_icon="🩺", layout="wide")
 st.html(CSS)
 st.session_state.setdefault("messages", [])          # {"role", "content", "meta"?}
 st.session_state.setdefault("feedback_saved", {})    # message_id -> feedback_id
@@ -136,7 +138,7 @@ def log_out() -> None:
 
 
 def auth_page() -> None:
-    st.html(USER_CSS)
+    st.html(USER_CSS + AUTH_CSS)
     st.markdown(hero_html(compact=True, user=True), unsafe_allow_html=True)
     st.button("Quay lại hỏi đáp", key="auth_back", icon=":material/arrow_back:", type="tertiary",
               on_click=close_auth_page)
@@ -508,11 +510,11 @@ with st.chat_message("assistant", avatar=AVATAR["assistant"]):
 if not started:
     with st.container(key="start-input"):
         st.chat_input(PLACEHOLDER, key="chat_input", disabled=not ready)
-    for row in range(0, len(EXAMPLES), 2):        # từng hàng 2 thẻ: trên điện thoại xếp dọc vẫn đúng thứ tự
-        for col, k in zip(st.columns(2, gap="small"), range(row, min(row + 2, len(EXAMPLES))), strict=False):
-            ex = EXAMPLES[k]
-            col.button(example_label(ex), key=f"example_{ex.tone}_{k}", icon=ex.icon, wrap=True, width="stretch",
-                       disabled=not ready, on_click=ask_example, args=(ex.question,))
+    # Lưới thẻ gợi ý (CSS): màn rộng 4 thẻ một hàng, vừa thì 2 x 2, điện thoại 1 cột; thứ tự luôn giữ nguyên.
+    with st.container(key="examples"), st.container(key="example-grid"):
+        for k, ex in enumerate(EXAMPLES):
+            st.button(example_label(ex), key=f"example_{ex.tone}_{k}", icon=ex.icon, wrap=True, width="stretch",
+                      disabled=not ready, on_click=ask_example, args=(ex.question,))
 else:
     st.chat_input(PLACEHOLDER, key="chat_input", disabled=not ready)
 
