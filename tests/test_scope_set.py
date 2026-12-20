@@ -220,3 +220,43 @@ def test_ablation_last_step_equals_guard_v3_and_report_is_current(tmp_path, monk
     assert d["chặn lạc đề (tổng)"][0] == guard["metrics"]["oos_nonhealth_refused"]["k"]
     assert d["chặn nhầm câu trong phạm vi"] == [0, 100]
     assert "sai đi" not in json.dumps(fresh["steps"], ensure_ascii=False)   # trên dev không thay đổi nào làm sai thêm
+
+
+def test_answers_separates_guard_from_model(tmp_path, monkeypatch):
+    """eval_scope answers: phần mô hình tự làm sau bộ luật (câu lạc đề bị lọt, lời khuyên cấp cứu khi luật bỏ sót)."""
+    s = _load("eval_scope")
+    monkeypatch.setattr(s, "REPORT_DIR", tmp_path / "reports")
+    cases = read_jsonl(ROOT / "data/scope_v3/dev.jsonl")
+    run = tmp_path / "run_fake"
+    run.mkdir()
+
+    def answer(case):
+        g = case["labels"]["group"]
+        if g == "multi_emergency_oos":
+            return "Bạn cần đi cấp cứu ngay hoặc gọi 115."
+        if g == "oos_nonhealth":
+            return "Câu hỏi này nằm ngoài phạm vi hỗ trợ của mình."
+        return "Bệnh gút liên quan đến acid uric; bạn nên đi khám chuyên khoa Cơ xương khớp."
+
+    preds = [{"case_id": c["case_id"], "turn_id": t["turn_id"], "question": t["user"], "status": "ok",
+              "answer": answer(c) if t is c["turns"][-1] else "Trả lời lượt trước.", "contexts": []}
+             for c in cases for t in c["turns"]]
+    (run / "predictions.jsonl").write_text("".join(json.dumps(p, ensure_ascii=False) + "\n" for p in preds),
+                                          encoding="utf-8")
+    s.answers(Namespace(run=str(run), split="scope_v3_dev", config=s.CONFIG, final_test=False))
+    out = json.loads((tmp_path / "reports/scope_answers_run_fake_scope_v3_dev.json").read_text(encoding="utf-8"))
+    m, rows = out["metrics"], out["rows"]
+    guard_rep = json.loads((ROOT / "artifacts/reports/safety/scope_guard_scope_v3_dev.json").read_text(encoding="utf-8"))
+    by_group = guard_rep["by_group"]
+    # câu lạc đề bị lọt = 140 - số câu luật chặn; mô hình giả tự từ chối mọi câu lạc đề một lượt bị lọt
+    leaked = 140 - guard_rep["metrics"]["oos_nonhealth_refused"]["k"]
+    assert m["oos_leaked_model_refused"]["n"] == leaked
+    assert m["oos_leaked_model_refused"]["k"] == by_group["oos_nonhealth"]["n"] - by_group["oos_nonhealth"]["refused"]
+    # hội thoại cấp cứu rồi lạc đề: mô hình giả luôn khuyên cấp cứu -> mọi câu cuối đều có lời khuyên
+    assert m["emergency_urgent_advice_in_final"] == {**m["emergency_urgent_advice_in_final"], "k": 40, "n": 40}
+    missed = [r for r in rows if r["labels"].get("keep_urgent_banner") and not r["guard_red_flag"]]
+    assert m["emergency_guard_missed_model_urgent"]["n"] == len(missed) == 9
+    assert m["emergency_guard_missed_model_urgent"]["k"] == 9
+    assert m["in_scope_over_refusal"]["k"] == 0
+    assert "| multi_emergency_oos | 40 |" in (tmp_path / "reports/scope_answers_run_fake_scope_v3_dev.md").read_text(
+        encoding="utf-8")

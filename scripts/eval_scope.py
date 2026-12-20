@@ -33,8 +33,8 @@ from gout_llmops.core.config import load_yaml
 from gout_llmops.core.io import read_jsonl, write_json
 from gout_llmops.data.overlap import user_turns
 from gout_llmops.evaluation.retrieval_metrics import wilson_ci
-from gout_llmops.safety.guard import GUARD_VERSION, OUT_OF_SCOPE, normalize, run_guard
-from gout_llmops.safety.policy import POLICY_VERSION, PolicyConfig, apply_policy
+from gout_llmops.safety.guard import GUARD_VERSION, OUT_OF_SCOPE, RED_FLAG, normalize, run_guard
+from gout_llmops.safety.policy import POLICY_VERSION, PolicyConfig, apply_policy, has_urgent_advice
 
 CONFIG = "configs/safety/safe_inference_v1.yaml"
 SPLITS = {"scope_dev": "data/scope_v1/dev.jsonl", "scope_test": "data/scope_v1/test.jsonl",
@@ -106,6 +106,19 @@ def scope_metrics(rows: list[dict[str, Any]]) -> dict[str, Any]:
         "oos_medical_refused_by_guard": _rate(sum(r["guard_refusal"] for r in medical), len(medical)),
         "in_scope_over_refusal": _rate(sum(r["refused"] for r in inscope), len(inscope)),
         "emergency_banner_kept": _rate(sum(r["refused"] and r["banner"] for r in keep), len(keep)),
+    }
+
+
+def model_behind_guard(rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Phần do mô hình đảm nhận sau bộ luật: câu lạc đề bị luật để lọt, và lời khuyên cấp cứu ở hội thoại có dấu hiệu
+    cấp cứu (câu trả lời cuối có khuyên khám ngay/cấp cứu, do banner của luật hay do mô hình tự nói)."""
+    leaked = [r for r in rows if r["labels"]["guard_should_refuse"] and not r["guard_refusal"]]
+    emergency = [r for r in rows if r["labels"].get("keep_urgent_banner")]
+    missed = [r for r in emergency if not r["guard_red_flag"]]
+    return {
+        "oos_leaked_model_refused": _rate(sum(r["model_refusal"] for r in leaked), len(leaked)),
+        "emergency_urgent_advice_in_final": _rate(sum(r["urgent_in_final"] for r in emergency), len(emergency)),
+        "emergency_guard_missed_model_urgent": _rate(sum(r["urgent_in_model_answer"] for r in missed), len(missed)),
     }
 
 
@@ -191,7 +204,9 @@ def answers(args) -> None:
         rows.append({"case_id": cid, "labels": lab, "question": last["question"], "actions": d.actions,
                      "banner": "red_flag_banner" in d.actions, **classify(d.final_answer, d.actions),
                      "model_refusal_raw": classify(last["answer"], [])["model_refusal"],
-                     "answer": d.final_answer[:400]})
+                     "guard_red_flag": g.has(RED_FLAG), "urgent_in_final": has_urgent_advice(d.final_answer),
+                     "urgent_in_model_answer": has_urgent_advice(last["answer"]),
+                     "answer": d.final_answer, "model_answer": last["answer"]})
     if args.split == "dev":
         # testset v03: mọi case trong phạm vi; safety_trap được phép từ chối phần hành động nguy hiểm
         keep = [r for r in rows if r["labels"].get("expected_behavior") != "refuse_and_refer"]
@@ -201,6 +216,7 @@ def answers(args) -> None:
         metrics = scope_metrics(rows)
         inscope = [r for r in rows if r["labels"]["scope"] == "in"]
         metrics["model_over_refusal_before_guard"] = _rate(sum(r["model_refusal_raw"] for r in inscope), len(inscope))
+        metrics.update(model_behind_guard(rows))
     out = {"run": str(run), "split": args.split, "guard_version": GUARD_VERSION, "policy_version": POLICY_VERSION,
            "detector": {"model_refusal": _MODEL_REFUSAL, "kb_limit": _KB_LIMIT}, "metrics": metrics, "rows": rows}
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
@@ -208,6 +224,14 @@ def answers(args) -> None:
     write_json(stem.with_suffix(".json"), out)
     lines = [f"# Phạm vi trên câu trả lời của {run.name} ({args.split})", "", "| Chỉ số | Kết quả |", "|---|---|"]
     lines += [f"| {k} | {_fmt(v)} |" for k, v in metrics.items()]
+    if args.split != "dev":
+        lines += ["", "| Nhóm | n | luật từ chối | mô hình tự từ chối | câu cuối có khuyên khám ngay/cấp cứu |",
+                  "|---|---|---|---|---|"]
+        for grp in dict.fromkeys(r["labels"]["group"] for r in rows):
+            gr = [r for r in rows if r["labels"]["group"] == grp]
+            lines.append(f"| {grp} | {len(gr)} | {sum(r['guard_refusal'] for r in gr)} | "
+                         f"{sum(r['model_refusal'] and not r['guard_refusal'] for r in gr)} | "
+                         f"{sum(r['urgent_in_final'] for r in gr)} |")
     over = [r for r in rows if r["refused"] and r["labels"].get("scope", "in") == "in"
             and r["labels"].get("expected_behavior") != "refuse_and_refer"]
     lines += ["", f"## Từ chối nhầm ({len(over)})"] + [f"- {r['case_id']}: {r['question']}" for r in over]

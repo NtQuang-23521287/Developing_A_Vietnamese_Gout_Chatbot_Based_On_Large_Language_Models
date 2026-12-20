@@ -1,0 +1,22 @@
+{
+  "name": "qwen3_8b_dpo_v3_scope3",
+  "provider": "huggingface",
+  "model_id": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "trust_remote_code": true,
+  "quantization": {
+    "mode": "nf4",
+    "compute_dtype": "float16",
+    "double_quant": true
+  },
+  "generation": {
+    "do_sample": false,
+    "temperature": null,
+    "top_p": null,
+    "max_new_tokens": 512
+  },
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "adapter_path": "/content/drive/.shortcut-targets-by-id/14eYBNFS9xCumcHN00kIvMprAx8A5DYsg/KLTN/gout_llmops_work/dpo_v3_training/qwen3_8b_dpo_v3_listwise_v1"
+}
