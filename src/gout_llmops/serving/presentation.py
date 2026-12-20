@@ -49,21 +49,23 @@ EXAMPLES: tuple[Example, ...] = (
     Example(":material/emergency:", "Ngón chân cái sưng đỏ, đau dữ dội, lại sốt 39 độ thì có nguy hiểm không?", "red"),
 )
 EXAMPLE_QUESTIONS: tuple[str, ...] = tuple(e.question for e in EXAMPLES)
-DISCLAIMER = ("Mình không phải bác sĩ, nên những gì mình nói chỉ để bạn tham khảo. Nếu đau ngực, khó thở, sốt cao "
-              "hay lú lẫn thì đừng chờ hỏi ở đây, hãy gọi 115 hoặc đến bệnh viện gần nhất ngay.")
-# Banner mời hỏi, lời chào nói mình trả lời dựa vào đâu, ô nhập chỉ chỗ gõ: mỗi chỗ một ý, không lặp nhau.
-GREETING = "Chào bạn! Mình trả lời dựa trên tài liệu hướng dẫn điều trị, có ghi nguồn để bạn đọc lại."
+DISCLAIMER = ("Thông tin ở đây chỉ để bạn tham khảo, không thay thế lời khuyên của bác sĩ. Nếu bạn bị đau ngực, khó "
+              "thở, sốt cao hoặc lú lẫn, hãy gọi 115 hoặc đến cơ sở y tế gần nhất.")
+# Giọng chữ cho người bệnh: văn viết lịch sự, ấm áp; không cụt lủn, không văn nói, không nói về tài liệu hay cách
+# trợ lý hoạt động (người bệnh không quan tâm; ai muốn biết thì mở "Về trợ lý này"). Banner nói trợ lý giúp gì, lời
+# chào hỏi người dùng cần gì, ô nhập chỉ chỗ nhập: mỗi chỗ một ý, không lặp nhau.
+GREETING = "Chào bạn! Bạn hoặc người thân đang cần tìm hiểu điều gì về bệnh gút?"
 WAITING = "Đang tra cứu tài liệu và soạn câu trả lời…"
 
 # ----------------------------------------------------------------------------- chế độ người dùng
 MODE_LABELS = {"dev": "Chế độ nhóm phát triển"}
 # DPO v3 trên T4: trung bình khoảng 42 giây một câu (Chương 4, bảng chi phí sinh); GPU mạnh hơn thì nhanh hơn.
-USER_WAITING = "Bạn đợi mình chút nhé, mình đang tra tài liệu. Thường mất chừng nửa phút đến một phút…"
-USER_PLACEHOLDER = "Gõ câu hỏi của bạn…"
-USER_ERROR = "Xin lỗi bạn, mình đang trục trặc chút nên chưa trả lời được. Bạn gửi lại sau ít phút giúp mình nhé."
-USER_OFFLINE = "Mình tạm thời chưa trả lời được. Bạn quay lại sau ít phút nhé."
-USER_LOADING = "Mình đang khởi động, bạn chờ một chút nhé. Xong là trang tự cập nhật, không cần tải lại."
-MOCK_NOTE = "Đây là bản chạy thử, câu trả lời chỉ để xem giao diện chứ chưa phải câu trả lời thật."
+USER_WAITING = "Bạn chờ mình một chút nhé, câu trả lời thường mất khoảng nửa phút đến một phút…"
+USER_PLACEHOLDER = "Nhập câu hỏi của bạn…"
+USER_ERROR = "Xin lỗi bạn, hiện mình chưa trả lời được. Bạn vui lòng gửi lại câu hỏi sau ít phút nhé."
+USER_OFFLINE = "Hiện mình tạm thời chưa trả lời được. Bạn vui lòng quay lại sau ít phút nhé."
+USER_LOADING = "Mình đang khởi động, bạn vui lòng chờ một chút. Trang sẽ tự cập nhật khi sẵn sàng."
+MOCK_NOTE = "Đây là bản chạy thử, câu trả lời chỉ dùng để minh hoạ giao diện."
 # Theo các luật "cấp cứu" của lớp an toàn (safety/guard.py), viết lại cho người bệnh đọc.
 EMERGENCY_SIGNS: tuple[str, ...] = (
     "Sốt cao, rét run, nhất là khi khớp sưng nóng đỏ",
@@ -74,17 +76,17 @@ EMERGENCY_SIGNS: tuple[str, ...] = (
     "Tiểu ra máu, tiểu rất ít hoặc không tiểu được",
     "Đang uống colchicine mà tiêu chảy, nôn nhiều hoặc yếu cơ",
 )
-ABOUT = ("Mình trả lời dựa trên các tài liệu hướng dẫn chẩn đoán và điều trị bệnh gút, nguồn nằm ngay bên dưới mỗi "
-         "câu trả lời để bạn đọc thêm. Mình chỉ trả lời những chuyện liên quan đến bệnh gút, như acid uric, ăn uống "
-         "hay thuốc điều trị gút. Mình cũng không khám bệnh hay kê đơn được, nên muốn đổi thuốc thì bạn hỏi bác sĩ "
-         "đang điều trị cho bạn nhé.")
+ABOUT = ("Mình trả lời dựa trên các tài liệu hướng dẫn chẩn đoán và điều trị bệnh gút; nguồn được ghi bên dưới mỗi "
+         "câu trả lời. Mình chỉ trả lời các câu hỏi liên quan đến bệnh gút, như acid uric, chế độ ăn uống hay thuốc "
+         "điều trị gút. Mình không thể khám bệnh hay kê đơn, vì vậy nếu cần thay đổi thuốc, bạn hãy hỏi ý kiến bác sĩ "
+         "điều trị nhé.")
 
 
 # ----------------------------------------------------------------------------- tài khoản, lịch sử trò chuyện
 LOGIN_FAILED = "Sai tên đăng nhập hoặc mật khẩu."
-SAVE_TITLE = "Muốn đọc lại sau?"
-SAVE_BODY = "Đăng nhập hoặc tạo tài khoản, mình sẽ giữ lại các cuộc trò chuyện để bạn xem lại và hỏi tiếp."
-GUEST_NOTE = "Không cần tài khoản vẫn hỏi được, chỉ là tải lại trang thì cuộc trò chuyện sẽ mất."
+SAVE_TITLE = "Lưu lại để xem sau"
+SAVE_BODY = "Đăng nhập hoặc tạo tài khoản để lưu các cuộc trò chuyện, tiện xem lại và hỏi tiếp lần sau."
+GUEST_NOTE = "Bạn vẫn có thể hỏi mà không cần tài khoản, nhưng cuộc trò chuyện sẽ mất khi tải lại trang."
 CONSENT = ("Tôi đồng ý cho lưu các cuộc trò chuyện của tôi trên máy chủ của nhóm thực hiện đề tài, để xem lại sau. "
            "Tôi xoá được từng cuộc trò chuyện bất cứ lúc nào.")
 STAFF_NOTE = "Tài khoản nhóm phát triển do nhóm cấp, không tự tạo được."
@@ -122,13 +124,13 @@ def alert(safety: dict[str, Any] | None) -> Alert | None:
     s = safety or {}
     flags = s.get("flags") or []
     if "red_flag" in flags and s.get("severity") == "emergency":
-        return Alert("error", "Bạn cần đi cấp cứu ngay", "Gọi 115 hoặc đến bệnh viện gần nhất, đừng chờ thêm.", "🚑")
+        return Alert("error", "Bạn cần được cấp cứu ngay", "Hãy gọi 115 hoặc đến cơ sở y tế gần nhất.", "🚑")
     if "red_flag" in flags:
-        return Alert("warning", "Bạn nên đi khám sớm", "Tình trạng này cần bác sĩ xem, tốt nhất là ngay trong hôm nay.",
-                     "⚠️")
+        return Alert("warning", "Bạn nên đi khám sớm", "Tình trạng này cần được bác sĩ thăm khám, tốt nhất là ngay "
+                     "trong hôm nay.", "⚠️")
     if s.get("drug_reaction"):
-        return Alert("warning", "Có thể bạn đang bị phản ứng thuốc", "Tạm ngưng thuốc nghi gây ra phản ứng và đi khám "
-                     "sớm.", "💊")
+        return Alert("warning", "Có thể bạn đang bị phản ứng thuốc", "Hãy tạm ngưng thuốc nghi gây phản ứng và đi "
+                     "khám sớm.", "💊")
     return None
 
 
@@ -209,7 +211,7 @@ def relevance(score: float | None) -> float | None:
 
 # ----------------------------------------------------------------------------- khối HTML
 DEV_CHIPS = ("📚 Trả lời theo tài liệu, ghi rõ nguồn", "🛡️ Có lớp an toàn", "💬 Hỏi nối tiếp nhiều lượt")
-SUBTITLE = "Có gì thắc mắc về bệnh gút, bạn cứ hỏi."
+SUBTITLE = "Cùng bạn tìm hiểu về bệnh gút và cách chăm sóc sức khoẻ mỗi ngày."
 
 
 def hero_html(compact: bool = False, user: bool = False) -> str:
@@ -227,7 +229,7 @@ def hero_html(compact: bool = False, user: bool = False) -> str:
 
 def emergency_box_html(signs: tuple[str, ...] = EMERGENCY_SIGNS) -> str:
     items = "".join(f"<li>{escape(x)}</li>" for x in signs)
-    return ('<div class="gout-sos"><b>🚑 Gặp những dấu hiệu này thì gọi 115 hoặc đi viện ngay:</b>'
+    return ('<div class="gout-sos"><b>🚑 Hãy gọi 115 hoặc đến cơ sở y tế ngay nếu có một trong các dấu hiệu sau:</b>'
             f'<ul>{items}</ul><a class="gout-call gout-call-block" href="tel:115">📞 Gọi 115</a></div>')
 
 
