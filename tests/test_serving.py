@@ -11,6 +11,7 @@ import pytest
 from gout_llmops.core.config import load_yaml
 from gout_llmops.serving.presentation import (
     MOCK_NOTE,
+    SAVE_TITLE,
     USER_OFFLINE,
     alert,
     alert_html,
@@ -491,7 +492,7 @@ def test_ui_guest_chats_then_signs_up_and_keeps_history(monkeypatch, svc, tmp_pa
     users = tmp_path / "users.json"
     at = _app_test(monkeypatch, svc, mode=None, users=users, data=tmp_path).run()
     assert not at.exception and len(at.chat_input) == 1                        # như ChatGPT: vào là hỏi được
-    assert "Lưu lại các cuộc trò chuyện" in _md(at.sidebar.markdown) and "logout" not in [b.key for b in at.button]
+    assert SAVE_TITLE in _md(at.sidebar.markdown) and "logout" not in [b.key for b in at.button]
     assert not [w for w in TECH_WORDS if w in _all_text(at) + _md(at.sidebar.markdown)]
     at.chat_input[0].set_value("Bệnh gút là gì?").run()                        # khách hỏi trước
     assert not at.exception and len(at.chat_message) == 3
@@ -514,7 +515,7 @@ def test_ui_guest_chats_then_signs_up_and_keeps_history(monkeypatch, svc, tmp_pa
     assert len(files) == 1                                                     # câu khách vừa hỏi được lưu vào
     first = json.loads(files[0].read_text())["id"]
     assert len(at.chat_message) == 3 and f"conv_cur_{first}" in [b.key for b in at.sidebar.button]
-    assert "Cô Lan" in _md(at.sidebar.markdown) and "Lưu lại các cuộc trò chuyện" not in _md(at.sidebar.markdown)
+    assert "Cô Lan" in _md(at.sidebar.markdown) and SAVE_TITLE not in _md(at.sidebar.markdown)
 
     at.chat_input[0].set_value("Người bị gút nên ăn uống thế nào?").run()      # hỏi tiếp: cùng cuộc trò chuyện
     assert len(_conv_files(tmp_path, "co_lan")) == 1

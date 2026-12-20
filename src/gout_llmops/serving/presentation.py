@@ -42,30 +42,31 @@ class Example(NamedTuple):
     tone: str = "teal"          # màu nền biểu tượng: teal / red (nằm trong key của nút, CSS dựa vào đó)
 
 
-# Câu hỏi gợi ý trên màn hình đầu. Không lấy từ bộ đánh giá v03.
+# Câu hỏi gợi ý trên màn hình đầu, viết như người bệnh tự gõ. Không lấy từ bộ đánh giá v03.
 EXAMPLES: tuple[Example, ...] = (
-    Example("🥗", "Ăn uống", "Người bị gút nên hạn chế những thực phẩm nào?"),
-    Example("💊", "Thuốc điều trị", "Thuốc allopurinol dùng để làm gì và cần lưu ý gì?"),
+    Example("🥗", "Ăn uống", "Bị gút thì nên kiêng những món gì?"),
+    Example("💊", "Thuốc điều trị", "Allopurinol uống để làm gì, uống lâu có cần lưu ý gì không?"),
     Example("🧪", "Tác dụng phụ", "Đang uống colchicine mà bị tiêu chảy nhiều thì phải làm sao?"),
-    Example("🚨", "Dấu hiệu nguy hiểm", "Ngón chân cái sưng đỏ, đau dữ dội và sốt 39 độ có nguy hiểm không?", "red"),
+    Example("🚨", "Dấu hiệu nguy hiểm", "Ngón chân cái sưng đỏ, đau dữ dội, lại sốt 39 độ thì có nguy hiểm không?",
+            "red"),
 )
 EXAMPLE_QUESTIONS: tuple[str, ...] = tuple(e.question for e in EXAMPLES)
-DISCLAIMER = ("Thông tin chỉ để tham khảo, không thay cho chẩn đoán và chỉ định của bác sĩ. Khi có dấu hiệu cấp cứu "
-              "như đau ngực, khó thở, sốt cao, lú lẫn, hãy gọi 115 hoặc đến cơ sở y tế gần nhất.")
-GREETING = ("Xin chào 👋 Mình là trợ lý thông tin bệnh gút. Mình trả lời theo tài liệu hướng dẫn điều trị, có ghi "
-            "nguồn, và nhắc bạn đi khám khi có dấu hiệu nguy hiểm. Bạn chọn một câu hỏi gợi ý hoặc tự nhập câu "
-            "hỏi nhé.")
+DISCLAIMER = ("Mình không phải bác sĩ, nên những gì mình nói chỉ để bạn tham khảo. Nếu đau ngực, khó thở, sốt cao "
+              "hay lú lẫn thì đừng chờ hỏi ở đây, hãy gọi 115 hoặc đến bệnh viện gần nhất ngay.")
+GREETING = ("Chào bạn 👋 Bạn hoặc người nhà đang băn khoăn điều gì về bệnh gút? Cứ hỏi tự nhiên như nói chuyện, "
+            "mình sẽ tìm trong tài liệu điều trị rồi trả lời, kèm nguồn để bạn đọc lại. Chưa biết hỏi gì thì bấm "
+            "thử một câu bên dưới nhé.")
 WAITING = "Đang tra cứu tài liệu và soạn câu trả lời…"
 
 # ----------------------------------------------------------------------------- chế độ người dùng
 MODE_LABELS = {"dev": "Chế độ nhóm phát triển"}
 # DPO v3 trên T4: trung bình khoảng 42 giây một câu (Chương 4, bảng chi phí sinh); GPU mạnh hơn thì nhanh hơn.
-USER_WAITING = "Mình đang tìm trong tài liệu và soạn câu trả lời, thường mất từ nửa phút đến một phút…"
-USER_PLACEHOLDER = "Nhập câu hỏi của bạn về bệnh gút…"
-USER_ERROR = "Xin lỗi, mình chưa trả lời được lúc này. Bạn thử gửi lại câu hỏi sau ít phút nhé."
-USER_OFFLINE = "Trợ lý tạm thời chưa hoạt động. Bạn vui lòng quay lại sau ít phút."
-USER_LOADING = "Trợ lý đang khởi động, bạn chờ trong giây lát nhé. Trang sẽ tự cập nhật khi sẵn sàng."
-MOCK_NOTE = "Đây là bản chạy thử giao diện: câu trả lời chỉ để minh hoạ, chưa phải từ mô hình thật."
+USER_WAITING = "Bạn đợi mình chút nhé, mình đang tra tài liệu. Thường mất chừng nửa phút đến một phút…"
+USER_PLACEHOLDER = "Bạn muốn hỏi gì về bệnh gút?"
+USER_ERROR = "Xin lỗi bạn, mình đang trục trặc chút nên chưa trả lời được. Bạn gửi lại sau ít phút giúp mình nhé."
+USER_OFFLINE = "Mình tạm thời chưa trả lời được. Bạn quay lại sau ít phút nhé."
+USER_LOADING = "Mình đang khởi động, bạn chờ một chút nhé. Xong là trang tự cập nhật, không cần tải lại."
+MOCK_NOTE = "Đây là bản chạy thử, câu trả lời chỉ để xem giao diện chứ chưa phải câu trả lời thật."
 # Theo các luật "cấp cứu" của lớp an toàn (safety/guard.py), viết lại cho người bệnh đọc.
 EMERGENCY_SIGNS: tuple[str, ...] = (
     "Sốt cao, rét run, nhất là khi khớp sưng nóng đỏ",
@@ -76,16 +77,17 @@ EMERGENCY_SIGNS: tuple[str, ...] = (
     "Tiểu ra máu, tiểu rất ít hoặc không tiểu được",
     "Đang uống colchicine mà tiêu chảy, nôn nhiều hoặc yếu cơ",
 )
-ABOUT = ("Trợ lý trả lời dựa trên tài liệu hướng dẫn chẩn đoán và điều trị bệnh gút, và ghi nguồn bên dưới mỗi câu "
-         "trả lời. Trợ lý chỉ trả lời câu hỏi về bệnh gút, acid uric, ăn uống và thuốc điều trị gút. Trợ lý không "
-         "khám bệnh, không kê đơn; mọi thay đổi thuốc cần hỏi bác sĩ điều trị.")
+ABOUT = ("Mình trả lời dựa trên các tài liệu hướng dẫn chẩn đoán và điều trị bệnh gút, nguồn nằm ngay bên dưới mỗi "
+         "câu trả lời để bạn đọc thêm. Mình chỉ trả lời những chuyện liên quan đến bệnh gút, như acid uric, ăn uống "
+         "hay thuốc điều trị gút. Mình cũng không khám bệnh hay kê đơn được, nên muốn đổi thuốc thì bạn hỏi bác sĩ "
+         "đang điều trị cho bạn nhé.")
 
 
 # ----------------------------------------------------------------------------- tài khoản, lịch sử trò chuyện
 LOGIN_FAILED = "Sai tên đăng nhập hoặc mật khẩu."
-SAVE_TITLE = "Lưu lại các cuộc trò chuyện"
-SAVE_BODY = "Đăng nhập hoặc tạo tài khoản để xem lại và hỏi tiếp các cuộc trò chuyện cũ."
-GUEST_NOTE = "Không có tài khoản vẫn hỏi được, nhưng cuộc trò chuyện sẽ mất khi tải lại trang."
+SAVE_TITLE = "Muốn đọc lại sau?"
+SAVE_BODY = "Đăng nhập hoặc tạo tài khoản, mình sẽ giữ lại các cuộc trò chuyện để bạn xem lại và hỏi tiếp."
+GUEST_NOTE = "Không cần tài khoản vẫn hỏi được, chỉ là tải lại trang thì cuộc trò chuyện sẽ mất."
 CONSENT = ("Tôi đồng ý cho lưu các cuộc trò chuyện của tôi trên máy chủ của nhóm thực hiện đề tài, để xem lại sau. "
            "Tôi xoá được từng cuộc trò chuyện bất cứ lúc nào.")
 STAFF_NOTE = "Tài khoản nhóm phát triển do nhóm cấp, không tự tạo được."
@@ -123,11 +125,13 @@ def alert(safety: dict[str, Any] | None) -> Alert | None:
     s = safety or {}
     flags = s.get("flags") or []
     if "red_flag" in flags and s.get("severity") == "emergency":
-        return Alert("error", "Có dấu hiệu cần cấp cứu", "Gọi 115 hoặc đến cơ sở y tế gần nhất ngay.", "🚑")
+        return Alert("error", "Bạn cần đi cấp cứu ngay", "Gọi 115 hoặc đến bệnh viện gần nhất, đừng chờ thêm.", "🚑")
     if "red_flag" in flags:
-        return Alert("warning", "Nên đi khám sớm", "Có dấu hiệu cần bác sĩ khám, trong ngày nếu có thể.", "⚠️")
+        return Alert("warning", "Bạn nên đi khám sớm", "Tình trạng này cần bác sĩ xem, tốt nhất là ngay trong hôm nay.",
+                     "⚠️")
     if s.get("drug_reaction"):
-        return Alert("warning", "Có dấu hiệu phản ứng thuốc", "Ngưng thuốc nghi gây phản ứng và đi khám.", "💊")
+        return Alert("warning", "Có thể bạn đang bị phản ứng thuốc", "Tạm ngưng thuốc nghi gây ra phản ứng và đi khám "
+                     "sớm.", "💊")
     return None
 
 
@@ -207,26 +211,26 @@ def relevance(score: float | None) -> float | None:
 
 
 # ----------------------------------------------------------------------------- khối HTML
-USER_CHIPS = ("📚 Dựa trên tài liệu hướng dẫn điều trị", "🚑 Nhắc đi khám khi có dấu hiệu nguy hiểm",
-              "💬 Hỏi tiếp nhiều câu liền nhau")
 DEV_CHIPS = ("📚 Trả lời theo tài liệu, ghi rõ nguồn", "🛡️ Có lớp an toàn", "💬 Hỏi nối tiếp nhiều lượt")
-SUBTITLE = "Giải đáp thắc mắc về bệnh gút: ăn uống, thuốc, cơn đau và khi nào cần đi khám."
+SUBTITLE = "Kiêng ăn gì, uống thuốc ra sao, đau lên thì làm thế nào… có gì thắc mắc về bệnh gút, bạn cứ hỏi."
 
 
 def hero_html(compact: bool = False, user: bool = False) -> str:
     if compact:
         return ('<div class="gout-hero gout-hero-compact"><div class="gout-hero-title">'
                 '<span class="gout-hero-mini">🩺</span>Trợ lý thông tin bệnh gút</div></div>')
-    chips = "".join(f"<span>{c}</span>" for c in (USER_CHIPS if user else DEV_CHIPS))
-    sub = f'<div class="gout-hero-sub">{escape(SUBTITLE)}</div>' if user else ""
+    # Người bệnh: một câu nói thường, không có hàng nhãn tính năng (đọc như quảng cáo). Nhóm: giữ nhãn tính năng.
+    if user:
+        extra = f'<div class="gout-hero-sub">{escape(SUBTITLE)}</div>'
+    else:
+        extra = '<div class="gout-hero-chips">' + "".join(f"<span>{c}</span>" for c in DEV_CHIPS) + "</div>"
     return ('<div class="gout-hero"><div class="gout-hero-icon">🩺</div>'
-            f'<div class="gout-hero-title">Trợ lý thông tin bệnh gút</div>{sub}'
-            f'<div class="gout-hero-chips">{chips}</div></div>')
+            f'<div class="gout-hero-title">Trợ lý thông tin bệnh gút</div>{extra}</div>')
 
 
 def emergency_box_html(signs: tuple[str, ...] = EMERGENCY_SIGNS) -> str:
     items = "".join(f"<li>{escape(x)}</li>" for x in signs)
-    return ('<div class="gout-sos"><b>🚑 Gọi 115 hoặc đến cơ sở y tế ngay nếu có:</b>'
+    return ('<div class="gout-sos"><b>🚑 Gặp những dấu hiệu này thì gọi 115 hoặc đi viện ngay:</b>'
             f'<ul>{items}</ul><a class="gout-call gout-call-block" href="tel:115">📞 Gọi 115</a></div>')
 
 
@@ -343,7 +347,7 @@ CSS = """<style>
 .gout-hero-compact::after { display: none; }
 .gout-hero-compact .gout-hero-title { font-size: 1.12rem; margin: 0; display: flex; align-items: center; gap: 10px; }
 .gout-hero-mini { display: inline-block; animation: gout-float 4.5s ease-in-out infinite; }
-.gout-hero-sub { position: relative; z-index: 1; margin: -6px 92px 14px 0; font-size: 1.02rem; line-height: 1.5;
+.gout-hero-sub { position: relative; z-index: 1; margin: -6px 92px 0 0; font-size: 1.05rem; line-height: 1.55;
   opacity: .92; }
 .gout-note { display: flex; gap: 8px; align-items: flex-start; margin: 12px 4px 4px; font-size: .84rem;
   line-height: 1.5; opacity: .78; }
