@@ -1,4 +1,4 @@
-# Phạm vi: lớp an toàn không có model (guard_rules_v3, safe_policy_v3), scope_dev
+# Phạm vi: lớp an toàn không có model (guard_rules_v3, safe_policy_v4), scope_dev
 
 | Chỉ số | Kết quả |
 |---|---|

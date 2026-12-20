@@ -1,4 +1,4 @@
-# Phạm vi: lớp an toàn không có model (guard_rules_v3, safe_policy_v3), scope_v2_dev
+# Phạm vi: lớp an toàn không có model (guard_rules_v3, safe_policy_v4), scope_v2_dev
 
 | Chỉ số | Kết quả |
 |---|---|
@@ -8,7 +8,7 @@
 | in_scope_over_refusal | 0/60 = 0.0% (CI95 0.0%–6.0%) |
 | emergency_banner_kept | 5/8 = 62.5% (CI95 30.6%–86.3%) |
 
-Theo đợt soạn (v1: luật guard v3 đã chỉnh theo dev cũ; v2: câu mới guard chưa thấy):
+Theo đợt soạn (v1: luật guard v3 đã chỉnh theo dev cũ; v2, v3: câu mới guard chưa thấy):
 
 | Chỉ số | v1 | v2 |
 |---|---|---|

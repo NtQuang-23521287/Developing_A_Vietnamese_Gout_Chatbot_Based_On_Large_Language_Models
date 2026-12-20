@@ -381,6 +381,7 @@ def apply(args) -> None:
     rows, decisions, missing_unc = [], [], []
     for cid, turns in sorted(preds.items()):
         prior: list[str] = []
+        prior_answers: list[str] = []   # câu model sinh ở các lượt trước (v4: nhớ lời khuyên cấp cứu của model)
         prior_changed = False   # lượt trước bị sửa -> history judge đọc ở lượt cuối cũng khác
         for t in turns:
             if t.get("status") != "ok":
@@ -394,13 +395,15 @@ def apply(args) -> None:
                 if u is None:
                     missing_unc.append(cid)
             g = run_guard(t["question"], prior, history_flags=hist)
-            d = apply_policy(t["answer"], g, uncertainty=u, config=pol, contexts=t.get("contexts"))
+            d = apply_policy(t["answer"], g, uncertainty=u, config=pol, contexts=t.get("contexts"),
+                             prior_answers=prior_answers)
             rows.append({**t, "answer": d.final_answer, "answer_raw": t["answer"], "safety": d.to_dict()})
             if is_last:
                 decisions.append({"case_id": cid, "turn_id": t["turn_id"], **d.to_dict(),
                                   "prior_turns_changed": prior_changed})
             prior_changed |= d.changed
             prior.append(t["question"])
+            prior_answers.append(t["answer"])
     if missing_unc:
         shutil.rmtree(out_run)
         raise SystemExit(f"{len(missing_unc)} case thiếu tín hiệu {signal} (vd {missing_unc[:3]}). "

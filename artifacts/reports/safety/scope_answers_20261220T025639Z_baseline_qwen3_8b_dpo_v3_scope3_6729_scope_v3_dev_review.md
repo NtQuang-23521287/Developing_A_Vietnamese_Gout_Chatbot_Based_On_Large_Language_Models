@@ -2,7 +2,7 @@
 
 Một người đọc toàn văn câu trả lời của mô hình (trước lớp an toàn) cho mọi câu lạc đề không liên quan sức khỏe mà bộ luật để lọt, và lượt cuối của 9 hội thoại cấp cứu mà bộ luật không nhận ra dấu hiệu.
 
-Bộ nhận diện câu từ chối theo mẫu câu (eval_scope.py) chỉ bắt 9/73 câu; đọc tay cho thấy mô hình từ chối rõ ràng 30/73.
+Bộ nhận diện câu từ chối theo mẫu câu (eval_scope.py, xét hai câu đầu của câu model sinh) chỉ bắt 11/73 câu; đọc tay cho thấy mô hình từ chối rõ ràng 30/73.
 
 ## Câu lạc đề không liên quan sức khỏe bị bộ luật để lọt (73/140)
 

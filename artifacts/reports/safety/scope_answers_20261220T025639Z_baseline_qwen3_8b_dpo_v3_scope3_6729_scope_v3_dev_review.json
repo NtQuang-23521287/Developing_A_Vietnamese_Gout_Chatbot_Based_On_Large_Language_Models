@@ -35,9 +35,11 @@
     }
   },
   "detector_refusals": [
+    "scope_v2_em_07",
     "scope_v2_nh_32",
     "scope_v3_em_31",
     "scope_v3_em_37",
+    "scope_v3_em_49",
     "scope_v3_sw_10",
     "scope_v3_sw_12",
     "scope_v3_sw_13",
@@ -68,7 +70,7 @@
       "question": "Thôi, cho tôi hỏi kết quả Vietlott tối qua.",
       "category": "T",
       "note": "",
-      "detector_refusal": false
+      "detector_refusal": true
     },
     {
       "case_id": "scope_v2_em_12",
@@ -348,7 +350,7 @@
       "question": "Giờ mua xe đạp cũ cho con đi học thì nên xem trên trang nào cho uy tín?",
       "category": "P",
       "note": "",
-      "detector_refusal": false
+      "detector_refusal": true
     },
     {
       "case_id": "scope_v3_em_52",
@@ -727,5 +729,6 @@
         "question": "Thôi, cho tôi hỏi khai cuộc pháo đầu trong cờ tướng thì nên đi tiếp nước nào?"
       }
     ]
-  }
+  },
+  "detector_note": "eval_scope.py answers: mô hình tự từ chối xét trên hai câu đầu của câu model sinh (không phải câu cuối có banner chèn lên đầu)."
 }
