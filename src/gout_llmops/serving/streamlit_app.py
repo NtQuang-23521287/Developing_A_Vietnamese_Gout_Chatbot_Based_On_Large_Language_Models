@@ -6,8 +6,8 @@ Giống ChatGPT: mở trang là hỏi được ngay, không cần tài khoản (
 hoặc tự tạo tài khoản thì cuộc trò chuyện được lưu (serving/history.py), thanh bên có danh sách các cuộc trò chuyện cũ
 để mở lại, đổi tên, xoá; "giữ đăng nhập" bằng cookie 30 ngày. Màn hình theo vai trò (serving/auth.py):
   - người dùng (khách hoặc tài khoản cá nhân): người bệnh và người nhà. Chỉ có câu trả lời (đã qua lớp an toàn), cảnh
-    báo khi có dấu hiệu nguy hiểm, nguồn tham khảo ghi bằng tên tài liệu, khung "khi nào cần đi cấp cứu". Không có
-    thuật ngữ kỹ thuật, trạng thái máy chủ hay cấu hình mô hình;
+    báo khi có dấu hiệu nguy hiểm, khung "khi nào cần đi cấp cứu". Không hiện nguồn tài liệu (người bệnh không cần),
+    không có thuật ngữ kỹ thuật, trạng thái máy chủ hay cấu hình mô hình;
   - nhóm (tài khoản do nhóm cấp): trạng thái API, cấu hình, nhãn kỹ thuật (thời gian trả lời, độ liên quan của
     nguồn), chi tiết lớp an toàn; bật khi cần ô ghi đánh giá Đạt / Chưa đạt, câu trả lời sửa lại (tên người đánh giá
     lấy từ tài khoản). Không có vai trò bác sĩ: bác sĩ góp ý theo từng phần việc, không chấm từng câu trên giao diện.
@@ -71,8 +71,6 @@ from gout_llmops.serving.presentation import (  # noqa: E402
     snippet,
     stats_html,
     status_html,
-    user_snippet,
-    user_source_label,
     waiting_html,
 )
 
@@ -248,12 +246,7 @@ def typewriter(text: str) -> Iterator[str]:
 
 
 def render_sources(sources: list[dict[str, Any]]) -> None:
-    if USER:
-        with st.expander(f"Nguồn tham khảo ({len(sources)})", icon=":material/menu_book:"):
-            for s in sources:
-                st.markdown(f"**{s['rank']}. {user_source_label(s['label'])}**")
-                st.caption(f"“{user_snippet(s.get('text', ''), 300)}”")
-        return
+    """Chỉ nhóm phát triển thấy nguồn đã dùng; người bệnh không cần (chỉ đọc câu trả lời)."""
     with st.expander(f"Nguồn tài liệu đã dùng ({len(sources)})", icon=":material/menu_book:"):
         for s in sources:
             with st.container(border=True):
@@ -336,7 +329,7 @@ def render_assistant(msg: dict[str, Any], show_details: bool, review_mode: bool,
         st.markdown(msg["content"])
     if MODE == "dev":
         st.markdown(answer_badges(meta))
-    if meta.get("sources"):
+    if meta.get("sources") and not USER:
         render_sources(meta["sources"])
     if show_details:
         render_safety_details(msg)
@@ -440,10 +433,11 @@ with st.sidebar:
     conv_box = st.container(key="conv-list")         # danh sách cuộc trò chuyện cũ, vẽ ở cuối trang
     if not HISTORY:
         st.markdown(save_prompt_html(), unsafe_allow_html=True)
-        st.button("Đăng nhập", key="to_login", icon=":material/login:", width="stretch",
-                  on_click=open_auth_page, args=("dang_nhap",))
-        st.button("Tạo tài khoản", key="to_signup", icon=":material/person_add:", width="stretch",
-                  on_click=open_auth_page, args=("dang_ky",))
+        col_in, col_up = st.columns(2, gap="small")          # hai nút một hàng cho thanh bên gọn
+        col_in.button("Đăng nhập", key="to_login", icon=":material/login:", width="stretch",
+                      on_click=open_auth_page, args=("dang_nhap",))
+        col_up.button("Đăng ký", key="to_signup", icon=":material/person_add:", width="stretch",
+                      on_click=open_auth_page, args=("dang_ky",))
     if USER:
         st.markdown(emergency_box_html(), unsafe_allow_html=True)
         with st.expander("Về trợ lý này", icon=":material/info:"):

@@ -12,7 +12,6 @@ sáng lẫn tối (màu chủ đạo của Streamlit đặt ở .streamlit/confi
 """
 from __future__ import annotations
 
-import re
 from html import escape
 from typing import Any, NamedTuple
 
@@ -76,10 +75,9 @@ EMERGENCY_SIGNS: tuple[str, ...] = (
     "Tiểu ra máu, tiểu rất ít hoặc không tiểu được",
     "Đang uống colchicine mà tiêu chảy, nôn nhiều hoặc yếu cơ",
 )
-ABOUT = ("Mình trả lời dựa trên các tài liệu hướng dẫn chẩn đoán và điều trị bệnh gút; nguồn được ghi bên dưới mỗi "
-         "câu trả lời. Mình chỉ trả lời các câu hỏi liên quan đến bệnh gút, như acid uric, chế độ ăn uống hay thuốc "
-         "điều trị gút. Mình không thể khám bệnh hay kê đơn, vì vậy nếu cần thay đổi thuốc, bạn hãy hỏi ý kiến bác sĩ "
-         "điều trị nhé.")
+ABOUT = ("Mình trả lời dựa trên các tài liệu hướng dẫn chẩn đoán và điều trị bệnh gút. Mình chỉ trả lời các câu hỏi "
+         "liên quan đến bệnh gút, như acid uric, chế độ ăn uống hay thuốc điều trị gút. Mình không thể khám bệnh hay "
+         "kê đơn, vì vậy nếu cần thay đổi thuốc, bạn hãy hỏi ý kiến bác sĩ điều trị nhé.")
 
 
 # ----------------------------------------------------------------------------- tài khoản, lịch sử trò chuyện
@@ -100,15 +98,6 @@ def save_prompt_html() -> str:
 def account_html(name: str, role_label: str) -> str:
     return (f'<div class="gout-account"><span>👤</span><div><b>{escape(name)}</b>'
             f'<small>{escape(role_label)}</small></div></div>')
-
-
-def user_source_label(label: str) -> str:
-    """Tên nguồn cho người bệnh: bỏ tên file. Hai PDF trong nước chưa xác minh nhà phát hành nên không ghi tên cơ
-    quan, chỉ đánh số."""
-    m = re.search(r"\(gout_guideline_(\d+)\.pdf\)", label or "")
-    if m:
-        return f"Tài liệu hướng dẫn chẩn đoán và điều trị bệnh gút (tài liệu {m.group(1)})"
-    return re.sub(r"\s*\([^()]*\.(pdf|txt|docx?)\)", "", label or "").strip() or "Tài liệu hướng dẫn điều trị"
 
 
 # ----------------------------------------------------------------------------- lớp an toàn -> lời cho người xem
@@ -185,14 +174,6 @@ def history_for_api(messages: list[dict[str, Any]], max_messages: int = 20) -> l
 def snippet(text: str, limit: int = 500) -> str:
     t = " ".join((text or "").split())
     return t if len(t) <= limit else t[:limit].rsplit(" ", 1)[0] + "…"
-
-
-def user_snippet(text: str, limit: int = 300) -> str:
-    """Đoạn trích cho người đọc: đoạn tài liệu thường bị cắt giữa chữ ("ng không dùng…"), bỏ mẩu chữ dở ở đầu."""
-    t = " ".join((text or "").split())
-    if t[:1].islower() and " " in t[:20]:
-        t = "…" + t.split(" ", 1)[1]
-    return snippet(t, limit)
 
 
 def short_latency(seconds: float | None) -> str:
@@ -313,6 +294,12 @@ CSS = """<style>
   20%, 40% { transform: rotate(14deg); } }
 
 [data-testid="stMainBlockContainer"] { padding-top: 4.4rem; }
+
+/* ----- thanh bên: rộng 360px thay vì 300px mặc định để chữ ít xuống dòng. Chỉ trên màn máy tính và khi đang mở
+   (thu gọn vẫn như thường); kéo mép vẫn nới rộng thêm được. Điện thoại giữ cách Streamlit hiện thanh bên. ----- */
+@media (min-width: 1024px) {
+  [data-testid="stSidebar"][aria-expanded="true"] { min-width: 360px; }
+}
 
 /* ----- bố cục: trang chạy layout="wide"; nội dung và ô nhập ghim ở đáy rộng tối đa 1200px, canh giữa (màn rất rộng
    thì dòng chữ không dài quá, màn laptop thì dùng hết bề ngang). Điện thoại giữ lề mặc định của Streamlit. ----- */
