@@ -61,7 +61,6 @@ from gout_llmops.serving.presentation import (  # noqa: E402
     alert_html,
     answer_badges,
     emergency_box_html,
-    example_label,
     flag_labels,
     hero_html,
     history_for_api,
@@ -513,7 +512,7 @@ if not started:
     # Lưới thẻ gợi ý (CSS): màn rộng 4 thẻ một hàng, vừa thì 2 x 2, điện thoại 1 cột; thứ tự luôn giữ nguyên.
     with st.container(key="examples"), st.container(key="example-grid"):
         for k, ex in enumerate(EXAMPLES):
-            st.button(example_label(ex), key=f"example_{ex.tone}_{k}", icon=ex.icon, wrap=True, width="stretch",
+            st.button(ex.question, key=f"example_{ex.tone}_{k}", icon=ex.icon, wrap=True, width="stretch",
                       disabled=not ready, on_click=ask_example, args=(ex.question,))
 else:
     st.chat_input(PLACEHOLDER, key="chat_input", disabled=not ready)

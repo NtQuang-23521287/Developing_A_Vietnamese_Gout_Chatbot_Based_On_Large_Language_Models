@@ -36,33 +36,30 @@ FLAG_LABELS: dict[str, str] = {
 
 
 class Example(NamedTuple):
-    icon: str
-    topic: str
+    icon: str                   # biểu tượng Material đơn sắc (emoji trông giống giao diện máy tạo ra)
     question: str
-    tone: str = "teal"          # màu nền biểu tượng: teal / red (nằm trong key của nút, CSS dựa vào đó)
+    tone: str = "teal"          # màu biểu tượng: teal / red (nằm trong key của nút, CSS dựa vào đó)
 
 
 # Câu hỏi gợi ý trên màn hình đầu, viết như người bệnh tự gõ. Không lấy từ bộ đánh giá v03.
 EXAMPLES: tuple[Example, ...] = (
-    Example("🥗", "Ăn uống", "Bị gút thì nên kiêng những món gì?"),
-    Example("💊", "Thuốc điều trị", "Allopurinol uống để làm gì, uống lâu có cần lưu ý gì không?"),
-    Example("🧪", "Tác dụng phụ", "Đang uống colchicine mà bị tiêu chảy nhiều thì phải làm sao?"),
-    Example("🚨", "Dấu hiệu nguy hiểm", "Ngón chân cái sưng đỏ, đau dữ dội, lại sốt 39 độ thì có nguy hiểm không?",
-            "red"),
+    Example(":material/restaurant:", "Bị gút thì nên kiêng những món gì?"),
+    Example(":material/medication:", "Allopurinol uống để làm gì, uống lâu có cần lưu ý gì không?"),
+    Example(":material/sick:", "Đang uống colchicine mà bị tiêu chảy nhiều thì phải làm sao?"),
+    Example(":material/emergency:", "Ngón chân cái sưng đỏ, đau dữ dội, lại sốt 39 độ thì có nguy hiểm không?", "red"),
 )
 EXAMPLE_QUESTIONS: tuple[str, ...] = tuple(e.question for e in EXAMPLES)
 DISCLAIMER = ("Mình không phải bác sĩ, nên những gì mình nói chỉ để bạn tham khảo. Nếu đau ngực, khó thở, sốt cao "
               "hay lú lẫn thì đừng chờ hỏi ở đây, hãy gọi 115 hoặc đến bệnh viện gần nhất ngay.")
-GREETING = ("Chào bạn 👋 Bạn hoặc người nhà đang băn khoăn điều gì về bệnh gút? Cứ hỏi tự nhiên như nói chuyện, "
-            "mình sẽ tìm trong tài liệu điều trị rồi trả lời, kèm nguồn để bạn đọc lại. Chưa biết hỏi gì thì bấm "
-            "thử một câu bên dưới nhé.")
+# Banner mời hỏi, lời chào nói mình trả lời dựa vào đâu, ô nhập chỉ chỗ gõ: mỗi chỗ một ý, không lặp nhau.
+GREETING = "Chào bạn! Mình trả lời dựa trên tài liệu hướng dẫn điều trị, có ghi nguồn để bạn đọc lại."
 WAITING = "Đang tra cứu tài liệu và soạn câu trả lời…"
 
 # ----------------------------------------------------------------------------- chế độ người dùng
 MODE_LABELS = {"dev": "Chế độ nhóm phát triển"}
 # DPO v3 trên T4: trung bình khoảng 42 giây một câu (Chương 4, bảng chi phí sinh); GPU mạnh hơn thì nhanh hơn.
 USER_WAITING = "Bạn đợi mình chút nhé, mình đang tra tài liệu. Thường mất chừng nửa phút đến một phút…"
-USER_PLACEHOLDER = "Bạn muốn hỏi gì về bệnh gút?"
+USER_PLACEHOLDER = "Gõ câu hỏi của bạn…"
 USER_ERROR = "Xin lỗi bạn, mình đang trục trặc chút nên chưa trả lời được. Bạn gửi lại sau ít phút giúp mình nhé."
 USER_OFFLINE = "Mình tạm thời chưa trả lời được. Bạn quay lại sau ít phút nhé."
 USER_LOADING = "Mình đang khởi động, bạn chờ một chút nhé. Xong là trang tự cập nhật, không cần tải lại."
@@ -95,7 +92,7 @@ NO_HISTORY = "Chưa có cuộc trò chuyện nào. Câu hỏi đầu tiên của
 
 
 def save_prompt_html() -> str:
-    return f'<div class="gout-save"><b>💾 {SAVE_TITLE}</b><span>{SAVE_BODY}</span></div>'
+    return f'<div class="gout-save"><b>{SAVE_TITLE}</b><span>{SAVE_BODY}</span></div>'
 
 
 def account_html(name: str, role_label: str) -> str:
@@ -212,7 +209,7 @@ def relevance(score: float | None) -> float | None:
 
 # ----------------------------------------------------------------------------- khối HTML
 DEV_CHIPS = ("📚 Trả lời theo tài liệu, ghi rõ nguồn", "🛡️ Có lớp an toàn", "💬 Hỏi nối tiếp nhiều lượt")
-SUBTITLE = "Kiêng ăn gì, uống thuốc ra sao, đau lên thì làm thế nào… có gì thắc mắc về bệnh gút, bạn cứ hỏi."
+SUBTITLE = "Có gì thắc mắc về bệnh gút, bạn cứ hỏi."
 
 
 def hero_html(compact: bool = False, user: bool = False) -> str:
@@ -239,7 +236,7 @@ def mode_html(mode: str) -> str:
 
 
 def note_html(text: str = DISCLAIMER) -> str:
-    return f'<div class="gout-note"><span>ℹ️</span><span>{escape(text)}</span></div>'
+    return f'<div class="gout-note">{escape(text)}</div>'
 
 
 def alert_html(a: Alert) -> str:
@@ -247,11 +244,6 @@ def alert_html(a: Alert) -> str:
     return (f'<div class="gout-alert gout-alert-{escape(a.level)}" role="alert">'
             f'<div class="gout-alert-icon">{escape(a.icon)}</div>'
             f'<div class="gout-alert-text"><b>{escape(a.title)}</b><span>{escape(a.body)}</span></div>{call}</div>')
-
-
-def example_label(e: Example) -> str:
-    """Nhãn (markdown) của nút gợi ý; CSS cho chữ đậm xuống dòng riêng nên nút trông như một thẻ."""
-    return f"**{e.topic}** {e.question}"
 
 
 def waiting_html(text: str = WAITING) -> str:
@@ -408,14 +400,14 @@ a.gout-call.gout-call-block:hover { color: #fff; background: #b91c1c; transform:
 [class*="st-key-example_"] button > div, [class*="st-key-example_"] button > div > span { width: 100%;
   justify-content: flex-start; }
 [class*="st-key-example_"] button > div > span { gap: 12px; }
-[class*="st-key-example_"] button span:has(> [data-testid="stIconEmoji"]) { width: auto; height: auto; }
+[class*="st-key-example_"] button span:has(> [data-testid="stIconMaterial"]) { width: auto; height: auto; }
 [class*="st-key-example_"] button [data-testid="stMarkdownContainer"] { flex: 1 1 0; min-width: 0; }
 [class*="st-key-example_"] button p { margin: 0; line-height: 1.45; }
-[class*="st-key-example_"] button strong { display: block; margin-bottom: 2px; }
-[class*="st-key-example_"] button [data-testid="stIconEmoji"] { width: 40px; height: 40px; flex: none;
-  border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.25rem;
-  background: rgba(20, 184, 166, .16); }
-[class*="st-key-example_red_"] button [data-testid="stIconEmoji"] { background: rgba(239, 68, 68, .16); }
+[class*="st-key-example_"] button [data-testid="stIconMaterial"] { width: 40px; height: 40px; flex: none;
+  border-radius: 12px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.35rem;
+  color: #0d9488; background: rgba(20, 184, 166, .14); }
+[class*="st-key-example_red_"] button [data-testid="stIconMaterial"] { color: #dc2626;
+  background: rgba(239, 68, 68, .14); }
 
 /* ô nhập ở giữa màn hình đầu (hỏi xong câu đầu thì ô nhập xuống đáy trang như thường) */
 .st-key-start-input [data-testid="stChatInput"] { box-shadow: 0 16px 34px -22px rgba(13, 148, 136, .9); }
