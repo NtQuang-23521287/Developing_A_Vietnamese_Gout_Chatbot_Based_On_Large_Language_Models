@@ -20,8 +20,6 @@ from gout_llmops.serving.presentation import (
     history_for_api,
     relevance,
     short_latency,
-    user_snippet,
-    user_source_label,
 )
 from gout_llmops.serving import auth, history
 from gout_llmops.serving.service import (
@@ -408,11 +406,7 @@ def test_ui_users_script(tmp_path, monkeypatch):
     assert auth.load_users(f) == {}
 
 
-def test_user_labels():
-    assert user_source_label("Tài liệu hướng dẫn điều trị gút (gout_guideline_2.pdf)").endswith("(tài liệu 2)")
-    assert "ACR" in user_source_label(source_label({"source_id": "ACR2020_Gout_Guideline_VN"}))
-    assert ".pdf" not in user_source_label("Tài liệu (abc.pdf)")
-    assert user_snippet("ng không dùng thuốc") == "…không dùng thuốc" and user_snippet("Bệnh gút") == "Bệnh gút"
+def test_emergency_box():
     box = emergency_box_html()
     assert 'href="tel:115"' in box and "<li>" in box and "Đau ngực" in box
 
@@ -446,7 +440,7 @@ def test_ui_chat_flow_with_safety_alert(monkeypatch, svc):
     assert [m.name for m in at.chat_message] == ["assistant", "user", "assistant"]
     answer = _md(at.chat_message[2].markdown)
     assert "gout-alert-error" in answer and "cấp cứu" in answer                # cảnh báo nổi bật trên câu trả lời
-    assert "-badge[" not in answer and "Nguồn tham khảo (3)" in [e.label for e in at.expander]
+    assert "-badge[" not in answer and not [e for e in at.expander if "Nguồn" in e.label]    # không hiện nguồn
     assert not [w for w in TECH_WORDS if w in _all_text(at)]
     assert "example_teal_0" not in [b.key for b in at.button]                  # hết màn đầu
     at.chat_input[0].set_value("Người bị gút nên ăn uống thế nào?").run()
