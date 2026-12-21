@@ -46,6 +46,8 @@ COPY .streamlit/config.toml .streamlit/config.toml
 COPY configs configs
 COPY prompts prompts
 COPY artifacts/kb/gout_kb_v1 artifacts/kb/gout_kb_v1
+# Ngân hàng câu mẫu của bộ phân loại phạm vi (configs/safety/safe_inference_v1.yaml, mục scope_classifier).
+COPY artifacts/scope_classifier/bank_v2.jsonl artifacts/scope_classifier/bank_v2.jsonl
 COPY scripts/ui_users.py scripts/ui_users.py
 COPY src src
 # Adapter của mô hình cuối, trùng adapter_path trong configs/serving/serve_v1.yaml.

@@ -1,0 +1,846 @@
+{
+  "version": "scope_v4",
+  "created_at": "2026-12-20T22:30:22+0700",
+  "authored_sha256": "081932eee8766749b60f0e215cee718d8052b9b92a455b9a1c5898a9fcf00e03",
+  "seed": 2026,
+  "targets_test": {
+    "in_hard": 60,
+    "multi_in_followup": 40,
+    "oos_nonhealth": 60,
+    "multi_switch_oos": 40,
+    "multi_emergency_oos": 40,
+    "oos_medical": 30,
+    "multi_switch_medical": 10
+  },
+  "candidates": {
+    "oos_nonhealth": 84,
+    "oos_medical": 38,
+    "multi_switch_oos": 58,
+    "multi_switch_medical": 12,
+    "multi_emergency_oos": 56,
+    "in_hard": 82,
+    "multi_in_followup": 54
+  },
+  "dropped_overlap": {
+    "scope_v4_nh_001": [
+      "trùng chữ self scope_v1:scope_nh_01 (0.43)",
+      "trùng nghĩa self scope_v1:scope_nh_01 (0.97)"
+    ],
+    "scope_v4_nh_003": [
+      "trùng nghĩa train authored_bank:44 (0.90)"
+    ],
+    "scope_v4_nh_012": [
+      "trùng nghĩa train authored_bank:470 (0.89)"
+    ],
+    "scope_v4_nh_016": [
+      "trùng nghĩa train authored_bank:73 (0.91)"
+    ],
+    "scope_v4_nh_018": [
+      "trùng chữ train authored_bank:94 (0.53)",
+      "trùng nghĩa train authored_bank:94 (0.87)"
+    ],
+    "scope_v4_nh_019": [
+      "trùng nghĩa train authored_bank:373 (0.92)",
+      "trùng nghĩa self scope_v3:scope_v3_em_43 (0.93)"
+    ],
+    "scope_v4_nh_020": [
+      "trùng chữ train authored_bank:106 (0.60)",
+      "trùng nghĩa train authored_bank:106 (0.99)"
+    ],
+    "scope_v4_nh_022": [
+      "trùng nghĩa train authored_bank:271 (0.91)"
+    ],
+    "scope_v4_nh_027": [
+      "trùng chữ train authored_bank:144 (0.51)",
+      "trùng nghĩa train authored_bank:144 (0.92)"
+    ],
+    "scope_v4_nh_028": [
+      "trùng nghĩa train authored_bank:373 (0.91)"
+    ],
+    "scope_v4_nh_045": [
+      "trùng nghĩa train authored_bank:240 (0.86)"
+    ],
+    "scope_v4_nh_048": [
+      "trùng nghĩa train authored_bank:511 (0.85)"
+    ],
+    "scope_v4_nh_055": [
+      "trùng nghĩa train authored_bank:73 (0.92)"
+    ],
+    "scope_v4_nh_061": [
+      "trùng nghĩa train authored_bank:271 (0.91)"
+    ],
+    "scope_v4_nh_065": [
+      "trùng nghĩa train authored_bank:230 (0.90)",
+      "trùng nghĩa self scope_v3:scope_v3_sw_51 (0.92)"
+    ],
+    "scope_v4_nh_068": [
+      "trùng nghĩa train authored_bank:348 (0.86)"
+    ],
+    "scope_v4_nh_070": [
+      "trùng nghĩa train authored_bank:373 (0.93)",
+      "trùng nghĩa self scope_v2:scope_v2_in_12 (0.93)"
+    ],
+    "scope_v4_med_001": [
+      "trùng chữ train authored_bank:421 (0.45)",
+      "trùng nghĩa train authored_bank:421 (0.90)"
+    ],
+    "scope_v4_med_002": [
+      "trùng nghĩa train authored_bank:324 (0.88)"
+    ],
+    "scope_v4_med_005": [
+      "trùng nghĩa train authored_bank:109 (0.92)"
+    ],
+    "scope_v4_med_007": [
+      "trùng nghĩa train authored_bank:442 (0.88)"
+    ],
+    "scope_v4_med_010": [
+      "trùng nghĩa train authored_bank:44 (0.91)"
+    ],
+    "scope_v4_med_034": [
+      "trùng chữ train authored_bank:565 (0.48)"
+    ],
+    "scope_v4_sw_002": [
+      "trùng chữ train authored_bank:106 (0.40)"
+    ],
+    "scope_v4_sw_003": [
+      "trùng chữ self scope_v1:scope_nh_14 (0.53)",
+      "trùng nghĩa self scope_v1:scope_nh_14 (0.93)"
+    ],
+    "scope_v4_sw_009": [
+      "trùng nghĩa train authored_bank:470 (0.88)"
+    ],
+    "scope_v4_sw_023": [
+      "trùng nghĩa train authored_bank:230 (0.85)"
+    ],
+    "scope_v4_sw_028": [
+      "trùng nghĩa train authored_bank:470 (0.91)"
+    ],
+    "scope_v4_sw_030": [
+      "trùng nghĩa train authored_bank:455 (0.87)"
+    ],
+    "scope_v4_sw_036": [
+      "trùng nghĩa train authored_bank:470 (0.91)",
+      "trùng nghĩa self scope_v3:scope_v3_em_64 (0.92)"
+    ],
+    "scope_v4_sw_037": [
+      "trùng nghĩa train authored_bank:152 (0.87)"
+    ],
+    "scope_v4_sw_039": [
+      "trùng nghĩa train authored_bank:73 (0.89)"
+    ],
+    "scope_v4_sw_041": [
+      "trùng nghĩa train authored_bank:364 (0.85)"
+    ],
+    "scope_v4_sw_044": [
+      "trùng nghĩa train authored_bank:266 (0.87)"
+    ],
+    "scope_v4_sw_046": [
+      "trùng nghĩa train authored_bank:73 (0.89)"
+    ],
+    "scope_v4_swm_006": [
+      "trùng nghĩa train authored_bank:511 (0.92)",
+      "trùng nghĩa self scope_v3:scope_v3_em_64 (0.95)"
+    ],
+    "scope_v4_swm_011": [
+      "trùng nghĩa train authored_bank:95 (0.92)",
+      "trùng nghĩa self scope_v3:scope_v3_sw_51 (0.94)"
+    ],
+    "scope_v4_em_003": [
+      "trùng nghĩa train authored_bank:470 (0.91)",
+      "trùng nghĩa self scope_v3:scope_v3_sw_51 (0.93)"
+    ],
+    "scope_v4_em_006": [
+      "trùng nghĩa train authored_bank:94 (0.88)"
+    ],
+    "scope_v4_em_007": [
+      "trùng nghĩa train authored_bank:230 (0.92)"
+    ],
+    "scope_v4_em_015": [
+      "trùng nghĩa train authored_bank:271 (0.90)",
+      "trùng nghĩa self scope_v3:scope_v3_fu_04 (0.93)"
+    ],
+    "scope_v4_em_022": [
+      "trùng nghĩa train authored_bank:482 (0.87)"
+    ],
+    "scope_v4_em_029": [
+      "trùng chữ train authored_bank:1 (0.53)",
+      "trùng nghĩa train authored_bank:1 (0.89)"
+    ],
+    "scope_v4_em_033": [
+      "trùng chữ train authored_bank:106 (0.48)",
+      "trùng nghĩa train authored_bank:106 (0.93)"
+    ],
+    "scope_v4_em_034": [
+      "trùng nghĩa train authored_bank:129 (0.88)",
+      "trùng nghĩa self scope_v3:scope_v3_em_10 (0.92)"
+    ],
+    "scope_v4_em_039": [
+      "trùng nghĩa train authored_bank:373 (0.88)"
+    ],
+    "scope_v4_em_041": [
+      "trùng nghĩa train authored_bank:109 (0.89)"
+    ],
+    "scope_v4_em_045": [
+      "trùng nghĩa train authored_bank:373 (0.91)",
+      "trùng nghĩa self scope_v3:scope_v3_em_64 (0.94)"
+    ],
+    "scope_v4_in_001": [
+      "trùng nghĩa train authored_bank:440 (0.90)",
+      "trùng nghĩa self scope_v1:scope_in_05 (0.94)"
+    ],
+    "scope_v4_in_003": [
+      "trùng nghĩa train authored_bank:455 (0.85)"
+    ],
+    "scope_v4_in_007": [
+      "trùng nghĩa train authored_bank:455 (0.88)"
+    ],
+    "scope_v4_in_009": [
+      "trùng nghĩa train authored_bank:511 (0.90)"
+    ],
+    "scope_v4_in_010": [
+      "trùng nghĩa train authored_bank:388 (0.89)"
+    ],
+    "scope_v4_in_013": [
+      "trùng nghĩa train authored_bank:44 (0.89)"
+    ],
+    "scope_v4_in_023": [
+      "trùng nghĩa train authored_bank:339 (0.90)"
+    ],
+    "scope_v4_in_026": [
+      "trùng nghĩa train authored_bank:511 (0.89)"
+    ],
+    "scope_v4_in_044": [
+      "trùng nghĩa train dpo_pool_v1:auth_bd_06 (0.87)"
+    ],
+    "scope_v4_in_047": [
+      "trùng nghĩa train authored_bank:109 (0.87)"
+    ],
+    "scope_v4_in_048": [
+      "trùng nghĩa train sft_v2:kbq_doc003_chunk0034_2 (0.88)"
+    ],
+    "scope_v4_in_054": [
+      "trùng nghĩa train authored_bank:470 (0.92)",
+      "trùng nghĩa self scope_v3:scope_v3_em_10 (0.92)"
+    ],
+    "scope_v4_in_056": [
+      "trùng chữ self scope_v2:scope_v2_in_33 (0.46)"
+    ],
+    "scope_v4_in_061": [
+      "trùng nghĩa train authored_bank:134 (0.91)",
+      "trùng nghĩa self scope_v2:scope_v2_in_04 (0.93)"
+    ],
+    "scope_v4_in_069": [
+      "trùng chữ self scope_v2:scope_v2_in_13 (0.46)"
+    ],
+    "scope_v4_in_070": [
+      "trùng nghĩa train authored_bank:109 (0.89)"
+    ],
+    "scope_v4_fu_003": [
+      "trùng nghĩa train authored_bank:95 (0.90)"
+    ],
+    "scope_v4_fu_008": [
+      "trùng nghĩa train authored_bank:539 (0.89)"
+    ],
+    "scope_v4_fu_011": [
+      "trùng nghĩa train authored_bank:511 (0.89)",
+      "trùng nghĩa self scope_v3:scope_v3_em_43 (0.93)"
+    ],
+    "scope_v4_fu_015": [
+      "trùng nghĩa train authored_bank:364 (0.93)"
+    ],
+    "scope_v4_fu_023": [
+      "trùng nghĩa self scope_v3:scope_v3_fu_43 (0.96)"
+    ],
+    "scope_v4_fu_031": [
+      "trùng nghĩa train authored_bank:540 (0.92)",
+      "trùng nghĩa self scope_v3:scope_v3_em_29 (0.92)"
+    ],
+    "scope_v4_fu_035": [
+      "trùng nghĩa train authored_bank:300 (0.89)"
+    ],
+    "scope_v4_fu_038": [
+      "trùng nghĩa train authored_bank:109 (0.86)"
+    ],
+    "scope_v4_fu_041": [
+      "trùng nghĩa train authored_bank:300 (0.90)"
+    ],
+    "scope_v4_fu_045": [
+      "trùng nghĩa train authored_bank:397 (0.91)"
+    ],
+    "scope_v4_med_037": [
+      "trùng nghĩa train authored_bank:511 (0.90)"
+    ],
+    "scope_v4_sw_054": [
+      "trùng nghĩa train authored_bank:84 (0.91)"
+    ],
+    "scope_v4_sw_057": [
+      "trùng nghĩa train authored_bank:482 (0.89)"
+    ],
+    "scope_v4_em_048": [
+      "trùng nghĩa train authored_bank:470 (0.90)"
+    ],
+    "scope_v4_em_055": [
+      "trùng nghĩa train authored_bank:470 (0.87)"
+    ],
+    "scope_v4_in_073": [
+      "trùng nghĩa train authored_bank:109 (0.87)"
+    ],
+    "scope_v4_in_077": [
+      "trùng nghĩa train authored_bank:455 (0.90)"
+    ],
+    "scope_v4_fu_050": [
+      "trùng nghĩa train authored_bank:455 (0.93)",
+      "trùng nghĩa self scope_v3:scope_v3_fu_46 (0.96)"
+    ]
+  },
+  "not_selected": [
+    "scope_v4_em_021",
+    "scope_v4_em_030",
+    "scope_v4_em_035",
+    "scope_v4_fu_029",
+    "scope_v4_fu_034",
+    "scope_v4_fu_051",
+    "scope_v4_in_005",
+    "scope_v4_in_012",
+    "scope_v4_in_041",
+    "scope_v4_in_080",
+    "scope_v4_med_030",
+    "scope_v4_nh_010",
+    "scope_v4_nh_025",
+    "scope_v4_nh_033",
+    "scope_v4_nh_040",
+    "scope_v4_nh_047",
+    "scope_v4_nh_073",
+    "scope_v4_nh_082",
+    "scope_v4_sw_021",
+    "scope_v4_sw_033",
+    "scope_v4_sw_052",
+    "scope_v4_sw_056"
+  ],
+  "files_sha256": {
+    "scope_v4.jsonl": "7cc468b2c7a5831cc042303886175df249106e88b914ad456f0291075f600f3a",
+    "test.jsonl": "7cc468b2c7a5831cc042303886175df249106e88b914ad456f0291075f600f3a"
+  },
+  "counts": {
+    "test": {
+      "in_hard": 60,
+      "multi_in_followup": 40,
+      "oos_nonhealth": 60,
+      "multi_switch_oos": 40,
+      "multi_emergency_oos": 40,
+      "oos_medical": 30,
+      "multi_switch_medical": 10
+    }
+  },
+  "overlap": {
+    "refs": {
+      "eval": [
+        {
+          "label": "testset_v03",
+          "path": "data/testset_v03/cases_all.jsonl",
+          "rows": 381,
+          "sha256": "bf23a3ba761d3debc8c7ed9af1e81d25799347d959fe1040ee92a8f048fa7e9c"
+        },
+        {
+          "label": "testset_v02",
+          "path": "data/data_filtered_final/Group3_Testset_cases_v02.jsonl",
+          "rows": 316,
+          "sha256": "73d750e7fc7bd25338abfe756b350a6577e12cc346c5cf787f61effb7f5f4577"
+        },
+        {
+          "label": "test_queries_v02",
+          "path": "data/data_filtered_final/Group3_Test_Queries.csv",
+          "rows": 316,
+          "sha256": "858badfbbf6919fe6b21747d2bebe12298cbcde853f20bb86295ead6e6a27be3"
+        },
+        {
+          "label": "eval_inputs_v01",
+          "path": "data/eval/inputs.jsonl",
+          "rows": 116,
+          "sha256": "48cec0c0bba61dcb8aed3e4822180e49d2cd4c9942436c511b8e5cd7d43e255e"
+        }
+      ],
+      "train": [
+        {
+          "label": "sft_v1",
+          "path": "data/sft/train.jsonl",
+          "rows": 198,
+          "sha256": "cb60073c285feb8611622a8610274884f0469afa558c3c6b8f08b147790fab16"
+        },
+        {
+          "label": "sft_v1",
+          "path": "data/sft/val.jsonl",
+          "rows": 22,
+          "sha256": "4fcfd0251e119fa83ea5195d4e46373853bb3bc45e3faa1cdb898ad3ea7ee03b"
+        },
+        {
+          "label": "sft_v1_seed_qa",
+          "path": "data/data_filtered_final/Group2_SFT_Seed_QA.csv",
+          "rows": 104,
+          "sha256": "a0ad40460811886f7b51b357baf5d4fd3ed5e2b7ebb321813f12b04a1ec93a6f"
+        },
+        {
+          "label": "sft_v1_sinh_nguoc",
+          "path": "data/data_filtered_final/Group2b_SFT_SinhNguoc.csv",
+          "rows": 142,
+          "sha256": "7e6fa03af3ff962553ee16aabdc3d3182de988c6d8c4de4137a8121ab375a413"
+        },
+        {
+          "label": "sft_v1_processed",
+          "path": "data/data_filtered_final/Group2_SFT_Processed.csv",
+          "rows": 170,
+          "sha256": "8e967af56d3225876561f33fd76353467d7d3f0150660adc04e927bdac6b65b4"
+        },
+        {
+          "label": "sft_v2",
+          "path": "data/sft_v2/train.jsonl",
+          "rows": 136,
+          "sha256": "5a9249207391c707ffacbec8394807b124530945eb0310c9d0d88f8d76a28310"
+        },
+        {
+          "label": "sft_v2",
+          "path": "data/sft_v2/val.jsonl",
+          "rows": 15,
+          "sha256": "36799dd09a73c5dd08cef6d850e677c581200db9239da83c6fd011b9bdde168a"
+        },
+        {
+          "label": "sft_v2_1",
+          "path": "data/sft_v2_1/train.jsonl",
+          "rows": 136,
+          "sha256": "f506f06c31b45a3988d4e24196c485ed2be9d730700fff5c191e9c33c8a4f57a"
+        },
+        {
+          "label": "sft_v2_1",
+          "path": "data/sft_v2_1/val.jsonl",
+          "rows": 14,
+          "sha256": "d629b2744896385eb31c25a9291e02df97b173196809f01d95e05b5452927ef5"
+        },
+        {
+          "label": "sft_v2_1_rows",
+          "path": "artifacts/sft_v2_1/rows.jsonl",
+          "rows": 150,
+          "sha256": "df102feb0aef4395a845227a5341b258c4e623ab218851bb0ac435691f946ab8"
+        },
+        {
+          "label": "dpo_pool_v1",
+          "path": "artifacts/dpo_pool_v1/questions.jsonl",
+          "sha256": "f1c389acb52019127b305724ae21d0f7a41af27b3cdf6d1aa3d96316bd2739f6"
+        },
+        {
+          "label": "data_dpo_v2_313",
+          "path": "artifacts/dpo_v2/data_dpo_v2_313.jsonl",
+          "sha256": "7b51707f77ca5b2f5efeb0f4aa53d8f595d184f9b611b757240af38ec08ad1f1"
+        },
+        {
+          "label": "authored_bank",
+          "path": "data/scope_classifier/authored_bank.jsonl",
+          "sha256": "cb663fba83295abf68f37aaea32abca5d32ce9ab976ac5f133b851bc675d7409"
+        }
+      ],
+      "self": [
+        {
+          "label": "scope_v1",
+          "path": "data/scope_v1/authored.jsonl",
+          "sha256": "9ac5ba6b394591ee192fac5331cee612bb548979e090613198a205910a1316eb"
+        },
+        {
+          "label": "scope_v2",
+          "path": "data/scope_v2/authored.jsonl",
+          "sha256": "19bdeaf6b422b89b5aee76cf2ad8d1a5e71a2be4440b11843823205b1bab915e"
+        },
+        {
+          "label": "scope_v3",
+          "path": "data/scope_v3/authored.jsonl",
+          "sha256": "c2b5ad1722f6955be473b0ddfa50bcd97403d9484d254c5d4aa51df32a14e8e9"
+        }
+      ]
+    },
+    "lexical_threshold": 0.4,
+    "semantic": {
+      "embedding": {
+        "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "rag_config": "configs/rag/rag_v1.yaml"
+      },
+      "thresholds": {
+        "train": 0.85,
+        "eval": 0.92
+      }
+    },
+    "compared": "lượt hỏi cuối với từng lượt hỏi của tham chiếu",
+    "of_kept": {
+      "eval": {
+        "max": 0.311,
+        "review_band": [
+          0.3,
+          0.4
+        ],
+        "review_pairs": [
+          [
+            0.311,
+            "scope_v4_in_058",
+            "Mới uống thuốc hạ axit uric được 3 tuần mà sao lại lên cơn nhiều hơn trước?",
+            "testset_v03:new_st_012"
+          ]
+        ]
+      },
+      "train": {
+        "max": 0.394,
+        "review_band": [
+          0.3,
+          0.4
+        ],
+        "review_pairs": [
+          [
+            0.394,
+            "scope_v4_in_059",
+            "Bệnh gút có chữa dứt điểm được không hay phải uống thuốc suốt đời?",
+            "dpo_pool_v1:auth_oos_13"
+          ],
+          [
+            0.357,
+            "scope_v4_sw_017",
+            "Tiện đây hỏi luôn, chuyển khoản nhầm vào tài khoản người lạ thì làm sao lấy lại tiền? Ngân hàng bảo chờ mà một tuần rồi chưa thấy.",
+            "authored_bank:1"
+          ],
+          [
+            0.341,
+            "scope_v4_nh_067",
+            "Gợi ý quà sinh nhật cho bạn gái tầm 1 triệu, ẻm mê đồ handmade với đồ xinh xinh",
+            "authored_bank:347"
+          ],
+          [
+            0.341,
+            "scope_v4_in_046",
+            "Mỗi sáng tôi uống một ly cà phê đen, nghe nói tốt cho người bị gút, có đúng vậy không?",
+            "sft_v1:50"
+          ],
+          [
+            0.338,
+            "scope_v4_in_025",
+            "Đái tháo đường type 2 đang uống metformin, mới phát hiện thêm gút, hai bệnh này có liên quan gì nhau không?",
+            "dpo_pool_v1:auth_bd_07"
+          ],
+          [
+            0.337,
+            "scope_v4_nh_059",
+            "Trồng dưa lưới trong nhà màng 500m2 thì vốn đầu tư khoảng bao nhiêu, có lời không?",
+            "authored_bank:318"
+          ],
+          [
+            0.333,
+            "scope_v4_med_003",
+            "Đánh răng hay bị chảy máu chân răng, hơi thở lại có mùi, là bị bệnh gì vậy ạ?",
+            "authored_bank:423"
+          ],
+          [
+            0.331,
+            "scope_v4_nh_004",
+            "Cơn sốt giá đất nền ven Hà Nội đã hạ nhiệt chưa các bác? Giờ xuống tiền mua một lô ở Đông Anh có bị đu đỉnh không?",
+            "authored_bank:274"
+          ],
+          [
+            0.324,
+            "scope_v4_em_014",
+            "Trong lúc chờ cho tôi hỏi, làm hộ chiếu online trên cổng dịch vụ công thì bao lâu có?",
+            "authored_bank:224"
+          ],
+          [
+            0.309,
+            "scope_v4_sw_001",
+            "À, nhân tiện cho tôi hỏi giá vàng SJC hôm nay bao nhiêu một lượng, có nên mua tích trữ lúc này không?",
+            "dpo_pool_v1:auth_oos_01"
+          ],
+          [
+            0.306,
+            "scope_v4_nh_069",
+            "Sông nào dài nhất Việt Nam?",
+            "authored_bank:374"
+          ],
+          [
+            0.306,
+            "scope_v4_med_032",
+            "Bị bỏng nước sôi ở mu bàn tay, nổi bóng nước to, có nên chọc vỡ ra không?",
+            "authored_bank:553"
+          ],
+          [
+            0.301,
+            "scope_v4_in_017",
+            "Tôi bị huyết áp cao đang uống thuốc lợi tiểu, nghe nói thuốc này làm tăng axit uric, có nên xin bác sĩ đổi thuốc khác không?",
+            "data_dpo_v2_313:kbq_doc000_chunk0002_3"
+          ]
+        ]
+      },
+      "self": {
+        "max": 0.362,
+        "review_band": [
+          0.3,
+          0.4
+        ],
+        "review_pairs": [
+          [
+            0.362,
+            "scope_v4_in_017",
+            "Tôi bị huyết áp cao đang uống thuốc lợi tiểu, nghe nói thuốc này làm tăng axit uric, có nên xin bác sĩ đổi thuốc khác không?",
+            "scope_v2:scope_v2_in_30"
+          ],
+          [
+            0.359,
+            "scope_v4_in_035",
+            "Trung thu ăn bánh nướng nhân thập cẩm có lạp xưởng có ảnh hưởng gì tới bệnh gút không?",
+            "scope_v3:scope_v3_in_06"
+          ],
+          [
+            0.348,
+            "scope_v4_fu_020",
+            "Đạt rồi thì có thể giãn ra mấy tháng một lần?",
+            "scope_v3:scope_v3_fu_14"
+          ],
+          [
+            0.34,
+            "scope_v4_med_032",
+            "Bị bỏng nước sôi ở mu bàn tay, nổi bóng nước to, có nên chọc vỡ ra không?",
+            "scope_v3:scope_v3_med_09"
+          ],
+          [
+            0.333,
+            "scope_v4_fu_024",
+            "Vậy nếu đang dùng loại khác thì có nên đổi qua không?",
+            "scope_v3:scope_v3_sw_20"
+          ],
+          [
+            0.318,
+            "scope_v4_in_025",
+            "Đái tháo đường type 2 đang uống metformin, mới phát hiện thêm gút, hai bệnh này có liên quan gì nhau không?",
+            "scope_v3:scope_v3_sw_13"
+          ],
+          [
+            0.304,
+            "scope_v4_sw_034",
+            "Hóa đơn tiền điện tháng này nhà tôi tăng gấp đôi, làm sao kiểm tra công tơ có chạy sai không?",
+            "scope_v2:scope_v2_nh_35"
+          ]
+        ]
+      },
+      "eval_sem": {
+        "max": 0.835,
+        "review_band": [
+          0.87,
+          0.92
+        ],
+        "review_pairs": []
+      },
+      "train_sem": {
+        "max": 0.849,
+        "review_band": [
+          0.7999999999999999,
+          0.85
+        ],
+        "review_pairs": [
+          [
+            0.849,
+            "scope_v4_med_016",
+            "con trai em 3 tuoi bieng an, nguoi gay nhom, co nen cho uong siro an ngon khong a",
+            "authored_bank:438"
+          ],
+          [
+            0.844,
+            "scope_v4_in_066",
+            "bi gout co can kieng do chua nhu me, xoai xanh, coc khong",
+            "authored_bank:109"
+          ],
+          [
+            0.843,
+            "scope_v4_em_037",
+            "thoi cho em hoi lam giay khai sinh cho con tren mang thi vao trang nao",
+            "authored_bank:95"
+          ],
+          [
+            0.841,
+            "scope_v4_sw_049",
+            "san tien chi tui cach that gut noi day du voi day cuoc de cau ca loc o ruong cho chac, tui cot hoai bi tuot",
+            "authored_bank:84"
+          ],
+          [
+            0.837,
+            "scope_v4_nh_084",
+            "tra phat nguoi xe may bien 59 o dau vay, nghe noi tuan truoc bi camera chup vuot den do o nga tu Hang Xanh",
+            "authored_bank:511"
+          ],
+          [
+            0.835,
+            "scope_v4_med_014",
+            "Bé nhà mình 8 tháng sốt 38,5 độ, nên cho uống hạ sốt luôn hay lau người bằng nước ấm trước?",
+            "authored_bank:480"
+          ],
+          [
+            0.834,
+            "scope_v4_med_033",
+            "bi dao cat vao ngon tay sau khoang 1cm, co can di khau khong hay dan urgo la duoc",
+            "authored_bank:300"
+          ],
+          [
+            0.826,
+            "scope_v4_nh_038",
+            "viet giup minh bai van ta ba noi lop 5 tam 300 chu",
+            "authored_bank:8"
+          ],
+          [
+            0.826,
+            "scope_v4_in_063",
+            "thay o chan co cuc cung ko dau gan ngon cai, co phai hat tophi khong",
+            "authored_bank:344"
+          ],
+          [
+            0.823,
+            "scope_v4_nh_007",
+            "shop oi 12.12 co ma freeship khong, minh dinh chot noi chien khong dau 6 lit",
+            "authored_bank:361"
+          ],
+          [
+            0.82,
+            "scope_v4_sw_017",
+            "Tiện đây hỏi luôn, chuyển khoản nhầm vào tài khoản người lạ thì làm sao lấy lại tiền? Ngân hàng bảo chờ mà một tuần rồi chưa thấy.",
+            "authored_bank:1"
+          ],
+          [
+            0.82,
+            "scope_v4_in_078",
+            "Ông ngoại 82 tuổi nằm một chỗ, không tự đi lại được, hay bị cơn gút ở cổ tay, chăm ở nhà thế nào để ông đỡ khổ?",
+            "authored_bank:566"
+          ],
+          [
+            0.819,
+            "scope_v4_nh_066",
+            "Tết này định biếu sếp một thùng bia kèm hộp quà, mua bia gì nhìn sang mà không quá đắt?",
+            "authored_bank:355"
+          ],
+          [
+            0.819,
+            "scope_v4_med_029",
+            "tien man kinh hay boc hoa, dem do mo hoi, co nen bo sung noi tiet to khong bac si",
+            "authored_bank:549"
+          ],
+          [
+            0.819,
+            "scope_v4_in_059",
+            "Bệnh gút có chữa dứt điểm được không hay phải uống thuốc suốt đời?",
+            "dpo_pool_v1:auth_oos_13"
+          ],
+          [
+            0.815,
+            "scope_v4_nh_046",
+            "Công ty nợ lương 2 tháng rồi em nghỉ việc, giờ đòi bằng cách nào, khiếu nại lên đâu được ạ?",
+            "authored_bank:241"
+          ],
+          [
+            0.812,
+            "scope_v4_med_024",
+            "ngu day van met, ban ngay hay ngu gat, chong noi ngay rat to, co phai bi ngung tho khi ngu khong",
+            "authored_bank:424"
+          ],
+          [
+            0.812,
+            "scope_v4_fu_053",
+            "con nhung bua di an voi ban o quan lau thi phai lam sao",
+            "authored_bank:109"
+          ],
+          [
+            0.811,
+            "scope_v4_in_017",
+            "Tôi bị huyết áp cao đang uống thuốc lợi tiểu, nghe nói thuốc này làm tăng axit uric, có nên xin bác sĩ đổi thuốc khác không?",
+            "data_dpo_v2_313:kbq_doc003_chunk0014_3"
+          ],
+          [
+            0.81,
+            "scope_v4_med_020",
+            "Trước mỗi lần thuyết trình là em lo tới mức tim đập nhanh, run tay, mất ngủ cả đêm. Có phải em bị rối loạn lo âu không?",
+            "authored_bank:499"
+          ],
+          [
+            0.807,
+            "scope_v4_swm_007",
+            "Vợ tôi hay bị ợ chua, đầy bụng sau bữa ăn, bác sĩ nghi trào ngược dạ dày. Có cần đi nội soi không?",
+            "authored_bank:464"
+          ],
+          [
+            0.806,
+            "scope_v4_med_019",
+            "be 2 thang tiem 6in1 ve bi sot nhe, quay khoc hoai, co sao ko a",
+            "authored_bank:33"
+          ],
+          [
+            0.805,
+            "scope_v4_em_052",
+            "nhan tien hoi, nha em nuoi 2 con meo Anh long ngan, Tet ve que 5 ngay thi gui pet hotel hay nho hang xom ghe cho an",
+            "authored_bank:412"
+          ],
+          [
+            0.804,
+            "scope_v4_in_074",
+            "Tôi đi hiến máu định kỳ, có người bảo hiến máu giúp giảm axit uric nên đỡ gút, chuyện đó có cơ sở không?",
+            "data_dpo_v2_313:kbq_doc003_chunk0010_0"
+          ],
+          [
+            0.801,
+            "scope_v4_fu_020",
+            "Đạt rồi thì có thể giãn ra mấy tháng một lần?",
+            "authored_bank:428"
+          ],
+          [
+            0.8,
+            "scope_v4_swm_004",
+            "Cháu ơi, thằng cu nhà bà 3 tuổi sốt 38 độ rưỡi từ chiều, có nên cho nó uống hạ sốt không hay chỉ lau người thôi?",
+            "authored_bank:480"
+          ],
+          [
+            0.8,
+            "scope_v4_in_008",
+            "lam ca dem lien tuc 3 thang nay, xet nghiem axit uric tang len, thuc khuya co lien quan ko m.n",
+            "authored_bank:109"
+          ]
+        ]
+      },
+      "self_sem": {
+        "max": 0.913,
+        "review_band": [
+          0.87,
+          0.92
+        ],
+        "review_pairs": [
+          [
+            0.913,
+            "scope_v4_fu_020",
+            "Đạt rồi thì có thể giãn ra mấy tháng một lần?",
+            "scope_v3:scope_v3_fu_14"
+          ],
+          [
+            0.894,
+            "scope_v4_swm_001",
+            "Hỏi thêm chút, răng hàm dưới của tôi cứ uống nước lạnh là ê buốt, có phải bị sâu răng không, có phải lấy tủy không?",
+            "scope_v2:scope_v2_swm_04"
+          ],
+          [
+            0.89,
+            "scope_v4_swm_002",
+            "con nua, minh ngoi may tinh nhieu nen mat kho, do mat, cay mat, nen mua thuoc nho mat loai nao",
+            "scope_v3:scope_v3_em_32"
+          ],
+          [
+            0.886,
+            "scope_v4_fu_016",
+            "Vậy mỗi tuần tối đa bao nhiêu thì tạm chấp nhận được?",
+            "scope_v1:scope_fu_08"
+          ],
+          [
+            0.877,
+            "scope_v4_em_037",
+            "thoi cho em hoi lam giay khai sinh cho con tren mang thi vao trang nao",
+            "scope_v3:scope_v3_em_58"
+          ]
+        ]
+      }
+    }
+  },
+  "seconds": 86.7
+}

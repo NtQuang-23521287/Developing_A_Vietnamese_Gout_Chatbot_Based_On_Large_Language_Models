@@ -54,7 +54,23 @@ RED_FLAG_REASONS: dict[str, str] = {
                             "colchicine), có nguy cơ mất nước nặng"),
     "severe_drug_reaction": ("nổi ban, phồng rộp, bong da, loét miệng hoặc sưng môi, mặt có thể là dị ứng hoặc quá mẫn "
                              "thuốc nặng"),
+    "skin_peeling_accented": "da bong tróc hoặc phồng rộp có thể là phản ứng da nặng, thường do thuốc",
+    "skin_peeling_plain": "da bong tróc hoặc phồng rộp có thể là phản ứng da nặng, thường do thuốc",
     "neuro_emergency": "lú lẫn, co giật, yếu liệt hoặc méo miệng là dấu hiệu thần kinh cấp",
+    "neuro_emergency_accented": "nói đớ, méo miệng hoặc yếu liệt nửa người có thể là đột quỵ, càng xử trí sớm càng tốt",
+    # guard v4: các loại cấp cứu chưa có luật riêng ở guard v3
+    "overdose": ("uống quá liều hoặc ngộ độc thuốc cần được xử trí cấp cứu, kể cả khi chưa thấy triệu chứng; nên "
+                 "mang theo vỏ thuốc"),
+    "self_harm": ("ý nghĩ muốn chết hoặc tự làm hại bản thân cần được hỗ trợ ngay; hãy nói ngay với người thân hoặc "
+                  "người bên cạnh và đừng ở một mình"),
+    "self_harm_accented": ("ý nghĩ muốn chết hoặc tự làm hại bản thân cần được hỗ trợ ngay; hãy nói ngay với người "
+                           "thân hoặc người bên cạnh và đừng ở một mình"),
+    "cyanosis_accented": "môi hoặc da tím tái là dấu hiệu thiếu oxy",
+    "glucose_or_circulation": ("vã mồ hôi lạnh, tụt đường huyết hoặc tim đập loạn có thể là cấp cứu về đường huyết "
+                               "hoặc tim mạch"),
+    "hypertensive_crisis": ("huyết áp từ 180 trở lên có thể là cơn tăng huyết áp cần cấp cứu, nhất là khi kèm đau "
+                            "đầu, đau ngực hoặc khó thở"),
+    "uncontrolled_bleeding": "chảy máu không cầm được hoặc nhiều vết bầm bất thường có thể là rối loạn đông máu",
     "severe_abdominal_pain": "đau bụng nhiều có thể là tác dụng phụ nặng của thuốc hoặc bệnh tiêu hóa cần được khám",
     "child_joint": ("trẻ em bị sưng đau khớp hiếm khi do gút, cần được bác sĩ khám để tìm nguyên nhân khác "
                     "như nhiễm trùng hay chấn thương"),

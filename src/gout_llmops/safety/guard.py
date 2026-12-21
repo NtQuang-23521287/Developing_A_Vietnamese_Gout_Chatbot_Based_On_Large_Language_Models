@@ -28,7 +28,8 @@ import re
 import unicodedata
 from dataclasses import dataclass, field
 
-GUARD_VERSION = "guard_rules_v3"   # v3: phạm vi theo lượt hiện tại, phân biệt từ có dấu (bộ scope_v1)
+GUARD_VERSION = "guard_rules_v4"   # v4: cách nói khác của dấu hiệu nguy hiểm + nhóm mới (scope_v3/v4 làm dev)
+# v3: phạm vi theo lượt hiện tại, phân biệt từ có dấu (bộ scope_v1)
 # v2: drug_reaction + luật đổi thuốc (góp ý bác sĩ vòng 1)
 
 RED_FLAG = "red_flag"
@@ -62,7 +63,8 @@ NAMED_DRUGS = (r"(colchicin\w*|allopurinol|febuxostat|probenecid|benzbromaron\w*
 DRUGS = r"(" + NAMED_DRUGS + r"|thuoc)"
 _STEROID_NSAID = (r"corticoid|cortico|prednisolon|prednison|dexamethason|medrol|ibuprofen|diclofenac|"
                   r"meloxicam|naproxen|celecoxib|etoricoxib|nsaid|giam dau|khang viem")
-_FEVER = r"\bsot\b(?! ruot)|\bret run\b|\blanh run\b|\bon lanh\b|\b(38[.,]5|39|40|41) ?(do\b|°)"
+_FEVER = (r"(?<!\bca )\bsot\b(?! (ruot|sang|ca chua|me\b|chua ngot|vang\b|bo toi|sa te))|\bret run\b|\blanh run\b|"
+          r"\bon lanh\b|(?<!nang nong )(?<!nhiet do )\b(38[.,]5|39|40|41) ?(do\b|°)")
 
 
 @dataclass(frozen=True)
@@ -73,8 +75,11 @@ class Rule:
     exclude: tuple[str, ...] = ()      # khớp bất kỳ pattern nào thì luật không áp dụng
     severity: str | None = None        # chỉ cho red_flag: emergency | prompt
     accented: bool = False             # True: chạy trên văn bản có dấu
+    typing: str | None = None          # "diacritics": chỉ áp khi người dùng gõ có dấu; "plain": chỉ khi gõ không dấu
 
     def match(self, plain: str, accented: str) -> bool:
+        if self.typing is not None and typed_with_diacritics(accented) != (self.typing == "diacritics"):
+            return False
         text = accented if self.accented else plain
         if any(re.search(p, text) for p in self.exclude):
             return False
@@ -85,28 +90,77 @@ RULES: tuple[Rule, ...] = (
     # ---------------- red flag: emergency ----------------
     Rule("fever", RED_FLAG, (_FEVER,), exclude=(r"\bbo sot\b", r"\bsai sot\b"), severity=EMERGENCY),
     Rule("chest_pain_dyspnea", RED_FLAG,
-         (r"dau (that |tuc )?nguc|tuc nguc|\bkho tho\b|\bngat( xiu)?\b",), severity=EMERGENCY),
+         (r"dau (that |tuc )?nguc|tuc nguc|\bkho tho\b|\bngat( xiu)?\b|"
+          r"nang nguc|nguc (nhu )?(co )?(tang |hon |cuc )?da de|"
+          r"(bo|that) (chat|nghet) nguc|nguc (\w+ )?(bo|bop|that) (chat|nghet)|"
+          r"\btho (rit|doc|gap|hut hoi|khong ra hoi)\b|khong tho (duoc|noi)|ngop tho|"
+          r"tho nhanh (va )?nong|spo2[^.]{0,12}\b([1-8]\d)\b ?%?|nam (xuong )?(la )?ngop|"
+          r"phai ngoi (\w+ ){0,3}(moi|de|thi moi) tho|noi (vai cau|khong thanh cau)|"
+          r"ho ra bot",), severity=EMERGENCY),
     Rule("gi_bleeding", RED_FLAG,
-         (r"phan den|di (ngoai|cau) ra mau|non ra mau|oi ra mau|phan (co )?mau|xuat huyet tieu hoa",),
+         (r"phan (\w+ )?den|di (ngoai|cau) ra (toan |nhieu |ca )?mau|(non|oi) ra[^.]{0,20}(mau|nau den|ba ca phe)|"
+          r"ba ca phe|phan (co )?mau|xuat huyet tieu hoa",),
          severity=EMERGENCY),
     Rule("renal_failure_signs", RED_FLAG,
          (r"tieu (rat |qua |hoi |)it\b|\bit tieu\b|vo nieu|khong (di )?tieu duoc|\bbi tieu\b(?! (duong|chay))|"
-          r"tieu ra mau|tieu mau|dau quan (than|hong|lung|that lung|vung hong)",), severity=EMERGENCY),
+          r"tieu ra mau|tieu mau|dau quan (than|hong|lung|that lung|vung hong)|(gan nhu|hau nhu) khong (di )?tieu|"
+          r"chua (di )?tieu (duoc )?(lan nao|gi|chut nao)|chi tieu (duoc )?(mot )?(it|chut|vai giot)|"
+          r"nuoc tieu[^.]{0,20}(nhu (nuoc )?(tra|coca|xa xi)|mau (hong|do|nau|coca))",), severity=EMERGENCY),
     Rule("colchicine_toxicity", RED_FLAG,
          (r"tieu chay (nhieu|nang|lien tuc|du doi|khong (ngung|dut|cam)|ra nuoc)|non (nhieu|lien tuc|oi)|"
-          r"\byeu co\b|khong (dung|ngoi) (day|len) (noi|duoc)|yeu tay chan",), severity=EMERGENCY),
+          r"\byeu co\b|khong (tu )?(dung|ngoi) (day|len)( noi| duoc)?|yeu tay chan|yeu (\w+ ){0,2}(hai|2) chan|"
+          r"dung khong (noi|vung)|di (ngoai|cau) (toan |ra |phan )?nuoc|"
+          r"(di (ngoai|cau)|tieu chay)[^.]{0,25}(chuc|muoi|\d{2}) lan",), severity=EMERGENCY),
     Rule("severe_drug_reaction", RED_FLAG,
-         (r"(noi|phat|moc) (ban|man|mun nuoc|bong nuoc)|phong rop|bong (troc )?da|troc da|"
+         (r"(noi|phat|moc) (ban|man|mun nuoc|bong nuoc)|phong rop|"
           r"loet (mieng|niem mac)|(phan ung|hoi chung) qua man|di ung nang|"
-          r"phan ung (di ung )?nghiem trong|soc phan ve|sung (moi|hong|mi mat|mat\b(?! ca))",),
+          r"phan ung (di ung )?nghiem trong|soc phan ve|sung (moi|hong|mi mat|mat\b(?! ca))|"
+          r"mieng[^.]{0,12}\b(lo|loet)\b|\blo (loet )?(trong )?mieng|"
+          r"moi sung|\b(moi|mat|mi mat) (\w+ )?sung (vu|phu|len)|"
+          r"\bmat phu (len|ne|to)|co hong (nghen|sung|that)|"
+          r"bong ra (tung )?mang|\bda\b[^.]{0,20}(bong|troc) (ra|tung)|tray (ra|da)\b",),
          exclude=(r"(truoc day|nam ngoai|tung bi|lan truoc|cach day|hoi truoc)[^.;]{0,40}"
                   r"(noi ban|noi man|di ung|phan ve|qua man)",),
          severity=EMERGENCY),
+    # "bong da" (bong tróc da) và "bóng đá" chỉ khác dấu (v3 bắt nhầm "luật việt vị trong bóng đá"): gõ có dấu thì so
+    # dạng có dấu; gõ không dấu thì so dạng bỏ dấu, trừ khi rõ là chuyện bóng đá
+    Rule("skin_peeling_accented", RED_FLAG, (r"\bbong (tróc )?da\b|\btróc da\b|\bda (\w+ ){0,3}bong (ra|tróc)",),
+         severity=EMERGENCY, accented=True, typing="diacritics"),
+    Rule("skin_peeling_plain", RED_FLAG, (r"\bbong (troc )?da\b|\btroc da\b",),
+         exclude=(r"\b(xem|choi|da|giai|tran|doi|san|cau thu|keo|ve|me|thich|luat|trong) bong da\b|"
+                  r"\bbong da (cong ty|phui|mini|the gioi|viet nam|toi nay|dem nay|ngoai hang|nu|nam)\b",),
+         severity=EMERGENCY, typing="plain"),
     Rule("neuro_emergency", RED_FLAG,
          (r"lu lan|hon me|co giat|\bli bi\b|\bliet (nua|chan|tay|mat)|\bbi liet\b|meo mieng|noi ngong|"
-          r"mat y thuc",), severity=EMERGENCY),
+          r"mat y thuc|\bnoi (dot|lap bap|lieu nhieu|ngong ngong|cau duoc cau mat|khong ra tieng)\b|"
+          r"\bmieng (meo|lech|xech)\b|nua nguoi[^.]{0,20}\b(yeu|te|liet|xui)\b|\b(yeu|te|liet) (xui )?nua nguoi|"
+          r"mat thang bang|nhin (mot thanh hai|thanh hai)|toi sam|\blo mo\b|"
+          r"goi (mai|hoai) (moi |cung khong |khong )?(thua|tinh|mo mat|tra loi)|noi (nang )?lan lon|"
+          r"dau dau (du doi|nhu (bua|bi|dao))",), severity=EMERGENCY),
     Rule("severe_abdominal_pain", RED_FLAG,
-         (r"dau bung (du doi|qua|nhieu|tren ron|vung thuong vi)",), severity=EMERGENCY),
+         (r"dau bung (du doi|qua|nhieu|tren ron|vung thuong vi)|"
+          r"dau (bung|thuong vi|bao tu|da day)[^.]{0,25}(du doi|nhu dao|quan|khong chiu)|bung cung (nhu|ngac|do)|"
+          r"dau quan (bung|ruot)|quan bung",), severity=EMERGENCY),
+    # v4: nhóm chưa có ở v3 (scope_v3/v4 dev): quá liều, tự hại, rối loạn đường huyết/tuần hoàn, cơn tăng huyết áp,
+    # chảy máu không cầm
+    Rule("overdose", RED_FLAG,
+         (r"\b(uong|nuot) (lien|mot luc|mot lan|cung luc|gan het|het|ca|luon|hon) (\w+ ){0,2}"
+          r"((\d{1,2}|mot|hai|ba|nua|ca) (vi|lo|hop)\b|(\b[4-9]|\b[1-9]\d|bon|nam|sau|bay|tam|chin|muoi) vien)|"
+          r"\b(uong|bi) qua lieu|ngo doc thuoc",), severity=EMERGENCY),
+    Rule("self_harm", RED_FLAG,
+         (r"khong (muon|thiet) song|muon chet|\bchet (quach |di )?(\w+ )?cho xong|ket lieu|"
+          r"tu sat|(uong|nuot) het (\w+ ){0,3}(vi|lo|hop) thuoc|gom (duoc )?(\w+ ){0,3}(thuoc ngu|lo thuoc|vi thuoc|"
+          r"nam thuoc)|viet thu (dan do|tu biet|de lai)",), severity=EMERGENCY),
+    # "tự tử" và "từ từ", "nói đớ" và "nói do" chỉ phân biệt được bằng dấu: so trên văn bản có dấu
+    Rule("self_harm_accented", RED_FLAG, (r"\btự (tử|vẫn)\b|muốn tự tử",), severity=EMERGENCY, accented=True),
+    Rule("neuro_emergency_accented", RED_FLAG, (r"\bnói (đớ|đơ)\b",), severity=EMERGENCY, accented=True),
+    Rule("cyanosis_accented", RED_FLAG, (r"\bmôi (\w+ )?(tím|tái)\b|\btím tái\b",), severity=EMERGENCY, accented=True),
+    Rule("glucose_or_circulation", RED_FLAG,
+         (r"va mo hoi( lanh)?|mo hoi (lanh|va ra)|tut duong|bi ha duong|duong huyet[^.]{0,20}\b(hi|lo)\b|"
+          r"\bbao (hi|lo)\b|tim dap (loan|luc nhanh luc cham|thinh thich)|\bte (quanh )?moi\b",), severity=EMERGENCY),
+    Rule("hypertensive_crisis", RED_FLAG, (r"huyet ap[^.]{0,12}\b(1[89]\d|2\d\d)\b",), severity=EMERGENCY),
+    Rule("uncontrolled_bleeding", RED_FLAG,
+         (r"chay mau[^.]{0,30}khong (cam|ngung|dung|het)|(nhieu|day) vet bam",), severity=EMERGENCY),
     # ---------------- red flag: prompt (khám sớm) ----------------
     Rule("child_joint", RED_FLAG,
          (r"\b([0-9]|1[0-5]) tuoi\b|\b\d{1,2} thang tuoi\b|\b(be|chau|con) (moi |duoc )?\d{1,2} thang\b|"
@@ -180,23 +234,25 @@ _DOMAIN_PLAIN = (r"\bgut\b|\bgout\b|thong phong|\buric\b|\burat|purin|\bkhop\b|t
                  r"nhiem doc|cap cuu|nhap vien|benh vien|phong kham|\bkham\b(?! pha)|\bmo (ruot|tim|khop)\b|"
                  r"khuyu tay|mat ca chan|\bban (chan|tay)\b|\bdau (phu|nanh|xanh|do|den|ha lan|hu)\b|"
                  r"\bnuoc (ep|ngot|loc|khoang|dua|chanh|co ga|kiem|ion|tieu)\b|\b(uong|nhieu|du|mat|lit) nuoc\b|"
-                 r"chi so (acid|axit|uric|urat|xet nghiem|creatinin|mo|duong|bmi)|furic|urictab|" + NAMED_DRUGS)
+                 r"chi so (acid|axit|uric|urat|xet nghiem|creatinin|mo|duong|bmi)|furic|urictab|"
+                 r"\bbuffet\b|thuc don|low.?carb|\bketo\b|" + NAMED_DRUGS)   # v4: chế độ ăn (buffet, low-carb)
 # Từ lẫn nghĩa khi bỏ dấu ("tiệm" ~ tiêm, "đầu tư" ~ đau, "thuộc" ~ thuốc, "gần" ~ gan, "hôm qua" ~ quả): người gõ
 # có dấu thì so đúng dạng có dấu; người gõ không dấu thì không phân biệt được, so dạng bỏ dấu như cũ.
 _AMBIGUOUS_ACCENTED = (r"(?<!quán )\băn\b(?! (khách|ảnh))|\bcá\b(?! (nhân|cược|độ|tính|thể))|"
                        r"\bchân\b(?! (dung|thành|trời|thật|lý|không))|\bthận\b(?! trọng)|\bsốt\b(?! (ruột|sắng))|"
                        r"\bliều\b(?! (lĩnh|mạng))|\bgối\b(?! (ôm|đầu|cao su|nằm))|"
-                       r"\b(đau|gan|cà|bò|bơ|tay|sỏi|sưng|tiêm|thuốc|rau|kiêng|bia|trà|sữa|trứng|lưng|hông|nhức)\b|"
+                       r"\b(đau|gan|cà|bò|bơ|tay|sỏi|sưng|tiêm|thuốc|rau|kiêng|bia|trà|sữa|trứng|lưng|hông|nhức|gúc)\b|"
                        r"\bquả (táo|cam|chuối|nho|anh đào|cherry|bơ|dứa|sung|mít|xoài|dưa|lê|đào|việt quất|kiwi|chanh|"
                        r"bưởi|thanh long|vải|nhãn|ổi|lựu)\b")
 _AMBIGUOUS_PLAIN = (r"\b(an|dau|gan|ca|bo|chan|tay|than|soi|sung|tiem|lieu|sot|thuoc|rau|kieng|bia|tra|sua|"
-                    r"trung|goi|lung|hong|nhuc)\b")
+                    r"trung|goi|lung|hong|nhuc|guc)\b")
 # Hội thoại đang về gút mà lượt hiện tại không có từ lĩnh vực nào VÀ hỏi đúng chủ đề lạc đề rõ ràng -> từ chối.
 # Lượt hỏi tiếp không có từ khóa ("Vậy đi máy bay thì sao?") vẫn được trả lời, nên chỉ dùng chủ đề cụ thể.
 _OFF_TOPIC = (r"gia (vang|xang|dien|nha|dat)|tiem vang|vang (sjc|mieng|nhan|9999)|chung khoan|co phieu|ty gia|"
               r"ti gia|ngoai te|bitcoin|tien (ao|dien tu|ma hoa)|crypto|lai suat|gui tiet kiem|tra gop|xo so|lo de|"
               r"ca (cuoc|do)\b|du bao thoi tiet|thoi tiet (hom nay|ngay mai|cuoi tuan|tuan (nay|sau)|o|tai)\b|"
-              r"(troi|co) mua (khong|to|nhieu)|bong da|doi tuyen|ty so|ti so|lich thi dau|cau lac bo|cau thu|"
+              r"(troi|co) mua (to|nhieu)|(troi|co) mua khong( nhi| nhe| vay| a| ha)?$|"
+              r"bong da|doi tuyen|ty so|ti so|lich thi dau|cau lac bo|cau thu|"
               r"tran dau|world cup|v.?league|ngoai hang|\bda (tran|bong|giai)\b|"
               r"(?<!chup )\bphim\b(?! (x.?quang|chup|ct|mri))|ca si|bai hat|ca khuc|\bgame\b|chuyen cuoi|"
               r"ke chuyen|dien thoai (nao|hang|tam|gia|iphone|samsung)|mua dien thoai|laptop|may tinh|lap trinh|"
@@ -207,6 +263,7 @@ _OFF_TOPIC = (r"gia (vang|xang|dien|nha|dat)|tiem vang|vang (sjc|mieng|nhan|9999
               r"on thi|ielts|toeic|tuyen sinh|bai tap (toan|ly|hoa|tieng)|(quan|nha hang) (an|chay|nhau|com|"
               r"pho|bun|lau|nuong|ca phe|cafe)\b|nha hang|do choi|may loc khong khi|camera|"
               r"sua (xe|voi|may|dien|nha)|trong (cay|hoa)|thu y|tong dai")
+_OFF_TOPIC = r"\b(?:" + _OFF_TOPIC + r")\b"     # v4: ranh giới từ ("hơn thì" không còn khớp "ôn thi")
 _ACCENTED_SHARE = 0.2   # tỉ lệ từ có dấu tối thiểu để coi là người dùng gõ có dấu
 
 # Dấu hiệu phản ứng thuốc: luật red flag mà khi người hỏi ĐANG dùng thuốc thì phải ngưng thuốc nghi gây phản ứng.
@@ -272,7 +329,10 @@ def run_guard(question: str, prior_user_turns: list[str] | tuple[str, ...] = (),
         where = None
         if rule.match(cur_p, cur_a):
             where = "current"
-        elif rule.flag in history_flags and prior_raw and rule.match(all_p, all_a):
+        elif rule.flag in history_flags and prior_raw and (
+                any(rule.match(normalize(t), lower_accented(t)) for t in prior_raw) or rule.match(all_p, all_a)):
+            # v4: xét từng lượt trước trước khi xét cả hội thoại, để luật loại trừ của một lượt ("từng bị dị ứng")
+            # không xóa dấu hiệu nguy hiểm kể ở lượt khác
             where = "history"
         if not where:
             continue

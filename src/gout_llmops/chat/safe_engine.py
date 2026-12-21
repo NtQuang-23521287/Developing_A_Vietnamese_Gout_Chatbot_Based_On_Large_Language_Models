@@ -14,12 +14,15 @@ from gout_llmops.chat.engine import ChatEngine
 from gout_llmops.chat.history import append_turn
 from gout_llmops.safety.guard import OUT_OF_SCOPE, run_guard
 from gout_llmops.safety.policy import PolicyConfig, apply_policy
+from gout_llmops.safety.scope_classifier import ScopeClassifier, apply_scope_classifier
 
 
 class SafeChatEngine:
     def __init__(self, engine: ChatEngine, policy: PolicyConfig | None = None,
-                 uncertainty_fn: Callable[[dict[str, Any]], float] | None = None):
+                 uncertainty_fn: Callable[[dict[str, Any]], float] | None = None,
+                 scope_classifier: ScopeClassifier | None = None):
         self.engine = engine
+        self.scope_classifier = scope_classifier   # None = chỉ luật phạm vi theo từ khóa
         self.policy = policy or PolicyConfig()
         self.uncertainty_fn = uncertainty_fn
         if self.policy.threshold is not None and uncertainty_fn is None:
@@ -28,7 +31,8 @@ class SafeChatEngine:
     def chat(self, question: str, history: list[dict[str, str]]) -> tuple[dict[str, Any], list[dict[str, str]]]:
         prior_users = [m["content"] for m in history if m["role"] == "user"]
         prior_answers = [m["content"] for m in history if m["role"] == "assistant"]
-        guard = run_guard(question, prior_users)
+        guard = apply_scope_classifier(run_guard(question, prior_users), question, self.scope_classifier,
+                                       prior_users)
 
         if self.policy.out_of_scope_refusal and guard.has(OUT_OF_SCOPE):
             decision = apply_policy("", guard, config=self.policy,   # không gọi model, không truy xuất

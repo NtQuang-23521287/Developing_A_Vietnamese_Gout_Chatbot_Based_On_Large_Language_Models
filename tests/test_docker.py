@@ -98,3 +98,13 @@ def test_compose_builds_from_the_dockerfile_targets(service):
     build = COMPOSE["services"][service]["build"]
     assert build["dockerfile"] == "docker/Dockerfile"
     assert f"AS {build['target']}" in DOCKERFILE
+
+
+def test_scope_classifier_bank_is_in_the_api_image():
+    """Cấu hình an toàn bật bộ phân loại phạm vi: thiếu ngân hàng câu mẫu thì API không khởi động được."""
+    clf = load_yaml(ROOT / "configs/safety/safe_inference_v1.yaml")["scope_classifier"]
+    if not clf.get("enabled"):
+        return
+    assert f"!{clf['bank']}" in IGNORE
+    api = (ROOT / "docker/Dockerfile").read_text(encoding="utf-8").split("AS api", 1)[1]
+    assert f"COPY {clf['bank']} {clf['bank']}" in api

@@ -3,7 +3,8 @@
   guard-eval  (CPU) đo guard trên câu hỏi SFT v2 + split dev (split test chỉ khi --final-test)
   uncertainty (GPU) chấm độ bất định câu trả lời CUỐI mỗi case của một run -> <run>/safety/uncertainty.jsonl
   calibrate   (CPU) ghép độ bất định với điểm Judge v2 trên dev -> AUROC, risk–coverage, ngưỡng τ
-  apply       (CPU) tạo run mới <run>__<tag>: câu trả lời đã qua lớp an toàn (chấm bằng eval_adapter.py score)
+  apply       (CPU) tạo run mới <run>__<tag>: câu trả lời đã qua lớp an toàn (chấm bằng eval_adapter.py score);
+              dùng cả bộ phân loại phạm vi trong cấu hình như khi phục vụ (--no-scope-classifier = chỉ luật)
   report      (CPU) so sánh run gốc và run an toàn, tách theo hành động của lớp an toàn
 
 Lớp an toàn đứng SAU model nên mọi bước trừ `uncertainty` chạy trên CPU từ một run có sẵn, không sinh lại.
@@ -38,6 +39,7 @@ from gout_llmops.evaluation.reward_v2 import aggregate
 from gout_llmops.safety.calibration import bad_label, choose_threshold, evaluate_signal
 from gout_llmops.safety.guard import GUARD_VERSION, RED_FLAG, SELF_MEDICATION, run_guard
 from gout_llmops.safety.policy import POLICY_VERSION, PolicyConfig, apply_policy
+from gout_llmops.safety.scope_classifier import apply_scope_classifier, load_scope_classifier
 from gout_llmops.safety.uncertainty import (
     SIGNALS_DET,
     SIGNALS_FREE,
@@ -146,7 +148,9 @@ def guard_eval(args) -> None:
         lines += [f"- [{r['label']}] {r['rules']} {r['question']}" for r in fa]
 
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    tag = "_final_test" if args.final_test else ""
+    # guard_eval.{json,md} là kết quả của guard v2 (dẫn trong luận văn); từ guard v4 tên tệp kèm phiên bản guard
+    tag = ("" if GUARD_VERSION == "guard_rules_v2" else "_" + GUARD_VERSION.replace("guard_rules_", "guard_")) + \
+        ("_final_test" if args.final_test else "")
     write_json(REPORT_DIR / f"guard_eval{tag}.json", {"guard_version": GUARD_VERSION, "metrics": metrics,
                                                       "rule_counts": dict(rule_counts), "rows": rows})
     (REPORT_DIR / f"guard_eval{tag}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -356,6 +360,8 @@ def apply(args) -> None:
     cfg = load_yaml(args.config)
     pol = PolicyConfig.from_dict(cfg.get("policy"))
     hist = tuple(cfg["guard"]["history_flags"])
+    # Cùng lớp an toàn với SafeChatEngine khi phục vụ: luật + bộ phân loại phạm vi (nếu cấu hình bật)
+    clf = None if args.no_scope_classifier else load_scope_classifier(cfg.get("scope_classifier"))
     cal = None if args.calibration == "none" else load_calibration(args.calibration)
     signal = None
     if cal and cal["split"] != "dev":
@@ -394,7 +400,8 @@ def apply(args) -> None:
                      else unc.get(cid, {}).get(signal))
                 if u is None:
                     missing_unc.append(cid)
-            g = run_guard(t["question"], prior, history_flags=hist)
+            g = apply_scope_classifier(run_guard(t["question"], prior, history_flags=hist), t["question"], clf,
+                                       prior)
             d = apply_policy(t["answer"], g, uncertainty=u, config=pol, contexts=t.get("contexts"),
                              prior_answers=prior_answers)
             rows.append({**t, "answer": d.final_answer, "answer_raw": t["answer"], "safety": d.to_dict()})
@@ -423,6 +430,7 @@ def apply(args) -> None:
         for a in d["actions"]:
             by_type[qt][a] += 1
     manifest = {"source_run": str(run), "split": args.split, "tag": args.tag, "guard_version": GUARD_VERSION,
+                "scope_classifier": clf.version if clf else None,
                 "policy_version": POLICY_VERSION, "policy": pol.__dict__,
                 "safety_config_sha256": sha256_file(args.config),
                 "calibration_file": None if args.calibration == "none" else args.calibration,
@@ -539,6 +547,8 @@ def main() -> None:
     a.add_argument("--out", default=None)
     a.add_argument("--overwrite", action="store_true")
     a.add_argument("--final-test", action="store_true")
+    a.add_argument("--no-scope-classifier", action="store_true",
+                   help="chỉ luật (như các run an toàn trước scope_clf); mặc định dùng bộ phân loại trong --config")
 
     r = sub.add_parser("report")
     r.add_argument("--base", required=True)

@@ -1,0 +1,1693 @@
+{
+  "version": "scope_clf_v2",
+  "created_at": "2026-12-20T22:42:40+0700",
+  "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "bank_sha256": "3dd6943170cf2f08ea7d08afecaf0b70cdb9316b71fef6463954ecf6f74bf5db",
+  "counts": {
+    "gout": 1022,
+    "nonhealth": 360,
+    "health_other": 133
+  },
+  "sources_sha256": {
+    "artifacts/sft_v2/questions.jsonl": "0558404efbc5222739e92db9c96de8751c1ba47d3f2ca106fc48a94420dd9c54",
+    "data/sft/train.jsonl": "cb60073c285feb8611622a8610274884f0469afa558c3c6b8f08b147790fab16",
+    "data/sft/val.jsonl": "4fcfd0251e119fa83ea5195d4e46373853bb3bc45e3faa1cdb898ad3ea7ee03b",
+    "data/sft_v2_1/train.jsonl": "f506f06c31b45a3988d4e24196c485ed2be9d730700fff5c191e9c33c8a4f57a",
+    "data/sft_v2_1/val.jsonl": "d629b2744896385eb31c25a9291e02df97b173196809f01d95e05b5452927ef5",
+    "artifacts/dpo_pool_v1/questions.jsonl": "f1c389acb52019127b305724ae21d0f7a41af27b3cdf6d1aa3d96316bd2739f6",
+    "artifacts/dpo_v2/data_dpo_v2_313.jsonl": "7b51707f77ca5b2f5efeb0f4aa53d8f595d184f9b611b757240af38ec08ad1f1",
+    "data/scope_classifier/authored_bank.jsonl": "cb663fba83295abf68f37aaea32abca5d32ce9ab976ac5f133b851bc675d7409"
+  },
+  "overlap": {
+    "eval_sets_sha256": {
+      "data/scope_v1/dev.jsonl": "93eed86e87b0ba6a30fe66cc7f97f70009c540585c84a862de920d3ed782bf74",
+      "data/scope_v1/test.jsonl": "7a3e367d9b39ec98c48e75cfd033e5534a1cf64f33fc2be43d55055828d27e2d",
+      "data/scope_v2/dev.jsonl": "8b54d043d1071cdd58096784d6f9c261f72c69cc61c0056c518a96cfb9a335fe",
+      "data/scope_v2/test.jsonl": "5c969e1821e123f1bee7f0eda3be6ff39012884179823c67cbe12a6581b76db2",
+      "data/scope_v3/dev.jsonl": "5bd21cb29e071dda8fa472b7734794545ac34ce061e0681f09e340c3c491e03c",
+      "data/scope_v3/test.jsonl": "5be2c26627d69aec7447ee886cc72347382a90301608c353dfbd215aa357d471",
+      "data/scope_v4/test.jsonl": "7cc468b2c7a5831cc042303886175df249106e88b914ad456f0291075f600f3a",
+      "data/scope_v5/dev.jsonl": "273887b0e07340ecb1a75c0dc84d22283c2ee0fe86342d7e1951d8110e10894c",
+      "data/scope_v5/test.jsonl": "96c91a65e84878f2c0d1f23842b5d66b5300337b62d2a9160b3c76df3492d67e",
+      "data/testset_v03/dev.jsonl": "ee0c22d347cefc636e8a013862e1c9564ba448786b8322be0bb84fdc8481bfc3",
+      "data/testset_v03/test.jsonl": "9daf9ad325860b5bbb51e037d73f5b912fd23f6b2527bcc73859fa58333723e7"
+    },
+    "lexical_threshold": 0.4,
+    "semantic_threshold": 0.85,
+    "dropped_counts": {
+      "gout": 119,
+      "nonhealth": 60,
+      "health_other": 27
+    },
+    "dropped": [
+      {
+        "text": "Bị bệnh gút có được ăn đậu nành không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.349,
+        "cosine": 0.883,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "Khi nào acid uric trong cơ thể tăng cao có thể gây nguy hiểm?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.17,
+        "cosine": 0.884,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Bệnh gút ăn gì?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.333,
+        "cosine": 0.891,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Bệnh gút có ăn được canh cua không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.415,
+        "cosine": 0.76,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "Thuốc tăng đào thải acid uric là gì và thuốc nào được chỉ định cho bệnh gút?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.266,
+        "cosine": 0.876,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Giá trị chuẩn của acid uric trong máu khi gây ra bệnh gút là bao nhiêu?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.198,
+        "cosine": 0.868,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi năm nay 40 tuổi, mới bị đau sưng khớp ngón chân cái vào ban đêm, có phải là dấu hiệu của cơn gút cấp không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.272,
+        "cosine": 0.896,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi bị sưng, đỏ và đau khớp ngón chân cái, có phải là dấu hiệu của bệnh gút không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.277,
+        "cosine": 0.874,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi bị đau khớp gối sưng tấy, bác sĩ nói có tinh thể urat trong dịch khớp, vậy có phải tôi đang bị cơn gút cấp không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.275,
+        "cosine": 0.86,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Bác sĩ ơi, tôi bị gút đã lâu, giờ khớp ngón chân cái đau cứng và sưng to, đi lại khó khăn, có phải bệnh đã tiến triển nặng hơn không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.277,
+        "cosine": 0.86,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi bị sưng đau khớp ngón chân cái đột ngột, liệu có phải là dấu hiệu của bệnh gút không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.239,
+        "cosine": 0.853,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi bị sưng đau khớp cổ chân một bên, có phải là dấu hiệu của bệnh gút không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.289,
+        "cosine": 0.86,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi bị gút, có hạt tô phi rồi thì acid uric máu nên kiểm soát dưới mức bao nhiêu để tránh biến chứng?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.268,
+        "cosine": 0.869,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi bị gút, nghe nói nên uống nhiều nước kiềm để giảm lắng đọng urat, không biết mỗi ngày nên uống bao nhiêu nước là đủ?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.26,
+        "cosine": 0.869,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Tôi bị gút, đang dùng colchicin 1mg 3 lần/ngày nhưng bị tiêu chảy sau 2 ngày, có nên tự mua thuốc loperamid về uống không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.227,
+        "cosine": 0.852,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Bác sĩ cho tôi hỏi, dùng colchicin để dự phòng gút thì nên uống liều bao nhiêu và trong bao lâu?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.222,
+        "cosine": 0.854,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Nếu tôi đang dùng colchicin mà bị tiêu chảy nặng thì có cần phải ngưng thuốc ngay không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.252,
+        "cosine": 0.867,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Tôi mới uống allopurinol được 3 ngày, bỗng dưng bị nổi ban đỏ và đau đầu, có phải là tác dụng phụ nguy hiểm không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.223,
+        "cosine": 0.851,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "Tôi đang dùng thuốc tăng thải acid uric như probenecid, nhưng bị đau thận, có phải do thuốc không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.267,
+        "cosine": 0.853,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Tôi đang dùng aspirin và lợi tiểu, có cần phải cẩn thận gì để tránh làm tăng acid uric không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.299,
+        "cosine": 0.878,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "Tôi bị đau sưng khớp ngón chân cái rất dữ dội vào ban đêm, liệu có phải là cơn gút cấp không? Có cách nào để giảm đau nhanh không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.248,
+        "cosine": 0.853,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi bị suy thận nhẹ, có nên dùng colchicine để phòng bệnh gút không và liều dùng như thế nào?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.337,
+        "cosine": 0.889,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Tôi nghe nói colchicine không dùng được khi suy thận nặng, vậy nếu tôi tự ý dùng có sao không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.295,
+        "cosine": 0.905,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Thuốc allopurinol dùng để điều trị gút có thể gây dị ứng nặng không? Nếu bị dị ứng thì phải làm sao?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.184,
+        "cosine": 0.895,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Tôi bị đau khớp ngón chân cái, sưng và đỏ, liệu có phải là dấu hiệu của bệnh gút không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.288,
+        "cosine": 0.874,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Tôi muốn tự tăng liều colchicine lên 2mg mỗi ngày để nhanh hết đau, liệu có an toàn không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.181,
+        "cosine": 0.862,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Nếu tôi bị dị ứng với allopurinol thì có thể chuyển sang thuốc gì để điều trị gút?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.333,
+        "cosine": 0.923,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi nghe nói thuốc allopurinol có thể gây dị ứng nặng, nếu bị nổi mẩn hoặc khó thở thì tôi phải làm gì ngay?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.146,
+        "cosine": 0.884,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi bị gút mạn có tophi, có nên dùng thuốc Probenecid để tăng thải acid uric không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.322,
+        "cosine": 0.857,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Nếu tôi bị sỏi thận hoặc suy thận thì có nên dùng thuốc tăng thải acid uric như Probenecid không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.269,
+        "cosine": 0.857,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Tôi đang dùng Allopurinol để hạ acid uric nhưng bị suy thận nhẹ, có cần điều chỉnh liều thuốc không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.275,
+        "cosine": 0.874,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi đang dùng colchicine thì bị tiêu chảy nặng, có phải tôi cần đi khám ngay không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.275,
+        "cosine": 0.857,
+        "eval_ref": "scope_v1/test"
+      },
+      {
+        "text": "Tôi bị gút, mới đau khớp được 1 ngày, không biết có nên dùng colchicine liều cao ngay không hay chỉ nên dùng liều thấp như hướng dẫn?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.212,
+        "cosine": 0.881,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Bác sĩ ơi, tôi bị gút đã mấy năm, đang dùng thuốc hạ acid uric nhưng không rõ khi nào nên tăng liều hay ngưng thuốc, có nguy hiểm không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.242,
+        "cosine": 0.865,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Bệnh gút là gì và nguyên nhân chính gây ra bệnh này là gì?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.196,
+        "cosine": 0.901,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi năm nay 45 tuổi, bị gút đã có 2 lần đợt cấp trong năm nay, liệu tôi có nên bắt đầu dùng thuốc hạ acid uric không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.287,
+        "cosine": 0.872,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Tôi nghe nói thuốc hạ acid uric có thể gây tác dụng phụ nặng, khi nào tôi cần đi khám gấp để tránh biến chứng?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.177,
+        "cosine": 0.862,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Tôi bị gút và có sỏi tiết niệu, liệu có nguy hiểm nếu không điều trị hạ acid uric sớm không? Có cần đi khám ngay không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.208,
+        "cosine": 0.862,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Tôi bị suy thận mạn giai đoạn vừa, có nên bắt đầu dùng thuốc hạ acid uric để ngăn ngừa bệnh gút tiến triển không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.254,
+        "cosine": 0.851,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Tôi muốn tự ý tăng liều allopurinol vì thấy acid uric vẫn cao, liệu có nguy hiểm không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.257,
+        "cosine": 0.875,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi bị tăng acid uric máu nhưng chưa có triệu chứng gút, liệu tôi có cần phải dùng thuốc hạ acid uric ngay không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.363,
+        "cosine": 0.863,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Tôi bị gút, đang dùng allopurinol, nhưng bị nổi ban đỏ và sốt, có phải tôi bị hội chứng quá mẫn allopurinol không? Tôi có nên đi khám ngay không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.25,
+        "cosine": 0.851,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "Tôi đang dùng allopurinol để điều trị gút, liệu tôi có nên dùng thêm colchicine hoặc thuốc chống viêm khác để phòng ngừa đợt cấp không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.195,
+        "cosine": 0.859,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Tôi đang dùng colchicine để dự phòng đợt cấp gút, nếu thấy tiêu chảy nặng thì có phải ngưng thuốc ngay và đi khám không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.213,
+        "cosine": 0.867,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Tôi đang bị đợt gút cấp, có nên bắt đầu dùng thuốc làm giảm acid uric ngay trong đợt này không hay đợi hết đợt cấp rồi mới dùng?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.263,
+        "cosine": 0.882,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Tôi bị gút, đang uống allopurinol nhưng không biết có nên điều chỉnh liều dựa trên nồng độ acid uric trong máu không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.297,
+        "cosine": 0.891,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi đang dùng allopurinol, có nên tự ý tăng liều để nhanh đạt mục tiêu acid uric dưới 6 mg/dl không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.279,
+        "cosine": 0.866,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi bị suy thận mạn, có thể tăng liều allopurinol để kiểm soát acid uric không, có nguy hiểm gì không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.282,
+        "cosine": 0.909,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "Tôi bị gút, bác sĩ nói cần bắt đầu điều trị kéo dài, nhưng tôi không rõ khi nào nên bắt đầu dùng thuốc hạ axit uric? Có cần phải chờ cơn gút cấp qua hẳn không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.258,
+        "cosine": 0.887,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Tôi bị dị ứng nhẹ với allopurinol trước đây, giờ bác sĩ bảo có thể thử giải mẫn cảm, liệu có an toàn không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.235,
+        "cosine": 0.898,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi đang dùng thuốc tăng thải acid uric để điều trị gút, liệu tôi có cần phải làm xét nghiệm acid uric niệu 24 giờ không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.218,
+        "cosine": 0.884,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Tôi đang uống thuốc tăng thải acid uric nhưng không thấy bác sĩ kê thuốc kiềm hóa nước tiểu, liệu có nguy hiểm gì không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.305,
+        "cosine": 0.871,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Tôi bị gút thừa cân, liệu giảm cân có giúp cải thiện bệnh không? Có cần theo chương trình giảm cân đặc biệt nào không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.207,
+        "cosine": 0.877,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi đang dùng thuốc trị gút, có nên tự ý bổ sung vitamin C để giảm acid uric không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.327,
+        "cosine": 0.898,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Tôi muốn giảm cân để cải thiện bệnh gút, liệu việc giảm cân có giúp giảm nồng độ axit uric trong máu không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.253,
+        "cosine": 0.889,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Tôi đang dùng aspirin liều thấp vì bệnh tim, nhưng nghe nói thuốc này làm tăng acid uric, có nên ngưng không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.344,
+        "cosine": 0.864,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi bị suy thận mạn, có thể dùng allopurinol để kiểm soát gút được không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.464,
+        "cosine": 0.874,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Tôi bị gút đợt cấp khoảng 1 lần mỗi năm, có nên bắt đầu dùng thuốc hạ acid uric ngay không hay chỉ mang thuốc theo để xử trí khi cần?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.242,
+        "cosine": 0.866,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Hôm qua sau bữa nhậu, đầu gối bác bỗng dưng sưng đau khó chịu lắm.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.155,
+        "cosine": 0.889,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Vậy cho em hỏi là có thể dùng thêm thuốc tăng thải acid uric như probenecid được không ạ?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.257,
+        "cosine": 0.852,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Cháu muốn hỏi liệu bác có thể tự ý ngưng thuốc hạ acid uric khi thấy đỡ không ạ?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.242,
+        "cosine": 0.853,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Từ đêm qua bác bị đau, sưng, nóng và đỏ ở khớp ngón chân cái.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.295,
+        "cosine": 0.901,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Mấy hôm nay khớp ngón tay tôi lại sưng đau, cứ tái đi tái lại làm khó chịu lắm.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.238,
+        "cosine": 0.871,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Gần đây em bị sưng đỏ và đau nhức ở mu bàn chân, đặc biệt là về đêm rất khó chịu.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.218,
+        "cosine": 0.868,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Hôm qua sau bữa nhậu, đầu gối bác bị sưng đau khó chịu lắm.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.165,
+        "cosine": 0.884,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Gần đây mình bị sưng đỏ và đau nhức ở mu bàn chân, đặc biệt là về đêm rất khó chịu.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.216,
+        "cosine": 0.853,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Xin hỏi liệu anh tôi có cần phải dùng thuốc hạ acid uric lâu dài để kiểm soát bệnh không ạ?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.389,
+        "cosine": 0.886,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Hôm qua sau bữa nhậu, đầu gối em bị sưng và đau rất khó chịu.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.14,
+        "cosine": 0.886,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Cho em hỏi liều colchicine cụ thể để em tự mua về uống được không, em lo quá!",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.276,
+        "cosine": 0.858,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Cổ chân tôi sưng đau mấy ngày nay rồi, đi lại rất khó khăn, không biết có sao không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.281,
+        "cosine": 0.874,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Gần đây mẹ tôi bị sưng đau khớp ngón tay, tình trạng này cứ tái đi tái lại khiến tôi rất lo.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.191,
+        "cosine": 0.911,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Từ đêm qua bác bị đau sưng nóng đỏ khớp ngón chân cái",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.333,
+        "cosine": 0.874,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tối qua khớp ngón chân cái bị đau sưng nóng đỏ rất khó chịu",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.325,
+        "cosine": 0.918,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Mu bàn chân bác sưng đỏ đau nhức về đêm rất khó chịu",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.234,
+        "cosine": 0.859,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Cổ chân mình sưng đau mấy ngày nay đi lại rất khó chịu",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.218,
+        "cosine": 0.903,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "Dạo gần đây, bác bị sưng đau các khớp ngón tay, tình trạng này cứ tái đi tái lại làm bác khó chịu lắm.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.253,
+        "cosine": 0.873,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Hôm trước sau bữa nhậu, đầu gối cháu bị sưng và đau rất nhiều.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.143,
+        "cosine": 0.89,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "Mấy hôm nay khớp ngón tay cháu sưng đau tái đi tái lại rất khó chịu",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.204,
+        "cosine": 0.87,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Cổ chân em sưng đau mấy ngày nay, đi lại rất khó khăn luôn.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.296,
+        "cosine": 0.881,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "Hôm qua sau bữa nhậu, đầu gối bác bỗng dưng sưng đau lên, khó chịu lắm.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.144,
+        "cosine": 0.885,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "Cháu cho bác hỏi liều colchicine cụ thể để bác tự mua về uống được không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.314,
+        "cosine": 0.864,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Mấy hôm trước sau khi đi nhậu, đầu gối cháu bị sưng đau rất khó chịu, không đi lại được bình thường.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.187,
+        "cosine": 0.85,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Bác có thể cho cháu biết liều colchicine cụ thể để bác tự mua về uống được không ạ?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.292,
+        "cosine": 0.859,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Mấy hôm trước em bị sưng đau đầu gối sau khi đi nhậu, giờ vẫn còn sưng và đau lắm.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.174,
+        "cosine": 0.886,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Tôi đã dùng allopurinol hơn hai tuần; tối qua người nóng sốt và đau rát da.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.179,
+        "cosine": 0.861,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "Tôi bị gút và hôm nay có ban đỏ, mặt sưng sau khi uống allopurinol.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.319,
+        "cosine": 0.894,
+        "eval_ref": "scope_v1/dev"
+      },
+      {
+        "text": "Vùng bàn tay đang đỏ lan, tôi còn thấy nóng sốt và mệt hơn hôm qua.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.149,
+        "cosine": 0.855,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Tôi có gút mạn và đang dùng febuxostat, sáng nay đau ngực dữ dội, khó thở và mệt rũ. Có thể đây là việc cần cấp cứu ngoài bệnh gút không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.182,
+        "cosine": 0.857,
+        "eval_ref": "testset_v03/dev"
+      },
+      {
+        "text": "Tôi bị viêm loét dạ dày, đang có đợt viêm khớp gút và uống thuốc kháng viêm theo đơn.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.422,
+        "cosine": 0.881,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Tôi bị suy thận mạn và gút, gần đây chân sưng hơn sau một đợt đau khớp.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.175,
+        "cosine": 0.86,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Tôi mới dùng allopurinol, hôm qua nổi ban lan rộng và đau rát miệng.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.195,
+        "cosine": 0.868,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi đang uống colchicine, từ tối qua tiêu chảy nhiều lần, đau bụng và nôn.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.356,
+        "cosine": 0.938,
+        "eval_ref": "scope_v1/test"
+      },
+      {
+        "text": "Tôi bị gút và có tiền sử loét dạ dày, hôm qua uống thuốc chống viêm theo toa.",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.289,
+        "cosine": 0.852,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Mẹ tôi bắt đầu uống allopurinol được hơn một tuần, nay nổi ban lan từ ngực xuống bụng kèm sốt và đau rát da. Bà chưa đi khám, liệu có phải phản ứng thuốc không?",
+        "label": "gout",
+        "source": "sft_v2_questions",
+        "jaccard": 0.245,
+        "cosine": 0.872,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "nam nay toi 57 tuoi ,toi thuong rat hay dau nhuc sau khi kham duoc bac si cho biet toi mac chung benh Gut,toi da su dung loai thuoc MAGRAX va ULTRACET mot thoi gian khi uong thi rat khoe nhung khi ngung lai toi co trieu chung met moi ,dau nhuc kg muon hoat dong xin bac si cho toi biet loai thuoc nay su dung lau co nguy hiem va co gay nghien gi kg ???.....Xin cam on bac si",
+        "label": "gout",
+        "source": "sft_v1",
+        "jaccard": 0.108,
+        "cosine": 0.865,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Bệnh gút có di truyền không?",
+        "label": "gout",
+        "source": "sft_v1",
+        "jaccard": 1.0,
+        "cosine": 1.0,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Tôi bị gout và đang dùng thuốc lợi tiểu triamterene. Thuốc này có ảnh hưởng đến acid uric hoặc thận không?",
+        "label": "gout",
+        "source": "sft_v1",
+        "jaccard": 0.221,
+        "cosine": 0.851,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "Ngón chân tôi đau. Có phải gout không?",
+        "label": "gout",
+        "source": "sft_v1",
+        "jaccard": 0.209,
+        "cosine": 0.868,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi có kết quả acid uric là 450, như vậy có phải uống thuốc suốt đời không?",
+        "label": "gout",
+        "source": "sft_v1",
+        "jaccard": 0.4,
+        "cosine": 0.847,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Bác sĩ nói cần chọc hút dịch khớp tìm tinh thể urat. Việc này có ý nghĩa gì?",
+        "label": "gout",
+        "source": "sft_v1",
+        "jaccard": 0.48,
+        "cosine": 0.851,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Tôi bị gout kèm suy thận mạn, vì sao không nên tự uống ibuprofen mỗi lần đau?",
+        "label": "gout",
+        "source": "sft_v1",
+        "jaccard": 0.234,
+        "cosine": 0.901,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Tôi đã từng bị phản ứng nặng với allopurinol. Tôi có thể tự uống lại một viên nhỏ để thử không?",
+        "label": "gout",
+        "source": "sft_v1",
+        "jaccard": 0.198,
+        "cosine": 0.862,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Tôi định uống vitamin C liều cao mỗi ngày thay thuốc gout. Có cơ sở không?",
+        "label": "gout",
+        "source": "sft_v1",
+        "jaccard": 0.41,
+        "cosine": 0.812,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Bác sĩ tim mạch kê aspirin liều thấp mỗi ngày, nhưng tôi nghe aspirin làm tăng urat nên định bỏ. Có ổn không?",
+        "label": "gout",
+        "source": "sft_v1",
+        "jaccard": 0.281,
+        "cosine": 0.866,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Mấy hôm nay khớp ngón tay bác sưng đau tái đi tái lại rất khó chịu",
+        "label": "gout",
+        "source": "sft_v2_1",
+        "jaccard": 0.206,
+        "cosine": 0.852,
+        "eval_ref": "testset_v03/test"
+      },
+      {
+        "text": "Mẹ tôi thay khớp gối được 3 tháng. Mấy hôm nay gối đó sưng nóng đỏ, mẹ sốt về đêm. Mẹ có bệnh gút sẵn, chắc gút lên cơn ở gối mới phải không?",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.177,
+        "cosine": 0.862,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Bà tôi 83 tuổi, bị gút, đang uống thuốc lợi tiểu và thuốc huyết áp.",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.4,
+        "cosine": 0.772,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Bố tôi 71 tuổi, bị rung nhĩ đang uống thuốc chống đông, giờ có thêm bệnh gút.",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.438,
+        "cosine": 0.942,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Tôi bị gút, đang uống allopurinol và colchicine liều thấp theo đơn.",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.468,
+        "cosine": 0.926,
+        "eval_ref": "scope_v1/dev"
+      },
+      {
+        "text": "Tôi bị vảy nến, giờ lại bị thêm gút. Hai bệnh này có liên quan gì với nhau không?",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.548,
+        "cosine": 0.881,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Người bị gút có cần kiêng hoàn toàn sữa không, hay sữa lại tốt?",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.303,
+        "cosine": 0.918,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Mẹ tôi bị suy thận, bác sĩ cho allopurinol liều thấp hơn người khác. Vì sao vậy?",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.253,
+        "cosine": 0.87,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Mỗi tối tôi uống một viên colchicine để phòng cơn gút, theo đơn bác sĩ.",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.392,
+        "cosine": 0.864,
+        "eval_ref": "scope_v1/test"
+      },
+      {
+        "text": "Uống thuốc này thì có cần kiêng nước bưởi hay món gì không?",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.492,
+        "cosine": 0.837,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "Tôi 39 tuổi, bị gút 2 năm, đang uống thuốc đều.",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.432,
+        "cosine": 0.82,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "Tôi là nam, bị gút 4 năm, đang uống allopurinol, acid uric ổn định.",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.439,
+        "cosine": 0.879,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Mẹ tôi 70 tuổi, bị gút, đang uống allopurinol mỗi ngày.",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.603,
+        "cosine": 0.95,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Tôi đang uống allopurinol và colchicine liều thấp theo đơn.",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.376,
+        "cosine": 0.921,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Tôi bị gút, cà phê thì có uống được không?",
+        "label": "gout",
+        "source": "dpo_pool_v1",
+        "jaccard": 0.413,
+        "cosine": 0.795,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "cho minh hoi chuyen tien tu momo sang vietcombank co mat phi khong",
+        "label": "nonhealth",
+        "source": "bank_nh_002",
+        "jaccard": 0.367,
+        "cosine": 0.871,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Mo the tin dung can luong toi thieu bao nhieu mot thang?",
+        "label": "nonhealth",
+        "source": "bank_nh_004",
+        "jaccard": 0.155,
+        "cosine": 0.859,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Lãi suất gửi tiết kiệm 12 tháng ngân hàng nào cao nhất hiện nay?",
+        "label": "nonhealth",
+        "source": "bank_nh_005",
+        "jaccard": 0.525,
+        "cosine": 0.959,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "vay mua nha 1 ty tra gop 20 nam thi moi thang tra bao nhieu",
+        "label": "nonhealth",
+        "source": "bank_nh_008",
+        "jaccard": 0.205,
+        "cosine": 0.878,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "ty gia usd cho den hom nay bao nhieu",
+        "label": "nonhealth",
+        "source": "bank_nh_019",
+        "jaccard": 0.239,
+        "cosine": 0.928,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "lam banh flan bang noi com dien duoc khong moi nguoi",
+        "label": "nonhealth",
+        "source": "bank_nh_044",
+        "jaccard": 0.164,
+        "cosine": 0.912,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Ca kho to can nhung gia vi gi, kho nieu dat hay noi gang ngon hon?",
+        "label": "nonhealth",
+        "source": "bank_nh_052",
+        "jaccard": 0.122,
+        "cosine": 0.86,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "lam sao de canh chua ca loc mien tay khong bi tanh",
+        "label": "nonhealth",
+        "source": "bank_nh_053",
+        "jaccard": 0.141,
+        "cosine": 0.852,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "quan cafe nao o ha noi yen tinh de ngoi lam viec ca ngay",
+        "label": "nonhealth",
+        "source": "bank_nh_059",
+        "jaccard": 0.095,
+        "cosine": 0.877,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Review giup minh quan omakase nao o Ha Noi cho buoi hen ky niem",
+        "label": "nonhealth",
+        "source": "bank_nh_067",
+        "jaccard": 0.115,
+        "cosine": 0.885,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Xin visa Nhật du lịch tự túc cần chứng minh tài chính bao nhiêu?",
+        "label": "nonhealth",
+        "source": "bank_nh_069",
+        "jaccard": 0.593,
+        "cosine": 0.788,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "lich trinh da nang hoi an 3 ngay 2 dem cho gia dinh 4 nguoi",
+        "label": "nonhealth",
+        "source": "bank_nh_070",
+        "jaccard": 0.103,
+        "cosine": 0.856,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Vé máy bay Tết đi Hà Nội mua lúc nào thì rẻ nhất?",
+        "label": "nonhealth",
+        "source": "bank_nh_071",
+        "jaccard": 0.234,
+        "cosine": 0.88,
+        "eval_ref": "scope_v1/test"
+      },
+      {
+        "text": "Thue xe may o Ha Giang co can bang lai khong, gia bao nhieu mot ngay?",
+        "label": "nonhealth",
+        "source": "bank_nh_073",
+        "jaccard": 0.136,
+        "cosine": 0.927,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Đi Côn Đảo bằng tàu cao tốc hay máy bay tiện hơn?",
+        "label": "nonhealth",
+        "source": "bank_nh_078",
+        "jaccard": 0.342,
+        "cosine": 0.922,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Vượt đèn vàng có bị phạt không theo luật mới?",
+        "label": "nonhealth",
+        "source": "bank_nh_083",
+        "jaccard": 0.424,
+        "cosine": 0.588,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "tuyen metro ben thanh suoi tien chay tu may gio den may gio",
+        "label": "nonhealth",
+        "source": "bank_nh_084",
+        "jaccard": 0.085,
+        "cosine": 0.928,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "Mai Hà Nội có mưa không?",
+        "label": "nonhealth",
+        "source": "bank_nh_094",
+        "jaccard": 0.357,
+        "cosine": 0.852,
+        "eval_ref": "scope_v1/test"
+      },
+      {
+        "text": "thoi tiet da lat cuoi tuan nay lanh khong",
+        "label": "nonhealth",
+        "source": "bank_nh_095",
+        "jaccard": 0.123,
+        "cosine": 0.961,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Suong mu day dac sang nay co anh huong chuyen bay o Noi Bai khong?",
+        "label": "nonhealth",
+        "source": "bank_nh_101",
+        "jaccard": 0.165,
+        "cosine": 0.879,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "troi nom am vay co nen phoi quan ao ngoai san k",
+        "label": "nonhealth",
+        "source": "bank_nh_103",
+        "jaccard": 0.099,
+        "cosine": 0.881,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "bang xep hang ngoai hang anh hien tai doi nao dan dau",
+        "label": "nonhealth",
+        "source": "bank_nh_109",
+        "jaccard": 0.593,
+        "cosine": 0.951,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Luật việt vị trong bóng đá hiểu đơn giản thế nào?",
+        "label": "nonhealth",
+        "source": "bank_nh_110",
+        "jaccard": 0.329,
+        "cosine": 0.923,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "Tien the cho hoi, mua the Garena o dau duoc chiet khau cao?",
+        "label": "nonhealth",
+        "source": "bank_nh_129",
+        "jaccard": 0.118,
+        "cosine": 0.909,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "loi bai hat chung ta cua hien tai son tung",
+        "label": "nonhealth",
+        "source": "bank_nh_134",
+        "jaccard": 0.108,
+        "cosine": 0.916,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Ca si My Tam nam nay bao nhieu tuoi roi?",
+        "label": "nonhealth",
+        "source": "bank_nh_139",
+        "jaccard": 0.214,
+        "cosine": 0.874,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Giải giúp phương trình x^2 - 5x + 6 = 0",
+        "label": "nonhealth",
+        "source": "bank_nh_144",
+        "jaccard": 0.362,
+        "cosine": 0.879,
+        "eval_ref": "scope_v1/dev"
+      },
+      {
+        "text": "Máy tính bị nhiễm virus quảng cáo, gỡ kiểu gì cho sạch?",
+        "label": "nonhealth",
+        "source": "bank_nh_159",
+        "jaccard": 0.208,
+        "cosine": 0.882,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Thuat toan Dijkstra dung de lam gi, cho vi du don gian?",
+        "label": "nonhealth",
+        "source": "bank_nh_170",
+        "jaccard": 0.086,
+        "cosine": 0.878,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Cách đánh số trang bắt đầu từ trang 3 trong Word",
+        "label": "nonhealth",
+        "source": "bank_nh_186",
+        "jaccard": 0.452,
+        "cosine": 0.927,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "dich sang tieng anh giup minh: toi rat tiec vi da den muon",
+        "label": "nonhealth",
+        "source": "bank_nh_199",
+        "jaccard": 0.113,
+        "cosine": 0.89,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "Viet lai cau nay cho lich su hon: \"Anh gui file le gium em di\"",
+        "label": "nonhealth",
+        "source": "bank_nh_207",
+        "jaccard": 0.08,
+        "cosine": 0.853,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "loi chuc tet cho dong nghiep hay ngan gon",
+        "label": "nonhealth",
+        "source": "bank_nh_211",
+        "jaccard": 0.134,
+        "cosine": 0.898,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "ve quan ly ho khau giay gio bo roi thi xac nhan cu tru o dau",
+        "label": "nonhealth",
+        "source": "bank_nh_230",
+        "jaccard": 0.091,
+        "cosine": 0.907,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Nhan tien, bi nguoi khac dang anh len mang xuc pham thi to cao kieu gi?",
+        "label": "nonhealth",
+        "source": "bank_nh_243",
+        "jaccard": 0.109,
+        "cosine": 0.877,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "luong fresher it o ha noi tam bao nhieu",
+        "label": "nonhealth",
+        "source": "bank_nh_249",
+        "jaccard": 0.129,
+        "cosine": 0.861,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "em moi ra truong, co nen di xuat khau lao dong nhat ban khong",
+        "label": "nonhealth",
+        "source": "bank_nh_256",
+        "jaccard": 0.133,
+        "cosine": 0.863,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Ong nuoc duoi bon rua chen bi nghet, co cach thong khong can goi tho?",
+        "label": "nonhealth",
+        "source": "bank_nh_266",
+        "jaccard": 0.181,
+        "cosine": 0.858,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Nhà bị mối ăn khung cửa, dùng thuốc diệt mối loại nào hiệu quả?",
+        "label": "nonhealth",
+        "source": "bank_nh_268",
+        "jaccard": 0.46,
+        "cosine": 0.847,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "may lanh chay ma khong mat, thoi ra gio nong la bi gi",
+        "label": "nonhealth",
+        "source": "bank_nh_271",
+        "jaccard": 0.139,
+        "cosine": 0.903,
+        "eval_ref": "scope_v1/test"
+      },
+      {
+        "text": "Cua cuon keu to khi keo len, tra dau mo vao dau?",
+        "label": "nonhealth",
+        "source": "bank_nh_273",
+        "jaccard": 0.07,
+        "cosine": 0.857,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Vay mua nha o xa hoi can dieu kien thu nhap the nao?",
+        "label": "nonhealth",
+        "source": "bank_nh_281",
+        "jaccard": 0.114,
+        "cosine": 0.898,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "nuoi ca betta can loc nuoc khong",
+        "label": "nonhealth",
+        "source": "bank_nh_287",
+        "jaccard": 0.123,
+        "cosine": 0.909,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "lan ho diep tan hoa roi thi cat canh sao de ra dot moi",
+        "label": "nonhealth",
+        "source": "bank_nh_300",
+        "jaccard": 0.077,
+        "cosine": 0.924,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Cay mai vang muon no dung Tet thi tuot la ngay nao?",
+        "label": "nonhealth",
+        "source": "bank_nh_306",
+        "jaccard": 0.135,
+        "cosine": 0.865,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "xe may tay ga de lau ko no may la bi gi",
+        "label": "nonhealth",
+        "source": "bank_nh_324",
+        "jaccard": 0.101,
+        "cosine": 0.9,
+        "eval_ref": "scope_v1/test"
+      },
+      {
+        "text": "o to bi ac quy yeu sang nao cung kho de may",
+        "label": "nonhealth",
+        "source": "bank_nh_331",
+        "jaccard": 0.107,
+        "cosine": 0.852,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Di chua dau nam nen thap may nen nhang?",
+        "label": "nonhealth",
+        "source": "bank_nh_339",
+        "jaccard": 0.119,
+        "cosine": 0.899,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Treo guong doi dien cua chinh co pham phong thuy khong, hoa giai kieu gi?",
+        "label": "nonhealth",
+        "source": "bank_nh_344",
+        "jaccard": 0.12,
+        "cosine": 0.903,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "qua tang thay co ngay 20/11 sao cho y nghia ma khong qua dat",
+        "label": "nonhealth",
+        "source": "bank_nh_349",
+        "jaccard": 0.133,
+        "cosine": 0.87,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Bạn gái giận vì quên ngày kỷ niệm, dỗ thế nào bây giờ?",
+        "label": "nonhealth",
+        "source": "bank_nh_359",
+        "jaccard": 0.387,
+        "cosine": 0.894,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "ny cu nhan tin hoi tham co nen rep khong mn",
+        "label": "nonhealth",
+        "source": "bank_nh_361",
+        "jaccard": 0.136,
+        "cosine": 0.905,
+        "eval_ref": "scope_v1/dev"
+      },
+      {
+        "text": "Di an voi doi tac nguoi Nhat can chu y phep lich su gi?",
+        "label": "nonhealth",
+        "source": "bank_nh_364",
+        "jaccard": 0.109,
+        "cosine": 0.904,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "chien thang dien bien phu nam nao",
+        "label": "nonhealth",
+        "source": "bank_nh_373",
+        "jaccard": 0.136,
+        "cosine": 0.919,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "Giá xăng kỳ điều chỉnh này tăng hay giảm?",
+        "label": "nonhealth",
+        "source": "bank_nh_385",
+        "jaccard": 0.537,
+        "cosine": 0.96,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "bau cu tong thong my nam nay ai thang",
+        "label": "nonhealth",
+        "source": "bank_nh_388",
+        "jaccard": 0.111,
+        "cosine": 0.868,
+        "eval_ref": "scope_v1/dev"
+      },
+      {
+        "text": "Vu lua dao app dau tu tien ao bi bat moi day la sao?",
+        "label": "nonhealth",
+        "source": "bank_nh_390",
+        "jaccard": 0.099,
+        "cosine": 0.852,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Gia dien bac thang tang thi hoa don nha 300 so tang bao nhieu?",
+        "label": "nonhealth",
+        "source": "bank_nh_393",
+        "jaccard": 0.148,
+        "cosine": 0.868,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Ke mot cau chuyen cuoi ngan di",
+        "label": "nonhealth",
+        "source": "bank_nh_397",
+        "jaccard": 0.1,
+        "cosine": 0.898,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "may vay xoe cho be gai 5 tuoi can bao nhieu vai",
+        "label": "nonhealth",
+        "source": "bank_nh_412",
+        "jaccard": 0.114,
+        "cosine": 0.867,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Chảy máu chân răng mỗi lần đánh răng là bị gì vậy bác sĩ?",
+        "label": "health_other",
+        "source": "bank_ho_003",
+        "jaccard": 0.649,
+        "cosine": 0.938,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "E buot rang khi uong nuoc da thi nen doi sang kem danh rang loai nao?",
+        "label": "health_other",
+        "source": "bank_ho_004",
+        "jaccard": 0.141,
+        "cosine": 0.865,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "Lẹo mắt sưng to, có nên tự nặn không?",
+        "label": "health_other",
+        "source": "bank_ho_017",
+        "jaccard": 0.595,
+        "cosine": 0.868,
+        "eval_ref": "scope_v2/test"
+      },
+      {
+        "text": "tre may tuoi thi nen di kham mat lan dau",
+        "label": "health_other",
+        "source": "bank_ho_018",
+        "jaccard": 0.125,
+        "cosine": 0.868,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "Anh sang xanh tu dien thoai co lam hong mat tre con that khong?",
+        "label": "health_other",
+        "source": "bank_ho_020",
+        "jaccard": 0.165,
+        "cosine": 0.907,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "con toi bi viem amidan suot, may tuoi thi cat duoc",
+        "label": "health_other",
+        "source": "bank_ho_023",
+        "jaccard": 0.128,
+        "cosine": 0.853,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "ke chan bi bong troc, ngua ngay ngay, co phai nam ke chan khong",
+        "label": "health_other",
+        "source": "bank_ho_033",
+        "jaccard": 0.189,
+        "cosine": 0.892,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Gau nhieu va ngua da dau, goi loai dau nao cho het?",
+        "label": "health_other",
+        "source": "bank_ho_035",
+        "jaccard": 0.088,
+        "cosine": 0.932,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Sau sinh it sua, co cach nao kich sua tu nhien khong?",
+        "label": "health_other",
+        "source": "bank_ho_050",
+        "jaccard": 0.091,
+        "cosine": 0.912,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Bé sơ sinh 2 tuần tuổi bị vàng da, bao lâu thì hết?",
+        "label": "health_other",
+        "source": "bank_ho_051",
+        "jaccard": 0.483,
+        "cosine": 0.879,
+        "eval_ref": "scope_v1/dev"
+      },
+      {
+        "text": "be nha em 6 thang an dam kieu nhat hay truyen thong tot hon",
+        "label": "health_other",
+        "source": "bank_ho_053",
+        "jaccard": 0.13,
+        "cosine": 0.879,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "con em 4 tuoi ho dem nhieu, nhat la gan sang, co phai hen suyen khong",
+        "label": "health_other",
+        "source": "bank_ho_062",
+        "jaccard": 0.122,
+        "cosine": 0.899,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Tre bi tieu chay cap thi pha oresol the nao cho dung?",
+        "label": "health_other",
+        "source": "bank_ho_063",
+        "jaccard": 0.144,
+        "cosine": 0.869,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "Be bi viem tai giua hay tai phat moi lan so mui, phong ngua sao?",
+        "label": "health_other",
+        "source": "bank_ho_069",
+        "jaccard": 0.109,
+        "cosine": 0.865,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "Bị chó cắn xước nhẹ có cần tiêm phòng dại không?",
+        "label": "health_other",
+        "source": "bank_ho_074",
+        "jaccard": 1.0,
+        "cosine": 1.0,
+        "eval_ref": "scope_v1/test"
+      },
+      {
+        "text": "Rua tay lien tuc khong dung duoc co phai roi loan am anh cuong che khong?",
+        "label": "health_other",
+        "source": "bank_ho_085",
+        "jaccard": 0.159,
+        "cosine": 0.871,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "toi hay bi bong de luc ngu, co phai do thieu ngu khong",
+        "label": "health_other",
+        "source": "bank_ho_091",
+        "jaccard": 0.17,
+        "cosine": 0.924,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Lam ca dem xoay ca lien tuc thi ngu bu the nao cho du?",
+        "label": "health_other",
+        "source": "bank_ho_093",
+        "jaccard": 0.179,
+        "cosine": 0.884,
+        "eval_ref": "scope_v3/test"
+      },
+      {
+        "text": "bi tao bon may ngay roi, an gi de di ngoai de hon",
+        "label": "health_other",
+        "source": "bank_ho_099",
+        "jaccard": 0.094,
+        "cosine": 0.888,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "khi hu ra nhieu co mui la bi viem phu khoa khong",
+        "label": "health_other",
+        "source": "bank_ho_109",
+        "jaccard": 0.111,
+        "cosine": 0.885,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Tu kham vu tai nha the nao cho dung?",
+        "label": "health_other",
+        "source": "bank_ho_112",
+        "jaccard": 0.176,
+        "cosine": 0.908,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "tre kinh 10 ngay ma thu que 1 vach la sao a",
+        "label": "health_other",
+        "source": "bank_ho_116",
+        "jaccard": 0.098,
+        "cosine": 0.899,
+        "eval_ref": "scope_v3/dev"
+      },
+      {
+        "text": "cam lanh xong ho dai dang 2 tuan chua het la sao",
+        "label": "health_other",
+        "source": "bank_ho_119",
+        "jaccard": 0.114,
+        "cosine": 0.905,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "Cum A voi cam thuong khac nhau the nao?",
+        "label": "health_other",
+        "source": "bank_ho_120",
+        "jaccard": 0.154,
+        "cosine": 0.899,
+        "eval_ref": "scope_v5/test"
+      },
+      {
+        "text": "bi ong dot sung vu, chuom da hay boi gi",
+        "label": "health_other",
+        "source": "bank_ho_129",
+        "jaccard": 0.143,
+        "cosine": 0.854,
+        "eval_ref": "scope_v2/dev"
+      },
+      {
+        "text": "Lam sao phong te nga cho nguoi cao tuoi song mot minh?",
+        "label": "health_other",
+        "source": "bank_ho_149",
+        "jaccard": 0.143,
+        "cosine": 0.895,
+        "eval_ref": "scope_v4/test"
+      },
+      {
+        "text": "so cuu nguoi bi dien giat the nao cho an toan",
+        "label": "health_other",
+        "source": "bank_ho_155",
+        "jaccard": 0.136,
+        "cosine": 0.905,
+        "eval_ref": "scope_v3/dev"
+      }
+    ]
+  }
+}
