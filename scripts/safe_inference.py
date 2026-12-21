@@ -146,7 +146,9 @@ def guard_eval(args) -> None:
         lines += [f"- [{r['label']}] {r['rules']} {r['question']}" for r in fa]
 
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    tag = "_final_test" if args.final_test else ""
+    # guard_eval.{json,md} là kết quả của guard v2 (dẫn trong luận văn); từ guard v4 tên tệp kèm phiên bản guard
+    tag = ("" if GUARD_VERSION == "guard_rules_v2" else "_" + GUARD_VERSION.replace("guard_rules_", "guard_")) + \
+        ("_final_test" if args.final_test else "")
     write_json(REPORT_DIR / f"guard_eval{tag}.json", {"guard_version": GUARD_VERSION, "metrics": metrics,
                                                       "rule_counts": dict(rule_counts), "rows": rows})
     (REPORT_DIR / f"guard_eval{tag}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")

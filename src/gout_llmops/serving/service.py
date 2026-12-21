@@ -28,6 +28,7 @@ from gout_llmops.core.config import load_yaml
 from gout_llmops.core.io import read_jsonl
 from gout_llmops.safety.guard import GUARD_VERSION, normalize
 from gout_llmops.safety.policy import POLICY_VERSION, SOURCE_TITLES, PolicyConfig
+from gout_llmops.safety.scope_classifier import load_scope_classifier
 
 DEFAULT_CONFIG = "configs/serving/serve_v1.yaml"
 _TRUE = {"1", "true", "yes", "on"}
@@ -231,7 +232,7 @@ class ChatService:
         retrieval = rag_cfg.get("retrieval") or {}
         reranker = rag_cfg.get("reranker") or {}
 
-        adapter_sha = None
+        adapter_sha, scope_clf = None, None
         if settings.mock:
             backend = MockBackend()
             retriever = KeywordRetriever(Path(index_dir) / "chunks.jsonl", top_k=int(retrieval.get("top_k", 3)))
@@ -252,20 +253,27 @@ class ChatService:
             from gout_llmops.models.registry import build_backend
             from gout_llmops.rag.retriever import FaissRetriever
             retriever = FaissRetriever(index_dir, rag_cfg)     # nạp trước mô hình: lỗi RAG báo sớm
+            clf_cfg = safety_cfg.get("scope_classifier") or {}
+            if clf_cfg.get("enabled"):
+                # Cùng mô hình mã hóa với RAG thì dùng lại encoder đã nạp, không tốn thêm bộ nhớ.
+                same = clf_cfg.get("model_id") == rag_cfg["embedding"]["model_id"]
+                scope_clf = load_scope_classifier(clf_cfg, encode=(lambda texts: retriever.encoder.encode(
+                    list(texts), batch_size=64, convert_to_numpy=True, normalize_embeddings=True,
+                    show_progress_bar=False)) if same else None)
             backend = build_backend(model_cfg)
             retrieval_desc = (f"{rag_cfg['embedding']['model_id'].split('/')[-1]} + FAISS lấy "
                               f"{retrieval.get('retrieve_k', 12)}"
                               + (f", reranker giữ {retrieval.get('top_k', 3)}" if reranker.get("enabled") else ""))
 
         engine = SafeChatEngine(ChatEngine(backend, retriever, system_prompt, max_history_pairs=max_pairs,
-                                           max_input_tokens=max_input), policy)
+                                           max_input_tokens=max_input), policy, scope_classifier=scope_clf)
         info = {
             "mock": settings.mock,
             "model": "mock" if settings.mock else model_cfg.get("model_id"),
             "adapter": None if settings.mock else settings.adapter_path,
             "adapter_sha256": adapter_sha,
             "retrieval": retrieval_desc,
-            "guard_version": GUARD_VERSION,
+            "guard_version": GUARD_VERSION + (f"+{scope_clf.version}" if scope_clf else ""),
             "policy_version": POLICY_VERSION,
             "uncertainty_refusal": policy.threshold is not None,
             "max_history_pairs": max_pairs,

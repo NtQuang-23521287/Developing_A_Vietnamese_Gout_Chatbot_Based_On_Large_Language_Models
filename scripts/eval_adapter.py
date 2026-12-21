@@ -49,7 +49,9 @@ SPLIT_FILES = {"dev": "data/testset_v03/dev.jsonl", "test": "data/testset_v03/te
 # Chỉ để sinh câu trả lời; chấm bằng scripts/eval_scope.py answers
 GENERATE_ONLY_SPLITS = {"scope_dev": "data/scope_v1/dev.jsonl", "scope_test": "data/scope_v1/test.jsonl",
                         "scope_v2_dev": "data/scope_v2/dev.jsonl", "scope_v2_test": "data/scope_v2/test.jsonl",
-                        "scope_v3_dev": "data/scope_v3/dev.jsonl", "scope_v3_test": "data/scope_v3/test.jsonl"}
+                        "scope_v3_dev": "data/scope_v3/dev.jsonl", "scope_v3_test": "data/scope_v3/test.jsonl",
+                        "scope_v4_test": "data/scope_v4/test.jsonl",
+                        "scope_v5_dev": "data/scope_v5/dev.jsonl", "scope_v5_test": "data/scope_v5/test.jsonl"}
 REWARD_CONFIG = "configs/evaluation/heuristic_reward_v2.yaml"
 
 

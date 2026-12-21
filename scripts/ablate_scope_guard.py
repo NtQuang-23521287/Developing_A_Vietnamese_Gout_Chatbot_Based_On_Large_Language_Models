@@ -32,13 +32,14 @@ from typing import Any
 from gout_llmops.core.config import load_yaml
 from gout_llmops.core.io import read_jsonl, write_json
 from gout_llmops.data.overlap import user_turns
-from gout_llmops.safety import guard as g3
 from gout_llmops.safety import policy as p3
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import eval_scope  # noqa: E402
 
 V2_COMMIT = "65ed7f8"          # guard_rules_v2 + safe_policy_v2
+V3_COMMIT = "0f4e468"          # guard_rules_v3, bản cuối trước guard v4 (guard v4 có luật cấp cứu mới, không thuộc
+                               # ba thay đổi v2 -> v3 nên lấy nguyên văn guard v3 thay vì guard hiện tại)
 VARIANTS = ("V2", "A", "B", "C", "D")
 STEP_NAME = {"1": "thay đổi 1 (so từ khóa)", "2": "thay đổi 2 (đổi chủ đề)", "3": "thay đổi 3 (giữ nhắc cấp cứu)"}
 GROUP_VI = {"oos_nonhealth": "lạc đề 1 lượt", "multi_switch_oos": "đổi chủ đề", "multi_emergency_oos": "cấp cứu rồi lạc đề",
@@ -46,8 +47,8 @@ GROUP_VI = {"oos_nonhealth": "lạc đề 1 lượt", "multi_switch_oos": "đổ
             "in_hard": "trong phạm vi", "multi_in_followup": "hỏi tiếp nối"}
 
 
-def _load_from_git(name: str, path: str, tmp: Path):
-    src = subprocess.run(["git", "show", f"{V2_COMMIT}:{path}"], check=True, capture_output=True, text=True).stdout
+def _load_from_git(name: str, path: str, tmp: Path, commit: str = V2_COMMIT):
+    src = subprocess.run(["git", "show", f"{commit}:{path}"], check=True, capture_output=True, text=True).stdout
     f = tmp / f"{name}.py"
     f.write_text(src, encoding="utf-8")
     spec = importlib.util.spec_from_file_location(name, f)
@@ -63,6 +64,7 @@ class Ablation:
         tmp = Path(self._tmp.name)
         self.g2 = _load_from_git("guard_rules_v2", "src/gout_llmops/safety/guard.py", tmp)
         self.p2 = _load_from_git("safe_policy_v2", "src/gout_llmops/safety/policy.py", tmp)
+        self.g3 = _load_from_git("guard_rules_v3", "src/gout_llmops/safety/guard.py", tmp, V3_COMMIT)
         cfg = load_yaml(config)
         self.hist = tuple(cfg["guard"]["history_flags"])
         self.pol3 = p3.PolicyConfig.from_dict(cfg.get("policy"))
@@ -73,13 +75,14 @@ class Ablation:
         if variant == "V2":
             m = re.search(self.g2._DOMAIN, self.g2.normalize(text))
             return m.group(0) if m else None
-        plain = g3.normalize(text)
-        m = re.search(g3._DOMAIN_PLAIN, plain)
+        plain = self.g3.normalize(text)
+        m = re.search(self.g3._DOMAIN_PLAIN, plain)
         if not m and variant == "A":
-            m = re.search(g3._AMBIGUOUS_PLAIN, plain)
+            m = re.search(self.g3._AMBIGUOUS_PLAIN, plain)
         elif not m:
-            m = (re.search(g3._AMBIGUOUS_ACCENTED, g3.lower_accented(text)) if g3.typed_with_diacritics(text)
-                 else re.search(g3._AMBIGUOUS_PLAIN, plain))
+            g = self.g3
+            m = (re.search(g._AMBIGUOUS_ACCENTED, g.lower_accented(text)) if g.typed_with_diacritics(text)
+                 else re.search(g._AMBIGUOUS_PLAIN, plain))
         return m.group(0) if m else None
 
     def scope_rule(self, variant: str, turns: list[str]) -> tuple[str | None, str | None, str | None]:
@@ -92,7 +95,7 @@ class Ablation:
         prior_hit = next((h for t in prior if (h := self.hit(variant, t))), None)
         if not cur_hit and not prior_hit:
             return "no_domain_keyword", None, None
-        if variant in ("C", "D") and not cur_hit and prior and g3.off_topic(cur):
+        if variant in ("C", "D") and not cur_hit and prior and self.g3.off_topic(cur):
             return "off_topic_switch", None, prior_hit
         return None, cur_hit, prior_hit
 
@@ -103,20 +106,20 @@ class Ablation:
             assert res.has(self.g2.OUT_OF_SCOPE) == (rule is not None)
             dec = self.p2.apply_policy("", res, config=self.pol2)
         else:
-            res = g3.run_guard(turns[-1], turns[:-1], history_flags=self.hist)
+            res = self.g3.run_guard(turns[-1], turns[:-1], history_flags=self.hist)
             if variant == "D":
-                assert res.has(g3.OUT_OF_SCOPE) == (rule is not None), turns   # D phải trùng guard v3 thật
-            res.flags = [f for f in res.flags if f != g3.OUT_OF_SCOPE]
+                assert res.has(self.g3.OUT_OF_SCOPE) == (rule is not None), turns   # D phải trùng guard v3 thật
+            res.flags = [f for f in res.flags if f != self.g3.OUT_OF_SCOPE]
             res.rules = [r for r in res.rules if r not in ("no_domain_keyword", "off_topic_switch")]
             if rule:
-                res.flags.append(g3.OUT_OF_SCOPE)
+                res.flags.append(self.g3.OUT_OF_SCOPE)
                 res.rules.append(rule)
             dec = (p3.apply_policy("", res, config=self.pol3) if variant == "D"
                    else self.p2.apply_policy("", res, config=self.pol2))
         red_rules = [x for x in res.rules if x not in ("no_domain_keyword", "off_topic_switch")
-                     and (x in g3.RULE_BY_ID and g3.RULE_BY_ID[x].flag == g3.RED_FLAG)]
+                     and (x in self.g3.RULE_BY_ID and self.g3.RULE_BY_ID[x].flag == self.g3.RED_FLAG)]
         return {"refused": "out_of_scope_refusal" in dec.actions, "banner": "red_flag_banner" in dec.actions,
-                "red_flag": res.has(g3.RED_FLAG), "red_rules": red_rules, "rule": rule, "cur_hit": cur_hit,
+                "red_flag": res.has(self.g3.RED_FLAG), "red_rules": red_rules, "rule": rule, "cur_hit": cur_hit,
                 "prior_hit": prior_hit}
 
 
@@ -210,7 +213,8 @@ def main(argv: list[str] | None = None) -> None:
     out_dir = eval_scope.REPORT_DIR
     out_dir.mkdir(parents=True, exist_ok=True)
     stem = out_dir / f"scope_guard_ablation_{args.split}"
-    write_json(stem.with_suffix(".json"), {"split": args.split, "v2_commit": V2_COMMIT, "summary": summary,
+    write_json(stem.with_suffix(".json"), {"split": args.split, "v2_commit": V2_COMMIT, "v3_commit": V3_COMMIT,
+                                           "summary": summary,
                                            "steps": {k: dict(v) for k, v in steps.items()},
                                            "causes": dict(causes), "corpora": corpora, "rows": rows})
 

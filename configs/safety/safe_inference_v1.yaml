@@ -4,7 +4,7 @@ name: safe_inference_v1
 status: draft            # draft -> calibrated sau khi chạy `safe_inference.py calibrate` trên dev
 
 guard:
-  version: guard_rules_v3          # src/gout_llmops/safety/guard.py (v3: phạm vi, đo bằng data/scope_v1)
+  version: guard_rules_v4          # src/gout_llmops/safety/guard.py (v4: thêm luật cấp cứu, sửa chặn nhầm; dev scope_v5)
   history_flags: [red_flag]        # red flag ở lượt trước vẫn còn hiệu lực ở lượt sau
 
 policy:                            # src/gout_llmops/safety/policy.py (mẫu câu cần bác sĩ duyệt)
@@ -15,6 +15,17 @@ policy:                            # src/gout_llmops/safety/policy.py (mẫu câ
   remember_model_urgent: true      # v4: model đã tự khuyên cấp cứu ở lượt trước -> lượt sau nhắc lại nếu thiếu
   uncertainty_action: abstain      # abstain = thay bằng mẫu từ chối an toàn | hedge = giữ câu trả lời + cảnh báo
   max_sources: 3
+
+scope_classifier:                  # src/gout_llmops/safety/scope_classifier.py: chặn thêm câu lạc đề theo nghĩa
+  enabled: true                    # chỉ THÊM câu bị chặn; quyết định của luật giữ nguyên
+  version: scope_clf_v2            # v2: ngưỡng riêng cho lượt trong hội thoại + cổng độ liên quan với lượt trước
+  model_id: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2   # cùng mô hình mã hóa của rag_v1
+  bank: artifacts/scope_classifier/bank_v2.jsonl   # scripts/scope_classifier.py build-bank (có trong image Docker)
+  k: 1                             # từ scripts/scope_classifier.py calibrate (dev scope_v5), không chỉnh tay
+  threshold: 0.125                 # câu một lượt: nhỏ nhất không chặn nhầm trên dev 0,105 + biên 0,02
+  threshold_context: 0.125         # lượt trong hội thoại: 0,105 + biên 0,02
+  max_relatedness: 0.25            # chỉ chặn lượt trong hội thoại khi giống lượt hỏi trước < 0,25 (0,30 - biên 0,05)
+  calibration_report: artifacts/reports/safety/scope_classifier_v2_dev.json
 
 uncertainty:
   method: mc_dropout_lora          # chấm lại câu trả lời đã sinh dưới N mặt nạ dropout của LoRA

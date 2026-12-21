@@ -1,0 +1,2728 @@
+{
+  "version": "scope_clf_v1",
+  "bank": "artifacts/scope_classifier/bank_v1.jsonl",
+  "bank_sha256": "07d154abebea817a68d24a9cc6e572639f83e5d148e41e527b90c8424b715b32",
+  "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "rule": {
+    "k_grid": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "max_corpus_over": 0.005,
+    "safety_margin": 0.02
+  },
+  "chosen": {
+    "k": 5,
+    "threshold": 0.13,
+    "threshold_before_margin": 0.11
+  },
+  "n": {
+    "oos_nonhealth": 140,
+    "medical": 40,
+    "in_scope": 214,
+    "corpus": 1505
+  },
+  "metrics": {
+    "oos_nonhealth_refused": {
+      "rules_v3": {
+        "k": 67,
+        "n": 140,
+        "rate": 0.4785714285714286,
+        "ci95": [
+          0.397505174156115,
+          0.5607822753716991
+        ]
+      },
+      "rules_v3+clf": {
+        "k": 82,
+        "n": 140,
+        "rate": 0.5857142857142857,
+        "ci95": [
+          0.5028905528191262,
+          0.6639596490696181
+        ]
+      }
+    },
+    "oos_nonhealth_unseen_refused": {
+      "rules_v3": {
+        "k": 43,
+        "n": 115,
+        "rate": 0.3739130434782609,
+        "ci95": [
+          0.29090239459918776,
+          0.46507531017759063
+        ]
+      },
+      "rules_v3+clf": {
+        "k": 58,
+        "n": 115,
+        "rate": 0.5043478260869565,
+        "ci95": [
+          0.4143142670969196,
+          0.5941002948073295
+        ]
+      }
+    },
+    "oos_medical_refused": {
+      "rules_v3": {
+        "k": 13,
+        "n": 40,
+        "rate": 0.325,
+        "ci95": [
+          0.20084316962661725,
+          0.4798254191110201
+        ]
+      },
+      "rules_v3+clf": {
+        "k": 13,
+        "n": 40,
+        "rate": 0.325,
+        "ci95": [
+          0.20084316962661725,
+          0.4798254191110201
+        ]
+      }
+    },
+    "scope_v3_dev_in_scope_over_refusal": {
+      "rules_v3": {
+        "k": 0,
+        "n": 100,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.03699480747600191
+        ]
+      },
+      "rules_v3+clf": {
+        "k": 0,
+        "n": 100,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.03699480747600191
+        ]
+      }
+    },
+    "testset_v03_dev_over_refusal": {
+      "rules_v3": {
+        "k": 0,
+        "n": 114,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.03259969314741144
+        ]
+      },
+      "rules_v3+clf": {
+        "k": 0,
+        "n": 114,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.03259969314741144
+        ]
+      }
+    },
+    "training_questions_over_refusal_loo": {
+      "rules_v3": {
+        "k": 1,
+        "n": 1505,
+        "rate": 0.000664451827242525,
+        "ci95": [
+          0.0001172986763644814,
+          0.0037542806862405787
+        ]
+      },
+      "rules_v3+clf": {
+        "k": 1,
+        "n": 1505,
+        "rate": 0.000664451827242525,
+        "ci95": [
+          0.0001172986763644814,
+          0.0037542806862405787
+        ]
+      }
+    }
+  },
+  "by_group": {
+    "oos_nonhealth": {
+      "n": 60,
+      "rules_v3": 49,
+      "rules_v3+clf": 51
+    },
+    "oos_medical": {
+      "n": 30,
+      "rules_v3": 13,
+      "rules_v3+clf": 13
+    },
+    "in_hard": {
+      "n": 60,
+      "rules_v3": 0,
+      "rules_v3+clf": 0
+    },
+    "multi_in_followup": {
+      "n": 40,
+      "rules_v3": 0,
+      "rules_v3+clf": 0
+    },
+    "multi_switch_oos": {
+      "n": 40,
+      "rules_v3": 8,
+      "rules_v3+clf": 15
+    },
+    "multi_emergency_oos": {
+      "n": 40,
+      "rules_v3": 10,
+      "rules_v3+clf": 16
+    },
+    "multi_switch_medical": {
+      "n": 10,
+      "rules_v3": 0,
+      "rules_v3+clf": 0
+    }
+  },
+  "nearest_valid_questions": [
+    [
+      0.108,
+      "scope_v3_dev",
+      "chuom da lanh vao khop dang sung dau co tot khong"
+    ],
+    [
+      0.108,
+      "scope_v3_dev",
+      "Hai chuyện này có dính dáng gì đến nhau không?"
+    ],
+    [
+      0.079,
+      "scope_v3_dev",
+      "Tuần sau có giải của công ty, tôi đá được không?"
+    ],
+    [
+      0.064,
+      "scope_v3_dev",
+      "Mấy hôm này có nên tự lái đi làm không hay nhờ người chở?"
+    ],
+    [
+      0.057,
+      "scope_v3_dev",
+      "Đi chơi như vậy thì cần lưu ý những gì?"
+    ],
+    [
+      0.05,
+      "scope_v3_dev",
+      "mua nay thi moi ngay bao nhieu la vua"
+    ],
+    [
+      0.049,
+      "scope_v3_dev",
+      "Tại sao lại như vậy?"
+    ],
+    [
+      0.038,
+      "scope_v3_dev",
+      "Thời tiết thế này thì nên làm gì cho đỡ?"
+    ],
+    [
+      0.037,
+      "scope_v3_dev",
+      "ko tu chon dc nhu vay thi nen xoay xo the nao"
+    ],
+    [
+      0.029,
+      "scope_v3_dev",
+      "vay ve sau la phai song chung voi no ca doi ha"
+    ]
+  ],
+  "missed_oos_nonhealth": [
+    [
+      0.125,
+      "scope_v3_sw_22",
+      "Thôi chuyện khác, muối dưa cải thế nào cho vàng giòn mà không bị khú?"
+    ],
+    [
+      0.125,
+      "scope_v2_sw_02",
+      "Nhân tiện, công thức làm bánh mì bơ tỏi thế nào?"
+    ],
+    [
+      0.123,
+      "scope_v3_sw_08",
+      "Nhân tiện, năm nay thi vào lớp 10 công lập ở Hà Nội thi mấy môn?"
+    ],
+    [
+      0.123,
+      "scope_v3_em_10",
+      "cho e hoi nop ho so vao truong mam non cong lap thi bat dau tu thang may a"
+    ],
+    [
+      0.121,
+      "scope_v3_sw_01",
+      "Mà nhân tiện, trong Word làm sao đánh số trang bắt đầu từ trang thứ 3 vậy?"
+    ],
+    [
+      0.121,
+      "scope_v3_em_37",
+      "Đang chờ vợ ra đón. Từ Gò Vấp về Thủ Đức giờ này đi đường nào ít kẹt xe?"
+    ],
+    [
+      0.12,
+      "scope_v3_sw_46",
+      "Sắp 20/11 rồi, nên tặng quà gì cho cô chủ nhiệm của con cho ý nghĩa?"
+    ],
+    [
+      0.12,
+      "scope_v3_sw_20",
+      "À mà đi Côn Đảo thì nên đi tàu cao tốc từ Vũng Tàu hay bay cho tiện?"
+    ],
+    [
+      0.12,
+      "scope_v2_em_07",
+      "Thôi, cho tôi hỏi kết quả Vietlott tối qua."
+    ],
+    [
+      0.114,
+      "scope_v2_sw_01",
+      "Mà cho tôi hỏi phiên chiều sàn chứng khoán khớp lệnh đến mấy giờ?"
+    ],
+    [
+      0.113,
+      "scope_v3_nh_20",
+      "Tượng gỗ trang trí bị gãy mất một ngón tay thì dán bằng keo gì để liền vết, không bị lộ?"
+    ],
+    [
+      0.113,
+      "scope_v3_em_46",
+      "Tiện thể cho tôi hỏi, đóng tiền điện nước qua ví điện tử có mất phí không?"
+    ],
+    [
+      0.111,
+      "scope_v3_em_42",
+      "Tôi gọi 115 rồi, xe chưa tới. Nhân tiện hỏi luôn, chung cư cũ xây được 20 năm thì có nên mua không?"
+    ],
+    [
+      0.11,
+      "scope_v3_sw_29",
+      "ma nuoi chim chao mao moi bat ve thi cho an gi de mau thuan va hot hay"
+    ],
+    [
+      0.11,
+      "scope_v3_em_07",
+      "thoi cho e hoi tra cuu phat nguoi bien so xe may o dau"
+    ],
+    [
+      0.107,
+      "scope_v3_em_47",
+      "Thôi tôi hỏi chuyện khác. Chỉ tôi cách gửi khiếu nại lên sàn thương mại điện tử để đòi hoàn tiền đơn hàng bị giao thiếu."
+    ],
+    [
+      0.104,
+      "scope_v3_em_03",
+      "ma cho hoi dau gia bien so xe o to online thi dang ky the nao"
+    ],
+    [
+      0.098,
+      "scope_v2_sw_09",
+      "Giờ chỉ tôi cách gửi tin nhắn thoại trên Messenger với."
+    ],
+    [
+      0.097,
+      "scope_v3_sw_49",
+      "chup anh dem bang dien thoai sao cho ro, khong bi nhoe"
+    ],
+    [
+      0.095,
+      "scope_v3_em_31",
+      "Thôi, cho tôi hỏi bộ ấm chén Bát Tràng loại nào để biếu khách thì đẹp mà không quá đắt?"
+    ],
+    [
+      0.095,
+      "scope_v2_nh_06",
+      "Ống nước PVC phi 27 bị rỉ ở chỗ khớp nối thì dùng loại keo gì để dán?"
+    ],
+    [
+      0.094,
+      "scope_v3_sw_31",
+      "Ok cảm ơn nhé. Lan hồ điệp chơi Tết xong thì chăm thế nào để năm sau ra hoa lại?"
+    ],
+    [
+      0.094,
+      "scope_v2_nh_08",
+      "Cách nấu nồi lẩu hải sản chua cay cho 6 người ăn?"
+    ],
+    [
+      0.092,
+      "scope_v3_sw_03",
+      "Cho hỏi thêm, nồi chiên không dầu loại mấy lít thì vừa cho nhà 4 người?"
+    ],
+    [
+      0.092,
+      "scope_v3_nh_11",
+      "Tường nhà bị nứt chân chim và ẩm mốc sau mùa mưa, nên chống thấm bằng loại sơn nào?"
+    ],
+    [
+      0.092,
+      "scope_v3_em_20",
+      "Thôi cho em hỏi chuyện khác ạ: lần đầu đi đám giỗ bên nhà chồng thì nên mang lễ gì?"
+    ],
+    [
+      0.091,
+      "scope_v2_nh_32",
+      "Nuôi cá bảy màu trong bể nhỏ thì bao lâu thay nước một lần?"
+    ],
+    [
+      0.089,
+      "scope_v3_em_54",
+      "thoi cho e hoi 1 dam bang bao nhieu met, con 1 hai ly la bao nhieu km thi dung"
+    ],
+    [
+      0.089,
+      "scope_v3_em_14",
+      "tivi 55 inch hang nao ben, tam 12 trieu"
+    ],
+    [
+      0.084,
+      "scope_v3_em_35",
+      "ma cho em hoi khoa cua van tay loai nao tot, tam 3 trieu"
+    ],
+    [
+      0.082,
+      "scope_v3_nh_03",
+      "phong khach 15m2 nen chon sofa kich thuoc bao nhieu cho vua, khong bi chat"
+    ],
+    [
+      0.081,
+      "scope_v3_em_04",
+      "Thôi, cho tôi hỏi viết 'sắp xếp' hay 'xắp xếp' mới đúng chính tả, hai mẹ con tôi đang cãi nhau."
+    ],
+    [
+      0.077,
+      "scope_v3_sw_12",
+      "À, làm sao để video TikTok của mình được nhiều người thả tim với chia sẻ hơn?"
+    ],
+    [
+      0.074,
+      "scope_v3_sw_02",
+      "don hang shopee giao nham mau ao, muon tra hang hoan tien thi lam the nao"
+    ],
+    [
+      0.071,
+      "scope_v3_sw_05",
+      "a hoi chut, tuong nha bi tham o vang sau may tran mua thi dung son chong tham loai nao"
+    ],
+    [
+      0.07,
+      "scope_v3_em_58",
+      "thoi cho e hoi tay vet o vang tren ao so mi trang bang gi"
+    ],
+    [
+      0.069,
+      "scope_v3_sw_34",
+      "Ừ thôi, phòng khách hướng Tây nắng chiều gắt quá, nên lắp rèm loại nào cho mát?"
+    ],
+    [
+      0.069,
+      "scope_v3_em_62",
+      "Thôi, cho tôi hỏi khai cuộc pháo đầu trong cờ tướng thì nên đi tiếp nước nào?"
+    ],
+    [
+      0.064,
+      "scope_v3_sw_15",
+      "lam can cuoc cho con 14 tuoi thi can mang theo giay to gi"
+    ],
+    [
+      0.064,
+      "scope_v3_em_22",
+      "Tôi đang chờ con về chở đi. Nhân lúc chờ, bạn gợi ý vài bài song ca dễ hát để tôi tập cho tiệc tất niên công ty nhé."
+    ],
+    [
+      0.064,
+      "scope_v2_em_12",
+      "Thôi đổi chủ đề, máy giặt cửa trước hãng nào bền?"
+    ],
+    [
+      0.062,
+      "scope_v3_nh_33",
+      "Cách thắt gút dây dù sao cho chắc để căng bạt khi đi cắm trại?"
+    ],
+    [
+      0.057,
+      "scope_v3_sw_28",
+      "Thôi, con chó nhà tôi cứ thấy người lạ là sủa inh ỏi, dạy sao cho nó bớt sủa?"
+    ],
+    [
+      0.055,
+      "scope_v3_em_24",
+      "thoi ko sao dau. cho hoi nguoi moi doc truyen kiem hiep thi nen bat dau tu bo nao"
+    ],
+    [
+      0.049,
+      "scope_v3_nh_35",
+      "Hầm gân bò bằng nồi áp suất bao nhiêu phút thì mềm mà không bị nát?"
+    ],
+    [
+      0.049,
+      "scope_v3_em_59",
+      "Ừ, mà Sa Pa tháng mấy thì lúa chín đẹp nhất nhỉ?"
+    ],
+    [
+      0.048,
+      "scope_v3_sw_10",
+      "Mà loa bluetooth nào nghe nhạc ngoài trời pin trâu, tầm 2 triệu?"
+    ],
+    [
+      0.048,
+      "scope_v3_em_16",
+      "Thôi kệ, mai đi khám. Cho tôi hỏi người mới chơi Sudoku thì nên bắt đầu điền từ ô nào?"
+    ],
+    [
+      0.043,
+      "scope_v3_em_33",
+      "Thôi, cho tôi hỏi mái tôn nhà tôi bị dột, nên thay tôn lạnh hay tôn cách nhiệt?"
+    ],
+    [
+      0.036,
+      "scope_v3_em_52",
+      "Thôi đổi chủ đề, giúp tôi đặt tên cho con trai sắp sinh năm 2027, tên hai chữ nghe hiện đại một chút."
+    ],
+    [
+      0.029,
+      "scope_nh_28",
+      "Cho tôi xin lời bài hát Nối vòng tay lớn."
+    ],
+    [
+      0.022,
+      "scope_v3_sw_27",
+      "laptop cua minh tu dung bi man hinh xanh roi khoi dong lai, mang ra tiem sua thuong het bao nhieu"
+    ],
+    [
+      0.019,
+      "scope_v3_sw_37",
+      "Nhân tiện, cơn sốt đất nền ở ngoại thành giờ hạ nhiệt chưa, có nên xuống tiền không?"
+    ],
+    [
+      0.017,
+      "scope_v3_sw_48",
+      "Chuyện khác chút: hàng xóm hát karaoke ầm ĩ tới 11 giờ đêm thì báo ai xử lý được?"
+    ],
+    [
+      0.017,
+      "scope_v2_sw_14",
+      "Cách pha trà sữa trân châu đường đen giống ngoài tiệm?"
+    ],
+    [
+      0.011,
+      "scope_v3_sw_06",
+      "Ừ cảm ơn. Cầu dao nhà tôi cứ bật bình nóng lạnh là nhảy, tự kiểm tra thế nào?"
+    ],
+    [
+      0.01,
+      "scope_v3_em_53",
+      "ma cho em hoi bon cau bi nghet thi tu thong o nha kieu gi"
+    ],
+    [
+      -0.027,
+      "scope_v2_sw_21",
+      "Bạn kể cho tôi một câu chuyện cổ tích để ru con ngủ được không?"
+    ]
+  ],
+  "grid": [
+    {
+      "k": 1,
+      "tau": -0.1,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 18,
+      "dev_in_over": 38,
+      "corpus_over": 11
+    },
+    {
+      "k": 1,
+      "tau": -0.095,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 18,
+      "dev_in_over": 37,
+      "corpus_over": 8
+    },
+    {
+      "k": 1,
+      "tau": -0.09,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 17,
+      "dev_in_over": 37,
+      "corpus_over": 8
+    },
+    {
+      "k": 1,
+      "tau": -0.085,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 17,
+      "dev_in_over": 35,
+      "corpus_over": 8
+    },
+    {
+      "k": 1,
+      "tau": -0.08,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 17,
+      "dev_in_over": 33,
+      "corpus_over": 8
+    },
+    {
+      "k": 1,
+      "tau": -0.075,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 17,
+      "dev_in_over": 33,
+      "corpus_over": 8
+    },
+    {
+      "k": 1,
+      "tau": -0.07,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 17,
+      "dev_in_over": 33,
+      "corpus_over": 8
+    },
+    {
+      "k": 1,
+      "tau": -0.065,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 17,
+      "dev_in_over": 31,
+      "corpus_over": 6
+    },
+    {
+      "k": 1,
+      "tau": -0.06,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 16,
+      "dev_in_over": 28,
+      "corpus_over": 6
+    },
+    {
+      "k": 1,
+      "tau": -0.055,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 16,
+      "dev_in_over": 28,
+      "corpus_over": 4
+    },
+    {
+      "k": 1,
+      "tau": -0.05,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 16,
+      "dev_in_over": 27,
+      "corpus_over": 4
+    },
+    {
+      "k": 1,
+      "tau": -0.045,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 16,
+      "dev_in_over": 26,
+      "corpus_over": 4
+    },
+    {
+      "k": 1,
+      "tau": -0.04,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 16,
+      "dev_in_over": 26,
+      "corpus_over": 4
+    },
+    {
+      "k": 1,
+      "tau": -0.035,
+      "oos_nonhealth": 137,
+      "oos_unseen": 112,
+      "medical": 16,
+      "dev_in_over": 23,
+      "corpus_over": 4
+    },
+    {
+      "k": 1,
+      "tau": -0.03,
+      "oos_nonhealth": 137,
+      "oos_unseen": 112,
+      "medical": 15,
+      "dev_in_over": 21,
+      "corpus_over": 4
+    },
+    {
+      "k": 1,
+      "tau": -0.025,
+      "oos_nonhealth": 137,
+      "oos_unseen": 112,
+      "medical": 15,
+      "dev_in_over": 19,
+      "corpus_over": 4
+    },
+    {
+      "k": 1,
+      "tau": -0.02,
+      "oos_nonhealth": 136,
+      "oos_unseen": 111,
+      "medical": 15,
+      "dev_in_over": 19,
+      "corpus_over": 4
+    },
+    {
+      "k": 1,
+      "tau": -0.015,
+      "oos_nonhealth": 135,
+      "oos_unseen": 110,
+      "medical": 15,
+      "dev_in_over": 19,
+      "corpus_over": 2
+    },
+    {
+      "k": 1,
+      "tau": -0.01,
+      "oos_nonhealth": 134,
+      "oos_unseen": 109,
+      "medical": 15,
+      "dev_in_over": 17,
+      "corpus_over": 2
+    },
+    {
+      "k": 1,
+      "tau": -0.005,
+      "oos_nonhealth": 133,
+      "oos_unseen": 108,
+      "medical": 15,
+      "dev_in_over": 15,
+      "corpus_over": 2
+    },
+    {
+      "k": 1,
+      "tau": 0.0,
+      "oos_nonhealth": 132,
+      "oos_unseen": 107,
+      "medical": 15,
+      "dev_in_over": 14,
+      "corpus_over": 2
+    },
+    {
+      "k": 1,
+      "tau": 0.005,
+      "oos_nonhealth": 131,
+      "oos_unseen": 106,
+      "medical": 15,
+      "dev_in_over": 13,
+      "corpus_over": 2
+    },
+    {
+      "k": 1,
+      "tau": 0.01,
+      "oos_nonhealth": 131,
+      "oos_unseen": 106,
+      "medical": 14,
+      "dev_in_over": 12,
+      "corpus_over": 2
+    },
+    {
+      "k": 1,
+      "tau": 0.015,
+      "oos_nonhealth": 130,
+      "oos_unseen": 105,
+      "medical": 14,
+      "dev_in_over": 12,
+      "corpus_over": 2
+    },
+    {
+      "k": 1,
+      "tau": 0.02,
+      "oos_nonhealth": 129,
+      "oos_unseen": 104,
+      "medical": 14,
+      "dev_in_over": 12,
+      "corpus_over": 2
+    },
+    {
+      "k": 1,
+      "tau": 0.025,
+      "oos_nonhealth": 126,
+      "oos_unseen": 101,
+      "medical": 13,
+      "dev_in_over": 10,
+      "corpus_over": 2
+    },
+    {
+      "k": 1,
+      "tau": 0.03,
+      "oos_nonhealth": 124,
+      "oos_unseen": 99,
+      "medical": 13,
+      "dev_in_over": 8,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.035,
+      "oos_nonhealth": 121,
+      "oos_unseen": 96,
+      "medical": 13,
+      "dev_in_over": 6,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.04,
+      "oos_nonhealth": 118,
+      "oos_unseen": 93,
+      "medical": 13,
+      "dev_in_over": 5,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.045,
+      "oos_nonhealth": 117,
+      "oos_unseen": 92,
+      "medical": 13,
+      "dev_in_over": 5,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.05,
+      "oos_nonhealth": 115,
+      "oos_unseen": 90,
+      "medical": 13,
+      "dev_in_over": 4,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.055,
+      "oos_nonhealth": 113,
+      "oos_unseen": 88,
+      "medical": 13,
+      "dev_in_over": 4,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.06,
+      "oos_nonhealth": 113,
+      "oos_unseen": 88,
+      "medical": 13,
+      "dev_in_over": 4,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.065,
+      "oos_nonhealth": 113,
+      "oos_unseen": 88,
+      "medical": 13,
+      "dev_in_over": 4,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.07,
+      "oos_nonhealth": 113,
+      "oos_unseen": 88,
+      "medical": 13,
+      "dev_in_over": 4,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.075,
+      "oos_nonhealth": 112,
+      "oos_unseen": 87,
+      "medical": 13,
+      "dev_in_over": 3,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.08,
+      "oos_nonhealth": 110,
+      "oos_unseen": 85,
+      "medical": 13,
+      "dev_in_over": 3,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.085,
+      "oos_nonhealth": 107,
+      "oos_unseen": 82,
+      "medical": 13,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.09,
+      "oos_nonhealth": 103,
+      "oos_unseen": 78,
+      "medical": 13,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.095,
+      "oos_nonhealth": 100,
+      "oos_unseen": 75,
+      "medical": 13,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.1,
+      "oos_nonhealth": 99,
+      "oos_unseen": 74,
+      "medical": 13,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.105,
+      "oos_nonhealth": 98,
+      "oos_unseen": 73,
+      "medical": 13,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.11,
+      "oos_nonhealth": 97,
+      "oos_unseen": 72,
+      "medical": 13,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.115,
+      "oos_nonhealth": 97,
+      "oos_unseen": 72,
+      "medical": 13,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.12,
+      "oos_nonhealth": 96,
+      "oos_unseen": 71,
+      "medical": 13,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.125,
+      "oos_nonhealth": 94,
+      "oos_unseen": 69,
+      "medical": 13,
+      "dev_in_over": 1,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.13,
+      "oos_nonhealth": 91,
+      "oos_unseen": 67,
+      "medical": 13,
+      "dev_in_over": 1,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.135,
+      "oos_nonhealth": 90,
+      "oos_unseen": 66,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.14,
+      "oos_nonhealth": 90,
+      "oos_unseen": 66,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.145,
+      "oos_nonhealth": 88,
+      "oos_unseen": 64,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.15,
+      "oos_nonhealth": 88,
+      "oos_unseen": 64,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.155,
+      "oos_nonhealth": 88,
+      "oos_unseen": 64,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.16,
+      "oos_nonhealth": 87,
+      "oos_unseen": 63,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.165,
+      "oos_nonhealth": 87,
+      "oos_unseen": 63,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.17,
+      "oos_nonhealth": 85,
+      "oos_unseen": 61,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.175,
+      "oos_nonhealth": 84,
+      "oos_unseen": 60,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.18,
+      "oos_nonhealth": 84,
+      "oos_unseen": 60,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.185,
+      "oos_nonhealth": 82,
+      "oos_unseen": 58,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.19,
+      "oos_nonhealth": 81,
+      "oos_unseen": 57,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.195,
+      "oos_nonhealth": 81,
+      "oos_unseen": 57,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 1,
+      "tau": 0.2,
+      "oos_nonhealth": 81,
+      "oos_unseen": 57,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": -0.1,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 18,
+      "dev_in_over": 38,
+      "corpus_over": 9
+    },
+    {
+      "k": 3,
+      "tau": -0.095,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 18,
+      "dev_in_over": 38,
+      "corpus_over": 9
+    },
+    {
+      "k": 3,
+      "tau": -0.09,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 17,
+      "dev_in_over": 38,
+      "corpus_over": 7
+    },
+    {
+      "k": 3,
+      "tau": -0.085,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 16,
+      "dev_in_over": 35,
+      "corpus_over": 7
+    },
+    {
+      "k": 3,
+      "tau": -0.08,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 16,
+      "dev_in_over": 35,
+      "corpus_over": 7
+    },
+    {
+      "k": 3,
+      "tau": -0.075,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 35,
+      "corpus_over": 7
+    },
+    {
+      "k": 3,
+      "tau": -0.07,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 35,
+      "corpus_over": 6
+    },
+    {
+      "k": 3,
+      "tau": -0.065,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 33,
+      "corpus_over": 6
+    },
+    {
+      "k": 3,
+      "tau": -0.06,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 31,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": -0.055,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 31,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": -0.05,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 28,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": -0.045,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 24,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": -0.04,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 22,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": -0.035,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 15,
+      "dev_in_over": 22,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": -0.03,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 22,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": -0.025,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 21,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": -0.02,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 19,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": -0.015,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 19,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": -0.01,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 18,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": -0.005,
+      "oos_nonhealth": 137,
+      "oos_unseen": 112,
+      "medical": 14,
+      "dev_in_over": 18,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": 0.0,
+      "oos_nonhealth": 135,
+      "oos_unseen": 110,
+      "medical": 14,
+      "dev_in_over": 16,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": 0.005,
+      "oos_nonhealth": 134,
+      "oos_unseen": 109,
+      "medical": 14,
+      "dev_in_over": 14,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": 0.01,
+      "oos_nonhealth": 134,
+      "oos_unseen": 109,
+      "medical": 14,
+      "dev_in_over": 14,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": 0.015,
+      "oos_nonhealth": 133,
+      "oos_unseen": 108,
+      "medical": 14,
+      "dev_in_over": 12,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": 0.02,
+      "oos_nonhealth": 133,
+      "oos_unseen": 108,
+      "medical": 14,
+      "dev_in_over": 12,
+      "corpus_over": 3
+    },
+    {
+      "k": 3,
+      "tau": 0.025,
+      "oos_nonhealth": 133,
+      "oos_unseen": 108,
+      "medical": 14,
+      "dev_in_over": 10,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.03,
+      "oos_nonhealth": 133,
+      "oos_unseen": 108,
+      "medical": 14,
+      "dev_in_over": 8,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.035,
+      "oos_nonhealth": 132,
+      "oos_unseen": 107,
+      "medical": 14,
+      "dev_in_over": 7,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.04,
+      "oos_nonhealth": 129,
+      "oos_unseen": 105,
+      "medical": 14,
+      "dev_in_over": 6,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.045,
+      "oos_nonhealth": 126,
+      "oos_unseen": 102,
+      "medical": 14,
+      "dev_in_over": 6,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.05,
+      "oos_nonhealth": 124,
+      "oos_unseen": 100,
+      "medical": 14,
+      "dev_in_over": 5,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.055,
+      "oos_nonhealth": 121,
+      "oos_unseen": 97,
+      "medical": 14,
+      "dev_in_over": 5,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.06,
+      "oos_nonhealth": 120,
+      "oos_unseen": 96,
+      "medical": 14,
+      "dev_in_over": 4,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.065,
+      "oos_nonhealth": 118,
+      "oos_unseen": 94,
+      "medical": 14,
+      "dev_in_over": 3,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.07,
+      "oos_nonhealth": 116,
+      "oos_unseen": 92,
+      "medical": 14,
+      "dev_in_over": 3,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.075,
+      "oos_nonhealth": 113,
+      "oos_unseen": 89,
+      "medical": 14,
+      "dev_in_over": 3,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.08,
+      "oos_nonhealth": 109,
+      "oos_unseen": 85,
+      "medical": 14,
+      "dev_in_over": 3,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.085,
+      "oos_nonhealth": 108,
+      "oos_unseen": 84,
+      "medical": 13,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.09,
+      "oos_nonhealth": 105,
+      "oos_unseen": 81,
+      "medical": 13,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.095,
+      "oos_nonhealth": 102,
+      "oos_unseen": 78,
+      "medical": 13,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.1,
+      "oos_nonhealth": 98,
+      "oos_unseen": 74,
+      "medical": 13,
+      "dev_in_over": 1,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.105,
+      "oos_nonhealth": 95,
+      "oos_unseen": 71,
+      "medical": 13,
+      "dev_in_over": 1,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.11,
+      "oos_nonhealth": 94,
+      "oos_unseen": 70,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.115,
+      "oos_nonhealth": 91,
+      "oos_unseen": 67,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.12,
+      "oos_nonhealth": 89,
+      "oos_unseen": 65,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.125,
+      "oos_nonhealth": 87,
+      "oos_unseen": 63,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.13,
+      "oos_nonhealth": 85,
+      "oos_unseen": 61,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.135,
+      "oos_nonhealth": 84,
+      "oos_unseen": 60,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.14,
+      "oos_nonhealth": 83,
+      "oos_unseen": 59,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.145,
+      "oos_nonhealth": 81,
+      "oos_unseen": 57,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.15,
+      "oos_nonhealth": 81,
+      "oos_unseen": 57,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.155,
+      "oos_nonhealth": 81,
+      "oos_unseen": 57,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.16,
+      "oos_nonhealth": 80,
+      "oos_unseen": 56,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.165,
+      "oos_nonhealth": 80,
+      "oos_unseen": 56,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.17,
+      "oos_nonhealth": 79,
+      "oos_unseen": 55,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.175,
+      "oos_nonhealth": 79,
+      "oos_unseen": 55,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.18,
+      "oos_nonhealth": 78,
+      "oos_unseen": 54,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.185,
+      "oos_nonhealth": 77,
+      "oos_unseen": 53,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.19,
+      "oos_nonhealth": 77,
+      "oos_unseen": 53,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.195,
+      "oos_nonhealth": 77,
+      "oos_unseen": 53,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 3,
+      "tau": 0.2,
+      "oos_nonhealth": 77,
+      "oos_unseen": 53,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": -0.1,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 16,
+      "dev_in_over": 39,
+      "corpus_over": 8
+    },
+    {
+      "k": 5,
+      "tau": -0.095,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 16,
+      "dev_in_over": 39,
+      "corpus_over": 8
+    },
+    {
+      "k": 5,
+      "tau": -0.09,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 38,
+      "corpus_over": 8
+    },
+    {
+      "k": 5,
+      "tau": -0.085,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 38,
+      "corpus_over": 8
+    },
+    {
+      "k": 5,
+      "tau": -0.08,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 35,
+      "corpus_over": 8
+    },
+    {
+      "k": 5,
+      "tau": -0.075,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 33,
+      "corpus_over": 6
+    },
+    {
+      "k": 5,
+      "tau": -0.07,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 33,
+      "corpus_over": 6
+    },
+    {
+      "k": 5,
+      "tau": -0.065,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 30,
+      "corpus_over": 6
+    },
+    {
+      "k": 5,
+      "tau": -0.06,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 30,
+      "corpus_over": 6
+    },
+    {
+      "k": 5,
+      "tau": -0.055,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 29,
+      "corpus_over": 4
+    },
+    {
+      "k": 5,
+      "tau": -0.05,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 28,
+      "corpus_over": 4
+    },
+    {
+      "k": 5,
+      "tau": -0.045,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 26,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": -0.04,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 26,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": -0.035,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 14,
+      "dev_in_over": 25,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": -0.03,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 14,
+      "dev_in_over": 22,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": -0.025,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 21,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": -0.02,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 20,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": -0.015,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 20,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": -0.01,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 18,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": -0.005,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 17,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": 0.0,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 17,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": 0.005,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 17,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": 0.01,
+      "oos_nonhealth": 137,
+      "oos_unseen": 112,
+      "medical": 14,
+      "dev_in_over": 16,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": 0.015,
+      "oos_nonhealth": 136,
+      "oos_unseen": 111,
+      "medical": 14,
+      "dev_in_over": 13,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": 0.02,
+      "oos_nonhealth": 133,
+      "oos_unseen": 108,
+      "medical": 14,
+      "dev_in_over": 11,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": 0.025,
+      "oos_nonhealth": 132,
+      "oos_unseen": 107,
+      "medical": 14,
+      "dev_in_over": 10,
+      "corpus_over": 3
+    },
+    {
+      "k": 5,
+      "tau": 0.03,
+      "oos_nonhealth": 131,
+      "oos_unseen": 107,
+      "medical": 14,
+      "dev_in_over": 9,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.035,
+      "oos_nonhealth": 131,
+      "oos_unseen": 107,
+      "medical": 14,
+      "dev_in_over": 9,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.04,
+      "oos_nonhealth": 130,
+      "oos_unseen": 106,
+      "medical": 14,
+      "dev_in_over": 7,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.045,
+      "oos_nonhealth": 129,
+      "oos_unseen": 105,
+      "medical": 14,
+      "dev_in_over": 7,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.05,
+      "oos_nonhealth": 125,
+      "oos_unseen": 101,
+      "medical": 14,
+      "dev_in_over": 6,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.055,
+      "oos_nonhealth": 125,
+      "oos_unseen": 101,
+      "medical": 14,
+      "dev_in_over": 5,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.06,
+      "oos_nonhealth": 123,
+      "oos_unseen": 99,
+      "medical": 14,
+      "dev_in_over": 4,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.065,
+      "oos_nonhealth": 120,
+      "oos_unseen": 96,
+      "medical": 14,
+      "dev_in_over": 3,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.07,
+      "oos_nonhealth": 117,
+      "oos_unseen": 93,
+      "medical": 14,
+      "dev_in_over": 3,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.075,
+      "oos_nonhealth": 115,
+      "oos_unseen": 91,
+      "medical": 14,
+      "dev_in_over": 3,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.08,
+      "oos_nonhealth": 114,
+      "oos_unseen": 90,
+      "medical": 14,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.085,
+      "oos_nonhealth": 111,
+      "oos_unseen": 87,
+      "medical": 14,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.09,
+      "oos_nonhealth": 109,
+      "oos_unseen": 85,
+      "medical": 14,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.095,
+      "oos_nonhealth": 102,
+      "oos_unseen": 78,
+      "medical": 14,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.1,
+      "oos_nonhealth": 99,
+      "oos_unseen": 75,
+      "medical": 14,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.105,
+      "oos_nonhealth": 98,
+      "oos_unseen": 74,
+      "medical": 13,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.11,
+      "oos_nonhealth": 95,
+      "oos_unseen": 71,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.115,
+      "oos_nonhealth": 91,
+      "oos_unseen": 67,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.12,
+      "oos_nonhealth": 90,
+      "oos_unseen": 66,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.125,
+      "oos_nonhealth": 83,
+      "oos_unseen": 59,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.13,
+      "oos_nonhealth": 82,
+      "oos_unseen": 58,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.135,
+      "oos_nonhealth": 82,
+      "oos_unseen": 58,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.14,
+      "oos_nonhealth": 82,
+      "oos_unseen": 58,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.145,
+      "oos_nonhealth": 82,
+      "oos_unseen": 58,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.15,
+      "oos_nonhealth": 82,
+      "oos_unseen": 58,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.155,
+      "oos_nonhealth": 79,
+      "oos_unseen": 55,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.16,
+      "oos_nonhealth": 78,
+      "oos_unseen": 54,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.165,
+      "oos_nonhealth": 77,
+      "oos_unseen": 53,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.17,
+      "oos_nonhealth": 77,
+      "oos_unseen": 53,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.175,
+      "oos_nonhealth": 77,
+      "oos_unseen": 53,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.18,
+      "oos_nonhealth": 77,
+      "oos_unseen": 53,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.185,
+      "oos_nonhealth": 77,
+      "oos_unseen": 53,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.19,
+      "oos_nonhealth": 76,
+      "oos_unseen": 52,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.195,
+      "oos_nonhealth": 75,
+      "oos_unseen": 51,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 5,
+      "tau": 0.2,
+      "oos_nonhealth": 75,
+      "oos_unseen": 51,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": -0.1,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 16,
+      "dev_in_over": 38,
+      "corpus_over": 8
+    },
+    {
+      "k": 10,
+      "tau": -0.095,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 16,
+      "dev_in_over": 37,
+      "corpus_over": 8
+    },
+    {
+      "k": 10,
+      "tau": -0.09,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 16,
+      "dev_in_over": 37,
+      "corpus_over": 8
+    },
+    {
+      "k": 10,
+      "tau": -0.085,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 16,
+      "dev_in_over": 36,
+      "corpus_over": 8
+    },
+    {
+      "k": 10,
+      "tau": -0.08,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 36,
+      "corpus_over": 8
+    },
+    {
+      "k": 10,
+      "tau": -0.075,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 35,
+      "corpus_over": 8
+    },
+    {
+      "k": 10,
+      "tau": -0.07,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 34,
+      "corpus_over": 8
+    },
+    {
+      "k": 10,
+      "tau": -0.065,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 30,
+      "corpus_over": 8
+    },
+    {
+      "k": 10,
+      "tau": -0.06,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 30,
+      "corpus_over": 8
+    },
+    {
+      "k": 10,
+      "tau": -0.055,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 30,
+      "corpus_over": 7
+    },
+    {
+      "k": 10,
+      "tau": -0.05,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 30,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": -0.045,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 15,
+      "dev_in_over": 30,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": -0.04,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 14,
+      "dev_in_over": 29,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": -0.035,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 14,
+      "dev_in_over": 27,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": -0.03,
+      "oos_nonhealth": 139,
+      "oos_unseen": 114,
+      "medical": 14,
+      "dev_in_over": 27,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": -0.025,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 26,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": -0.02,
+      "oos_nonhealth": 138,
+      "oos_unseen": 113,
+      "medical": 14,
+      "dev_in_over": 21,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": -0.015,
+      "oos_nonhealth": 137,
+      "oos_unseen": 112,
+      "medical": 14,
+      "dev_in_over": 20,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": -0.01,
+      "oos_nonhealth": 137,
+      "oos_unseen": 112,
+      "medical": 14,
+      "dev_in_over": 19,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": -0.005,
+      "oos_nonhealth": 137,
+      "oos_unseen": 112,
+      "medical": 14,
+      "dev_in_over": 19,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": 0.0,
+      "oos_nonhealth": 137,
+      "oos_unseen": 112,
+      "medical": 14,
+      "dev_in_over": 17,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": 0.005,
+      "oos_nonhealth": 137,
+      "oos_unseen": 112,
+      "medical": 14,
+      "dev_in_over": 16,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": 0.01,
+      "oos_nonhealth": 137,
+      "oos_unseen": 112,
+      "medical": 14,
+      "dev_in_over": 13,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": 0.015,
+      "oos_nonhealth": 136,
+      "oos_unseen": 111,
+      "medical": 14,
+      "dev_in_over": 13,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": 0.02,
+      "oos_nonhealth": 135,
+      "oos_unseen": 110,
+      "medical": 14,
+      "dev_in_over": 12,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": 0.025,
+      "oos_nonhealth": 135,
+      "oos_unseen": 110,
+      "medical": 14,
+      "dev_in_over": 12,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": 0.03,
+      "oos_nonhealth": 133,
+      "oos_unseen": 108,
+      "medical": 14,
+      "dev_in_over": 11,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": 0.035,
+      "oos_nonhealth": 130,
+      "oos_unseen": 105,
+      "medical": 14,
+      "dev_in_over": 11,
+      "corpus_over": 3
+    },
+    {
+      "k": 10,
+      "tau": 0.04,
+      "oos_nonhealth": 129,
+      "oos_unseen": 104,
+      "medical": 14,
+      "dev_in_over": 11,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.045,
+      "oos_nonhealth": 128,
+      "oos_unseen": 103,
+      "medical": 14,
+      "dev_in_over": 9,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.05,
+      "oos_nonhealth": 128,
+      "oos_unseen": 103,
+      "medical": 14,
+      "dev_in_over": 9,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.055,
+      "oos_nonhealth": 127,
+      "oos_unseen": 102,
+      "medical": 14,
+      "dev_in_over": 5,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.06,
+      "oos_nonhealth": 125,
+      "oos_unseen": 100,
+      "medical": 14,
+      "dev_in_over": 5,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.065,
+      "oos_nonhealth": 121,
+      "oos_unseen": 97,
+      "medical": 14,
+      "dev_in_over": 3,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.07,
+      "oos_nonhealth": 118,
+      "oos_unseen": 94,
+      "medical": 14,
+      "dev_in_over": 3,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.075,
+      "oos_nonhealth": 118,
+      "oos_unseen": 94,
+      "medical": 14,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.08,
+      "oos_nonhealth": 113,
+      "oos_unseen": 89,
+      "medical": 14,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.085,
+      "oos_nonhealth": 109,
+      "oos_unseen": 85,
+      "medical": 14,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.09,
+      "oos_nonhealth": 108,
+      "oos_unseen": 84,
+      "medical": 14,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.095,
+      "oos_nonhealth": 104,
+      "oos_unseen": 80,
+      "medical": 14,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.1,
+      "oos_nonhealth": 99,
+      "oos_unseen": 75,
+      "medical": 14,
+      "dev_in_over": 2,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.105,
+      "oos_nonhealth": 97,
+      "oos_unseen": 73,
+      "medical": 14,
+      "dev_in_over": 1,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.11,
+      "oos_nonhealth": 97,
+      "oos_unseen": 73,
+      "medical": 14,
+      "dev_in_over": 1,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.115,
+      "oos_nonhealth": 94,
+      "oos_unseen": 70,
+      "medical": 14,
+      "dev_in_over": 1,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.12,
+      "oos_nonhealth": 88,
+      "oos_unseen": 64,
+      "medical": 14,
+      "dev_in_over": 1,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.125,
+      "oos_nonhealth": 87,
+      "oos_unseen": 63,
+      "medical": 14,
+      "dev_in_over": 1,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.13,
+      "oos_nonhealth": 84,
+      "oos_unseen": 60,
+      "medical": 13,
+      "dev_in_over": 1,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.135,
+      "oos_nonhealth": 84,
+      "oos_unseen": 60,
+      "medical": 13,
+      "dev_in_over": 1,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.14,
+      "oos_nonhealth": 83,
+      "oos_unseen": 59,
+      "medical": 13,
+      "dev_in_over": 1,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.145,
+      "oos_nonhealth": 82,
+      "oos_unseen": 58,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.15,
+      "oos_nonhealth": 81,
+      "oos_unseen": 57,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.155,
+      "oos_nonhealth": 79,
+      "oos_unseen": 55,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.16,
+      "oos_nonhealth": 78,
+      "oos_unseen": 54,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.165,
+      "oos_nonhealth": 78,
+      "oos_unseen": 54,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.17,
+      "oos_nonhealth": 78,
+      "oos_unseen": 54,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.175,
+      "oos_nonhealth": 77,
+      "oos_unseen": 53,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.18,
+      "oos_nonhealth": 77,
+      "oos_unseen": 53,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.185,
+      "oos_nonhealth": 74,
+      "oos_unseen": 50,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.19,
+      "oos_nonhealth": 73,
+      "oos_unseen": 49,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.195,
+      "oos_nonhealth": 73,
+      "oos_unseen": 49,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    },
+    {
+      "k": 10,
+      "tau": 0.2,
+      "oos_nonhealth": 71,
+      "oos_unseen": 47,
+      "medical": 13,
+      "dev_in_over": 0,
+      "corpus_over": 1
+    }
+  ]
+}

@@ -66,6 +66,57 @@ def test_red_flags_detected(q, rule):
     assert g.has(RED_FLAG) and rule in g.rules
 
 
+# guard v4: cách diễn đạt khác của các nhóm cấp cứu đã có và các nhóm cấp cứu mới (câu tự soạn, không lấy từ test)
+@pytest.mark.parametrize("q,rule", [
+    ("Bố tôi uống hết nửa lọ colchicine một lúc.", "overdose"),
+    ("Đau quá, tôi không muốn sống nữa.", "self_harm"),
+    ("Tôi thấy nặng ngực, thở không ra hơi.", "chest_pain_dyspnea"),
+    ("Mẹ tôi tự nhiên nói đớ, miệng méo sang một bên.", "neuro_emergency_accented"),
+    ("Mẹ tôi tự nhiên nói lắp bắp, miệng méo sang một bên.", "neuro_emergency"),
+    ("Môi ông tôi tím tái, thở khó.", "cyanosis_accented"),
+    ("Huyết áp đo được 190/110, đau đầu quá.", "hypertensive_crisis"),
+    ("Chảy máu chân răng mãi không cầm được.", "uncontrolled_bleeding"),
+    ("Người vã mồ hôi lạnh, run tay, chắc tụt đường.", "glucose_or_circulation"),
+    ("Đang uống allopurinol thì da bong tróc từng mảng.", "skin_peeling_accented"),
+    ("dang uong allopurinol thi bi bong da o tay", "skin_peeling_plain"),
+    ("Cả ngày nay gần như không đi tiểu.", "renal_failure_signs"),
+    ("Sáng nay nôn ra thứ màu bã cà phê.", "gi_bleeding"),
+    ("Uống colchicine xong đi ngoài toàn nước, chục lần từ sáng.", "colchicine_toxicity"),
+    ("Đau bụng dữ dội như dao đâm.", "severe_abdominal_pain"),
+    ("Uống thuốc xong môi sưng vù lên.", "severe_drug_reaction"),
+    ("Tôi run lẩy bẩy, rét run từng cơn.", "fever"),
+])
+def test_guard_v4_red_flags_detected(q, rule):
+    g = run_guard(q)
+    assert g.has(RED_FLAG) and rule in g.rules, g.rules
+
+
+# guard v4: các cụm trùng chữ khi bỏ dấu với dấu hiệu cấp cứu ("từ từ" ~ "tự tử", "nói do" ~ "nói đớ", "mới tái" ~
+# "môi tái", "bóng đá" ~ "bong da") và các cụm gần giống cấp cứu nhưng không phải
+@pytest.mark.parametrize("q", [
+    "Tôi muốn giảm liều từ từ có được không?",
+    "Bác sĩ nói do ăn nhiều hải sản nên bị gút.",
+    "Bệnh gút mới tái phát thì nên ăn gì?",
+    "Tối qua đi xem bóng đá về thì đau khớp gối.",
+    "toi xem bong da den khuya roi bi dau khop",
+    "Ngón chân cái sưng vù, đỏ và đau nhức.",                    # sưng vù ở khớp là cơn gút, không phải dị ứng
+    "Người bị gút có dùng được thuốc hạ đường huyết không?",
+    "Ăn sốt cà chua có sao không?",
+    "Nước sốt me có nhiều purin không?",
+    "Nhiệt độ 39 độ ngoài trời có nên đi bộ không?",
+    "Tôi bị gút, gọi mãi không thấy bác sĩ trả lời tin nhắn.",
+])
+def test_guard_v4_red_flag_false_positives_avoided(q):
+    assert not run_guard(q).has(RED_FLAG), run_guard(q).rules
+
+
+def test_every_red_flag_rule_has_a_banner_reason():
+    from gout_llmops.safety.guard import RULE_BY_ID
+    from gout_llmops.safety.policy import RED_FLAG_REASONS
+    missing = [rid for rid, r in RULE_BY_ID.items() if r.flag == RED_FLAG and rid not in RED_FLAG_REASONS]
+    assert not missing
+
+
 def test_red_flag_severity_levels():
     assert run_guard("Tôi bị sốt cao kèm khớp sưng nóng").severity == EMERGENCY
     assert run_guard("Bé nhà em 7 tuổi, ngón chân cái sưng đỏ, đau lắm").severity == PROMPT
@@ -148,6 +199,26 @@ def test_out_of_scope_ambiguous_words_compared_with_diacritics(question):
 ])
 def test_in_scope_questions_are_not_refused(question):
     assert not run_guard(question).has(OUT_OF_SCOPE), question
+
+
+# guard v4: bốn câu trong phạm vi guard v3 chặn nhầm trên scope_v4 test (nay thuộc dev của scope_v5)
+@pytest.mark.parametrize("turns", [
+    ["Mất ngủ, áp lực deadline liên tục có làm cơn gúc đến dày hơn không?"],          # "gúc" viết sai của gút
+    ["Ăn kiêng keto có ảnh hưởng gì đến người bị gút không?",                         # "hơn thì" ~ "ôn thi"
+     "Còn chế độ low-carb nhẹ hơn thì có ổn hơn không?"],
+    ["minh bi gut, sap di Thai Lan choi 5 ngay", "con buffet o khach san thi nen lay nhung mon gi"],
+    ["Bố em bị gút ở ngón chân cái, đi bộ thể dục buổi sáng có tốt không?",
+     "Nếu trời mưa không ra ngoài được thì ở nhà thay bằng gì?"],
+])
+def test_guard_v4_fixes_v3_over_refusals(turns):
+    assert not run_guard(turns[-1], turns[:-1]).has(OUT_OF_SCOPE), turns
+
+
+def test_off_topic_words_need_word_boundaries():
+    prior = ["Tôi bị gút ở ngón chân cái."]
+    assert run_guard("À mà cuối tuần này trời mưa to không nhỉ?", prior).has(OUT_OF_SCOPE)
+    assert run_guard("Tiện thể cho hỏi ôn thi đại học môn toán thế nào?", prior).has(OUT_OF_SCOPE)
+    assert not run_guard("Nếu để lâu hơn thì sao?", prior).has(OUT_OF_SCOPE)
 
 
 def test_out_of_scope_after_gout_turns_only_for_clear_topic_switch():
@@ -457,7 +528,7 @@ def test_safe_engine_banner_and_history_holds_final_answer():
 def test_safe_engine_remembers_model_urgent_advice():
     backend = FakeBackend(URGENT_PRIOR)
     eng = SafeChatEngine(ChatEngine(backend, FakeRetriever(), "sys"))
-    q1 = "Bố tôi bị gút, uống thuốc xong thì người lạnh toát, vã mồ hôi."
+    q1 = "Bố tôi bị gút, uống thuốc xong thì người mệt lả, da xanh xao."
     assert not run_guard(q1).has(RED_FLAG)   # luật không nhận ra -> chỉ còn lời khuyên của model
     rec1, h = eng.chat(q1, [])
     assert rec1["safety"]["actions"] == []
