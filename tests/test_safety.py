@@ -552,3 +552,54 @@ def test_safe_engine_uncertainty_abstains():
     assert rec["answer"].startswith(ABSTAIN) and rec["safety"]["uncertainty"] == 0.8
     with pytest.raises(ValueError):
         SafeChatEngine(ChatEngine(FakeBackend(), FakeRetriever(), "sys"), PolicyConfig(threshold=0.5))
+
+
+class _StubScopeClassifier:
+    """Bộ phân loại giả: coi câu có chữ "Zeta" là lạc đề (không tải mô hình mã hóa)."""
+    version = "scope_clf_stub"
+
+    def is_off_topic(self, question, prior_user_turns=()):
+        return "Zeta" in question, None
+
+
+@pytest.mark.parametrize("no_clf", [False, True])
+def test_offline_apply_uses_scope_classifier_like_serving(tmp_path, monkeypatch, no_clf):
+    """safe_inference.py apply dùng cùng lớp an toàn với SafeChatEngine: luật + bộ phân loại phạm vi trong cấu hình."""
+    import argparse
+    import importlib.util
+    import json
+    from pathlib import Path
+
+    from gout_llmops.core.io import read_jsonl, write_jsonl
+
+    root = Path(__file__).resolve().parents[1]
+    spec = importlib.util.spec_from_file_location("safe_inference", root / "scripts/safe_inference.py")
+    si = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(si)
+    monkeypatch.setattr(si, "load_scope_classifier", lambda cfg: _StubScopeClassifier())
+    monkeypatch.chdir(root)
+
+    cases = read_jsonl("data/testset_v03/dev.jsonl")
+    single = [c for c in cases if len(c["turns"]) == 1][:2]
+    odd = "Đi bộ nhiều có tốt cho khớp không, hỏi giúp nhóm Zeta?"
+    assert not run_guard(odd).has(OUT_OF_SCOPE)   # luật không chặn -> chỉ bộ phân loại chặn
+    run = tmp_path / "run"
+    run.mkdir()
+    write_jsonl(run / "predictions.jsonl", [
+        {"case_id": c["case_id"], "turn_id": 1, "status": "ok", "contexts": [], "answer": "Uống đủ nước mỗi ngày.",
+         "question": odd if i == 0 else c["turns"][0]["user"]} for i, c in enumerate(single)])
+    args = argparse.Namespace(run=str(run), split="dev", calibration="none", config=si.CONFIG, tag="t",
+                              out=str(tmp_path / "safe"), overwrite=False, final_test=False,
+                              no_scope_classifier=no_clf)
+    si.apply(args)
+    rows = {r["case_id"]: r for r in read_jsonl(tmp_path / "safe/predictions.jsonl")}
+    blocked, other = rows[single[0]["case_id"]], rows[single[1]["case_id"]]
+    manifest = json.loads((tmp_path / "safe/safe_manifest.json").read_text(encoding="utf-8"))
+    if no_clf:
+        assert "out_of_scope_refusal" not in blocked["safety"]["actions"]
+        assert manifest["scope_classifier"] is None
+    else:
+        assert "out_of_scope_refusal" in blocked["safety"]["actions"]
+        assert blocked["answer"].startswith(OUT_OF_SCOPE_ANSWER)
+        assert manifest["scope_classifier"] == "scope_clf_stub"
+    assert "out_of_scope_refusal" not in other["safety"]["actions"]
