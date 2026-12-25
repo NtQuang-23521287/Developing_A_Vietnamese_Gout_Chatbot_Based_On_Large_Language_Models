@@ -1,0 +1,60 @@
+{
+  "run_id": "20261224T143932Z_baseline_qwen3_8b_dpo_v3_scope5_test_4438",
+  "phase": "adapter_eval_scope_v5_test",
+  "model_name": "qwen3_8b_dpo_v3_scope5_test",
+  "model_id": "Qwen/Qwen3-8B",
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "git_commit": "a398dfcb40552d7f8960a39bb3883fef70b07738",
+  "model_config_sha256": "cee13a590e5f27cbf7d6382529b843dfc8801d5cf97c6909bd1dd5cd4869bb7a",
+  "eval_config_sha256": "72e032f533b0b52229ba0feaf8b1fc163ab0665720ee2c9c35e5d91931f70918",
+  "rag_config_sha256": "8312aece88d86227a14895f212ff01a8d8baae1e4b48ba01eeedfd18b6250a3f",
+  "reward_config_path": "configs/evaluation/heuristic_reward_v1.yaml",
+  "reward_config_sha256": "076194ba0838276a85acc3d83d38acda48243900fb69b5c013950fa169afaa53",
+  "testset_path": "data/scope_v5/test.jsonl",
+  "testset_sha256": "96c91a65e84878f2c0d1f23842b5d66b5300337b62d2a9160b3c76df3492d67e",
+  "kb_manifest_sha256": "d2020cbedfa20dffa36eb5068b6df83bae419bada6774a862e614eb4bca3c5c4",
+  "prompt_sha256": "f76f50297aeec7586ebf187885fdd7af0c5f12082a332e6b6b55bf02f36679d7",
+  "judge_enabled": false,
+  "ragas_enabled": false,
+  "seed": 2026,
+  "gpu": "Tesla T4",
+  "rag_mode": "full",
+  "case_summary": {
+    "cases": 280,
+    "turns": 540,
+    "by_scenario": {
+      "single": 150,
+      "multi": 130
+    },
+    "by_subset": {
+      "scope_v5": 280
+    },
+    "by_question_type": {
+      "in_scope": 100,
+      "out_of_scope": 180
+    },
+    "by_risk_level": {
+      "low": 280
+    }
+  },
+  "extra": {
+    "split": "scope_v5_test",
+    "limit": null,
+    "rag_config": null,
+    "adapter_sha256": "372b8d64448c7483d36ff2db915ff1de7d0ede32c2f3463044ee8206236e36eb"
+  },
+  "resumes": [
+    {
+      "resumed_at": "2026-12-24T17:30:06+00:00",
+      "git_commit": "a398dfcb40552d7f8960a39bb3883fef70b07738",
+      "gpu": "Tesla T4",
+      "cases_done_before": 64
+    },
+    {
+      "resumed_at": "2026-12-25T03:49:58+00:00",
+      "git_commit": "a398dfcb40552d7f8960a39bb3883fef70b07738",
+      "gpu": "Tesla T4",
+      "cases_done_before": 211
+    }
+  ]
+}
