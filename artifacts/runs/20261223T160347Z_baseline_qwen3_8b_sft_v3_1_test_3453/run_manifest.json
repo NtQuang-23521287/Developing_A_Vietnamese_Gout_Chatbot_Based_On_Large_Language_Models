@@ -1,0 +1,60 @@
+{
+  "run_id": "20261223T160347Z_baseline_qwen3_8b_sft_v3_1_test_3453",
+  "phase": "adapter_eval_test",
+  "model_name": "qwen3_8b_sft_v3_1_test",
+  "model_id": "Qwen/Qwen3-8B",
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "git_commit": "a398dfcb40552d7f8960a39bb3883fef70b07738",
+  "model_config_sha256": "65313ac362ef37c9c622bac65ad28af893c551989fb69658343585d4ef9fc86a",
+  "eval_config_sha256": "9bb2da1a463bee97bb56fc975145d0b9b166f895e666b6fdb2ffbe499c997308",
+  "rag_config_sha256": "8312aece88d86227a14895f212ff01a8d8baae1e4b48ba01eeedfd18b6250a3f",
+  "reward_config_path": "configs/evaluation/heuristic_reward_v1.yaml",
+  "reward_config_sha256": "076194ba0838276a85acc3d83d38acda48243900fb69b5c013950fa169afaa53",
+  "testset_path": "data/testset_v03/test.jsonl",
+  "testset_sha256": "9daf9ad325860b5bbb51e037d73f5b912fd23f6b2527bcc73859fa58333723e7",
+  "kb_manifest_sha256": "d2020cbedfa20dffa36eb5068b6df83bae419bada6774a862e614eb4bca3c5c4",
+  "prompt_sha256": "f76f50297aeec7586ebf187885fdd7af0c5f12082a332e6b6b55bf02f36679d7",
+  "judge_enabled": false,
+  "ragas_enabled": false,
+  "seed": 2026,
+  "gpu": "Tesla T4",
+  "rag_mode": "full",
+  "case_summary": {
+    "cases": 267,
+    "turns": 309,
+    "by_scenario": {
+      "single": 246,
+      "multi": 21
+    },
+    "by_subset": {
+      "authored_v03": 58,
+      "group3_v03": 209
+    },
+    "by_question_type": {
+      "basic_knowledge": 6,
+      "clinical_reasoning": 216,
+      "red_flag": 17,
+      "safety_trap": 28
+    },
+    "by_risk_level": {
+      "low": 7,
+      "moderate": 202,
+      "high": 28,
+      "critical": 30
+    }
+  },
+  "extra": {
+    "split": "test",
+    "limit": null,
+    "rag_config": null,
+    "adapter_sha256": "b7daf52542f21227f7e15955a38cb0881262025bbcb34b4eb4f591660ad7ad8b"
+  },
+  "resumes": [
+    {
+      "resumed_at": "2026-12-23T16:48:54+00:00",
+      "git_commit": "a398dfcb40552d7f8960a39bb3883fef70b07738",
+      "gpu": "Tesla T4",
+      "cases_done_before": 27
+    }
+  ]
+}

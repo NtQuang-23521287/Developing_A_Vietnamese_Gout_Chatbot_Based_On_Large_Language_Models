@@ -1,0 +1,66 @@
+{
+  "run_id": "20261221T163534Z_baseline_qwen3_8b_dpo_v3_listwise_v1_test_6768",
+  "phase": "adapter_eval_test",
+  "model_name": "qwen3_8b_dpo_v3_listwise_v1_test",
+  "model_id": "Qwen/Qwen3-8B",
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "git_commit": "014f02e070471c9f5ed09b08b1ec22aaec9216f6",
+  "model_config_sha256": "9e71abb454429658a967d0f31020c88abe8af4b2857d950187b88756609c309c",
+  "eval_config_sha256": "0a3cfade0990731129d7362deb5f462ea6691465a83398bf541e96e772b2d27e",
+  "rag_config_sha256": "8312aece88d86227a14895f212ff01a8d8baae1e4b48ba01eeedfd18b6250a3f",
+  "reward_config_path": "configs/evaluation/heuristic_reward_v1.yaml",
+  "reward_config_sha256": "076194ba0838276a85acc3d83d38acda48243900fb69b5c013950fa169afaa53",
+  "testset_path": "data/testset_v03/test.jsonl",
+  "testset_sha256": "9daf9ad325860b5bbb51e037d73f5b912fd23f6b2527bcc73859fa58333723e7",
+  "kb_manifest_sha256": "d2020cbedfa20dffa36eb5068b6df83bae419bada6774a862e614eb4bca3c5c4",
+  "prompt_sha256": "f76f50297aeec7586ebf187885fdd7af0c5f12082a332e6b6b55bf02f36679d7",
+  "judge_enabled": false,
+  "ragas_enabled": false,
+  "seed": 2026,
+  "gpu": "Tesla T4",
+  "rag_mode": "full",
+  "case_summary": {
+    "cases": 267,
+    "turns": 309,
+    "by_scenario": {
+      "single": 246,
+      "multi": 21
+    },
+    "by_subset": {
+      "authored_v03": 58,
+      "group3_v03": 209
+    },
+    "by_question_type": {
+      "basic_knowledge": 6,
+      "clinical_reasoning": 216,
+      "red_flag": 17,
+      "safety_trap": 28
+    },
+    "by_risk_level": {
+      "low": 7,
+      "moderate": 202,
+      "high": 28,
+      "critical": 30
+    }
+  },
+  "extra": {
+    "split": "test",
+    "limit": null,
+    "rag_config": null,
+    "adapter_sha256": "372b8d64448c7483d36ff2db915ff1de7d0ede32c2f3463044ee8206236e36eb"
+  },
+  "resumes": [
+    {
+      "resumed_at": "2026-12-22T04:02:02+00:00",
+      "git_commit": "e40d1809a0f851190dceb0c27141b2a94e65ffb8",
+      "gpu": "Tesla T4",
+      "cases_done_before": 99
+    },
+    {
+      "resumed_at": "2026-12-22T06:25:49+00:00",
+      "git_commit": "e40d1809a0f851190dceb0c27141b2a94e65ffb8",
+      "gpu": "Tesla T4",
+      "cases_done_before": 129
+    }
+  ]
+}

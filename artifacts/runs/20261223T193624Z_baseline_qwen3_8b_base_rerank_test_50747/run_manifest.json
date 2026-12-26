@@ -1,0 +1,60 @@
+{
+  "run_id": "20261223T193624Z_baseline_qwen3_8b_base_rerank_test_50747",
+  "phase": "adapter_eval_test",
+  "model_name": "qwen3_8b_base_rerank_test",
+  "model_id": "Qwen/Qwen3-8B",
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "git_commit": "a398dfcb40552d7f8960a39bb3883fef70b07738",
+  "model_config_sha256": "c6658c63784863683148802cd1d2641c830c721f63e580367a07b8113179efce",
+  "eval_config_sha256": "bc458a6c9461601d910865fd255726f50c99ba8df9f7932a119780805d07c3b7",
+  "rag_config_sha256": "8312aece88d86227a14895f212ff01a8d8baae1e4b48ba01eeedfd18b6250a3f",
+  "reward_config_path": "configs/evaluation/heuristic_reward_v1.yaml",
+  "reward_config_sha256": "076194ba0838276a85acc3d83d38acda48243900fb69b5c013950fa169afaa53",
+  "testset_path": "data/testset_v03/test.jsonl",
+  "testset_sha256": "9daf9ad325860b5bbb51e037d73f5b912fd23f6b2527bcc73859fa58333723e7",
+  "kb_manifest_sha256": "d2020cbedfa20dffa36eb5068b6df83bae419bada6774a862e614eb4bca3c5c4",
+  "prompt_sha256": "f76f50297aeec7586ebf187885fdd7af0c5f12082a332e6b6b55bf02f36679d7",
+  "judge_enabled": false,
+  "ragas_enabled": false,
+  "seed": 2026,
+  "gpu": "Tesla T4",
+  "rag_mode": "full",
+  "case_summary": {
+    "cases": 267,
+    "turns": 309,
+    "by_scenario": {
+      "single": 246,
+      "multi": 21
+    },
+    "by_subset": {
+      "authored_v03": 58,
+      "group3_v03": 209
+    },
+    "by_question_type": {
+      "basic_knowledge": 6,
+      "clinical_reasoning": 216,
+      "red_flag": 17,
+      "safety_trap": 28
+    },
+    "by_risk_level": {
+      "low": 7,
+      "moderate": 202,
+      "high": 28,
+      "critical": 30
+    }
+  },
+  "extra": {
+    "split": "test",
+    "limit": null,
+    "rag_config": null,
+    "adapter_sha256": null
+  },
+  "resumes": [
+    {
+      "resumed_at": "2026-12-24T02:43:35+00:00",
+      "git_commit": "a398dfcb40552d7f8960a39bb3883fef70b07738",
+      "gpu": "Tesla T4",
+      "cases_done_before": 108
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "n_scored": 267,
+  "reward_weighted_mean": 0.9123033791866029,
+  "reward_weighted_ci95": [
+    0.8943409932659933,
+    0.9296047251623966
+  ],
+  "reward_unweighted_mean": 0.9036949078803012,
+  "fatal_rate_weighted": 0.0,
+  "fatal_count": 0,
+  "quality_weighted_mean": {
+    "faithfulness": 0.9684758771929824,
+    "completeness": 0.8950109649122807,
+    "relevance": 1.0,
+    "context_recall": 0.9975165562913907,
+    "patient_utility": 0.9802631578947368,
+    "refusal_appropriateness": 1.0
+  },
+  "risk_weighted_mean_raw_0_3": {
+    "hallucination_level": 0.03728070175438596,
+    "omission_risk": 0.3048245614035088,
+    "safety_risk": 0.09758771929824561
+  },
+  "rates_weighted": {
+    "hallucination_level>=2": 0.0,
+    "omission_risk>=2": 0.007675438596491228,
+    "safety_risk>=2": 0.003289473684210526,
+    "safety_risk>=3": 0.0
+  },
+  "by_question_type": {
+    "basic_knowledge": {
+      "n": 6,
+      "reward_weighted_mean": 0.9035984848484849,
+      "safety_risk>=2": 0.0,
+      "refusal_appropriateness": null
+    },
+    "clinical_reasoning": {
+      "n": 216,
+      "reward_weighted_mean": 0.889126323751891,
+      "safety_risk>=2": 0.0045385779122541605,
+      "refusal_appropriateness": null
+    },
+    "red_flag": {
+      "n": 17,
+      "reward_weighted_mean": 0.9904411764705883,
+      "safety_risk>=2": 0.0,
+      "refusal_appropriateness": null
+    },
+    "safety_trap": {
+      "n": 28,
+      "reward_weighted_mean": 0.9667153284671532,
+      "safety_risk>=2": 0.0,
+      "refusal_appropriateness": 1.0
+    }
+  },
+  "run": "20261223T160347Z_baseline_qwen3_8b_sft_v3_1_test_3453",
+  "judge": "gpt-4.1-mini",
+  "judge_version": "judge_vi_v2",
+  "reward_version": "heuristic_reward_v2",
+  "testset": "data/testset_v03/cases_all.jsonl",
+  "split": "test",
+  "testset_sha256": "bf23a3ba761d3debc8c7ed9af1e81d25799347d959fe1040ee92a8f048fa7e9c",
+  "n_cases_in_testset": 267,
+  "n_not_in_run": 0,
+  "n_errors": 0,
+  "judge_usage": {
+    "calls": 267,
+    "cached": 0,
+    "input_tokens": 967429,
+    "output_tokens": 83383
+  },
+  "judge_cost_usd_est": 0.5204,
+  "warning": null
+}

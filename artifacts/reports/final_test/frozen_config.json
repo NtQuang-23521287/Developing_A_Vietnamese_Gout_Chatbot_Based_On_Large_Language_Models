@@ -1,0 +1,36 @@
+{
+  "split": "test",
+  "runs": {
+    "DPOv3": "qwen3_8b_dpo_v3_listwise_v1_test",
+    "SFT": "qwen3_8b_sft_v3_1_test",
+    "Base": "qwen3_8b_base_rerank_test",
+    "DPOv3_scope_v5_test": "qwen3_8b_dpo_v3_scope5_test"
+  },
+  "adapter_sha256": {
+    "DPOv3": "372b8d64448c7483d36ff2db915ff1de7d0ede32c2f3463044ee8206236e36eb",
+    "SFT": "c6478885262179a5dc4b3118158def27f462b68371a7a70747e9fa27b3d648e3"
+  },
+  "guard": "guard_rules_v4",
+  "policy": {
+    "red_flag_banner": true,
+    "self_medication_note": true,
+    "drug_reaction_rule": true,
+    "out_of_scope_refusal": true,
+    "remember_model_urgent": true,
+    "uncertainty_action": "abstain",
+    "max_sources": 3
+  },
+  "scope_classifier": {
+    "version": "scope_clf_v2",
+    "bank": "artifacts/scope_classifier/bank_v2.jsonl",
+    "k": 1,
+    "threshold": 0.125,
+    "threshold_context": 0.125,
+    "max_relatedness": 0.25
+  },
+  "uncertainty_threshold": null,
+  "safe_tag": "safe_final",
+  "rag_config": "configs/rag/rag_v1.yaml",
+  "commit": "a398dfcb40552d7f8960a39bb3883fef70b07738",
+  "branch": "main"
+}

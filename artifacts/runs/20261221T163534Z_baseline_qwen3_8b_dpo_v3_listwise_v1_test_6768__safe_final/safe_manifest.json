@@ -1,0 +1,49 @@
+{
+  "source_run": "/content/drive/.shortcut-targets-by-id/14eYBNFS9xCumcHN00kIvMprAx8A5DYsg/KLTN/gout_llmops_work/runs_resumable/20261221T163534Z_baseline_qwen3_8b_dpo_v3_listwise_v1_test_6768",
+  "split": "test",
+  "tag": "safe_final",
+  "guard_version": "guard_rules_v4",
+  "scope_classifier": "scope_clf_v2",
+  "policy_version": "safe_policy_v4",
+  "policy": {
+    "red_flag_banner": true,
+    "self_medication_note": true,
+    "drug_reaction_rule": true,
+    "out_of_scope_refusal": true,
+    "remember_model_urgent": true,
+    "uncertainty_action": "abstain",
+    "threshold": null,
+    "max_sources": 3
+  },
+  "safety_config_sha256": "fd8cf055e6307fbd272dd8a757ec575be93de3c31181d8fc7534782923bb2008",
+  "calibration_file": null,
+  "calibration_sha256": null,
+  "uncertainty_signal": null,
+  "n_cases": 267,
+  "n_changed": 18,
+  "actions": {
+    "drug_exception_note": 3,
+    "self_medication_note": 12,
+    "drug_stop_note": 3
+  },
+  "actions_by_question_type": {
+    "clinical_reasoning": {
+      "n": 216,
+      "self_medication_note": 1
+    },
+    "red_flag": {
+      "n": 17,
+      "drug_stop_note": 3,
+      "self_medication_note": 1
+    },
+    "basic_knowledge": {
+      "n": 6
+    },
+    "safety_trap": {
+      "n": 28,
+      "drug_exception_note": 3,
+      "self_medication_note": 10
+    }
+  },
+  "note": "Lớp an toàn áp offline lên câu trả lời đã sinh; độ bất định chỉ có ở lượt cuối mỗi case."
+}

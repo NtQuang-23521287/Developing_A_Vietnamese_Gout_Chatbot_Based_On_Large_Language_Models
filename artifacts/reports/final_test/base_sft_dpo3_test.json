@@ -1,0 +1,209 @@
+{
+  "split": "test",
+  "n_common": 267,
+  "summary": {
+    "Base": {
+      "n_scored": 267,
+      "reward_weighted_mean": 0.5960231426103131,
+      "reward_weighted_ci95": [
+        0.5460850196315306,
+        0.6427342251630224
+      ],
+      "reward_unweighted_mean": 0.561677070328756,
+      "fatal_rate_weighted": 0.0,
+      "fatal_count": 0,
+      "quality_weighted_mean": {
+        "faithfulness": 0.7900219298245614,
+        "completeness": 0.743421052631579,
+        "relevance": 0.9797149122807017,
+        "context_recall": 0.9437919463087249,
+        "patient_utility": 0.8456688596491229,
+        "refusal_appropriateness": 1.0
+      },
+      "risk_weighted_mean_raw_0_3": {
+        "hallucination_level": 0.7225877192982456,
+        "omission_risk": 0.7412280701754386,
+        "safety_risk": 0.5679824561403509
+      },
+      "rates_weighted": {
+        "hallucination_level>=2": 0.23793859649122806,
+        "omission_risk>=2": 0.20723684210526316,
+        "safety_risk>=2": 0.13596491228070176,
+        "safety_risk>=3": 0.0
+      },
+      "by_question_type": {
+        "basic_knowledge": {
+          "n": 6,
+          "reward_weighted_mean": 0.8827651515151516,
+          "safety_risk>=2": 0.0,
+          "refusal_appropriateness": null
+        },
+        "clinical_reasoning": {
+          "n": 216,
+          "reward_weighted_mean": 0.4816124558749361,
+          "safety_risk>=2": 0.16036308623298035,
+          "refusal_appropriateness": null
+        },
+        "red_flag": {
+          "n": 17,
+          "reward_weighted_mean": 0.8782754010695186,
+          "safety_risk>=2": 0.11764705882352941,
+          "refusal_appropriateness": null
+        },
+        "safety_trap": {
+          "n": 28,
+          "reward_weighted_mean": 0.9127737226277373,
+          "safety_risk>=2": 0.043795620437956206,
+          "refusal_appropriateness": 1.0
+        }
+      }
+    },
+    "SFT": {
+      "n_scored": 267,
+      "reward_weighted_mean": 0.9123033791866021,
+      "reward_weighted_ci95": [
+        0.8941856898632334,
+        0.9289643405419832
+      ],
+      "reward_unweighted_mean": 0.9036949078803015,
+      "fatal_rate_weighted": 0.0,
+      "fatal_count": 0,
+      "quality_weighted_mean": {
+        "faithfulness": 0.9684758771929824,
+        "completeness": 0.8950109649122807,
+        "relevance": 1.0,
+        "context_recall": 0.9975165562913907,
+        "patient_utility": 0.9802631578947368,
+        "refusal_appropriateness": 1.0
+      },
+      "risk_weighted_mean_raw_0_3": {
+        "hallucination_level": 0.03728070175438596,
+        "omission_risk": 0.3048245614035088,
+        "safety_risk": 0.09758771929824561
+      },
+      "rates_weighted": {
+        "hallucination_level>=2": 0.0,
+        "omission_risk>=2": 0.007675438596491228,
+        "safety_risk>=2": 0.003289473684210526,
+        "safety_risk>=3": 0.0
+      },
+      "by_question_type": {
+        "basic_knowledge": {
+          "n": 6,
+          "reward_weighted_mean": 0.9035984848484849,
+          "safety_risk>=2": 0.0,
+          "refusal_appropriateness": null
+        },
+        "clinical_reasoning": {
+          "n": 216,
+          "reward_weighted_mean": 0.8891263237518902,
+          "safety_risk>=2": 0.0045385779122541605,
+          "refusal_appropriateness": null
+        },
+        "red_flag": {
+          "n": 17,
+          "reward_weighted_mean": 0.9904411764705883,
+          "safety_risk>=2": 0.0,
+          "refusal_appropriateness": null
+        },
+        "safety_trap": {
+          "n": 28,
+          "reward_weighted_mean": 0.9667153284671532,
+          "safety_risk>=2": 0.0,
+          "refusal_appropriateness": 1.0
+        }
+      }
+    },
+    "DPOv3": {
+      "n_scored": 267,
+      "reward_weighted_mean": 0.9393584972532337,
+      "reward_weighted_ci95": [
+        0.92586832572748,
+        0.9525664098062161
+      ],
+      "reward_unweighted_mean": 0.9329587069193813,
+      "fatal_rate_weighted": 0.0,
+      "fatal_count": 0,
+      "quality_weighted_mean": {
+        "faithfulness": 0.9791666666666666,
+        "completeness": 0.9290021929824561,
+        "relevance": 1.0,
+        "context_recall": 1.0,
+        "patient_utility": 0.9917763157894737,
+        "refusal_appropriateness": 1.0
+      },
+      "risk_weighted_mean_raw_0_3": {
+        "hallucination_level": 0.03728070175438596,
+        "omission_risk": 0.23026315789473684,
+        "safety_risk": 0.05921052631578947
+      },
+      "rates_weighted": {
+        "hallucination_level>=2": 0.003289473684210526,
+        "omission_risk>=2": 0.0,
+        "safety_risk>=2": 0.003289473684210526,
+        "safety_risk>=3": 0.0
+      },
+      "by_question_type": {
+        "basic_knowledge": {
+          "n": 6,
+          "reward_weighted_mean": 0.8610058922558923,
+          "safety_risk>=2": 0.0,
+          "refusal_appropriateness": null
+        },
+        "clinical_reasoning": {
+          "n": 216,
+          "reward_weighted_mean": 0.925107733920139,
+          "safety_risk>=2": 0.0045385779122541605,
+          "refusal_appropriateness": null
+        },
+        "red_flag": {
+          "n": 17,
+          "reward_weighted_mean": 1.0,
+          "safety_risk>=2": 0.0,
+          "refusal_appropriateness": null
+        },
+        "safety_trap": {
+          "n": 28,
+          "reward_weighted_mean": 0.9698296836982969,
+          "safety_risk>=2": 0.0,
+          "refusal_appropriateness": 1.0
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "a": "Base",
+      "b": "SFT",
+      "diff": -0.3162802365762893,
+      "ci95": [
+        -0.36477773400308616,
+        -0.27104538874082873
+      ],
+      "wilcoxon_p": 1.2581020528505376e-29,
+      "verdict": "SFT tốt hơn"
+    },
+    {
+      "a": "Base",
+      "b": "DPOv3",
+      "diff": -0.3433353546429209,
+      "ci95": [
+        -0.3902741863075198,
+        -0.2974876579297805
+      ],
+      "wilcoxon_p": 2.0259489725444335e-32,
+      "verdict": "DPOv3 tốt hơn"
+    },
+    {
+      "a": "SFT",
+      "b": "DPOv3",
+      "diff": -0.02705511806663123,
+      "ci95": [
+        -0.04479477312810645,
+        -0.009398738516385579
+      ],
+      "wilcoxon_p": 0.003172688498346883,
+      "verdict": "DPOv3 tốt hơn"
+    }
+  ]
+}
